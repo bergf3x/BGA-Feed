@@ -50,6 +50,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-28T10:56:11+00:00"
   },
+  "1028961": {
+   "sid": 1028961,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-tolle-preise-zu-gewinnen-_arid,1028961.html",
+   "title": "Tolle Preise zu gewinnen!",
+   "teaser": "In diesem Jahr hat sich unsere Redaktion etwas Besonderes für die Adventszeit überlegt: einen Adventskalender im Traunsteiner Tagblatt, bei dem Sie, liebe Leser, jeden Tag die Chance ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-11-29T07:58:52+00:00"
+  },
   "1028960": {
    "sid": 1028960,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-ein-farbenfrohes-spektrum-aus-liedern-und-arien-_arid,1028960.html",
@@ -89,6 +99,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-28T10:56:11+00:00"
+  },
+  "1028949": {
+   "sid": 1028949,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-baum-fuer-sternenkinder-gemeinsames-erinnern-ab-1-dezember-_arid,1028949.html",
+   "title": "Baum für Sternenkinder: Gemeinsames Erinnern ab 1. Dezember",
+   "teaser": "Traunstein – In der Adventszeit steht zum zweiten Mal ein Baum für Sternenkinder im Stadtpark. Ab Dienstag können dort Eltern, Angehörige und alle Interessierten dort Sternenkindern ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-11-29T07:58:52+00:00"
   },
   "1028948": {
    "sid": 1028948,
@@ -275,7 +295,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zur-christkindlmarkteroeffnung-zog-auch-der-winter-ein-_arid,1028741.html",
    "title": "Zur Christkindlmarkt-Eröffnung zog auch der Winter ein",
    "teaser": "Traunreut – Rechtzeitig zum Auftakt des Traunreuter Christkindlmarkts am Donnerstag schneite es. Schneeflocken und Musik begleiteten das Markttreiben an der Eichendorffstraße. \nIm ...",
-   "category": "Traunreut",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-27T10:54:22+00:00"
@@ -596,26 +616,6 @@
    "title": "Wünsche erfüllen leicht gemacht: Bürgerhilfe Bergen-Vachendorf stellt Wunschbäume in Rathäusern auf",
    "teaser": "Nach dem Erfolg der Vorjahre stellt die soziale Bürgerhilfe Bergen-Vachendorf wieder Wunschbäume auf. Schon seit den Sommerferien wird an den Wunschbaumsternen gearbeitet, die als ...",
    "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-25T15:38:48+00:00"
-  },
-  "1028362": {
-   "sid": 1028362,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-drama-in-vielen-akten-beendet-neuer-lkw-der-freiwilligen-feuerwehr-eisenaerzt-gesegnet-_arid,1028362.html",
-   "title": "»Drama in vielen Akten« beendet: Neuer Lkw der Freiwilligen Feuerwehr Eisenärzt gesegnet",
-   "teaser": "",
-   "category": "Siegsdorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-25T23:48:28+00:00"
-  },
-  "1028359": {
-   "sid": 1028359,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-ausstellung-gegen-tyrannei-im-traunsteiner-stadtmuseum-zeigt-eindrucksvolle-projekte-junger-leute-_arid,1028359.html",
-   "title": "Ausstellung »Gegen Tyrannei« im Traunsteiner Stadtmuseum zeigt eindrucksvolle Projekte junger Leute",
-   "teaser": "",
-   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-25T15:38:48+00:00"

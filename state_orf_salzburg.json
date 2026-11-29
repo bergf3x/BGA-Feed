@@ -1,5 +1,27 @@
 {
  "items": {
+  "2422855685": {
+   "sid": 2422855685,
+   "url": "https://salzburg.orf.at/stories/3381512/",
+   "title": "Petition wegen Instagram-Musik",
+   "teaser": "Die Verwendung von Musikstücken für Postings in Sozialen Netzwerken wie Facebook oder Instagram kann für Unternehmer unter Umständen teuer werden. Mahnungen wollen viele Kleinunternehmer nicht mehr hinnehmen und fordern in einer Petition besseren rechtlichen Schutz.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T05:00:00+00:00",
+   "first_seen": "2026-11-29T05:00:00+00:00"
+  },
+  "4093975809": {
+   "sid": 4093975809,
+   "url": "https://salzburg.orf.at/stories/3381516/",
+   "title": "Jeder vierte Brand passiert im Advent",
+   "teaser": "Im Advent steigt die Brandgefahr in den eigenen vier Wänden deutlich an. Laut einer Umfrage des Kuratoriums für Verkehrssicherheit (KFV) passiert jeder vierte Brand in dieser Zeit.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T05:00:00+00:00",
+   "first_seen": "2026-11-29T05:00:00+00:00"
+  },
   "3308402451": {
    "sid": 3308402451,
    "url": "https://salzburg.orf.at/stories/3381499/",
@@ -417,28 +439,6 @@
    "plus": false,
    "date": "2026-11-25T14:19:43+00:00",
    "first_seen": "2026-11-25T14:19:43+00:00"
-  },
-  "3114643882": {
-   "sid": 3114643882,
-   "url": "https://salzburg.orf.at/stories/3381053/",
-   "title": "Vorfall bei Krampuslauf: Securitymitarbeiter gekündigt",
-   "teaser": "Nach einem Krampuslauf in Niedernfritz in der Gemeinde Hüttau (Pongau) ermittelt die Polizei gegen einen Mitarbeiter eines Sicherheitsdienstes. Der Mann soll einen Krampus angegriffen haben. Ein Video des Vorfalls kursiert in den sozialen Netzwerken.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-25T11:56:11+00:00",
-   "first_seen": "2026-11-25T11:56:11+00:00"
-  },
-  "1145303548": {
-   "sid": 1145303548,
-   "url": "https://salzburg.orf.at/stories/3381019/",
-   "title": "Schnee auf den Straßen: Anhalteweg verdreifacht sich",
-   "teaser": "Angesichts des für Donnerstag prognostizierten Schneefalls in Salzburg warnt der Verkehrsclub Österreich (VCÖ) vor einem erhöhten Unfallrisiko. Im vergangenen Jahr wurden in Salzburg bei Unfällen auf winterlichen Fahrbahnen 130 Menschen verletzt. Häufigste Unfallursache war zu hohes Tempo.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-25T11:00:03+00:00",
-   "first_seen": "2026-11-25T11:00:03+00:00"
   }
  }
 }

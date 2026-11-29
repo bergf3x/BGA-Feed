@@ -5,7 +5,25 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:40:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:58:52 +0000</lastBuildDate>
+    <item>
+      <title>Petition wegen Instagram-Musik</title>
+      <link>https://salzburg.orf.at/stories/3381512/</link>
+      <guid isPermaLink="false">orf_salzburg-2422855685</guid>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Die Verwendung von Musikstücken für Postings in Sozialen Netzwerken wie Facebook oder Instagram kann für Unternehmer unter Umständen teuer werden. Mahnungen wollen viele Kleinunternehmer nicht mehr hinnehmen und fordern in einer Petition besseren rechtlichen Schutz.</description>
+    </item>
+    <item>
+      <title>Jeder vierte Brand passiert im Advent</title>
+      <link>https://salzburg.orf.at/stories/3381516/</link>
+      <guid isPermaLink="false">orf_salzburg-4093975809</guid>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Im Advent steigt die Brandgefahr in den eigenen vier Wänden deutlich an. Laut einer Umfrage des Kuratoriums für Verkehrssicherheit (KFV) passiert jeder vierte Brand in dieser Zeit.</description>
+    </item>
     <item>
       <title>Lage der ÖVP: Suche nach Erklärungen</title>
       <link>https://salzburg.orf.at/stories/3381499/</link>
@@ -347,24 +365,6 @@
       <category>Wirtschaft</category>
       <topic>Region/Salzburg</topic>
       <description>Das heurige Sommerhalbjahr von Mai bis Oktober hat dem Land Salzburg einen neuen Nächtigungsrekord gebracht. Gegenüber dem Vorjahr gab es einen Zuwachs von 3,2 Prozent auf 15,4 Millionen Nächtigungen, zeigt die am Mittwoch veröffentlichte Bilanz der Statistik Austria.</description>
-    </item>
-    <item>
-      <title>Vorfall bei Krampuslauf: Securitymitarbeiter gekündigt</title>
-      <link>https://salzburg.orf.at/stories/3381053/</link>
-      <guid isPermaLink="false">orf_salzburg-3114643882</guid>
-      <pubDate>Wed, 25 Nov 2026 11:56:11 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Nach einem Krampuslauf in Niedernfritz in der Gemeinde Hüttau (Pongau) ermittelt die Polizei gegen einen Mitarbeiter eines Sicherheitsdienstes. Der Mann soll einen Krampus angegriffen haben. Ein Video des Vorfalls kursiert in den sozialen Netzwerken.</description>
-    </item>
-    <item>
-      <title>Schnee auf den Straßen: Anhalteweg verdreifacht sich</title>
-      <link>https://salzburg.orf.at/stories/3381019/</link>
-      <guid isPermaLink="false">orf_salzburg-1145303548</guid>
-      <pubDate>Wed, 25 Nov 2026 11:00:03 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Angesichts des für Donnerstag prognostizierten Schneefalls in Salzburg warnt der Verkehrsclub Österreich (VCÖ) vor einem erhöhten Unfallrisiko. Im vergangenen Jahr wurden in Salzburg bei Unfällen auf winterlichen Fahrbahnen 130 Menschen verletzt. Häufigste Unfallursache war zu hohes Tempo.</description>
     </item>
   </channel>
 </rss>
