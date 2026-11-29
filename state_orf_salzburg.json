@@ -1,5 +1,16 @@
 {
  "items": {
+  "2575431923": {
+   "sid": 2575431923,
+   "url": "https://salzburg.orf.at/stories/3381623/",
+   "title": "Fernfahrer trotzen Weihnachtsstimmung",
+   "teaser": "Erstes Adventwochenende, aber für etwa 300 Fernfahrer auf der Raststation Walserberg (Flachgau) ist dennoch nichts mit Weihnachtsstimmung. Wegen des Lkw-Fahrverbots müssen sie auch an den Adventwochenenden dort ausharren. Deren Gewerkschaft hat am Sonntag auf die Arbeitsbedingungen aufmerksam gemach",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T17:25:54+00:00",
+   "first_seen": "2026-11-29T17:25:54+00:00"
+  },
   "3809312248": {
    "sid": 3809312248,
    "url": "https://salzburg.orf.at/stories/3381597/",
@@ -428,17 +439,6 @@
    "plus": false,
    "date": "2026-11-26T10:55:39+00:00",
    "first_seen": "2026-11-26T10:55:39+00:00"
-  },
-  "2087592586": {
-   "sid": 2087592586,
-   "url": "https://salzburg.orf.at/stories/3381156/",
-   "title": "Veranstaltungen bringen Millionen an Wertschöpfung",
-   "teaser": "Die teils umstrittenen Großveranstaltungen in der Stadt Salzburg sorgen laut einer neuen Studie für erhebliche wirtschaftliche Effekte. Bürgermeister Bernhard Auinger (SPÖ) sieht sich damit in seiner Veranstaltungsstrategie bestätigt.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-26T07:07:36+00:00",
-   "first_seen": "2026-11-26T07:07:36+00:00"
   }
  }
 }

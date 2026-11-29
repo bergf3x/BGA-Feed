@@ -1,5 +1,60 @@
 {
  "items": {
+  "4215972784": {
+   "sid": 4215972784,
+   "url": "https://www.br.de/nachrichten/sport/fussball-bundesliga-tsg-1899-hoffenheim-gegen-fc-augsburg,VcMth9K",
+   "title": "Furioser FCA zerlegt Hoffenheim - Coach Baum grinst auf Tribüne",
+   "teaser": "Der FC Augsburg springt in der Tabelle weiter nach oben - und weg aus der Abstiegszone. Gegen den vormaligen Tabellennachbarn TSG Hoffenheim siegen die Augsburger 4:0 - und erfreuen damit auch ihren Trainer Manuel Baum, der auf der Tribüne zuschaut.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-11-29T23:02:31+00:00",
+   "first_seen": "2026-11-29T23:02:31+00:00"
+  },
+  "1982505512": {
+   "sid": 1982505512,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/parlamentswahl-spanien-vor-moeglichem-rechtsruck,VcO6pt5",
+   "title": "Rechtsruck bei Spanien-Wahl: Sozialist Sánchez abgewählt",
+   "teaser": "Ein Streit um Mieterschutz hat in Spanien zu einer Neuwahl des Parlaments geführt. Nun dürfte die extreme Rechte erstmals seit dem Ende der Diktatur wieder Regierungsmacht erlangen.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-11-29T22:00:36+00:00",
+   "first_seen": "2026-11-29T22:00:36+00:00"
+  },
+  "1534629782": {
+   "sid": 1534629782,
+   "url": "https://www.br.de/nachrichten/sport/fussball-3-liga-fc-ingolstadt-04-gegen-ssv-jahn-regensburg,VcMtfIA",
+   "title": "Kaygin-Traumtor! Ingolstadt schockt Jahn im Donau-Duell spät",
+   "teaser": "Der SSV Jahn Regensburg wähnte sich im Donau-Duell der 3. Fußball-Liga lange als Sieger, doch dann kam der FC Ingolstadt 04 per 20-Meter-Knaller zum Ausgleich. So richtig hilft der Punkt keinem Team, beide verharren im Mittelfeld der Tabelle.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-11-29T21:14:03+00:00",
+   "first_seen": "2026-11-29T21:14:03+00:00"
+  },
+  "2132372830": {
+   "sid": 2132372830,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/zentralrat-der-juden-josef-schuster-bleibt-praesident,VcNQvBJ",
+   "title": "Zentralrat der Juden: Josef Schuster bleibt Präsident",
+   "teaser": "In Zeiten wachsenden Antisemitismus setzt der Zentralrat der Juden auf Kontinuität: Der Würzburger Josef Schuster ist für weitere vier Jahre als Präsident bestätigt worden. Der 72-Jährige tritt damit seine vierte Amtszeit an.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-11-29T17:12:02+00:00",
+   "first_seen": "2026-11-29T17:12:02+00:00"
+  },
+  "1834155501": {
+   "sid": 1834155501,
+   "url": "https://www.br.de/nachrichten/bayern/harry-potter-weihnachtsmarkt-zehn-buden-lange-wartezeiten,VcNDgMP",
+   "title": "Harry-Potter-Weihnachtsmarkt: Zehn Buden, lange Wartezeiten",
+   "teaser": "Zehn Buden, Harry-Potter-Dekoration und zahlreiche Fotomotive: Der Weihnachtsmarkt auf der Münchner Praterinsel lässt Fans in die Welt von Hogwarts eintauchen. Dafür nehmen manche stundenlange Wartezeiten in Kauf. Doch nicht alle sind begeistert.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-11-29T16:55:12+00:00",
+   "first_seen": "2026-11-29T16:55:12+00:00"
+  },
   "2889523082": {
    "sid": 2889523082,
    "url": "https://www.br.de/nachrichten/sport/fussball-bundesliga-fc-bayern-muenchen-manuel-neuer-beim-fanclub-besuch-ueber-ruecktritt-und-comeback,VcMxPJl",
@@ -696,8 +751,8 @@
   "4269389650": {
    "sid": 4269389650,
    "url": "https://www.br.de/nachrichten/deutschland-welt/ukraine-ticker-ukraine-versenkt-russisches-kriegsschiff,VbnccDe",
-   "title": "Ukraine-Ticker: Russland bombardierte zuletzt viele Brücken",
-   "teaser": "In den Monaten Oktober und November hat Russland besonders viele Brücken in der Ukraine angegriffen. Indessen hat Moskau nach Angaben des Bürgermeisters hunderte Drohnen auf dem Weg in die Hauptstadt abgefangen. Die News im Ticker.",
+   "title": "Ereignisse im Russland-Ukraine-Krieg aus KW 48",
+   "teaser": "Entwicklungen, Reaktionen und Nachrichten zum Russland-Ukraine-Krieg vom [23. bis 28. November] im Rückblick.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -1199,17 +1254,6 @@
    "date": "2026-11-27T04:15:19+00:00",
    "first_seen": "2026-11-27T04:15:19+00:00"
   },
-  "1936296945": {
-   "sid": 1936296945,
-   "url": "https://www.br.de/nachrichten/bayern/was-passiert-wenn-man-die-wohnung-zu-wenig-heizt,VbsnTOm",
-   "title": "Was passiert, wenn man die Wohnung zu wenig heizt?",
-   "teaser": "Wer die Heizung zu stark herunterdreht, spart nicht immer: Denn kalte feuchte Luft kann im schlimmsten Fall Schimmel verursachen. Experten raten, worauf man im Winter beim Heizen achten sollte – und wie man mit kleinen Veränderungen Geld spart.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-11-27T04:11:41+00:00",
-   "first_seen": "2026-11-27T04:11:41+00:00"
-  },
   "1786443724": {
    "sid": 1786443724,
    "url": "https://www.br.de/nachrichten/sport/fussball-fc-bayern-muenchen-causa-jamal-musiala-kimmich-der-gerechte-dreesen-der-diplomatische,Vc6hPFr",
@@ -1400,8 +1444,8 @@
   "3872376501": {
    "sid": 3872376501,
    "url": "https://www.br.de/nachrichten/sport/weltcup-riesenslalom-der-frauen-in-killington-im-livestream,VbzGUOy",
-   "title": "Die Entscheidung ab 19.55 Uhr: Slalom der Frauen in Killington",
-   "teaser": "Die alpinen Skirennfahrerinnen machen am Wochenende Station im US-amerikanischen Killington. Auf der anspruchsvollen \"Superstar\"-Piste stehen ein Riesenslalom und Slalom auf dem Programm. BR24Sport übertragt im Livestream.",
+   "title": "Slalom Killington: Aicher furios, Shiffrin enttäuscht erneut",
+   "teaser": "Mikaela Shiffrin muss beim Slalom in Killington erneut anderen den Vortritt lassen. Emma Aicher überzeugt mit einer Aufholjagd im zweiten Lauf, während Lena Dürr weit zurückfällt.",
    "category": "Sport",
    "topic": "Sport",
    "plus": false,
@@ -1411,8 +1455,8 @@
   "1250589087": {
    "sid": 1250589087,
    "url": "https://www.br.de/nachrichten/sport/ski-weltcup-der-maenner-in-copper-mountain-live-bei-br24sport,VbyMTkE",
-   "title": "Jetzt im Livestream: Riesenslalom der Männer in Copper Mountain",
-   "teaser": "Der alpine Ski-Weltcup macht Station in den USA: In Copper Mountain steht heute der Riesenslalom der Männer auf dem Programm. BR24Sport überträgt im Livestream.",
+   "title": "Riesenslalom-Sensation: Grammel rast erstmals aufs Podest",
+   "teaser": "Anton Grammel sorgt beim Riesenslalom in Copper Mountain für eine Überraschung: Der 28-Jährige wird Dritter und feiert das beste Weltcup-Ergebnis seiner Karriere. Auch Alexander Schmid überzeugt.",
    "category": "Sport",
    "topic": "Sport",
    "plus": false,
@@ -1881,17 +1925,6 @@
    "date": "2026-11-24T20:29:42+00:00",
    "first_seen": "2026-11-24T20:29:42+00:00"
   },
-  "1666332575": {
-   "sid": 1666332575,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/nvidia-wird-der-fall-zum-trump-skandal,Vbu5Q9p",
-   "title": "Massive Kritik: Wird der Fall Nvidia zum Trump-Skandal?",
-   "teaser": "Jensen Huang ist zurück an der Spitze von Nvidia – auf Betreiben von Donald Trump. Selbst Republikaner kritisieren den US-Präsidenten deutlich. Die Demokraten kündigen weitreichende Untersuchungen an. Wird der Fall für Trump zum persönlichen Skandal?",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-11-24T18:17:30+00:00",
-   "first_seen": "2026-11-24T18:17:30+00:00"
-  },
   "3776587250": {
    "sid": 3776587250,
    "url": "https://www.br.de/nachrichten/wirtschaft/abnehm-pillen-wie-wird-ein-medikament-zur-kassenleistung,Vbu3xht",
@@ -1902,17 +1935,6 @@
    "plus": false,
    "date": "2026-11-24T17:33:56+00:00",
    "first_seen": "2026-11-24T17:33:56+00:00"
-  },
-  "296358607": {
-   "sid": 296358607,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/vanessa-emde-aus-berliner-linke-fraktion-ausgeschlossen,VbuQmhe",
-   "title": "Vanessa Emde aus Berliner Linke-Fraktion ausgeschlossen",
-   "teaser": "Die wegen ihrer Positionen zu Israel und zum Nahostkonflikt umstrittene Politikerin Vanessa Emde muss die Berliner Linke-Fraktion verlassen. Bei einer Fraktionssitzung stimmte die nötige Mehrheit der Linke-Abgeordneten für Emdes Ausschluss.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-11-24T16:56:27+00:00",
-   "first_seen": "2026-11-24T16:56:27+00:00"
   },
   "2024424512": {
    "sid": 2024424512,
@@ -1950,8 +1972,8 @@
   "793762790": {
    "sid": 793762790,
    "url": "https://www.br.de/nachrichten/sport/wintersport-live-ticker-alle-news-vom-24-bis-29-november,Vbnfbd2",
-   "title": "Wintersport-Ticker: Deutsche Rodler mit historischem Fehlstart",
-   "teaser": "Wie 1997 kann kein deutscher Rennrodler zum Start in die Saison gewinnen. Die Allgäuerin Agnes Reisch sichert dem DSV das erste Skisprung-Podest der Saison in Hinzenbach. Alle News des Wintersport-Wochenendes.",
+   "title": "Wintersport-Ticker: Paschke beendet deutsche Skisprung-Flaute",
+   "teaser": "Wie 1997 kann kein deutscher Rennrodler zum Start in die Saison gewinnen. Dagegen sorgen Pius Paschke und Agnes Reisch für die ersten Top-Plätze der Saison im Skispringen. Alle News des Wintersport-Wochenendes.",
    "category": "Sport",
    "topic": "Sport",
    "plus": false,
@@ -2133,28 +2155,6 @@
    "plus": false,
    "date": "2026-11-24T04:13:08+00:00",
    "first_seen": "2026-11-24T04:13:08+00:00"
-  },
-  "294291404": {
-   "sid": 294291404,
-   "url": "https://www.br.de/nachrichten/sport/fc-bayern-frauen-knapper-sieg-bei-oberdorf-comeback,VboyV97",
-   "title": "FC Bayern Frauen: Knapper Sieg bei Oberdorf-Comeback",
-   "teaser": "Die FC Bayern Frauen bleiben auch im 53. Ligaspiel in Folge ungeschlagen und erreichen damit die Bestmarke der Männer. Gegen Hoffenheim genügte ein frühes Tor von Edna Imade zum 1:0, während Lena Oberdorf ihr lang ersehntes Pflichtspiel-Comeback gab.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-11-23T19:30:31+00:00",
-   "first_seen": "2026-11-23T19:30:31+00:00"
-  },
-  "808734447": {
-   "sid": 808734447,
-   "url": "https://www.br.de/nachrichten/sport/debatte-um-jamal-musiala-darf-der-fc-bayern-sein-gehalt-kuerzen,VbmidkD",
-   "title": "Debatte um Jamal Musiala: Darf der FC Bayern sein Gehalt kürzen?",
-   "teaser": "Jamal Musiala steht nach seiner Erkrankung im Zentrum einer hitzigen Debatte: Die FC-Bayern-Bosse sprechen über mögliche Gehaltskürzung. Die Spielergewerkschaft widerspricht – und Experte Michael Fuhlrott erklärt, was im Arbeitsrecht erlaubt ist.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-11-23T17:30:07+00:00",
-   "first_seen": "2026-11-23T17:30:07+00:00"
   },
   "1238905064": {
    "sid": 1238905064,

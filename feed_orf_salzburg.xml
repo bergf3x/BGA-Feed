@@ -5,7 +5,16 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:57:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:09:41 +0000</lastBuildDate>
+    <item>
+      <title>Fernfahrer trotzen Weihnachtsstimmung</title>
+      <link>https://salzburg.orf.at/stories/3381623/</link>
+      <guid isPermaLink="false">orf_salzburg-2575431923</guid>
+      <pubDate>Sun, 29 Nov 2026 17:25:54 +0000</pubDate>
+      <category>Wirtschaft</category>
+      <topic>Region/Salzburg</topic>
+      <description>Erstes Adventwochenende, aber für etwa 300 Fernfahrer auf der Raststation Walserberg (Flachgau) ist dennoch nichts mit Weihnachtsstimmung. Wegen des Lkw-Fahrverbots müssen sie auch an den Adventwochenenden dort ausharren. Deren Gewerkschaft hat am Sonntag auf die Arbeitsbedingungen aufmerksam gemach</description>
+    </item>
     <item>
       <title>Weihnachtskrippe auf Herbergsuche</title>
       <link>https://salzburg.orf.at/stories/3381597/</link>
@@ -356,15 +365,6 @@
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
       <description>Der Neuschnee hat am Donnerstag den ganzen Tag über im gesamten Bundesland Salzburg für zahlreiche Unfälle und Verkehrsbehinderungen gesorgt. Mehrere Lkw blieben auf schneebedeckten Straßen hängen oder stellten sich quer.</description>
-    </item>
-    <item>
-      <title>Veranstaltungen bringen Millionen an Wertschöpfung</title>
-      <link>https://salzburg.orf.at/stories/3381156/</link>
-      <guid isPermaLink="false">orf_salzburg-2087592586</guid>
-      <pubDate>Thu, 26 Nov 2026 07:07:36 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Die teils umstrittenen Großveranstaltungen in der Stadt Salzburg sorgen laut einer neuen Studie für erhebliche wirtschaftliche Effekte. Bürgermeister Bernhard Auinger (SPÖ) sieht sich damit in seiner Veranstaltungsstrategie bestätigt.</description>
     </item>
   </channel>
 </rss>
