@@ -976,7 +976,7 @@ public class WebcamActivity extends Activity {
         camSource.setText("Quelle: " + cam.source + (cam.small ? "  ·  nur kleines Vorschaubild" : ""));
         camLink.setText(cam.page.replace("https://", "").replace("www.", ""));
         camNote.setText(cam.generic
-                ? "Hinweis: Dieser Link führt auf die gemeinsame Webcam-Seite von Berchtesgaden, nicht auf genau diese Kamera."
+                ? "Hinweis: Dieser Link führt auf die gemeinsame Webcam-Seite dieser Gegend, nicht auf genau diese Kamera."
                 : cam.pano
                 ? "Ausschnitt aus dem 360°-Panorama  ·  Vollbild zeigt das ganze Bild (Spreizen = zoomen, Ziehen = verschieben)"
                 : "Tippen aufs Bild = Vollbild  ·  Wischen = nächste Kamera");
