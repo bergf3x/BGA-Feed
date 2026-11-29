@@ -1160,14 +1160,14 @@ public class MainActivity extends Activity {
 
     private void header() {
         // Zeile 1: Name allein, volle Breite (immer einzeilig). Zeile 2: Stand links, vier Symbole rechts.
-        TextView appName = text("BGL Wetter & News", 28, tx, false);
+        TextView appName = text("Alpen Wetter & News", 28, tx, false);
         try {
             appName.setTypeface(getResources().getFont(R.font.fraunces));
             appName.setFontVariationSettings("'wght' 640, 'opsz' 72, 'SOFT' 60, 'WONK' 0");
         } catch (Exception ignored) {
         }
         appName.setLetterSpacing(-0.01f);
-        float nameW = appName.getPaint().measureText("BGL Wetter & News");
+        float nameW = appName.getPaint().measureText("Alpen Wetter & News");
         appName.getPaint().setShader(new android.graphics.LinearGradient(0, 0, nameW, 0,
                 light ? new int[]{0xFF14171B, 0xFF2A2F36, 0xFF6B7380} : new int[]{0xFFFFFFFF, 0xFFF1F3F6, 0xFF9AA3B2},
                 new float[]{0f, 0.45f, 1f}, android.graphics.Shader.TileMode.CLAMP));

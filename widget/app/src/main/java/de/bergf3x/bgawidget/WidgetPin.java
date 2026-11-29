@@ -41,7 +41,7 @@ final class WidgetPin {
                 .setMessage("Dein Startbildschirm nimmt das Widget nicht direkt an. So geht es von Hand:\n\n"
                         + "1. Leere Stelle auf dem Startbildschirm gedrückt halten\n"
                         + "2. „Widgets“ wählen\n"
-                        + "3. „BGL Wetter & News“ suchen und auf den Startbildschirm ziehen\n\n"
+                        + "3. „Alpen Wetter & News“ suchen und auf den Startbildschirm ziehen\n\n"
                         + "Tipp: Unter App-Info > Berechtigungen kann bei manchen Geräten „Verknüpfungen auf dem Startbildschirm erstellen“ "
                         + "erlaubt werden, dann klappt der Knopf direkt.")
                 .setPositiveButton("OK", null)

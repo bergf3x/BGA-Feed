@@ -10,6 +10,8 @@ final class Changelog {
     private Changelog() { }
 
     static final String[][] LOG = {
+            {"1.59",
+                    "~ Die App heißt jetzt „Alpen Wetter & News“ (bisher „BGL Wetter & News“); das Wetter-Widget heißt „Alpen Wetter“. Einstellungen und Widgets bleiben erhalten"},
             {"1.58",
                     "~ Webcam-Suche: Bei offener Tastatur bleiben Kopfzeile, Suchfeld und „Schließen“ im Bild; Länder- und Regionenleiste werden währenddessen ausgeblendet, die Liste schrumpft passend"},
             {"1.57",

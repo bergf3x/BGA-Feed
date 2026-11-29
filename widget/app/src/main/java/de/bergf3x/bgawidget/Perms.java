@@ -192,7 +192,7 @@ final class Perms {
                         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                 if (a.getPackageManager().resolveActivity(in, 0) == null) continue;
                 a.startActivity(in);
-                Toast.makeText(a, "„BGL" + (a.getPackageName().endsWith(".test") ? " Test" : " Wetter & News")
+                Toast.makeText(a, "„" + (a.getPackageName().endsWith(".test") ? "Alpen Test" : "Alpen Wetter & News")
                         + "“ suchen und einschalten", Toast.LENGTH_LONG).show();
                 return;
             } catch (Exception ignored) {

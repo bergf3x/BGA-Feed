@@ -53,7 +53,7 @@
                 android:layout_weight="1"
                 android:ellipsize="end"
                 android:maxLines="1"
-                android:text="BGL Wetter &amp; News"
+                android:text="Alpen Wetter &amp; News"
                 android:textColor="#FFFFFFFF"
                 android:textSize="14sp"
                 android:textStyle="bold" />
