@@ -40,6 +40,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-28T18:58:19+00:00"
   },
+  "1028963": {
+   "sid": 1028963,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-waging-bekommt-einen-markt-zum-muttertag-_arid,1028963.html",
+   "title": "Waging bekommt einen Markt zum Muttertag",
+   "teaser": "",
+   "category": "Waging am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-11-29T16:57:48+00:00"
+  },
   "1028962": {
    "sid": 1028962,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-buerger-koennen-wuensche-von-kranken-armen-oder-beduerftigen-menschen-erfuellen-aktion-von-vergissmeinni-_arid,1028962.html",
@@ -80,6 +90,16 @@
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-11-28T18:58:19+00:00"
   },
+  "1028956": {
+   "sid": 1028956,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grassau_artikel,-bei-terminabsprache-gaben-vereine-ihre-plaene-bekannt-am-20-maerz-gibt-es-nach-zwei-jahren-wieder-ein-_arid,1028956.html",
+   "title": "Bei Terminabsprache gaben Vereine ihre Pläne bekannt - Am 20. März gibt es nach zwei Jahren wieder ein Starkbierfest",
+   "teaser": "",
+   "category": "Grassau",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-11-29T16:57:48+00:00"
+  },
   "1028954": {
    "sid": 1028954,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-erneuerbare-energie-und-staedtebaufoerderung-waren-themen-in-der-siegsdorfer-gemeinderatssitzung-_arid,1028954.html",
@@ -89,6 +109,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-28T18:58:19+00:00"
+  },
+  "1028953": {
+   "sid": 1028953,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/vachendorf_artikel,-caecilienkonzert-mit-ehrungen-und-zugaben-musikkapelle-holzhausenvachendorf-feierte-130jaehriges-best-_arid,1028953.html",
+   "title": "Cäcilienkonzert mit Ehrungen und Zugaben – Musikkapelle Holzhausen-Vachendorf feierte 130-jähriges Bestehen mit Jubiläumskonzert",
+   "teaser": "Vachendorf – Seit 130 Jahren gibt es den Musikverein Holzhausen-Vachendorf. Mit dem Cäcilienkonzert in der Turnhalle Vachendorf wurde dieses Jubiläum gefeiert. Die Jungen Vachendorfer ...",
+   "category": "Vachendorf",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-11-29T16:57:48+00:00"
   },
   "1028950": {
    "sid": 1028950,
@@ -255,7 +285,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-einstimmig-beschlossen-parken-auf-dem-karltheodorplatz-wird-teurer-_arid,1028749.html",
    "title": "Einstimmig beschlossen: Parken auf dem Karl-Theodor-Platz wird teurer",
    "teaser": "",
-   "category": "Traunstein",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-27T10:54:22+00:00"
@@ -587,36 +617,6 @@
    "teaser": "",
    "category": "Chieming",
    "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-25T15:38:48+00:00"
-  },
-  "1028369": {
-   "sid": 1028369,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-wunschchristbaum-zum-advent-aktion-startet-zum-siebten-mal-in-inzell-_arid,1028369.html",
-   "title": "Wunsch-Christbaum zum Advent – Aktion startet zum siebten Mal in Inzell",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-25T15:38:48+00:00"
-  },
-  "1028367": {
-   "sid": 1028367,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-ein-jahr-nach-abschluss-der-renaturierungsarbeiten-inzeller-filzen-nehmen-deutlich-mehr-wasser-auf-_arid,1028367.html",
-   "title": "Ein Jahr nach Abschluss der Renaturierungsarbeiten: Inzeller Filzen nehmen deutlich mehr Wasser auf",
-   "teaser": "Inzell – Ein Jahr nach Abschluss der Renaturierungsarbeiten in den Inzeller Filzen zeigen sich die ersten spürbaren Erfolge: Die renaturierten Moorflächen sind das gesamte Jahr über ...",
-   "category": "\"Ein Jahr nach Abschluss der Renaturierungsarbeiten: Inzeller Filzen nehmen deutlich mehr Wasser auf\"",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-25T05:04:17+00:00"
-  },
-  "1028363": {
-   "sid": 1028363,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-wuensche-erfuellen-leicht-gemacht-buergerhilfe-bergenvachendorf-stellt-wunschbaeume-in-rathaeusern-auf-_arid,1028363.html",
-   "title": "Wünsche erfüllen leicht gemacht: Bürgerhilfe Bergen-Vachendorf stellt Wunschbäume in Rathäusern auf",
-   "teaser": "Nach dem Erfolg der Vorjahre stellt die soziale Bürgerhilfe Bergen-Vachendorf wieder Wunschbäume auf. Schon seit den Sommerferien wird an den Wunschbaumsternen gearbeitet, die als ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-25T15:38:48+00:00"
   },

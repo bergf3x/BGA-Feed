@@ -1,5 +1,82 @@
 {
  "items": {
+  "3809312248": {
+   "sid": 3809312248,
+   "url": "https://salzburg.orf.at/stories/3381597/",
+   "title": "Weihnachtskrippe auf Herbergsuche",
+   "teaser": "Eine Salzburger Aiko-Krippe ist auf Herbergsuche. Das über Jahrzehnte immer wieder gewachsene riesige Ensemble muss raus aus dem Haus in der Steingasse, das verkauft wurde. Am Wochenende wurden die 309 Figuren der Aiko-Krippe ein letztes Mal an diesem Ort aufgestellt.",
+   "category": "Kultur",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T16:20:00+00:00",
+   "first_seen": "2026-11-29T16:20:00+00:00"
+  },
+  "2195486699": {
+   "sid": 2195486699,
+   "url": "https://salzburg.orf.at/stories/3381612/",
+   "title": "IV-Geschäftsführerin tritt ab",
+   "teaser": "In der Salzburger Industriellenvereinigung (IV) kommt es zu einer Personalrochade: Nach 23 Jahren im Amt verlässt Geschäftsführerin Irene Schulte die Interessensvereinigung. Es kommt dort zum Generationenwechsel.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T16:06:33+00:00",
+   "first_seen": "2026-11-29T16:06:33+00:00"
+  },
+  "1625998359": {
+   "sid": 1625998359,
+   "url": "https://salzburg.orf.at/stories/3381609/",
+   "title": "Wintereinbruch ließ Kassen klingeln",
+   "teaser": "Salzburgs Handel zeigt sich zufrieden mit dem Einkaufsgeschäft am ersten Adventsamstag. Es sei ein solider Start ins Weihnachtsgeschäft gewesen. Verstärkend gewirkt habe auch der Wintereinbruch.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T15:47:29+00:00",
+   "first_seen": "2026-11-29T15:47:29+00:00"
+  },
+  "3664205895": {
+   "sid": 3664205895,
+   "url": "https://salzburg.orf.at/stories/3381565/",
+   "title": "Mitgliederboom bei Berg- und Naturwacht",
+   "teaser": "Die Mitarbeit beim ehrenamtlichen Naturschutz erfreut sich in Salzburg wachsender Beliebtheit. Die Salzburger Berg- und Naturwacht hat so viele Mitglieder wie noch nie – und denen bietet sie auch Spezialausbildungen an, etwa für den Umgang mit invasiven Pflanzenarten an.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T12:14:00+00:00",
+   "first_seen": "2026-11-29T12:14:00+00:00"
+  },
+  "3159171866": {
+   "sid": 3159171866,
+   "url": "https://salzburg.orf.at/stories/3381551/",
+   "title": "50 Jobs durch Nachnutzung Kika-Gebäude",
+   "teaser": "Im alten Kika-Gebäude an der Ortseinfahrt in St. Johann (Pongau) sollen bald neue Möbelix-und Mömax-Filialen einziehen: Rund 50 Arbeitsplätze entstehen, heißt es von der XXXLutz Gruppe. Sie will das seit drei Jahren leerstehende Gebäude umbauen. Die bisherigen Behördenverfahren seien positiv verlauf",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T11:20:00+00:00",
+   "first_seen": "2026-11-29T11:20:00+00:00"
+  },
+  "2798831157": {
+   "sid": 2798831157,
+   "url": "https://salzburg.orf.at/stories/3381570/",
+   "title": "Italiener lieben Salzburgs Adventmärkte",
+   "teaser": "Österreichs Christkindlmärkte sind bei Italienern besonders beliebt – neben Wien und Innsbruck, vor allem auch Märkte in Salzburg. Es sind die drei beliebtesten Auslands-Destinationen der Italiener. Das geht aus einer Umfrage hervor.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T11:11:23+00:00",
+   "first_seen": "2026-11-29T11:11:23+00:00"
+  },
+  "3237526888": {
+   "sid": 3237526888,
+   "url": "https://salzburg.orf.at/stories/3381544/",
+   "title": "Zweig-Stiftung nimmt Arbeit auf",
+   "teaser": "Zum 145. Geburtstag des Schriftstellers Stefan Zweig nimmt die neu gegründete internationale Zweig-Stiftung jetzt ihre Arbeit auf. Ihr Ziel ist es ja, in der Zweig-Villa am Kapuzinerberg in der Stadt Salzburg das Stefan Zweig-Weltzentrum einzurichten. Der Schriftsteller lebte dort fast 15 Jahre, bev",
+   "category": "Kultur",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-29T07:56:36+00:00",
+   "first_seen": "2026-11-29T07:56:36+00:00"
+  },
   "2422855685": {
    "sid": 2422855685,
    "url": "https://salzburg.orf.at/stories/3381512/",
@@ -362,83 +439,6 @@
    "plus": false,
    "date": "2026-11-26T07:07:36+00:00",
    "first_seen": "2026-11-26T07:07:36+00:00"
-  },
-  "1267911283": {
-   "sid": 1267911283,
-   "url": "https://salzburg.orf.at/stories/3381089/",
-   "title": "Renaturierung: Kleine Projekte für mehr Artenvielfalt",
-   "teaser": "Es braucht mehr natürliche Räume, damit Tier- und Pflanzenarten überleben. Zum Beispiel im Flachgau greifen einige kleinere Initativen ein, um beispielsweise Moorgebiete zu erhalten oder durch Hecken die Artenvielfalt zu erhöhen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-26T05:30:00+00:00",
-   "first_seen": "2026-11-26T05:30:00+00:00"
-  },
-  "479173436": {
-   "sid": 479173436,
-   "url": "https://salzburg.orf.at/stories/3381132/",
-   "title": "FPÖ „im Aufwind“, ÖVP „muss ernsthaft kämpfen“",
-   "teaser": "Trotz der Turbulenzen um Zahlen einer Wahlumfrage im Auftrag der SPÖ sieht der Politikwissenschafter Armin Mühlböck von der Universität Salzburg einen klaren Trend auch in der Salzburger Landespolitik: Die FPÖ sei „im Aufwind“, die Landeshauptfrau-Partei ÖVP „muss ernsthaft kämpfen“.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-26T05:00:00+00:00",
-   "first_seen": "2026-11-26T05:00:00+00:00"
-  },
-  "3856967640": {
-   "sid": 3856967640,
-   "url": "https://salzburg.orf.at/stories/3381118/",
-   "title": "Kehlsteinhaus-Sanierung: Zweistellige Millionensumme",
-   "teaser": "Knapp einen Monat nach dem Großbrand des Kehlsteinhauses, einem Repräsentationsgebäude Adolf Hitlers und Teil des NS-„Führersperrgebiets“ am Obersalzberg war am Mittwoch erstmals ein Blick ins Innere möglich. Die Betreiber sprachen auch über weitere Pläne. Der Wiederaufbau dürfte eine zweistellige M",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-25T17:57:22+00:00",
-   "first_seen": "2026-11-25T17:57:22+00:00"
-  },
-  "520834898": {
-   "sid": 520834898,
-   "url": "https://salzburg.orf.at/stories/3381112/",
-   "title": "Youth League: Salzburg mit Sieg vor Aufstieg",
-   "teaser": "In der UEFA Youth League haben die Nachwuchsfußballer des FC Red Bull Salzburg Mittwochnachmittag einen großen Schritt in Richtung Sechzehntelfinale gemacht: Sie gewannen zu Hause gegen Roter Stern Belgrad mit 5:0.",
-   "category": "Sport",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-25T15:57:33+00:00",
-   "first_seen": "2026-11-25T15:57:33+00:00"
-  },
-  "516498789": {
-   "sid": 516498789,
-   "url": "https://salzburg.orf.at/stories/3381102/",
-   "title": "Tödlicher Unfall mit Güterzug: Ennstal-Strecke gesperrt",
-   "teaser": "Am Mittwoch ist bei Radstadt (Pongau) ein 24-jähriger Lastwagenfahrer bei einem schweren Unfall ums Leben gekommen. Sein Lkw stieß in den Mittagsstunden an einem unbeschrankten Bahnübergang mit einem Güterzug zusammen. Die Ennstal-Bahnstrecke war deshalb bis in den Nacht gesperrt.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-25T14:56:17+00:00",
-   "first_seen": "2026-11-25T14:56:17+00:00"
-  },
-  "3645114396": {
-   "sid": 3645114396,
-   "url": "https://salzburg.orf.at/stories/3381037/",
-   "title": "Wahlumfrage: Institut korrigiert Darstellung der SPÖ",
-   "teaser": "Die Vorstellung einer Wahlumfrage durch die Salzburger SPÖ am Mittwoch hat mit einer Korrektur geendet: Das Linzer Market-Institut betonte am Nachmittag in einer Stellungnahme, dass die SPÖ ohne Rücksprache mit Rohzahlen an die Öffentlichkeit gegangen sei.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-25T14:35:00+00:00",
-   "first_seen": "2026-11-25T14:35:00+00:00"
-  },
-  "4294893065": {
-   "sid": 4294893065,
-   "url": "https://salzburg.orf.at/stories/3381094/",
-   "title": "Salzburg mit neuem Rekord-Tourismussommer",
-   "teaser": "Das heurige Sommerhalbjahr von Mai bis Oktober hat dem Land Salzburg einen neuen Nächtigungsrekord gebracht. Gegenüber dem Vorjahr gab es einen Zuwachs von 3,2 Prozent auf 15,4 Millionen Nächtigungen, zeigt die am Mittwoch veröffentlichte Bilanz der Statistik Austria.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-25T14:19:43+00:00",
-   "first_seen": "2026-11-25T14:19:43+00:00"
   }
  }
 }
