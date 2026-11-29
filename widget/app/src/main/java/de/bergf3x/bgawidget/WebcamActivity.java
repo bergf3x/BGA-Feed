@@ -137,6 +137,15 @@ public class WebcamActivity extends Activity {
         getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
         b = new Bubble(this, 330, 8);
         b.sheet();
+        // Tastatur: Blase im sichtbaren Bereich halten, Reiter bei offener Tastatur ausblenden
+        getWindow().getDecorView().getViewTreeObserver().addOnGlobalLayoutListener(() -> {
+            b.fitToVisible();
+            boolean open = b.keyboardPx() > b.px(140);
+            if (open != kbOpen) {
+                kbOpen = open;
+                applyRows();
+            }
+        });
         final Context app = getApplicationContext();
         Webcams.loadIndex(app);
         pool.execute(() -> Webcams.cleanup(app));
@@ -334,6 +343,15 @@ public class WebcamActivity extends Activity {
 
     // ---------------------------------------------------------------- Liste
 
+    private boolean kbOpen;
+    private boolean wantTabs = true, wantChips;
+
+    /** Reiter- und Regionenzeile zeigen, wenn die Liste sie braucht und keine Tastatur Platz wegnimmt. */
+    private void applyRows() {
+        if (tabScroll != null) tabScroll.setVisibility(wantTabs && !kbOpen ? View.VISIBLE : View.GONE);
+        if (chipScroll != null) chipScroll.setVisibility(wantChips && !kbOpen ? View.VISIBLE : View.GONE);
+    }
+
     private void showMain() {
         if (Webcams.dirty) Webcams.loadIndex(getApplicationContext());
         reset();
@@ -475,8 +493,9 @@ public class WebcamActivity extends Activity {
         String nq = norm(query);
         boolean searching = !nq.isEmpty();
         paintTabs();
-        tabScroll.setVisibility(searching ? View.GONE : View.VISIBLE);
-        chipScroll.setVisibility(View.GONE);
+        wantTabs = !searching;
+        wantChips = false;
+        applyRows();
         int shown = 0;
 
         if (searching) {
@@ -528,7 +547,8 @@ public class WebcamActivity extends Activity {
                 return;
             }
             for (final Webcams.Region r : regs) chip(r, r == sel, size.get(r));
-            chipScroll.setVisibility(View.VISIBLE);
+            wantChips = true;
+            applyRows();
             List<Integer> all = new ArrayList<>();
             for (String id : sel.ids) {
                 int i = Webcams.indexOf(id);

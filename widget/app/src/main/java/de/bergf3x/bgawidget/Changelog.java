@@ -10,6 +10,8 @@ final class Changelog {
     private Changelog() { }
 
     static final String[][] LOG = {
+            {"1.58",
+                    "~ Webcam-Suche: Bei offener Tastatur bleiben Kopfzeile, Suchfeld und „Schließen“ im Bild; Länder- und Regionenleiste werden währenddessen ausgeblendet, die Liste schrumpft passend"},
             {"1.57",
                     "+ 125 neue Webcams aus den Alpen (Dachstein, Hochkönig, Glockner/Kals, Großvenediger, Ötztal und Pitztal, Dolomiten, Drei Zinnen, Monte Rosa, Gran Paradiso, Monte Bianco, Eiger/Jungfraujoch, Matterhorn, Mont Blanc); die Bilder kommen über windy.com",
                     "+ Neuer Länder-Reiter „Frankreich“ (Mont Blanc) und neue Regionen: Dachstein, Ötztal und Pitztal, Dolomiten, Monte Rosa, Gran Paradiso, Monte Bianco",

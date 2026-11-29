@@ -77,6 +77,32 @@ final class Bubble {
         });
     }
 
+    /**
+     * Haelt die Blase im sichtbaren Bereich: ragt sie oben aus dem Fenster (Tastatur offen, Fenster verschoben oder
+     * verkleinert), schrumpfen die scrollbaren Bereiche entsprechend. Aufruf bei jedem Layout-Durchgang.
+     */
+    void fitToVisible() {
+        if (!(box instanceof FitBox) || box.getHeight() == 0) return;
+        android.graphics.Rect r = new android.graphics.Rect();
+        act.getWindow().getDecorView().getWindowVisibleDisplayFrame(r);
+        int[] loc = new int[2];
+        box.getLocationOnScreen(loc);
+        int availH = Math.max(px(220), loc[1] + box.getHeight() - (r.top + px(8)));
+        FitBox f = (FitBox) box;
+        if (Math.abs(f.limit - availH) > px(1) && !(f.limit == Integer.MAX_VALUE && availH >= box.getHeight())) {
+            f.limit = availH;
+            f.requestLayout();
+        }
+    }
+
+    /** Hoehe der Bildschirmtastatur (0, wenn zu); aus dem sichtbaren Fensterbereich berechnet. */
+    int keyboardPx() {
+        View decor = act.getWindow().getDecorView();
+        android.graphics.Rect r = new android.graphics.Rect();
+        decor.getWindowVisibleDisplayFrame(r);
+        return Math.max(0, decor.getHeight() - r.bottom);
+    }
+
     /** Blase weiter oben beginnen lassen (fuer lange Menues wie die Einstellungen). */
     void high() {
         topFrac = 0.08f;
@@ -346,6 +372,8 @@ final class Bubble {
      */
     private static final class FitBox extends LinearLayout {
         private final java.util.HashMap<View, Integer> orig = new java.util.HashMap<>();
+        /** Obergrenze der Hoehe (aus dem sichtbaren Fensterbereich, z. B. bei offener Tastatur). */
+        int limit = Integer.MAX_VALUE;
 
         FitBox(Activity a) {
             super(a);
@@ -354,7 +382,7 @@ final class Bubble {
         @Override
         protected void onMeasure(int w, int h) {
             int mode = View.MeasureSpec.getMode(h);
-            int avail = View.MeasureSpec.getSize(h) - Math.round(20 * getResources().getDisplayMetrics().density);
+            int avail = Math.min(View.MeasureSpec.getSize(h), limit) - Math.round(20 * getResources().getDisplayMetrics().density);
             int n = getChildCount();
             for (int i = 0; i < n; i++) {
                 View c = getChildAt(i);
