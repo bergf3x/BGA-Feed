@@ -5,7 +5,16 @@
     <link>https://www.br.de/nachrichten/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:58:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:40:45 +0000</lastBuildDate>
+    <item>
+      <title>Großer Andrang: Polizeieinsatz auf Harry-Potter-Weihnachtsmarkt</title>
+      <link>https://www.br.de/nachrichten/bayern/zu-viel-andrang-polizeieinsatz-auf-harry-potter-weihnachtsmarkt,VcIgjQk</link>
+      <guid isPermaLink="false">br24-1290840238</guid>
+      <pubDate>Sat, 28 Nov 2026 21:00:37 +0000</pubDate>
+      <category>Bayern</category>
+      <topic>Bayern</topic>
+      <description>Schon am Tag der Eröffnung war der Andrang zu groß: Zum Harry-Potter-Weihnachtsmarkt auf der Münchner Praterinsel kamen so viele Besucher, dass die Polizei eingreifen musste.</description>
+    </item>
     <item>
       <title>"No-Name" Jana Fritz sorgt bei Alice Robinsons Sieg für Furore</title>
       <link>https://www.br.de/nachrichten/sport/ski-alpin-weltcup-riesenslalom-killington-no-name-jana-fritz-sorgt-im-riesenslalom-fuer-furore,VcGaJvf</link>
@@ -952,15 +961,6 @@
       <description>Duran Duran prägten mit ihren Hits und spektakulären Musikvideos die Popkultur der 1980er-Jahre. Gitarrist Andy Taylor war ein wichtiger Teil dieses Erfolgs. Nun ist er im Alter von 65 Jahren gestorben.</description>
     </item>
     <item>
-      <title>Immer weniger Raucher in Bayern</title>
-      <link>https://www.br.de/nachrichten/bayern/immer-weniger-raucher-in-bayern,Vc4VLIP</link>
-      <guid isPermaLink="false">br24-998704056</guid>
-      <pubDate>Thu, 26 Nov 2026 11:01:50 +0000</pubDate>
-      <category>Bayern</category>
-      <topic>Bayern</topic>
-      <description>Der Anteil der Raucher in der bayerischen Bevölkerung hat abgenommen. Das geht aus dem Mikrozensus 2025 des Landesamts für Statistik in Fürth hervor. Derzeit liegt die Raucherquote im Freistaat bei 17,5 Prozent – das ist unter dem Bundesdurchschnitt.</description>
-    </item>
-    <item>
       <title>Planlos gegen Lille: Muss der FCB im Winter neue Spieler holen?</title>
       <link>https://www.br.de/nachrichten/sport/planlos-gegen-lille-muss-der-fc-bayern-im-winter-neue-spiele-holen,Vc4Ahr2</link>
       <guid isPermaLink="false">br24-533889501</guid>
@@ -979,7 +979,7 @@
       <description>Aufmerksamkeit, Vorlesen und Bewegung – das ist laut Familienministerin Prien "die halbe Miete für Bildungserfolg später". Dazu hat die CDU-Politikerin auch einen praktischen Vorschlag: Kein Bildschirm in den ersten 1.000 Lebenstagen eines Kindes.</description>
     </item>
     <item>
-      <title>Ski Alpin: Frauen-Riesenslalom Killington ab 18.30 Uhr im Stream</title>
+      <title>Ski Alpin: Slalom der Frauen | morgen, 16.25 Uhr | Livestream</title>
       <link>https://www.br.de/nachrichten/sport/weltcup-riesenslalom-der-frauen-in-killington-im-livestream,VbzGUOy</link>
       <guid isPermaLink="false">br24-3872376501</guid>
       <pubDate>Thu, 26 Nov 2026 09:22:27 +0000</pubDate>
@@ -988,7 +988,7 @@
       <description>Die alpinen Skirennfahrerinnen machen am Wochenende Station im US-amerikanischen Killington. Auf der anspruchsvollen "Superstar"-Piste stehen ein Riesenslalom und Slalom auf dem Programm. BR24Sport übertragt im Livestream.</description>
     </item>
     <item>
-      <title>Ski-Weltcup der Männer in Copper Mountain</title>
+      <title>Ski Alpin: Riesenslalom Männer | morgen, 17.55 Uhr | Livestream</title>
       <link>https://www.br.de/nachrichten/sport/ski-weltcup-der-maenner-in-copper-mountain-live-bei-br24sport,VbyMTkE</link>
       <guid isPermaLink="false">br24-1250589087</guid>
       <pubDate>Thu, 26 Nov 2026 09:22:20 +0000</pubDate>
@@ -1438,13 +1438,13 @@
       <description>Bei voller Fahrt muss der frisch vereidigte Tobias Gotthardt versuchen, die großen bayerischen Wirtschaftsfragen zu beantworten. Wie geht es weiter mit Autoindustrie, Energie, dem Mittelstand und dem Bürokratieabbau?</description>
     </item>
     <item>
-      <title>Wintersport-Ticker: Super-G in Copper Mountain abgesagt</title>
+      <title>Wintersport-Ticker: Super-G-Weltcup in Copper Mountain abgesagt</title>
       <link>https://www.br.de/nachrichten/sport/wintersport-live-ticker-alle-news-vom-24-bis-29-november,Vbnfbd2</link>
       <guid isPermaLink="false">br24-793762790</guid>
       <pubDate>Tue, 24 Nov 2026 14:39:54 +0000</pubDate>
       <category>Sport</category>
       <topic>Sport</topic>
-      <description>Deutschlands Biathlon-Mixed-Staffeln rennen beide aufs Podest in Kontiolahti. Sensationserfolg für die Deutsche Jana Fritz beim Weltcup-Riesenslalom in Killington. Enttäuschung dagegen bei den DSV-Adlern. Alle News aus dem Wintersport im Ticker.</description>
+      <description>Der Super-G-Weltcup der Männer in Copper Mountain, den BR24Sport live im Stream übertragen hätte, musste abgesagt werden. Jubel gab's bei den Biathleten und beim Riesenslalom der Frauen in Killington.</description>
     </item>
     <item>
       <title>BR24Sport live: Alle Streams und TV-Sendungen im Überblick</title>

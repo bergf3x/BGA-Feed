@@ -1,5 +1,16 @@
 {
  "items": {
+  "1290840238": {
+   "sid": 1290840238,
+   "url": "https://www.br.de/nachrichten/bayern/zu-viel-andrang-polizeieinsatz-auf-harry-potter-weihnachtsmarkt,VcIgjQk",
+   "title": "Großer Andrang: Polizeieinsatz auf Harry-Potter-Weihnachtsmarkt",
+   "teaser": "Schon am Tag der Eröffnung war der Andrang zu groß: Zum Harry-Potter-Weihnachtsmarkt auf der Münchner Praterinsel kamen so viele Besucher, dass die Polizei eingreifen musste.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-11-28T21:00:37+00:00",
+   "first_seen": "2026-11-28T21:00:37+00:00"
+  },
   "281129510": {
    "sid": 281129510,
    "url": "https://www.br.de/nachrichten/sport/ski-alpin-weltcup-riesenslalom-killington-no-name-jana-fritz-sorgt-im-riesenslalom-fuer-furore,VcGaJvf",
@@ -1155,17 +1166,6 @@
    "date": "2026-11-26T11:16:00+00:00",
    "first_seen": "2026-11-26T11:16:00+00:00"
   },
-  "998704056": {
-   "sid": 998704056,
-   "url": "https://www.br.de/nachrichten/bayern/immer-weniger-raucher-in-bayern,Vc4VLIP",
-   "title": "Immer weniger Raucher in Bayern",
-   "teaser": "Der Anteil der Raucher in der bayerischen Bevölkerung hat abgenommen. Das geht aus dem Mikrozensus 2025 des Landesamts für Statistik in Fürth hervor. Derzeit liegt die Raucherquote im Freistaat bei 17,5 Prozent – das ist unter dem Bundesdurchschnitt.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-11-26T11:01:50+00:00",
-   "first_seen": "2026-11-26T11:01:50+00:00"
-  },
   "533889501": {
    "sid": 533889501,
    "url": "https://www.br.de/nachrichten/sport/planlos-gegen-lille-muss-der-fc-bayern-im-winter-neue-spiele-holen,Vc4Ahr2",
@@ -1191,7 +1191,7 @@
   "3872376501": {
    "sid": 3872376501,
    "url": "https://www.br.de/nachrichten/sport/weltcup-riesenslalom-der-frauen-in-killington-im-livestream,VbzGUOy",
-   "title": "Ski Alpin: Frauen-Riesenslalom Killington ab 18.30 Uhr im Stream",
+   "title": "Ski Alpin: Slalom der Frauen | morgen, 16.25 Uhr | Livestream",
    "teaser": "Die alpinen Skirennfahrerinnen machen am Wochenende Station im US-amerikanischen Killington. Auf der anspruchsvollen \"Superstar\"-Piste stehen ein Riesenslalom und Slalom auf dem Programm. BR24Sport übertragt im Livestream.",
    "category": "Sport",
    "topic": "Sport",
@@ -1202,7 +1202,7 @@
   "1250589087": {
    "sid": 1250589087,
    "url": "https://www.br.de/nachrichten/sport/ski-weltcup-der-maenner-in-copper-mountain-live-bei-br24sport,VbyMTkE",
-   "title": "Ski-Weltcup der Männer in Copper Mountain",
+   "title": "Ski Alpin: Riesenslalom Männer | morgen, 17.55 Uhr | Livestream",
    "teaser": "Der alpine Ski-Weltcup macht Station in den USA: In Copper Mountain stehen am Wochenende gleich zwei Höhepunkte auf dem Programm. BR24Sport überträgt den Riesenslalom der Männer am Sonntag im Livestream.",
    "category": "Sport",
    "topic": "Sport",
@@ -1752,8 +1752,8 @@
   "793762790": {
    "sid": 793762790,
    "url": "https://www.br.de/nachrichten/sport/wintersport-live-ticker-alle-news-vom-24-bis-29-november,Vbnfbd2",
-   "title": "Wintersport-Ticker: Super-G in Copper Mountain abgesagt",
-   "teaser": "Deutschlands Biathlon-Mixed-Staffeln rennen beide aufs Podest in Kontiolahti. Sensationserfolg für die Deutsche Jana Fritz beim Weltcup-Riesenslalom in Killington. Enttäuschung dagegen bei den DSV-Adlern. Alle News aus dem Wintersport im Ticker.",
+   "title": "Wintersport-Ticker: Super-G-Weltcup in Copper Mountain abgesagt",
+   "teaser": "Der Super-G-Weltcup der Männer in Copper Mountain, den BR24Sport live im Stream übertragen hätte, musste abgesagt werden. Jubel gab's bei den Biathleten und beim Riesenslalom der Frauen in Killington.",
    "category": "Sport",
    "topic": "Sport",
    "plus": false,

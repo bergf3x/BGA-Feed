@@ -1,5 +1,17 @@
 {
  "items": {
+  "3697544205": {
+   "sid": 3697544205,
+   "url": "https://www.bgland24.de/deutschland/goettingen-polizei-erwischt-frivoles-paerchen-bei-liebesspiel-in-ice-mann-festgenommen-94612799.html",
+   "title": "Frivoles Pärchen hat heißen Sex im ICE – Liebesspiel hat jetzt ein böses Nachspiel",
+   "teaser": "Diese heiße Nummer hat jetzt ein böses Nachspiel: Die Rede ist von einem frivolen Pärchen, das am helllichten Sonntagnachmittag (22. November) in einem ICE ungeniert Sex hatte – vor den Augen zahlreicher anderer Fahrgäste.",
+   "category": "",
+   "topic": "Nachrichten/Deutschland",
+   "plus": false,
+   "date": "2026-11-28T19:18:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-11-28T19:18:00+00:00"
+  },
   "1470474399": {
    "sid": 1470474399,
    "url": "https://www.bgland24.de/tv-kino/frueher-karriere-joko-klaas-aminati-zervakis-prosieben-moderatoren-heute-zr-93327249.html",
@@ -71,6 +83,18 @@
    "url": "https://www.bgland24.de/politik/netanjahu-eisenkot-kann-als-erster-regierungschef-werden-zr-94612914.html",
    "title": "Netanjahu: Eisenkot kann als Erster Regierungschef werden",
    "teaser": "Eisenkot wirft Netanjahus Likud-Partei vor, Zeit zu schinden und eine Neuwahl anzustreben. Nun macht Netanjahu ein überraschendes Angebot – doch Eisenkots Antwort steht noch aus.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-11-28T17:55:52+00:00",
+   "sec": "/",
+   "first_seen": "2026-11-28T17:55:52+00:00"
+  },
+  "3796213218": {
+   "sid": 3796213218,
+   "url": "https://www.bgland24.de/politik/netanjahu-eisenkot-koennte-zunaechst-regierungschef-werden-zr-94612914.html",
+   "title": "Netanjahu: Eisenkot könnte zunächst Regierungschef werden",
+   "teaser": "Im Ringen um eine neue Regierung in Israel wirft Eisenkot Netanjahus Likud-Partei vor, Zeit zu schinden und eine Neuwahl anzustreben. Nun macht Netanjahu ein überraschendes Angebot.",
    "category": "",
    "topic": "Nachrichten/Politik",
    "plus": false,
@@ -862,7 +886,7 @@
    "sid": 2756412242,
    "url": "https://www.bgland24.de/bayern/landkreis-traunstein/es-schwelt-und-gaert-wer-bezahlt-den-einsatz-beim-unterwoessner-hackschnitzelbrand-94611650.html",
    "title": "Es schwelt und gärt: Wie konnte es zum Hackschnitzelbrand in Unterwössen kommen?",
-   "teaser": "Tagelang waren die Feuerwehrkräfte in Unterwössen im Einsatz, weil sich ein Hackschnitzelhaufen der Bayerischen Staatsforsten selbst entzündet hatte. Warum ist so etwas so schwierig zu löschen? Wieso darf so ein Rohstoff trotz des Risikos meterhoch gelagert werden? Und wer trägt die Kosten für den E",
+   "teaser": "",
    "category": "",
    "topic": "Bayern/Traunstein",
    "plus": false,
@@ -4765,30 +4789,6 @@
    "date": "2026-11-21T13:57:31+00:00",
    "pc": 2,
    "first_seen": "2026-11-21T13:57:31+00:00"
-  },
-  "1063808483": {
-   "sid": 1063808483,
-   "url": "https://www.bgland24.de/wintersport/ski-alpin/ski-alpin-die-gesamtwertungen-der-damen-und-herren-im-ueberblick-zr-94556638.html",
-   "title": "Ski alpin: Die Gesamtwertungen der Damen und Herren im Überblick",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport/Wintersport",
-   "plus": false,
-   "date": "2026-11-21T13:29:26+00:00",
-   "pc": 2,
-   "first_seen": "2026-11-21T13:29:26+00:00"
-  },
-  "239976872": {
-   "sid": 239976872,
-   "url": "https://www.bgland24.de/bayern/landkreis-muehldorf/fotos-unfall-auf-der-a94-skoda-fabia-landet-auf-laermschutzwall-bei-erharting-21-november-94601522.html",
-   "title": "Unfall auf der A94 bei Erharting mit Skoda am 21. November",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern/Mühldorf",
-   "plus": true,
-   "date": "2026-11-21T12:48:11+00:00",
-   "pc": 2,
-   "first_seen": "2026-11-21T12:48:11+00:00"
   }
  }
 }

@@ -1,5 +1,65 @@
 {
  "items": {
+  "1029086": {
+   "sid": 1029086,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-lies-attackiert-vw-im-tarifstreit-keine-art-des-umgangs-_arid,1029086.html",
+   "title": "Lies attackiert VW im Tarifstreit: »Keine Art des Umgangs«",
+   "teaser": "Berlin/Osnabrück (dpa) - Nullrunden, weniger Zulagen und flexiblere Arbeitszeit: Die VW-Sparpläne treffen auf heftigen Widerstand. Der Konzern will zügig eine Einigung bei den ...",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-11-29T00:40:45+00:00"
+  },
+  "1029084": {
+   "sid": 1029084,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-agit-kabayel-verteidigt-wmtitel-vor-megakulisse-muehelos-_arid,1029084.html",
+   "title": "Agit Kabayel verteidigt WM-Titel vor Megakulisse mühelos",
+   "teaser": "Düsseldorf (dpa) - In Düsseldorf erleben beim WM-Kampf von Agit Kabayel gut 50.000 Fans den größten Boxkampf in Deutschland seit elf Jahren. Der Bochumer setzt sich gegen einen ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-11-29T00:40:45+00:00"
+  },
+  "1029083": {
+   "sid": 1029083,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-real-madrids-siegesserie-ueberraschend-gerissen-_arid,1029083.html",
+   "title": "Real Madrids Siegesserie überraschend gerissen",
+   "teaser": "Madrid (dpa) - José Mourinho und Real Madrid eilten zuletzt von Sieg zu Sieg. Völlig unerwartet endet die Serie in einem Liga-Heimspiel. Zudem fliegt Jude Bellingham vom Platz.",
+   "category": "Fußball",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-11-29T00:40:45+00:00"
+  },
+  "1029082": {
+   "sid": 1029082,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sieg-in-osnabrueck-wagner-und-96-klettern-weiter-_arid,1029082.html",
+   "title": "Sieg in Osnabrück: Wagner und 96 klettern weiter",
+   "teaser": "Osnabrück (dpa) - Hannover 96 kommt nach dem Fehlstart in die Saison immer besser in Schwung. In Osnabrück gelingt ein weiterer Punkte-Dreier. Die Aufstiegsränge kommen in Sichtweite.",
+   "category": "2. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-11-29T00:40:45+00:00"
+  },
+  "1029080": {
+   "sid": 1029080,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz-_arid,1029080.html",
+   "title": "Acht Staaten fordern Palästinenserwahl bis Ende März",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-11-29T00:40:45+00:00"
+  },
+  "1029078": {
+   "sid": 1029078,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-grosser-polizeieinsatz-gegen-dynamoultras-drei-festnahmen-_arid,1029078.html",
+   "title": "Großer Polizeieinsatz gegen Dynamo-Ultras - drei Festnahmen",
+   "teaser": "Dresden (dpa) - Nach dem Spiel zwischen Dynamo Dresden und St. Pauli feiern die Dresdner Fans ihre Mannschaft. Kurz darauf kommt es zu einem großen Polizeieinsatz - mit Folgen für ...",
+   "category": "2. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-11-29T00:40:45+00:00"
+  },
   "1029075": {
    "sid": 1029075,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rennabsage-comeback-von-skistar-sarrazin-verzoegert-sich-_arid,1029075.html",
@@ -13,7 +73,7 @@
   "1029073": {
    "sid": 1029073,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-erdbeben-erschuettert-grossraum-los-angeles-_arid,1029073.html",
-   "title": "Erdbeben erschüttert Großraum Los Angeles",
+   "title": "Erdbeben erschüttern Großraum Los Angeles",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -63,7 +123,7 @@
   "1029067": {
    "sid": 1029067,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-netanjahu-eisenkot-kann-als-erster-regierungschef-werden-_arid,1029067.html",
-   "title": "Netanjahu: Eisenkot kann als Erster Regierungschef werden",
+   "title": "Netanjahu: Eisenkot könnte zunächst Regierungschef werden",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -83,12 +143,22 @@
   "1029064": {
    "sid": 1029064,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-spaetes-12-in-mainz-union-verpasst-befreiungsschlag-_arid,1029064.html",
-   "title": "Spätes 1:2 in Mainz: Union verpasst Befreiungsschlag",
-   "teaser": "Mainz (dpa) - Mainz 05 verhindert die sechste Pflichtspielniederlage in Serie gerade noch. Union Berlin kann sich aus der Misere in der Bundesliga erst mal nicht befreien und verpasst ...",
+   "title": "Nach nächster Abreibung: Union trennt sich von Lustrinelli",
+   "teaser": "Berlin (dpa) - Mauro Lustrinelli sollte die Berliner mit neuem Fußball zum Erfolg führen. Nach nur 13 Pflichtspielen muss er gehen. Auch für Geschäftsführer Heldt läuft die Zeit bei ...",
    "category": "1. Fußball Bundesliga",
    "plus": false,
    "topic": "Sport/Fußball",
    "first_seen": "2026-11-28T18:58:19+00:00"
+  },
+  "1029063": {
+   "sid": 1029063,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-kimmichblackout-naechster-rueckschlag-fuer-den-fc-bayern-_arid,1029063.html",
+   "title": "Nach Kimmich-Blackout: Nächster Rückschlag für den FC Bayern",
+   "teaser": "Berlin (dpa) - Der Nationalmannschaftskapitän macht den ersatzgeschwächten Münchnern mit einer Roten Karte das Leben zusätzlich schwer. Eine deftige Niederlage kassiert Schalke im ...",
+   "category": "1. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-11-29T00:40:45+00:00"
   },
   "1029062": {
    "sid": 1029062,
@@ -244,8 +314,8 @@
    "sid": 1029034,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mit-mehr-als-zwei-promille-am-steuer-polizei-kontrolliert-190-verkehrsteilnehmer-_arid,1029034.html",
    "title": "Mit mehr als zwei Promille am Steuer – Polizei kontrolliert 190 Verkehrsteilnehmer",
-   "teaser": "Bei Verkehrskontrollen auf der Bundesstraße 20 bei Piding und der Bundesstraße 304 in Oberteisendorf hat die Verkehrspolizei Traunstein am Freitag zahlreiche Verstöße festgestellt. ...",
-   "category": "Regional",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-11-28T18:58:19+00:00"
@@ -294,10 +364,10 @@
    "sid": 1029026,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-tote-in-kehl-obduktion-bestaetigt-kohlenmonoxidvergiftung-_arid,1029026.html",
    "title": "Tote in Kehl – Obduktion bestätigt Kohlenmonoxid-Vergiftung",
-   "teaser": "",
-   "category": "",
+   "teaser": "Kehl (dpa) - Fünf Menschen sterben in einem Mehrfamilienhaus in Kehl, zwei Kinder überleben schwer verletzt. Nun steht das Obduktionsergebnis fest.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-11-28T10:56:11+00:00"
   },
   "1029024": {
@@ -434,7 +504,7 @@
    "sid": 1029002,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mittelstand-blickt-wieder-optimistischer-auf-die-geschaefte-_arid,1029002.html",
    "title": "Mittelstand blickt wieder optimistischer auf die Geschäfte",
-   "teaser": "Frankfurt/Main (dpa) - Die Perspektiven für die deutsche Wirtschaft hellen sich auf, auch der Mittelstand schöpft Hoffnung. Mehrere Branchen schauen zuversichtlicher auf die nächsten ...",
+   "teaser": "",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -894,7 +964,7 @@
    "sid": 1028903,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ig-metall-vw-sollte-sich-beispiel-an-pilotabschluss-nehmen-_arid,1028903.html",
    "title": "IG Metall: VW sollte sich Beispiel an Pilotabschluss nehmen",
-   "teaser": "",
+   "teaser": "Hannover (dpa) - Während die Zeichen bei Volkswagen auf Konflikt stehen, haben sich Arbeitgeber und Gewerkschaften in der Tarifrunde der Metall- und Elektroindustrie verständigt. Taugt ...",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -1220,6 +1290,16 @@
    "topic": "Sport/Wintersport",
    "first_seen": "2026-11-27T10:54:22+00:00"
   },
+  "1028805": {
+   "sid": 1028805,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-fehde-mit-verstappen-russell-hat-keine-lust-auf-versoehnung-_arid,1028805.html",
+   "title": "Fehde mit Verstappen: Russell hat keine Lust auf Versöhnung",
+   "teaser": "Lusail (dpa) - Max Verstappen und George Russell werden wohl keine Freunde mehr. Was die Formel-1-Stars zu ihrem jüngsten Zwist sagen.",
+   "category": "Formel 1",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-11-29T00:40:45+00:00"
+  },
   "1028804": {
    "sid": 1028804,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bswstreit-ueber-die-afd-droht-die-spaltung-_arid,1028804.html",
@@ -1347,7 +1427,7 @@
    "teaser": "Berlin (dpa) - Der Saisonstart missglückt. Doch Marco Rose glaubt an sein Team und zieht seinen Stiefel durch. Und wird nun mit mehreren Rekorden belohnt.",
    "category": "Fußball",
    "plus": false,
-   "topic": "Sport/Fußball",
+   "topic": "Sport",
    "first_seen": "2026-11-27T01:57:19+00:00"
   },
   "1028784": {
@@ -1367,7 +1447,7 @@
    "teaser": "Freiburg (dpa) - Der SC Freiburg muss gegen Twente Enschede lange um den sechsten Erfolg in Serie kämpfen. Der Siegtreffer fällt erst in der Nachspielzeit - und wie.",
    "category": "Fußball",
    "plus": false,
-   "topic": "Sport/Fußball",
+   "topic": "Sport",
    "first_seen": "2026-11-27T01:57:19+00:00"
   },
   "1028782": {
@@ -1653,9 +1733,9 @@
   "1028730": {
    "sid": 1028730,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/schoenau-am-koenigssee_artikel,-freie-waehler-ziehen-bilanz-und-waehlen-neue-vorstandschaft-stefan-kraus-blickt-auf-erstes-halbes-jah-_arid,1028730.html",
-   "title": "Freie Wähler ziehen Bilanz und wählen neue Vorstandschaft – Stefan Kraus blickt auf erstes halbes Jahr als Bürgermeister zurück",
+   "title": "Freie Wähler ziehen Bilanz und wählen neue Vorstandschaft – Stefan Kraus blickt auf erstes halbes Jahr als Bürgermeister zurück",
    "teaser": "",
-   "category": "Schönau am Königssee",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-11-27T19:58:56+00:00"
@@ -1738,16 +1818,6 @@
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-11-26T18:39:46+00:00"
-  },
-  "1028705": {
-   "sid": 1028705,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-eugipfel-spanier-hern%C3%A1ndez-de-cos-soll-ezbchef-werden-_arid,1028705.html",
-   "title": "EU-Gipfel: Spanier Hernández de Cos soll EZB-Chef werden",
-   "teaser": "Brüssel (dpa) - Zuletzt zeichnete sich ein Duell zwischen zwei erfahrenen Männern bei der Frage ab, wer EZB-Präsidentin Christine Lagarde beerben soll. Nun gibt es eine politische ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-11-26T18:39:46+00:00"
   },
   "1028703": {
@@ -2365,7 +2435,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-so-sieht-es-im-kehlsteinhaus-aus-einblicke-bei-medientermin-grosses-lob-fuer-einheimische-firmen-_arid,1028529.html",
    "title": "So sieht es im Kehlsteinhaus aus – Einblicke bei Medientermin – Großes Lob für einheimische Firmen",
    "teaser": "",
-   "category": "Lokales",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-11-26T08:23:41+00:00"
@@ -2383,9 +2453,9 @@
   "1028527": {
    "sid": 1028527,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-der-pfarrer-ist-ein-gebuertiger-berchtesgadener-markus-neumaier-als-schauspieler-und-regisseur-zu-ga-_arid,1028527.html",
-   "title": "Der Pfarrer ist ein gebürtiger Berchtesgadener – Markus Neumaier als Schauspieler und Regisseur zu Gast im »Kulturhof Stanggass«",
+   "title": "Der Pfarrer ist ein gebürtiger Berchtesgadener – Markus Neumaier als Schauspieler und Regisseur zu Gast im »Kulturhof Stanggass«",
    "teaser": "",
-   "category": "",
+   "category": "Bischofswiesen",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-11-26T18:39:46+00:00"
@@ -2560,16 +2630,6 @@
    "topic": "Sport/Fußball",
    "first_seen": "2026-11-25T15:38:48+00:00"
   },
-  "1028472": {
-   "sid": 1028472,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-russlandstreit-eishockeyverband-geht-gegen-casurteil-vor-_arid,1028472.html",
-   "title": "Russland-Streit: Eishockey-Verband geht gegen Cas-Urteil vor",
-   "teaser": "Zürich (dpa) - Der Cas hat die Suspendierung russischer Eishockey-Teams aufgehoben, der Weltverband will diese Entscheidung nun juristisch prüfen lassen. Der Verband hat Zweifel an der ...",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-11-25T15:38:48+00:00"
-  },
   "1028471": {
    "sid": 1028471,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-briten-koennen-bald-autos-ueber-amazon-kaufen-_arid,1028471.html",
@@ -2579,16 +2639,6 @@
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-11-25T15:38:48+00:00"
-  },
-  "1028470": {
-   "sid": 1028470,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-jetzt-oder-nie-zverev-und-co-heiss-auf-daviscuptriumph-_arid,1028470.html",
-   "title": "Jetzt oder nie: Zverev und Co. heiß auf Davis-Cup-Triumph",
-   "teaser": "Bologna (dpa) - Endet die deutsche Durststrecke nach 33 Jahren? Für Alexander Zverev und seine deutlich älteren Teamkollegen ist es vielleicht die letzte Chance. Zverev hofft zudem auf ...",
-   "category": "Tennis",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-11-26T18:39:46+00:00"
   },
   "1028466": {
    "sid": 1028466,
@@ -2660,16 +2710,6 @@
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-11-25T15:38:48+00:00"
   },
-  "1028439": {
-   "sid": 1028439,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-premierentor-dann-op-galatasaray-feiert-blutmatchwinner-_arid,1028439.html",
-   "title": "Premieren-Tor, dann OP: Galatasaray feiert Blut-Matchwinner",
-   "teaser": "Istanbul (dpa) - Galatasaray gewinnt nach engem Kampf in der Champions League gegen Aston Villa. Besonders gezeichnet ist am Ende ausgerechnet der Torschütze zum entscheidenden 1:0.",
-   "category": "Fußball",
-   "plus": false,
-   "topic": "Sport/Fußball",
-   "first_seen": "2026-11-25T23:48:28+00:00"
-  },
   "1028437": {
    "sid": 1028437,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-flixtraintickets-bald-bei-der-deutschen-bahn-buchbar-_arid,1028437.html",
@@ -2690,16 +2730,6 @@
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-11-25T15:38:48+00:00"
   },
-  "1028428": {
-   "sid": 1028428,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-erste-niederlage-fuer-deutsches-orlandoduo-im-nbapokal-_arid,1028428.html",
-   "title": "Erste Niederlage für deutsches Orlando-Duo im NBA-Pokal",
-   "teaser": "Orlando (dpa) - Die Orlando Magic um die deutschen Basketballer Franz Wagner und Tristan da Silva verlieren erstmals im NBA-Cup, führen aber weiter ihre Gruppe an. Boston und Dallas ...",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-11-25T15:38:48+00:00"
-  },
   "1028423": {
    "sid": 1028423,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-solarstrom-knackt-erstmals-die-marke-von-100-terawattstunden-_arid,1028423.html",
@@ -2708,16 +2738,6 @@
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-11-25T05:04:17+00:00"
-  },
-  "1028421": {
-   "sid": 1028421,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rbkapitaen-raum-egal-wie-hauptsache-gewonnen-_arid,1028421.html",
-   "title": "RB-Kapitän Raum: »Egal wie, Hauptsache gewonnen«",
-   "teaser": "Leipzig (dpa) - Der Glanz aus der Bundesliga war nur in der Anfangsphase bei den Leipzigern aufgeblitzt. Kapitän Raum und Trainer Demichelis äußern sich zum Spiel.",
-   "category": "Fußball",
-   "plus": false,
-   "topic": "Sport/Fußball",
    "first_seen": "2026-11-25T05:04:17+00:00"
   },
   "1028419": {
@@ -2848,16 +2868,6 @@
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
-   "first_seen": "2026-11-24T22:46:50+00:00"
-  },
-  "1028383": {
-   "sid": 1028383,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-erpressungsermittlungen-club-und-spieler-loesen-vertrag-auf-_arid,1028383.html",
-   "title": "Erpressungs-Ermittlungen: Club und Spieler lösen Vertrag auf",
-   "teaser": "Hamm/Dortmund (dpa) - Nach der Anzeige eines Handballspielers untersucht die Staatsanwaltschaft schwere Vorwürfe gegen Club-Verantwortliche. Dabei geht es um Erpressung. Nun gibt es ...",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
    "first_seen": "2026-11-24T22:46:50+00:00"
   },
   "1028380": {
@@ -3049,16 +3059,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-11-25T05:04:17+00:00"
-  },
-  "1028314": {
-   "sid": 1028314,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ryanairchef-rechnet-mit-ber-ab-flughafen-mit-leeren-hallen-_arid,1028314.html",
-   "title": "Ryanair-Chef rechnet mit BER ab: Flughafen mit leeren Hallen",
-   "teaser": "Berlin/Schönefeld (dpa) - Der Billigflieger hat sein Angebot am Hauptstadtflughafen deutlich reduziert. Airline-Chef O'Leary sieht dennoch eine Möglichkeit für Wachstum am BER - ...",
-   "category": "Wirtschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-11-24T22:46:50+00:00"
   },
   "1028311": {
    "sid": 1028311,
