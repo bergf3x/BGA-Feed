@@ -10,6 +10,8 @@ final class Changelog {
     private Changelog() { }
 
     static final String[][] LOG = {
+            {"1.56",
+                    "+ Neue Webcams im Berchtesgadener Land: Watzmannhaus (Hocheck, Grünstein), Ramsau (Malerwinkl, Watzmann/Steinberg/Hochkalter, Hintersee), Schönau (Hoher Göll, Hohes Brett, Jenner) und Jenner Mittelstation; die Bilder kommen über windy.com. Die Suche „Watzmann“ findet sie mit"},
             {"1.55",
                     "~ Schneller: die App wird jetzt als Auslieferungsversion gebaut (nicht mehr als Debug-Version); Webcam-Zeitstempel liegen in einer eigenen Datei, das Öffnen der App rechnet weniger",
                     "~ Webcam-Liste: ruhigeres Scrollen (Prüfung gedrosselt), Vorschaubilder warten nicht mehr hinter langsamen Downloads, bereits geladene Vorschaubilder bleiben im Speicher",

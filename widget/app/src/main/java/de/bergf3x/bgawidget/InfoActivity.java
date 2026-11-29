@@ -72,6 +72,7 @@ public class InfoActivity extends Activity {
         src.addView(link(b, "Nationalpark Berchtesgaden", "https://nationalpark-berchtesgaden.bayern.de"));
         src.addView(link(b, "bergfex", "https://www.bergfex.com"));
         src.addView(link(b, "blickfix", "https://www.blickfix.com"));
+        src.addView(link(b, "windy.com (Watzmannhaus, Ramsau, Schönau, Jenner)", "https://www.windy.com"));
         src.addView(line(b, "Die Webcam-Bilder gehören den jeweiligen Betreibern. Die App zeigt sie nur zur Ansicht, "
                 + "nennt die Quelle und verlinkt auf die Originalseite der Kamera. Sie werden nicht verändert, nicht weitergegeben "
                 + "und nur kurz zwischengespeichert. Teilen sendet nur den Link zur Originalseite. "

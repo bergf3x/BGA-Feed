@@ -108,6 +108,21 @@ final class Webcams {
                 "https://panodata.panomax.com/cams/" + id + "/preview_og.jpg");
     }
 
+    /**
+     * Kamera ueber den Bild-Host von windy.com (Betreiber der Kamera steht im Namen). Liste: preview (400 px), Einzelansicht: normal (960 px),
+     * notfalls das Original. Die Seite ist die meteoblue-Webcam-Uebersicht fuer die Gegend (nicht kamera-genau).
+     */
+    private static Cam windy(long id, String name, String desc) {
+        String base = "https://imgproxy.windy.com/_/";
+        String tail = "/plain/current/" + id + "/original.jpg?v=2";
+        Cam c = new Cam("wy_" + id, name, "windy.com", "https://www.meteoblue.com/de/wetter/webcams/watzmann_deutschland_2813594", false,
+                base + "normal" + tail, base + "full" + tail);
+        c.thumb = base + "preview" + tail;
+        c.generic = true;
+        c.desc = desc;
+        return c;
+    }
+
     private static Cam link(String id, String name, String source, String page) {
         return new Cam("lk_" + id, name, source, page, false);
     }
@@ -154,6 +169,13 @@ final class Webcams {
             cervinia("plateau-rosa", 931, "Plateau Rosa (Cervinia)"),
             cervinia("bec-carre", 1256, "Bec Carré (Cervinia)"),
             cervinia("matterhorn", 867, "Matterhorn (Cervinia)"),
+            windy(1583261246L, "Jenner Mittelstation", "Jennerbahn Schönau am Königssee"),
+            windy(1598784562L, "Schönau – Hoher Göll, Hohes Brett, Jenner", "Schönau am Königssee Wellnesshotel Zechmeisterlehen Berchtesgaden"),
+            windy(1366494908L, "Watzmannhaus – Hocheck", "Watzmannhaus Watzmannfrau Hocheck Aufstieg Berchtesgaden"),
+            windy(1366494503L, "Watzmannhaus – Grünstein", "Watzmannhaus Grünstein Hoher Göll Berchtesgaden"),
+            windy(1249475916L, "Ramsau Malerwinkl – Kapelle", "Ramsau bei Berchtesgaden Malerwinkl Kapelle"),
+            windy(1373532646L, "Ramsau – Watzmann, Steinberg, Hochkalter", "Ramsau bei Berchtesgaden Gästehaus Amort Watzmann Steinberg Hochkalter"),
+            windy(1414766053L, "Ramsau Hintersee", "Ramsau bei Berchtesgaden Hintersee Ufer"),
             // nur Webseite (kein Standbild abrufbar)
             link("avisec_kfjh", "Kaiser-Franz-Josefs-Haus", "avisec", "https://avisec.com/feed/kfjh"),
             link("avisec_glocknerhaus", "Glocknerhaus", "avisec", "https://avisec.com/feed/glocknerhaus"),
@@ -211,10 +233,10 @@ final class Webcams {
      * Zuordnung nach Lage; die Eintraege der Liste stammen aus einer von Hand getroffenen Bergauswahl.
      */
     private static final String[][] REGIONS = {
-            {"Jenner und Königssee", "Jenner", "fw_jenner-sued fw_jenner-ost ls_koenigssee fe_3004 fe_3009 fe_3345 lk_jenner_berg", ""},
+            {"Jenner und Königssee", "Jenner", "fw_jenner-sued fw_jenner-ost ls_koenigssee fe_3004 fe_3009 fe_3345 wy_1583261246 wy_1598784562 lk_jenner_berg", ""},
             {"Berchtesgaden und Obersalzberg", "Berchtesgaden", "th_hoegl fe_3005 px_rossfeld fw_windbeutelbaron fe_3007 lk_obersalzberg lk_hochlenzer lk_kehlstein", ""},
-            {"Ramsau und Hintersee", "Ramsau", "th_hintersee fe_3006 th_stoisser-alm", "vorderloiplsau"},
-            {"Nationalpark und Hütten", "Nationalpark", "fw_funtenseetauern fw_funtensee fw_stoehrhaus fw_stahlhaus th_neue-traunsteiner-huette lk_nationalpark", ""},
+            {"Ramsau und Hintersee", "Ramsau", "th_hintersee fe_3006 th_stoisser-alm wy_1414766053 wy_1249475916 wy_1373532646", "vorderloiplsau"},
+            {"Nationalpark und Hütten", "Nationalpark", "wy_1366494908 wy_1366494503 fw_funtenseetauern fw_funtensee fw_stoehrhaus fw_stahlhaus th_neue-traunsteiner-huette lk_nationalpark", ""},
             {"Bad Reichenhall", "Bad Reichenhall", "", "hochstaufen salzburg"},
             {"Chiemgau", "Chiemgau", "", "wendelstein-ost wendelstein-west hochfelln hochfelln-alpen traunstein-sued traunstein rauschberg hochries-sued hochries-nord hochries hochries-ost kampenwand schleching samerberg"},
             {"Tegernsee und Voralpen", "Tegernsee", "", "buchstein kochelsee wallberg pendling-ost pendling-west tegernseewest bruennsteinhaus"},
@@ -251,7 +273,7 @@ final class Webcams {
     /** Berge und ihre Kameras (Titel und Schlagwoerter bei foto-webcam bzw. angesehene Bilder). Eine Kamera darf in mehreren stehen. */
     static final Peak[] PEAKS = {
             new Peak("Zugspitze", "fw_zugspitze-sued fw_bzb-gipfel fw_zugspitze fw_zugspitze-ost fw_zugspitze-nord fw_sonnalpin fw_meilerhuette fw_meilerhuette-haus fw_wank fw_kandahar-express fw_kreuzeck fw_eibsee-nord fw_hausberg fw_bzb-tal fw_eibsee-hotel fw_gsteig"),
-            new Peak("Watzmann", "fw_windbeutelbaron fw_funtenseetauern lk_obersalzberg lk_hochlenzer fw_jenner-sued fw_jenner-ost ls_koenigssee th_hintersee"),
+            new Peak("Watzmann", "fw_windbeutelbaron fw_funtenseetauern lk_obersalzberg lk_hochlenzer fw_jenner-sued fw_jenner-ost ls_koenigssee th_hintersee wy_1366494908 wy_1366494503 wy_1249475916 wy_1373532646 wy_1414766053"),
             new Peak("Großglockner", "px_7 px_16 px_17 fw_freiwandeck fw_wallackhaus fw_wallackhaus-nord fw_lucknerhaus fw_glocknerwinkel fw_adlersruhe fw_oberwalderhuette fw_kalsertal lk_avisec_kfjh lk_avisec_glocknerhaus"),
             new Peak("Matterhorn", "rs_matterhornglacierparadise rs_gornergrat rs_rothorn rs_hohtaelli rs_trockener-steg rs_hirli rs_schwarzsee rs_monterosa rs_blauherd px_867"),
             new Peak("Säntis", "fw_hochhamm fw_wildhaus"),
