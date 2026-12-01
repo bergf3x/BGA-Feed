@@ -1,15 +1,70 @@
 {
  "items": {
+  "526258933": {
+   "sid": 526258933,
+   "url": "https://salzburg.orf.at/stories/3381791/",
+   "title": "IT-Attacke bei Ticketshop: Reparatur dauert",
+   "teaser": "Nach einem Hackerangriff auf die Zugangs- und Kundendaten bei der Zutrittsfirma Axess in Anif (Flachgau) sind die Folgen immer noch nicht behoben. Betroffen sind unter anderem das Salzburger Messezentrum, aber auch die touristischen Angebote der Salzburg AG.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-01T05:41:46+00:00",
+   "first_seen": "2026-12-01T05:41:46+00:00"
+  },
+  "513571010": {
+   "sid": 513571010,
+   "url": "https://salzburg.orf.at/stories/3381781/",
+   "title": "Bad Gastein: Geplantes Großhotel sorgt für Streit",
+   "teaser": "In Bad Gastein (Pongau) sorgt ein geplantes Großhotel für Aufregung. Der 100 Jahre alte Sonnwendhof an der Ortseinfahrt soll bald abgerissen werden, dabei steckt der geplante Neubau noch in einer frühen Planungsphase. Beim zweiten Teil des Projekts erwirkten Anrainer vorläufig einen Baustopp.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-01T05:00:00+00:00",
+   "first_seen": "2026-12-01T05:00:00+00:00"
+  },
+  "749345344": {
+   "sid": 749345344,
+   "url": "https://salzburg.orf.at/stories/3381783/",
+   "title": "Unbekannte stehlen Dieselaggregat auf A10",
+   "teaser": "Im Lungau fahndet die Polizei nach Dieben, die am vergangenen Wochenende in Zederhaus ein Dieselaggregat von einem Baustellenlagerplatz an der Tauernautobahn gestohlen haben. Das Aggregat war am ehemaligen Autobahnparkplatz Wald abgestellt.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-30T18:10:00+00:00",
+   "first_seen": "2026-11-30T18:10:00+00:00"
+  },
+  "640956234": {
+   "sid": 640956234,
+   "url": "https://salzburg.orf.at/stories/3381763/",
+   "title": "Offizieller Baustart für Kaindl-Heizkraftwerk",
+   "teaser": "Für den Bau der Kraft-Wärme-Kopplungsanlage am Areal des Spanplattenherstellers Kaindl in Wals-Siezenheim (Flachgau) nimmt die Unternehmerfamilie 270 Millionen Euro in die Hand. Es dürfte sich um die größte private Investition in ein Kraftwerk handeln, die es in Österreich bislang gegeben hat.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-30T16:31:30+00:00",
+   "first_seen": "2026-11-30T16:31:30+00:00"
+  },
   "1548381139": {
    "sid": 1548381139,
    "url": "https://salzburg.orf.at/stories/3381726/",
    "title": "Buslinienreform: Gemeinden verhandeln über Kostenteilung",
-   "teaser": "Die Stadt Salzburg will den Autoverkehr in der Landeshauptstadt bis 2040 halbieren. Einen Beitrag dazu, soll die Buslinienrefom leisten, die im Mai 2027 umgesetzt wird. Mit der Umstellung profitieren auch die Umlandgemeinden Wals-Siezenheim, Grödig und Hallwang (alle Flachgau). Die Kosten für den Au",
+   "teaser": "Die Stadt Salzburg will den Autoverkehr in der Landeshauptstadt bis 2040 halbieren. Einen Beitrag dazu soll die Buslinienrefom leisten, die im Mai 2027 umgesetzt wird. Mit der Umstellung profitieren auch die Umlandgemeinden Wals-Siezenheim, Grödig und Hallwang (alle Flachgau). Die Kosten für den Aus",
    "category": "Verkehr",
    "topic": "Region/Salzburg",
    "plus": false,
    "date": "2026-11-30T15:18:01+00:00",
    "first_seen": "2026-11-30T15:18:01+00:00"
+  },
+  "1607385021": {
+   "sid": 1607385021,
+   "url": "https://salzburg.orf.at/stories/3381706/",
+   "title": "NS-Straßennamen: Zweite Umbenennung in Salzburg",
+   "teaser": "Die Stadt Salzburg hat nun offiziell eine zweite NS-belastete Straße umbenannt. Im Stadtteil Aigen heißt die „Josef-Thorak-Straße“ ab sofort „Helene-von-Taussig-Straße“. Die Straßenschilder wurden am Montag gewechselt.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-11-30T15:10:00+00:00",
+   "first_seen": "2026-11-30T15:10:00+00:00"
   },
   "1815787272": {
    "sid": 1815787272,
@@ -102,8 +157,8 @@
   "2658830781": {
    "sid": 2658830781,
    "url": "https://salzburg.orf.at/stories/3381592/",
-   "title": "Freizeitpark-Unfall: Geschädigte vor Gericht",
-   "teaser": "Nach einem schweren Unfall im Freizeitpark Fantasiana in Straßwalchen (Flachgau) wird am Montag der Prozess gegen insgesamt vier Angeklagte fortgesetzt. Bei dem Zwischenfall im Sommer vor zwei Jahren sind zwei Techniker schwer verletzt worden – die beiden sitzen jetzt aber selbst mit auf der Anklage",
+   "title": "Freizeitpark-Unfall endet mit Freispruch und Diversion",
+   "teaser": "Nach einem schweren Arbeitsunfall im Freizeitpark Fantasiana in Straßwalchen (Flachgau) hat das Gerichtsverfahren am Montag gegen insgesamt vier Angeklagte mit zwei Freisprüchen und zwei Diversionen geendet. Im Sommer 2024 wurden zwei Techniker schwer verletzt.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -384,61 +439,6 @@
    "plus": false,
    "date": "2026-11-27T12:35:00+00:00",
    "first_seen": "2026-11-27T12:35:00+00:00"
-  },
-  "2841026589": {
-   "sid": 2841026589,
-   "url": "https://salzburg.orf.at/stories/3381363/",
-   "title": "Gewaltschutzgipfel: Gezieltere Angebote, mehr Prävention",
-   "teaser": "Gewaltschutz muss gezielter werden, dessen sind sich Vertreterinnen und Vertreter von Opferschutzeinrichtungen, Polizei, Täterberatungsstellen und Politik beim Gewaltschutzgipfel am Donnerstag einig. Auch die lange geplante Gewaltambulanz stehe vor der Umsetzung, so Frauenlandesrätin Daniela Gutschi",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-27T12:02:20+00:00",
-   "first_seen": "2026-11-27T12:02:20+00:00"
-  },
-  "2957873500": {
-   "sid": 2957873500,
-   "url": "https://salzburg.orf.at/stories/3381362/",
-   "title": "Karkogel startet mit Einschränkungen in die Wintersaison",
-   "teaser": "Nach der Insolvenz und der Übernahme durch den Raiffeisenverband Salzburg (RVS) bereiten sich die Abtenauer Bergbahnen auf die Wintersaison vor. Geplant sind Investitionen von rund 4,5 Millionen Euro, vor allem in die technische Beschneiung. Vorerst fehlt dafür noch eine wichtige Leitung.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-27T11:36:05+00:00",
-   "first_seen": "2026-11-27T11:36:05+00:00"
-  },
-  "3032542702": {
-   "sid": 3032542702,
-   "url": "https://salzburg.orf.at/stories/3381302/",
-   "title": "Wollte überholen: Alkolenker prallte in Gegenverkehr",
-   "teaser": "Ein 26 Jahre alter Flachgauer ist in der Nacht auf Freitag in Bayerisch Gmain bei einem Überholmanöver auf schneebedeckter Straße in den Gegenverkehr gekracht. Der Unfallverursacher war außerdem erheblich alkoholisiert, wie die Polizeiinspektion Bad Reichenhall mitteilte.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-27T08:22:14+00:00",
-   "first_seen": "2026-11-27T08:22:14+00:00"
-  },
-  "4169151417": {
-   "sid": 4169151417,
-   "url": "https://salzburg.orf.at/stories/3381288/",
-   "title": "Streit eskaliert: Mann verletzt Arbeitskollegen mit Messer",
-   "teaser": "In Hallwang-Mayrwies (Flachgau) hat ein 21-jähriger Salzburger am Donnerstagvormittag seinen Arbeitskollegen mit einem Messer angegriffen und schwer verletzt.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-27T07:12:01+00:00",
-   "first_seen": "2026-11-27T07:12:01+00:00"
-  },
-  "1181878985": {
-   "sid": 1181878985,
-   "url": "https://salzburg.orf.at/stories/3381275/",
-   "title": "Maria Alm: Neues Hotel auf grüner Wiese geplant",
-   "teaser": "In Maria Alm (Pinzgau) gibt es einen neuen Anlauf für zusätzliches Bauland auf der grünen Wiese: Vorgesehen sind ein Hotel und drei Parzellen für Einheimische. Insgesamt geht es um mehr als 17.000 Quadratmeter zusätzliches Bauland im Ortsteil Hinterthal.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-27T05:00:00+00:00",
-   "first_seen": "2026-11-27T05:00:00+00:00"
   }
  }
 }

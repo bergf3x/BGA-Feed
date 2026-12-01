@@ -5,7 +5,43 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:43:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:11:14 +0000</lastBuildDate>
+    <item>
+      <title>IT-Attacke bei Ticketshop: Reparatur dauert</title>
+      <link>https://salzburg.orf.at/stories/3381791/</link>
+      <guid isPermaLink="false">orf_salzburg-526258933</guid>
+      <pubDate>Tue, 01 Dec 2026 05:41:46 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Nach einem Hackerangriff auf die Zugangs- und Kundendaten bei der Zutrittsfirma Axess in Anif (Flachgau) sind die Folgen immer noch nicht behoben. Betroffen sind unter anderem das Salzburger Messezentrum, aber auch die touristischen Angebote der Salzburg AG.</description>
+    </item>
+    <item>
+      <title>Bad Gastein: Geplantes Großhotel sorgt für Streit</title>
+      <link>https://salzburg.orf.at/stories/3381781/</link>
+      <guid isPermaLink="false">orf_salzburg-513571010</guid>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>In Bad Gastein (Pongau) sorgt ein geplantes Großhotel für Aufregung. Der 100 Jahre alte Sonnwendhof an der Ortseinfahrt soll bald abgerissen werden, dabei steckt der geplante Neubau noch in einer frühen Planungsphase. Beim zweiten Teil des Projekts erwirkten Anrainer vorläufig einen Baustopp.</description>
+    </item>
+    <item>
+      <title>Unbekannte stehlen Dieselaggregat auf A10</title>
+      <link>https://salzburg.orf.at/stories/3381783/</link>
+      <guid isPermaLink="false">orf_salzburg-749345344</guid>
+      <pubDate>Mon, 30 Nov 2026 18:10:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Im Lungau fahndet die Polizei nach Dieben, die am vergangenen Wochenende in Zederhaus ein Dieselaggregat von einem Baustellenlagerplatz an der Tauernautobahn gestohlen haben. Das Aggregat war am ehemaligen Autobahnparkplatz Wald abgestellt.</description>
+    </item>
+    <item>
+      <title>Offizieller Baustart für Kaindl-Heizkraftwerk</title>
+      <link>https://salzburg.orf.at/stories/3381763/</link>
+      <guid isPermaLink="false">orf_salzburg-640956234</guid>
+      <pubDate>Mon, 30 Nov 2026 16:31:30 +0000</pubDate>
+      <category>Wirtschaft</category>
+      <topic>Region/Salzburg</topic>
+      <description>Für den Bau der Kraft-Wärme-Kopplungsanlage am Areal des Spanplattenherstellers Kaindl in Wals-Siezenheim (Flachgau) nimmt die Unternehmerfamilie 270 Millionen Euro in die Hand. Es dürfte sich um die größte private Investition in ein Kraftwerk handeln, die es in Österreich bislang gegeben hat.</description>
+    </item>
     <item>
       <title>Buslinienreform: Gemeinden verhandeln über Kostenteilung</title>
       <link>https://salzburg.orf.at/stories/3381726/</link>
@@ -13,7 +49,16 @@
       <pubDate>Mon, 30 Nov 2026 15:18:01 +0000</pubDate>
       <category>Verkehr</category>
       <topic>Region/Salzburg</topic>
-      <description>Die Stadt Salzburg will den Autoverkehr in der Landeshauptstadt bis 2040 halbieren. Einen Beitrag dazu, soll die Buslinienrefom leisten, die im Mai 2027 umgesetzt wird. Mit der Umstellung profitieren auch die Umlandgemeinden Wals-Siezenheim, Grödig und Hallwang (alle Flachgau). Die Kosten für den Au</description>
+      <description>Die Stadt Salzburg will den Autoverkehr in der Landeshauptstadt bis 2040 halbieren. Einen Beitrag dazu soll die Buslinienrefom leisten, die im Mai 2027 umgesetzt wird. Mit der Umstellung profitieren auch die Umlandgemeinden Wals-Siezenheim, Grödig und Hallwang (alle Flachgau). Die Kosten für den Aus</description>
+    </item>
+    <item>
+      <title>NS-Straßennamen: Zweite Umbenennung in Salzburg</title>
+      <link>https://salzburg.orf.at/stories/3381706/</link>
+      <guid isPermaLink="false">orf_salzburg-1607385021</guid>
+      <pubDate>Mon, 30 Nov 2026 15:10:00 +0000</pubDate>
+      <category>Politik Inland</category>
+      <topic>Region/Salzburg</topic>
+      <description>Die Stadt Salzburg hat nun offiziell eine zweite NS-belastete Straße umbenannt. Im Stadtteil Aigen heißt die „Josef-Thorak-Straße“ ab sofort „Helene-von-Taussig-Straße“. Die Straßenschilder wurden am Montag gewechselt.</description>
     </item>
     <item>
       <title>Streckensperre: Holzlader kappte Oberleitung</title>
@@ -88,13 +133,13 @@
       <description>Für die rund 45.000 Beschäftigten im Salzburger Handel wird es am Montag spannend. In Wien steht die vierte Runde der Kollektivvertragsverhandlungen am Programm. Kommt es hier zu keiner Einigung, drohen Streiks im Weihnachtsgeschäft.</description>
     </item>
     <item>
-      <title>Freizeitpark-Unfall: Geschädigte vor Gericht</title>
+      <title>Freizeitpark-Unfall endet mit Freispruch und Diversion</title>
       <link>https://salzburg.orf.at/stories/3381592/</link>
       <guid isPermaLink="false">orf_salzburg-2658830781</guid>
       <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
-      <description>Nach einem schweren Unfall im Freizeitpark Fantasiana in Straßwalchen (Flachgau) wird am Montag der Prozess gegen insgesamt vier Angeklagte fortgesetzt. Bei dem Zwischenfall im Sommer vor zwei Jahren sind zwei Techniker schwer verletzt worden – die beiden sitzen jetzt aber selbst mit auf der Anklage</description>
+      <description>Nach einem schweren Arbeitsunfall im Freizeitpark Fantasiana in Straßwalchen (Flachgau) hat das Gerichtsverfahren am Montag gegen insgesamt vier Angeklagte mit zwei Freisprüchen und zwei Diversionen geendet. Im Sommer 2024 wurden zwei Techniker schwer verletzt.</description>
     </item>
     <item>
       <title>Fernfahrer trotzen Weihnachtsstimmung</title>
@@ -320,51 +365,6 @@
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
       <description>Der Cyberangriff auf den Anifer Anbieter Axess für Zutritts- und Besuchermanagement dürfte weitere Kreise ziehen. Beim Salzburger Messezentrum wurden am Montag Daten von rund 18.000 Kundinnen und Kunden gestohlen. Bei weiteren Axess-Kunden, darunter touristische Angebote der Salzburg AG, ist der Onl</description>
-    </item>
-    <item>
-      <title>Gewaltschutzgipfel: Gezieltere Angebote, mehr Prävention</title>
-      <link>https://salzburg.orf.at/stories/3381363/</link>
-      <guid isPermaLink="false">orf_salzburg-2841026589</guid>
-      <pubDate>Fri, 27 Nov 2026 12:02:20 +0000</pubDate>
-      <category>Politik Inland</category>
-      <topic>Region/Salzburg</topic>
-      <description>Gewaltschutz muss gezielter werden, dessen sind sich Vertreterinnen und Vertreter von Opferschutzeinrichtungen, Polizei, Täterberatungsstellen und Politik beim Gewaltschutzgipfel am Donnerstag einig. Auch die lange geplante Gewaltambulanz stehe vor der Umsetzung, so Frauenlandesrätin Daniela Gutschi</description>
-    </item>
-    <item>
-      <title>Karkogel startet mit Einschränkungen in die Wintersaison</title>
-      <link>https://salzburg.orf.at/stories/3381362/</link>
-      <guid isPermaLink="false">orf_salzburg-2957873500</guid>
-      <pubDate>Fri, 27 Nov 2026 11:36:05 +0000</pubDate>
-      <category>Wirtschaft</category>
-      <topic>Region/Salzburg</topic>
-      <description>Nach der Insolvenz und der Übernahme durch den Raiffeisenverband Salzburg (RVS) bereiten sich die Abtenauer Bergbahnen auf die Wintersaison vor. Geplant sind Investitionen von rund 4,5 Millionen Euro, vor allem in die technische Beschneiung. Vorerst fehlt dafür noch eine wichtige Leitung.</description>
-    </item>
-    <item>
-      <title>Wollte überholen: Alkolenker prallte in Gegenverkehr</title>
-      <link>https://salzburg.orf.at/stories/3381302/</link>
-      <guid isPermaLink="false">orf_salzburg-3032542702</guid>
-      <pubDate>Fri, 27 Nov 2026 08:22:14 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Ein 26 Jahre alter Flachgauer ist in der Nacht auf Freitag in Bayerisch Gmain bei einem Überholmanöver auf schneebedeckter Straße in den Gegenverkehr gekracht. Der Unfallverursacher war außerdem erheblich alkoholisiert, wie die Polizeiinspektion Bad Reichenhall mitteilte.</description>
-    </item>
-    <item>
-      <title>Streit eskaliert: Mann verletzt Arbeitskollegen mit Messer</title>
-      <link>https://salzburg.orf.at/stories/3381288/</link>
-      <guid isPermaLink="false">orf_salzburg-4169151417</guid>
-      <pubDate>Fri, 27 Nov 2026 07:12:01 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>In Hallwang-Mayrwies (Flachgau) hat ein 21-jähriger Salzburger am Donnerstagvormittag seinen Arbeitskollegen mit einem Messer angegriffen und schwer verletzt.</description>
-    </item>
-    <item>
-      <title>Maria Alm: Neues Hotel auf grüner Wiese geplant</title>
-      <link>https://salzburg.orf.at/stories/3381275/</link>
-      <guid isPermaLink="false">orf_salzburg-1181878985</guid>
-      <pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
-      <category>Politik Inland</category>
-      <topic>Region/Salzburg</topic>
-      <description>In Maria Alm (Pinzgau) gibt es einen neuen Anlauf für zusätzliches Bauland auf der grünen Wiese: Vorgesehen sind ein Hotel und drei Parzellen für Einheimische. Insgesamt geht es um mehr als 17.000 Quadratmeter zusätzliches Bauland im Ortsteil Hinterthal.</description>
     </item>
   </channel>
 </rss>
