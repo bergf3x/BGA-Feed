@@ -1,5 +1,35 @@
 {
  "items": {
+  "1029582": {
+   "sid": 1029582,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-mutter-toetet-vierjaehrige-tochter-gericht-ordnet-unterbringung-in-psychiatrie-an-_arid,1029582.html",
+   "title": "Mutter tötet vierjährige Tochter: Gericht ordnet Unterbringung in Psychiatrie an",
+   "teaser": "Traunstein – Immer wieder »Nein, Mami, nein, nein«, das Weinen eines Kindes, Röchelgeräusche kurz vor dem Tod, dann 35 Minuten Stille – das war auf einem Diktiergerät festgehalten, das ...",
+   "category": "",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-02T02:38:41+00:00"
+  },
+  "1029560": {
+   "sid": 1029560,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-unbekannte-verteilen-fleischabfaelle-auf-feld-_arid,1029560.html",
+   "title": "Unbekannte verteilen Fleischabfälle auf Feld",
+   "teaser": "Grabenstätt – Unbekannte haben auf einem Feld entlang eines Feldwegs parallel zur Staatsstraße 2096 auf Höhe des Ortsteils Bergen Fleischabfälle verteilt. Die Polizei sucht nun nach ...",
+   "category": "Grabenstätt",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-02T02:38:41+00:00"
+  },
+  "1029477": {
+   "sid": 1029477,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-zwei-auffahrunfaelle-innerhalb-von-20-minuten-an-derselben-stelle-_arid,1029477.html",
+   "title": "Zwei Auffahrunfälle innerhalb von 20 Minuten an derselben Stelle",
+   "teaser": "Waging am See – Innerhalb von 20 Minuten passierten am Montagmorgen auf der Staatsstraße 2105 bei Waging zwei Auffahrunfälle an derselben Stelle. Insgesamt waren sechs Autos beteiligt, ...",
+   "category": "Waging am See",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-02T02:38:41+00:00"
+  },
   "1029380": {
    "sid": 1029380,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-unfallflucht-geklaert-85jaehriger-beschaedigte-auto-und-meldete-schaden-nicht-_arid,1029380.html",
@@ -50,6 +80,46 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-01T06:11:14+00:00"
   },
+  "1029369": {
+   "sid": 1029369,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/taching-am-see_artikel,-daniela-geierstanger-ist-neue-ortsbaeuerin-ich-freue-mich-auf-die-vielen-verschiedenen-aufgaben-_arid,1029369.html",
+   "title": "Daniela Geierstanger ist neue Ortsbäuerin: »Ich freue mich auf die vielen verschiedenen Aufgaben«",
+   "teaser": "",
+   "category": "Taching am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-02T02:38:41+00:00"
+  },
+  "1029368": {
+   "sid": 1029368,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-250-bestattungen-pro-jahr-im-waldfriedhof-traunsteiner-stadtrat-hat-neue-satzung-beschlossen-_arid,1029368.html",
+   "title": "250 Bestattungen pro Jahr im Waldfriedhof – Traunsteiner Stadtrat hat neue Satzung beschlossen",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-02T02:38:41+00:00"
+  },
+  "1029366": {
+   "sid": 1029366,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-grosses-fest-wirft-seine-schatten-voraus-bergener-trachtenverein-holt-mit-133jahrfeier-das-125-gruendu-_arid,1029366.html",
+   "title": "Großes Fest wirft seine Schatten voraus: Bergener Trachtenverein holt mit 133-Jahr-Feier das 125. Gründungsfest nach",
+   "teaser": "",
+   "category": "Bergen",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-02T02:38:41+00:00"
+  },
+  "1029365": {
+   "sid": 1029365,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-prozess-am-amtsgericht-traunstein-mann-soll-in-zwei-schwimmbaedern-vor-kindern-onaniert-haben-_arid,1029365.html",
+   "title": "Prozess am Amtsgericht Traunstein: Mann soll in zwei Schwimmbädern vor Kindern onaniert haben",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-02T02:38:41+00:00"
+  },
   "1029364": {
    "sid": 1029364,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-geruestet-fuer-den-winter-staatliches-bauamt-traunstein-betreut-im-landkreis-bundes-und-staatsstrassen-_arid,1029364.html",
@@ -64,8 +134,8 @@
    "sid": 1029363,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-foerderverein-alttraunstein-hat-im-kommenden-jahr-viel-vor-100-000-euro-fuer-sanierungsarbeiten-in-de-_arid,1029363.html",
    "title": "Förderverein Alt-Traunstein hat im kommenden Jahr viel vor – 100 000 Euro für Sanierungsarbeiten in der Salinenkirche",
-   "teaser": "Traunstein – Der Vorsitzende des Fördervereins Alt-Traunstein, Altoberbürgermeister Christian Kegel, stellte bei der Jahreshauptversammlung im Bräustüberl den Jahresbericht unter das ...",
-   "category": "\"Förderverein Alt-Traunstein hat viel vor - 100 000 Euro für Sanierungsarbeiten in der Salinenkirche\"",
+   "teaser": "",
+   "category": "Traunstein",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-01T06:11:14+00:00"
@@ -89,6 +159,26 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-30T15:43:45+00:00"
+  },
+  "1029306": {
+   "sid": 1029306,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-stefan-zweigs-briefe-und-tagebuecher-als-dreipersonenpasticcio-am-landestheater-_arid,1029306.html",
+   "title": "Stefan Zweigs Briefe und Tagebücher als Drei-Personen-Pasticcio am Landestheater",
+   "teaser": "In die Bibliothek des Schlosses Leopoldskron im Süden Salzburgs setzte das Landestheater die Premiere einer dramatisierten Fassung von Stefan Zweigs Leben, das er, zusammen mit seiner ...",
+   "category": "Kultur aus der Region",
+   "plus": false,
+   "topic": "Kultur",
+   "first_seen": "2026-12-02T02:38:41+00:00"
+  },
+  "1029305": {
+   "sid": 1029305,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-ballettschule-traunstein-begeistert-mit-einem-facettenreichen-tanzabend-mit-botschaften-die-zum-nac-_arid,1029305.html",
+   "title": "Ballettschule Traunstein begeistert mit einem facettenreichen Tanzabend – mit Botschaften, die zum Nachdenken anregen",
+   "teaser": "»Jedes Licht trägt Hoffnung. Jeder Mensch verdient Frieden« – diese Worte an der Bühnenrückwand bildeten den bewegenden Abschluss eines facettenreichen Tanzabends der Ballettschule ...",
+   "category": "Kultur aus der Region",
+   "plus": false,
+   "topic": "Kultur",
+   "first_seen": "2026-12-02T02:38:41+00:00"
   },
   "1029273": {
    "sid": 1029273,
@@ -539,76 +629,6 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-11-27T19:58:56+00:00"
-  },
-  "1028731": {
-   "sid": 1028731,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-uebersee-kalkuliert-gebuehren-fuer-friedhof-und-leichenhaus-neu-_arid,1028731.html",
-   "title": "Übersee kalkuliert Gebühren für Friedhof und Leichenhaus neu",
-   "teaser": "",
-   "category": "Übersee",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-27T19:58:56+00:00"
-  },
-  "1028725": {
-   "sid": 1028725,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-574-millionen-euro-fliessen-2027-in-den-landkreis-traunstein-baur-und-brunnhuber-geld-staerkt-kommuna-_arid,1028725.html",
-   "title": "57,4 Millionen Euro fließen 2027 in den Landkreis Traunstein – Baur und Brunnhuber: Geld stärkt kommunale Selbstverwaltung",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-27T19:58:56+00:00"
-  },
-  "1028723": {
-   "sid": 1028723,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-aktion-startet-wieder-kinder-malen-kripperlbilder-_arid,1028723.html",
-   "title": "Aktion startet wieder: Kinder malen Kripperl-Bilder",
-   "teaser": "Es ist wieder soweit: Mit Beginn des Advents startet unsere jährliche Aktion »Kinder malen Kripperl-Bilder«.",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-27T19:58:56+00:00"
-  },
-  "1028721": {
-   "sid": 1028721,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-fuer-mehr-sicherheit-an-der-maiergschwendter-strasse-drei-meter-breiter-geh-und-radweg-geplant-_arid,1028721.html",
-   "title": "Für mehr Sicherheit an der Maiergschwendter Straße: Drei Meter breiter Geh- und Radweg geplant",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-27T10:54:22+00:00"
-  },
-  "1028718": {
-   "sid": 1028718,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-eine-powerfrau-braucht-auch-einmal-eine-pause-kreisbaeuerin-christine-schuhegger-landfrauen-muessen-n-_arid,1028718.html",
-   "title": "»Eine Powerfrau braucht auch einmal eine Pause« – Kreisbäuerin Christine Schuhegger: Landfrauen müssen nicht perfekt sein",
-   "teaser": "",
-   "category": "Bergen",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-27T10:54:22+00:00"
-  },
-  "1028717": {
-   "sid": 1028717,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grassau_artikel,-bescheidene-wuensche-erfuellen-geschenke-bis-10-dezember-abgeben-_arid,1028717.html",
-   "title": "Bescheidene Wünsche erfüllen – Geschenke bis 10. Dezember abgeben",
-   "teaser": "Grassau – In der Eingangshalle des Rathauses steht wieder der mit goldenen Wunschzetteln geschmückte Christbaum und weist auf die Aktion Wunschbaum hin, organisiert von der ...",
-   "category": "Grassau",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-27T19:58:56+00:00"
-  },
-  "1028715": {
-   "sid": 1028715,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-in-uebersee-steht-ein-wunschbaum-spenden-kommen-zu-100-prozent-an-_arid,1028715.html",
-   "title": "In Übersee steht ein Wunschbaum – Spenden kommen zu 100 Prozent an",
-   "teaser": "Übersee – Bereits zum18. Mal steht in Übersee ein Wunschbaum, betreut von Gemeinderätin Uschi Geiger. Der Christbaum ist mit zahlreichen Sternen behängt, auf denen Herzenswünsche im ...",
-   "category": "Übersee",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-27T10:54:22+00:00"
   },
   "1028707": {
    "sid": 1028707,
