@@ -1,5 +1,115 @@
 {
  "items": {
+  "1788696320": {
+   "sid": 1788696320,
+   "url": "https://salzburg.orf.at/stories/3382110/",
+   "title": "Wettbewerb für Neubau von neuralgischer Brücke",
+   "teaser": "Sie ist eine der neuralgischen Verkehrsverbindungen in der Stadt Salzburg: Die Karolinen- oder Nonntaler Brücke über die Salzach. Doch die Brücke muss dringend neu gebaut werden. Am Donnerstag startet dafür der Architektenwettbewerb – mit vielen Vorgaben.",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T17:30:00+00:00",
+   "first_seen": "2026-12-02T17:30:00+00:00"
+  },
+  "1487615362": {
+   "sid": 1487615362,
+   "url": "https://salzburg.orf.at/stories/3382112/",
+   "title": "76-Jährige um mehrere zehntausend Euro betrogen",
+   "teaser": "Unbekannte Täter haben eine 76-Jährige im Flachgau um mehrere zehntausend Euro betrogen. Sie lockten die Pensionistin mit einem Deepfake-Video, das große Gewinne in Aussicht stellte.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T16:47:34+00:00",
+   "first_seen": "2026-12-02T16:47:34+00:00"
+  },
+  "1917062262": {
+   "sid": 1917062262,
+   "url": "https://salzburg.orf.at/stories/3382101/",
+   "title": "Gefängnisse übervoll: Landtag fordert Verbesserungen",
+   "teaser": "Die Justizanstalt Salzburg in Puch-Urstein (Tennengau) ist überbelegt – so wie 23 andere Vollzugseinrichtungen in Österreich auch. Eine Entschärfung der Lage ist momentan nicht in Sicht, obwohl zehn Mitarbeiter gerade in Ausbildung sind. Der Salzburger Landtag forderte deshalb am Mittwoch vom Bund V",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T15:57:18+00:00",
+   "first_seen": "2026-12-02T15:57:18+00:00"
+  },
+  "3430247795": {
+   "sid": 3430247795,
+   "url": "https://salzburg.orf.at/stories/3381983/",
+   "title": "Stiegl baut neue Brauerei für Bierspezialitäten",
+   "teaser": "Die Salzburger Stieglbrauerei errichtet in Wildshut im Innviertel (OÖ) eine weitere Brauerei für Bierspezialitäten. Die bestehende Anlage ist zu klein geworden. Ein Brautechnik-Hersteller aus Bayern liefert deshalb ein zusätzliches Sudhaus. Die Investition beträgt rund 3,5 Millionen Euro.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T14:00:00+00:00",
+   "first_seen": "2026-12-02T14:00:00+00:00"
+  },
+  "4261792634": {
+   "sid": 4261792634,
+   "url": "https://salzburg.orf.at/stories/3382053/",
+   "title": "Auto stürzte 80 Meter ab: Beide Insassen unverletzt",
+   "teaser": "Ein 80-Meter-Autoabsturz in Adnet (Tennengau) ist in der Nacht auf Mittwoch glimpflich ausgegangen. Denn die beiden Insassen – 23 und 17 Jahre alt – kamen laut Polizei ohne Verletzungen davon. Der Pkw war in einer Kurve von der Straße abgekommen.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T12:52:42+00:00",
+   "first_seen": "2026-12-02T12:52:42+00:00"
+  },
+  "4108133115": {
+   "sid": 4108133115,
+   "url": "https://salzburg.orf.at/stories/3381961/",
+   "title": "Prozess um fast 60 Einbrüche: Haftstrafen",
+   "teaser": "Drei Angeklagte, die fast 60 Einbrüche begangen haben, sind am Mittwoch am Salzburger Landesgericht verurteilt worden. Sie bekamen Strafen zwischen zwei Jahren unbedingter Haft und 18 Monaten teilbedingter Haft, zum Großteil auf Bewährung ausgesetzt. Sie hatten es vor allem auf Firmengebäude abgeseh",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T12:21:00+00:00",
+   "first_seen": "2026-12-02T12:21:00+00:00"
+  },
+  "2640357026": {
+   "sid": 2640357026,
+   "url": "https://salzburg.orf.at/stories/3382017/",
+   "title": "Festspiele: Beethoven-Fokus, Neues im Schauspiel",
+   "teaser": "Ludwig van Beethoven prägt die Salzburger Festspiele 2027: Zum 200. Todestag des Komponisten steht sein Werk im Mittelpunkt. Das Programm wurde am Mittwoch präsentiert. Vieles geht noch auf die Planung des ehemaligen Intendanten Markus Hinterhäuser zurück. Im Schauspiel zeigt sich die Handschrift vo",
+   "category": "Kultur",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T11:00:16+00:00",
+   "first_seen": "2026-12-02T11:00:16+00:00"
+  },
+  "3881320112": {
+   "sid": 3881320112,
+   "url": "https://salzburg.orf.at/stories/3381980/",
+   "title": "Sonderzüge für Dreikönigsspringen noch nicht bestellt",
+   "teaser": "Vor dem Dreikönigsspringen am 6. Jänner in Bischofshofen (Pongau) warnt der Salzburger Verkehrsverbund: Noch sei offen, ob Eintrittskarten auch als Fahrscheine gelten. Vor allem seien die Sonderzüge noch nicht bestellt. Die Zeit dränge.",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T09:50:00+00:00",
+   "first_seen": "2026-12-02T09:50:00+00:00"
+  },
+  "4112468172": {
+   "sid": 4112468172,
+   "url": "https://salzburg.orf.at/stories/3381971/",
+   "title": "Legionellen im Seniorenhaus Farmach nachgewiesen",
+   "teaser": "Im Seniorenhaus Farmach in Saalfelden (Pinzgau) sind Legionellen in stark erhöhter Konzentration im Leitungssystem nachgewiesen worden. Ein 89-jähriger Bewohner musste mit Verdacht auf eine Legionellen-Erkrankung ins Krankenhaus. In einem Trakt des Hauses wurden sämtliche Duschen gesperrt.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T06:00:00+00:00",
+   "first_seen": "2026-12-02T06:00:00+00:00"
+  },
+  "4018187747": {
+   "sid": 4018187747,
+   "url": "https://salzburg.orf.at/stories/3381950/",
+   "title": "Widerstand gegen Fast-Food-Kette und Hotel",
+   "teaser": "In St. Michael (Lungau) protestieren Anrainer gegen ein geplantes Großprojekt an der Autobahnabfahrt. Dort sollen die erste Filiale einer Fast-Food-Kette im Lungau, ein Hotel und ein größerer Park-and-Ride-Parkplatz entstehen. Bewohner eines angrenzenden Hauses und die Grünen wehren sich gegen die V",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-02T05:00:00+00:00",
+   "first_seen": "2026-12-02T05:00:00+00:00"
+  },
   "1044518570": {
    "sid": 1044518570,
    "url": "https://salzburg.orf.at/stories/3381959/",
@@ -69,8 +179,8 @@
   "2226704278": {
    "sid": 2226704278,
    "url": "https://salzburg.orf.at/stories/3381869/",
-   "title": "Prozess um mutmaßliche Vergewaltigung nach Weinfest",
-   "teaser": "Weil er nach einem Weinfest in der Stadt Salzburg eine schwer betrunkene und wehrlose Frau vergewaltigt haben soll, muss sich ein 47-jähriger Flachgauer vor Gericht verantworten. Laut Anklage hat er den Zustand der Frau ausgenützt. Der Angeklagte spricht von einvernehmlichem Sex. Der Prozess wurde D",
+   "title": "Prozess um Vergewaltigung nach Weinfest vertagt",
+   "teaser": "Weil er nach einem Weinfest in der Stadt Salzburg eine schwer betrunkene und wehrlose Frau vergewaltigt haben soll, musste sich ein 47-jähriger Flachgauer am Dienstag vor Gericht verantworten. Der Prozess wurde vertagt.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -329,116 +439,6 @@
    "plus": false,
    "date": "2026-11-29T16:06:33+00:00",
    "first_seen": "2026-11-29T16:06:33+00:00"
-  },
-  "1625998359": {
-   "sid": 1625998359,
-   "url": "https://salzburg.orf.at/stories/3381609/",
-   "title": "Wintereinbruch ließ Kassen klingeln",
-   "teaser": "Salzburgs Handel zeigt sich zufrieden mit dem Einkaufsgeschäft am ersten Adventsamstag. Es sei ein solider Start ins Weihnachtsgeschäft gewesen. Verstärkend gewirkt habe auch der Wintereinbruch.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-29T15:47:29+00:00",
-   "first_seen": "2026-11-29T15:47:29+00:00"
-  },
-  "3664205895": {
-   "sid": 3664205895,
-   "url": "https://salzburg.orf.at/stories/3381565/",
-   "title": "Mitgliederboom bei Berg- und Naturwacht",
-   "teaser": "Die Mitarbeit beim ehrenamtlichen Naturschutz erfreut sich in Salzburg wachsender Beliebtheit. Die Salzburger Berg- und Naturwacht hat so viele Mitglieder wie noch nie – und denen bietet sie auch Spezialausbildungen an, etwa für den Umgang mit invasiven Pflanzenarten an.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-29T12:14:00+00:00",
-   "first_seen": "2026-11-29T12:14:00+00:00"
-  },
-  "3159171866": {
-   "sid": 3159171866,
-   "url": "https://salzburg.orf.at/stories/3381551/",
-   "title": "50 Jobs durch Nachnutzung Kika-Gebäude",
-   "teaser": "Im alten Kika-Gebäude an der Ortseinfahrt in St. Johann (Pongau) sollen bald neue Möbelix-und Mömax-Filialen einziehen: Rund 50 Arbeitsplätze entstehen, heißt es von der XXXLutz Gruppe. Sie will das seit drei Jahren leerstehende Gebäude umbauen. Die bisherigen Behördenverfahren seien positiv verlauf",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-29T11:20:00+00:00",
-   "first_seen": "2026-11-29T11:20:00+00:00"
-  },
-  "2798831157": {
-   "sid": 2798831157,
-   "url": "https://salzburg.orf.at/stories/3381570/",
-   "title": "Italiener lieben Salzburgs Adventmärkte",
-   "teaser": "Österreichs Christkindlmärkte sind bei Italienern besonders beliebt – neben Wien und Innsbruck, vor allem auch Märkte in Salzburg. Es sind die drei beliebtesten Auslands-Destinationen der Italiener. Das geht aus einer Umfrage hervor.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-29T11:11:23+00:00",
-   "first_seen": "2026-11-29T11:11:23+00:00"
-  },
-  "3237526888": {
-   "sid": 3237526888,
-   "url": "https://salzburg.orf.at/stories/3381544/",
-   "title": "Zweig-Stiftung nimmt Arbeit auf",
-   "teaser": "Zum 145. Geburtstag des Schriftstellers Stefan Zweig nimmt die neu gegründete internationale Zweig-Stiftung jetzt ihre Arbeit auf. Ihr Ziel ist es ja, in der Zweig-Villa am Kapuzinerberg in der Stadt Salzburg das Stefan Zweig-Weltzentrum einzurichten. Der Schriftsteller lebte dort fast 15 Jahre, bev",
-   "category": "Kultur",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-29T07:56:36+00:00",
-   "first_seen": "2026-11-29T07:56:36+00:00"
-  },
-  "2422855685": {
-   "sid": 2422855685,
-   "url": "https://salzburg.orf.at/stories/3381512/",
-   "title": "Petition wegen Instagram-Musik",
-   "teaser": "Die Verwendung von Musikstücken für Postings in Sozialen Netzwerken wie Facebook oder Instagram kann für Unternehmer unter Umständen teuer werden. Mahnungen wollen viele Kleinunternehmer nicht mehr hinnehmen und fordern in einer Petition besseren rechtlichen Schutz.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-29T05:00:00+00:00",
-   "first_seen": "2026-11-29T05:00:00+00:00"
-  },
-  "4093975809": {
-   "sid": 4093975809,
-   "url": "https://salzburg.orf.at/stories/3381516/",
-   "title": "Jeder vierte Brand passiert im Advent",
-   "teaser": "Im Advent steigt die Brandgefahr in den eigenen vier Wänden deutlich an. Laut einer Umfrage des Kuratoriums für Verkehrssicherheit (KFV) passiert jeder vierte Brand in dieser Zeit.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-29T05:00:00+00:00",
-   "first_seen": "2026-11-29T05:00:00+00:00"
-  },
-  "3308402451": {
-   "sid": 3308402451,
-   "url": "https://salzburg.orf.at/stories/3381499/",
-   "title": "Lage der ÖVP: Suche nach Erklärungen",
-   "teaser": "Der Wirbel um das etwas seltsame Zustandekommen der SPÖ-Umfrage zur politischen Lage in Salzburg hat für gehörig Aufmerksamkeit gesorgt. Was aber bleibt, ist, dass die ÖVP seit der vergangenen Landtagswahl offenbar an Zustimmung verloren hat. Die FPÖ liegt klar voran. Warum das so ist, versucht ORF ",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-28T17:26:48+00:00",
-   "first_seen": "2026-11-28T17:26:48+00:00"
-  },
-  "3103929759": {
-   "sid": 3103929759,
-   "url": "https://salzburg.orf.at/stories/3381521/",
-   "title": "Skigebiete spüren trockenen Sommer",
-   "teaser": "Immer mehr Skigebiete im Land starten in die Wintersaison. Nach dem vergangenen Rekordwinter sind die Erwartungen für heuer hoch. Aber auch die Skibranche spürt die Folgen des trockenen Sommers.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-28T16:42:44+00:00",
-   "first_seen": "2026-11-28T16:42:44+00:00"
-  },
-  "351308890": {
-   "sid": 351308890,
-   "url": "https://salzburg.orf.at/stories/3381490/",
-   "title": "Lawinengefahr weiterhin erheblich",
-   "teaser": "Die Lawinengefahr in Salzburgs Bergen ist teils erheblich. Zwar startet der tägliche Lagebericht der Meteorologen erst mit 1. Dezember, aber vor allem in den Hohen Tauern sei Vorsicht geboten.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-11-28T13:22:00+00:00",
-   "first_seen": "2026-11-28T13:22:00+00:00"
   }
  }
 }
