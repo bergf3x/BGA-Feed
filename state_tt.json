@@ -1,5 +1,15 @@
 {
  "items": {
+  "1030191": {
+   "sid": 1030191,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-familien-ein-schoenes-weihnachtsfest-bescheren-weihnachtsaktion-schenken-und-helfen-des-kinderschutz-_arid,1030191.html",
+   "title": "Familien ein schönes Weihnachtsfest bescheren – Weihnachtsaktion »Schenken und Helfen« des Kinderschutzbunds für Bedürftige",
+   "teaser": "Traunstein – »Sie hatte im Dezember die Wahl, ob sie die Miete überweist oder ihren Kindern etwas zu essen kauft«, berichtet Michaela Frank von einer alleinerziehenden Mama. An ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T21:40:53+00:00"
+  },
   "1030095": {
    "sid": 1030095,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zwei-vorfaelle-in-traunreut-88jaehrige-beschaedigt-beim-ausparken-fuenf-autos-oesterreicher-wird-betrunke-_arid,1030095.html",
@@ -20,6 +30,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
   },
+  "1029971": {
+   "sid": 1029971,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-aus-fuer-christkindlsonderzug-in-waging-das-sind-die-hintergruende-_arid,1029971.html",
+   "title": "Aus für Christkindlsonderzug in Waging – Das sind die Hintergründe",
+   "teaser": "",
+   "category": "Waging am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T21:40:53+00:00"
+  },
   "1029970": {
    "sid": 1029970,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-in-oderberg-sollen-vier-hektar-baugrund-entstehen-einheimische-familien-werden-bevorzugt-_arid,1029970.html",
@@ -29,6 +49,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029969": {
+   "sid": 1029969,
+   "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-rosalie-gruber-aus-teisendorf-sammelt-weiter-spenden-not-in-rumaenien-ist-immer-noch-gross-_arid,1029969.html",
+   "title": "Rosalie Gruber aus Teisendorf sammelt weiter Spenden: Not in Rumänien ist immer noch groß",
+   "teaser": "Teisendorf – Vor Kurzem ist in Teisendorf bei Helfern und Unterstützern von Rosalie Gruber ein Brief aus Rumänien eingetroffen, in dem sie sich herzlich für alle Hilfe bedankt, die sie ...",
+   "category": "Teisendorf",
+   "plus": false,
+   "topic": "Region/Berchtesgadener Land",
+   "first_seen": "2026-12-04T21:40:53+00:00"
   },
   "1029967": {
    "sid": 1029967,
@@ -80,6 +110,16 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-04T13:41:59+00:00"
   },
+  "1029960": {
+   "sid": 1029960,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-missbrauch-auf-flugplatz-gericht-verurteilt-37jaehrigen-zu-ueber-vier-jahren-freiheitsstrafe-_arid,1029960.html",
+   "title": "Missbrauch auf Flugplatz: Gericht verurteilt 37-Jährigen zu über vier Jahren Freiheitsstrafe",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T21:40:53+00:00"
+  },
   "1029959": {
    "sid": 1029959,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/marquartstein_artikel,-verkehrssituation-an-der-pettendorfer-strasse-behoerden-sehen-keinen-bedarf-fuer-tempo-30-_arid,1029959.html",
@@ -119,6 +159,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029953": {
+   "sid": 1029953,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-mario-larcher-erlitt-am-berg-einen-schlaganfall-im-klinikum-traunstein-fuehlte-er-sich-gut-aufgehobe-_arid,1029953.html",
+   "title": "Mario Larcher erlitt am Berg einen Schlaganfall – Im Klinikum Traunstein fühlte er sich gut aufgehoben",
+   "teaser": "Es ist ein schöner Tag im Herbst. Mario Larcher fühlt sich gut, die Beine sind leicht. Um elf Uhr bricht er vom Parkplatz in der Laubau bei Ruhpolding zum Saurüsselkopf auf. Der ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T21:40:53+00:00"
   },
   "1029952": {
    "sid": 1029952,
@@ -215,7 +265,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-windraeder-in-inzell-gemeinderat-greift-fragen-aus-der-buergerversammlung-auf-_arid,1029754.html",
    "title": "Windräder in Inzell? – Gemeinderat greift Fragen aus der Bürgerversammlung auf",
    "teaser": "",
-   "category": "Inzell",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T02:00:28+00:00"
@@ -235,7 +285,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-stadtwerke-traunreut-investieren-acht-millionen-euro-_arid,1029750.html",
    "title": "Stadtwerke Traunreut investieren acht Millionen Euro",
    "teaser": "",
-   "category": "Traunreut",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T02:00:28+00:00"
@@ -540,46 +590,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-02T02:38:41+00:00"
   },
-  "1029366": {
-   "sid": 1029366,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-grosses-fest-wirft-seine-schatten-voraus-bergener-trachtenverein-holt-mit-133jahrfeier-das-125-gruendu-_arid,1029366.html",
-   "title": "Großes Fest wirft seine Schatten voraus: Bergener Trachtenverein holt mit 133-Jahr-Feier das 125. Gründungsfest nach",
-   "teaser": "",
-   "category": "Bergen",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-02T02:38:41+00:00"
-  },
-  "1029365": {
-   "sid": 1029365,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-prozess-am-amtsgericht-traunstein-mann-soll-in-zwei-schwimmbaedern-vor-kindern-onaniert-haben-_arid,1029365.html",
-   "title": "Prozess am Amtsgericht Traunstein: Mann soll in zwei Schwimmbädern vor Kindern onaniert haben",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-02T02:38:41+00:00"
-  },
-  "1029364": {
-   "sid": 1029364,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-geruestet-fuer-den-winter-staatliches-bauamt-traunstein-betreut-im-landkreis-bundes-und-staatsstrassen-_arid,1029364.html",
-   "title": "Gerüstet für den Winter: Staatliches Bauamt Traunstein betreut im Landkreis Bundes- und Staatsstraßen auf einer Länge von 215 Kilometern",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-01T06:11:14+00:00"
-  },
-  "1029363": {
-   "sid": 1029363,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-foerderverein-alttraunstein-hat-im-kommenden-jahr-viel-vor-100-000-euro-fuer-sanierungsarbeiten-in-de-_arid,1029363.html",
-   "title": "Förderverein Alt-Traunstein hat im kommenden Jahr viel vor – 100 000 Euro für Sanierungsarbeiten in der Salinenkirche",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-01T06:11:14+00:00"
-  },
   "1029306": {
    "sid": 1029306,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-stefan-zweigs-briefe-und-tagebuecher-als-dreipersonenpasticcio-am-landestheater-_arid,1029306.html",
@@ -633,9 +643,9 @@
   "1029186": {
    "sid": 1029186,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-ein-adventskalender-voller-raetsel-ab-dienstag-gibt-es-taeglich-einen-preis-zu-gewinnen-_arid,1029186.html",
-   "title": "Ein Adventskalender voller Rätsel: Ab Dienstag gibt es täglich einen Preis zu gewinnen",
-   "teaser": "Teisendorf – Woher kommt der Name »Advent?«, in welchem Ortsteil gab es mal eine Burg, wie alt ist Teisendorf eigentlich? Antworten auf diese und 21 weitere Fragen sollte man wissen, ...",
-   "category": "Teisendorf",
+   "title": "Ein Adventskalender voller Rätsel: Ab Dienstag gibt es täglich einen Preis zu gewinnen",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-01T06:11:14+00:00"
