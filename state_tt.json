@@ -1,5 +1,135 @@
 {
  "items": {
+  "1030095": {
+   "sid": 1030095,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zwei-vorfaelle-in-traunreut-88jaehrige-beschaedigt-beim-ausparken-fuenf-autos-oesterreicher-wird-betrunke-_arid,1030095.html",
+   "title": "Zwei Vorfälle in Traunreut: 88-Jährige beschädigt beim Ausparken fünf Autos, Österreicher wird betrunken erwischt",
+   "teaser": "Traunreut – Zwei Verkehrsunfälle beschäftigten am Donnerstag die Polizei in Traunreut. Eine 88-jährige Autofahrerin verwechselte beim Ausparken das Gas- mit dem Bremspedal und ...",
+   "category": "Traunreut",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1030081": {
+   "sid": 1030081,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nussdorf_artikel,-fuenf-feuerwehren-bei-kaminbrand-in-nussdorf-im-einsatz-_arid,1030081.html",
+   "title": "Fünf Feuerwehren bei Kaminbrand in Nußdorf im Einsatz",
+   "teaser": "Nußdorf – Ein Kaminbrand in einem ehemaligen Bauernhof an der Waldhofstraße hat am späten Donnerstagnachmittag einen größeren Feuerwehreinsatz ausgelöst. Rund 40 Einsatzkräfte von fünf ...",
+   "category": "Nußdorf",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029970": {
+   "sid": 1029970,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-in-oderberg-sollen-vier-hektar-baugrund-entstehen-einheimische-familien-werden-bevorzugt-_arid,1029970.html",
+   "title": "In Oderberg sollen vier Hektar Baugrund entstehen – Einheimische Familien werden bevorzugt",
+   "teaser": "",
+   "category": "Traunreut",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029967": {
+   "sid": 1029967,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-podiumsdiskussion-der-schiffervereinigung-chiemsee-ueber-die-probleme-mit-niedrigwasser-es-braucht-sc-_arid,1029967.html",
+   "title": "Podiumsdiskussion der Schiffervereinigung Chiemsee über die Probleme mit Niedrigwasser: Es braucht schnelle Lösungen",
+   "teaser": "",
+   "category": "Übersee",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029965": {
+   "sid": 1029965,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-877-teilnehmer-beim-dorfschiessen-der-sg-fortuna-siegsdorf-buergermeister-christian-scheck-ist-schuetze-_arid,1029965.html",
+   "title": "877 Teilnehmer beim Dorfschießen der SG Fortuna Siegsdorf –Bürgermeister Christian Scheck ist Schützenkönig",
+   "teaser": "Christian Scheck ist der neue Siegsdorfer Dorfschützenkönig. Der Bürgermeister schaffte es als erster Siegsdorfer Rathauschef in der 20. Auflage des Dorfschießens (Siegsdorf und ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029964": {
+   "sid": 1029964,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-inzeller-profitraillaeufer-hannes-namberger-zieht-bilanz-das-war-eine-sehr-fordernde-saison-aber-auc-_arid,1029964.html",
+   "title": "Inzeller Profi-Trailläufer Hannes Namberger zieht Bilanz: »Das war eine sehr fordernde Saison – aber auch meine beste«",
+   "teaser": "Es war sein letztes Rennen in dieser kräftezehrenden, aber überaus erfolgreichen Saison: Der Inzeller Profi-Trailläufer Hannes Namberger wurde beim Ultra-Trail Cape Town (UTCT) über ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029963": {
+   "sid": 1029963,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-mahn-wird-deutscher-meister-im-crosslauf-abraham-braucht-nach-verletzungspause-geduld-_arid,1029963.html",
+   "title": "Mahn wird Deutscher Meister im Crosslauf – Abraham braucht nach Verletzungspause »Geduld«",
+   "teaser": "Einen Titelgewinn für Mario Mahn (SV Unterwössen) in der Klasse M 55 und Rang sieben für Filimon Abraham (LG Telis Finanz Regensburg) aus Traunstein gab es bei den Deutschen ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029962": {
+   "sid": 1029962,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-erfolgreicher-auftakt-inzeller-eisschnelllaeufer-mit-guten-ergebnissen-beim-nachwuchscup-_arid,1029962.html",
+   "title": "Erfolgreicher Auftakt: Inzeller Eisschnellläufer mit guten Ergebnissen beim Nachwuchscup",
+   "teaser": "Einen erfolgreichen Auftakt haben die Inzeller Eisschnellläufer beim DESG-Nachwuchscup in Chemnitz gefeiert. Dort traten die jungen Talente der Altersklassen E2 bis D2 aus allen ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029959": {
+   "sid": 1029959,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/marquartstein_artikel,-verkehrssituation-an-der-pettendorfer-strasse-behoerden-sehen-keinen-bedarf-fuer-tempo-30-_arid,1029959.html",
+   "title": "Verkehrssituation an der Pettendorfer Straße: Behörden sehen keinen Bedarf für Tempo 30",
+   "teaser": "",
+   "category": "Marquartstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029957": {
+   "sid": 1029957,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-nutzt-die-chance-jobspeeddating-in-ruhpolding-brachte-schueler-und-betriebe-zusammen-_arid,1029957.html",
+   "title": "»Nutzt die Chance«: Job-Speed-Dating in Ruhpolding brachte Schüler und Betriebe zusammen",
+   "teaser": "Ruhpolding – Überaus erfolgreich war die fünfte Ausgabe des Job-Speed-Datings an der Grund- und Mittelschule in Ruhpolding. Das bewährte Konzept ermöglichte einen dynamischen ...",
+   "category": "Ruhpolding",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029956": {
+   "sid": 1029956,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-klares-bekenntnis-zum-bundesstuetzpunkt-inzell-desgpraesident-lobt-zusammenarbeit-mit-gemeinde-und-bue-_arid,1029956.html",
+   "title": "Klares Bekenntnis zum Bundesstützpunkt Inzell – DESG-Präsident lobt Zusammenarbeit mit Gemeinde und Bürgermeister",
+   "teaser": "Inzell – Klares Bekenntnis zur Eisschnelllauf-Metropole Inzell: Matthias Große, Präsident der Deutschen Eisschnelllauf- und Shorttrack-Gemeinschaft (DESG), hat sich in der jüngsten ...",
+   "category": "\"DESG-Präsident Große lobt die Zusammenarbeit mit Gemeinde und Bürgermeister: »Gibt nichts besseres«\"",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029954": {
+   "sid": 1029954,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-kindergarten-wird-nur-geringfuegig-teurer-gemeinde-bergen-uebernimmt-elternbeitrag-_arid,1029954.html",
+   "title": "Kindergarten wird nur geringfügig teurer: Gemeinde Bergen übernimmt Elternbeitrag",
+   "teaser": "",
+   "category": "Bergen",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1029952": {
+   "sid": 1029952,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-ein-leberkaes-mit-ueber-100-kilogramm-traunsteiner-metzgereien-schafften-heute-vor-50-jahren-einen-wel-_arid,1029952.html",
+   "title": "Ein Leberkäs mit über 100 Kilogramm: Traunsteiner Metzgereien schafften heute vor 50 Jahren einen Weltrekord",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-04T13:41:59+00:00"
+  },
   "1029942": {
    "sid": 1029942,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-fahrgast-beleidigt-busfahrer-und-beschaedigt-dessen-handy-_arid,1029942.html",
@@ -9,6 +139,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T02:00:28+00:00"
+  },
+  "1029881": {
+   "sid": 1029881,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-blechmusik-zum-auftakt-der-adventszeit-chiemgau-brass-bot-im-nuts-einen-bunten-musikalischen-streifz-_arid,1029881.html",
+   "title": "Blechmusik zum Auftakt der Adventszeit: Chiemgau Brass bot im NUTS einen bunten musikalischen Streifzug",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-04T13:41:59+00:00"
   },
   "1029761": {
    "sid": 1029761,
@@ -74,8 +214,8 @@
    "sid": 1029754,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-windraeder-in-inzell-gemeinderat-greift-fragen-aus-der-buergerversammlung-auf-_arid,1029754.html",
    "title": "Windräder in Inzell? – Gemeinderat greift Fragen aus der Bürgerversammlung auf",
-   "teaser": "Inzell – Im Vorfeld der Bürgerversammlung war ein Antrag mit Unterschriftenliste und 14 Fragen zum Thema Windenergie in Inzell eingereicht worden. Das Thema wird in der Gemeinde ...",
-   "category": "\"Gemeinderat greift Fragen aus der Bürgerversammlung auf - Abwarten, »was auf uns zu kommt«\"",
+   "teaser": "",
+   "category": "Inzell",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T02:00:28+00:00"
@@ -94,8 +234,8 @@
    "sid": 1029750,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-stadtwerke-traunreut-investieren-acht-millionen-euro-_arid,1029750.html",
    "title": "Stadtwerke Traunreut investieren acht Millionen Euro",
-   "teaser": "Traunreut – Mit einem Ertrag von 13,1 Millionen Euro und einem Aufwand von 14,7 Millionen Euro rechnen die Traunreuter Stadtwerke im kommenden Wirtschaftsjahr. Der Vermögensplan ...",
-   "category": "\"Kauf eines 9000 Quadratmeter großen Gewerbegrundstücks - Czepan fordert Neukalkulation der Fernwärme\"",
+   "teaser": "",
+   "category": "Traunreut",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T02:00:28+00:00"
@@ -235,7 +375,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-seit-jahrzehnten-bei-der-arge-arbeitsgemeinschaft-ehrte-bei-jahresabschlussfeier-langjaehrige-mitglie-_arid,1029549.html",
    "title": "Seit Jahrzehnten bei der ARGE: Arbeitsgemeinschaft ehrte bei Jahresabschlussfeier langjährige Mitglieder",
    "teaser": "",
-   "category": "Traunreut",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-03T01:07:03+00:00"
@@ -274,8 +414,8 @@
    "sid": 1029542,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-ruhpoldinger-pfarrzentrum-gemeinderat-haelt-an-plaenen-fuer-kulturzentrum-fest-_arid,1029542.html",
    "title": "Ruhpoldinger Pfarrzentrum: Gemeinderat hält an Plänen für Kulturzentrum fest",
-   "teaser": "Ruhpolding – Ob Chorproben, Musikunterricht, Treffen der Anonymen Alkoholiker oder Sternsinger: Das Pfarrzentrum ist ein Ort, an dem Menschen zusammenkommen. Bürgermeister Justus ...",
-   "category": "\"Gemeinderat diskutierte über die Zukunft des Ruhpoldinger Pfarrzentrums\"",
+   "teaser": "",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-03T01:07:03+00:00"
@@ -294,8 +434,8 @@
    "sid": 1029537,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-aufbruchsstimmung-beim-sv-kirchanschoering-simon-wadislohner-tritt-als-spartenchef-zurueck-_arid,1029537.html",
    "title": "Aufbruchsstimmung beim SV Kirchanschöring: Simon Wadislohner tritt als Spartenchef zurück",
-   "teaser": "Von wegen »stade Zeit«: Die Wochen des Um- und Aufbruchs gehen beim Fußball-Bayernligisten SV Kirchanschöring rasant weiter: Die Abteilungsleitung wird künftig auf viele Schultern ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-03T01:07:03+00:00"
@@ -440,26 +580,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-01T06:11:14+00:00"
   },
-  "1029362": {
-   "sid": 1029362,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-ich-haette-nie-gedacht-dass-ich-so-alt-werde-elisabeth-egle-feiert-heute-ihren-100-geburtstag-_arid,1029362.html",
-   "title": "»Ich hätte nie gedacht, dass ich so alt werde« – Elisabeth Egle feiert heute ihren 100. Geburtstag",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-01T06:11:14+00:00"
-  },
-  "1029325": {
-   "sid": 1029325,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-feuerwehr-befreit-kraehe-aus-baum-schueler-entdecken-tier-in-not-_arid,1029325.html",
-   "title": "Feuerwehr befreit Krähe aus Baum – Schüler entdecken Tier in Not",
-   "teaser": "Traunstein – Ein ungewöhnlicher Einsatz führte die Feuerwehr Traunstein am Montagvormittag zum Annette-Kolb-Gymnasium. Aufmerksame Schüler hatten eine Krähe entdeckt, die sich in rund ...",
-   "category": "Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-30T15:43:45+00:00"
-  },
   "1029306": {
    "sid": 1029306,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-stefan-zweigs-briefe-und-tagebuecher-als-dreipersonenpasticcio-am-landestheater-_arid,1029306.html",
@@ -504,8 +624,8 @@
    "sid": 1029191,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-zahlreiche-besucher-wenig-staende-beim-andreasmarkt-viele-fieranten-sagten-ab-_arid,1029191.html",
    "title": "Zahlreiche Besucher, wenig Stände beim Andreasmarkt – Viele Fieranten sagten ab",
-   "teaser": "Teisendorf – Nasskaltes Wetter und deutlich weniger Fieranten als sonst haben der Marktstimmung beim Andreasmarkt am ersten Adventssonntag nicht gutgetan. Zwar kamen viele Besucher, ...",
-   "category": "Teisendorf",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-11-30T15:43:45+00:00"
@@ -520,56 +640,6 @@
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-01T06:11:14+00:00"
   },
-  "1029185": {
-   "sid": 1029185,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-ein-licht-leuchtet-ueber-otting-winterliche-stimmung-bei-der-herbergssuche-und-dem-adventsmarkt-im-p-_arid,1029185.html",
-   "title": "Ein Licht leuchtet über Otting – Winterliche Stimmung bei der Herbergssuche und dem Adventsmarkt im Pfarrstadl",
-   "teaser": "Waging am See – Umrahmt von weihnachtlichen Weisen der Ottinger Blaskapelle begann der Stadladvent im Pfarrheim Otting. Pastoralreferent Uli Jauernig segnete die Adventskränze und alle ...",
-   "category": "Waging am See",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-30T15:43:45+00:00"
-  },
-  "1029184": {
-   "sid": 1029184,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/marquartstein_artikel,-geschenke-schmankerl-und-musik-der-adventsgarten-in-marquartstein-war-sehr-gut-besucht-_arid,1029184.html",
-   "title": "Geschenke, Schmankerl und Musik: Der Adventsgarten in Marquartstein war sehr gut besucht",
-   "teaser": "Marquartstein – Ganz im Zeichen des ersten Advents stand der Adventsgarten auf der Auerbräuwiese. Tief verschneite Tannen ließen die richtige Stimmung dafür aufkommen. An zahlreichen ...",
-   "category": "Marquartstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-30T15:43:45+00:00"
-  },
-  "1029182": {
-   "sid": 1029182,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/schleching_artikel,-geigelstoapass-zog-zuschauer-an-spektakulaeres-auslaffn-mit-dem-nikolaus-und-seinen-zwei-engeln-_arid,1029182.html",
-   "title": "Geigelstoa-Pass zog Zuschauer an: Spektakuläres »Auslaffn« mit dem Nikolaus und seinen zwei Engeln",
-   "teaser": "Schleching – Vom schneebedeckten Geigelstein zogen die Krampein, der Nikolaus und seine beiden Engel hinunter ins Tal. Das Rasseln der schweren Glocken um die Hüften der wilden ...",
-   "category": "Schleching",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-30T15:43:45+00:00"
-  },
-  "1029174": {
-   "sid": 1029174,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-mehr-befugnisse-fuer-den-oberbuergermeister-diskussion-im-stadtrat-beim-thema-personalentscheidungen-_arid,1029174.html",
-   "title": "Mehr Befugnisse für den Oberbürgermeister – Diskussion im Stadtrat beim Thema Personalentscheidungen",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-01T06:11:14+00:00"
-  },
-  "1029172": {
-   "sid": 1029172,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-zauberhafte-deko-am-bergener-advent-zahlreiche-besucher-stroemten-wieder-in-den-kurpark-_arid,1029172.html",
-   "title": "Zauberhafte Deko am Bergener Advent: Zahlreiche Besucher strömten wieder in den Kurpark",
-   "teaser": "Bergen – Wenn es jemand versteht, weihnachtliche Stimmung zu zaubern, dann ist das der Bergener Gartenbauverein mit seinen Helfern. Sie gestalteten den Bergener Advent auf ihre ...",
-   "category": "Bergen",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-30T15:43:45+00:00"
-  },
   "1029170": {
    "sid": 1029170,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-svovolleys-drehen-das-spiel-volleyballerinnen-feiern-32sieg-gegen-muenchen-_arid,1029170.html",
@@ -579,26 +649,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-11-30T15:43:45+00:00"
-  },
-  "1029043": {
-   "sid": 1029043,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-betrunkener-teslafahrer-schlaeft-auf-autobahnausfahrt-polizei-sucht-zeugen-_arid,1029043.html",
-   "title": "Betrunkener Tesla-Fahrer schläft auf Autobahnausfahrt – Polizei sucht Zeugen",
-   "teaser": "Grabenstätt – Ein betrunkener Autofahrer hat am frühen Freitagmorgen seinen Tesla unbeleuchtet auf dem Ausfädelungsstreifen der A8 an der Anschlussstelle Grabenstätt abgestellt und ...",
-   "category": "Grabenstätt",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-28T18:58:19+00:00"
-  },
-  "1028969": {
-   "sid": 1028969,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-diskussion-ueber-entwicklungskonzept-und-kuhnleinprojekt-_arid,1028969.html",
-   "title": "Diskussion über Entwicklungskonzept und Kuhnlein-Projekt",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-11-29T23:09:41+00:00"
   },
   "1028960": {
    "sid": 1028960,
@@ -909,46 +959,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-11-24T12:32:05+00:00"
-  },
-  "1028141": {
-   "sid": 1028141,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-befreiungsschlag-fuer-die-djkbasketballer-_arid,1028141.html",
-   "title": "Befreiungsschlag für die DJK-Basketballer",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-24T12:32:05+00:00"
-  },
-  "1028044": {
-   "sid": 1028044,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-panthers-knacken-im-spitzenspiel-die-120punktemarke-_arid,1028044.html",
-   "title": "Panthers knacken im Spitzenspiel die 120-Punkte-Marke",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-23T14:43:22+00:00"
-  },
-  "1027962": {
-   "sid": 1027962,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-sb-chiemgau-feiert-souveraenen-erfolg-bei-tuerkguecue-muenchen-_arid,1027962.html",
-   "title": "SB Chiemgau feiert souveränen Erfolg bei Türkgücü München",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-23T14:43:22+00:00"
-  },
-  "1027961": {
-   "sid": 1027961,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-traunsteiner-stadtkoenige-gekuert-_arid,1027961.html",
-   "title": "Traunsteiner Stadtkönige gekürt",
-   "teaser": "860 Teilnehmer konnte die SG Edelweiß Haslach an sieben Tagen bei der 48. Traunsteiner Stadtmeisterschaft im Schießen begrüßen. »Das ist ein Wahnsinnsergebnis«, freute sich der 1. ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-23T14:43:22+00:00"
   },
   "1027731": {
    "sid": 1027731,
