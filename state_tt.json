@@ -1,5 +1,25 @@
 {
  "items": {
+  "1030315": {
+   "sid": 1030315,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-wasserschutzpolizei-prien-warnt-vor-gefahren-beim-winterlichen-bootfahren-_arid,1030315.html",
+   "title": "Wasserschutzpolizei Prien warnt vor Gefahren beim winterlichen Bootfahren",
+   "teaser": "Die Wasserschutzpolizei Prien warnt aufgrund eines Einsatzes am Samstag ausdrücklich vor Gefahren bei winterlichen Bootsfahrten.",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T20:32:31+00:00"
+  },
+  "1030304": {
+   "sid": 1030304,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nachrichten-tacherting_artikel,-pkw-brennt-in-garage-wohnhaus-teilweise-beschaedigt-_arid,1030304.html",
+   "title": "Pkw brennt in Garage – Wohnhaus teilweise beschädigt",
+   "teaser": "Tacherting – Zu einem Fahrzeugbrand, bei dem auch eine Garage sowie das angrenzende Wohnhaus beschädigt wurden, kam es am Samstagnachmittag am Erlenweg in Tacherting.",
+   "category": "Tacherting",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T20:32:31+00:00"
+  },
   "1030265": {
    "sid": 1030265,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-gasalarm-in-mehrfamilienhaus-drei-menschen-im-krankenhaus-_arid,1030265.html",
@@ -70,6 +90,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-05T12:00:17+00:00"
   },
+  "1030187": {
+   "sid": 1030187,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-mitanand-mobil-wird-weiter-gefoerdert-_arid,1030187.html",
+   "title": "»Mitanand mobil« wird weiter gefördert",
+   "teaser": "",
+   "category": "Bergen",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T20:32:31+00:00"
+  },
   "1030186": {
    "sid": 1030186,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-zwei-vorrunden-finden-in-traunstein-statt-_arid,1030186.html",
@@ -99,6 +129,16 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030177": {
+   "sid": 1030177,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-landtagsabgeordneter-dr-martin-brunnhuber-aus-grabenstaett-steht-nun-an-der-spitze-des-bezirksverband-_arid,1030177.html",
+   "title": "Landtagsabgeordneter Dr. Martin Brunnhuber aus Grabenstätt steht nun an der Spitze des Bezirksverbands Oberbayern der Freien Wähler",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T20:32:31+00:00"
   },
   "1030171": {
    "sid": 1030171,
@@ -185,7 +225,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-in-oderberg-sollen-vier-hektar-baugrund-entstehen-einheimische-familien-werden-bevorzugt-_arid,1029970.html",
    "title": "In Oderberg sollen vier Hektar Baugrund entstehen – Einheimische Familien werden bevorzugt",
    "teaser": "",
-   "category": "Traunreut",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
@@ -315,7 +355,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-ein-leberkaes-mit-ueber-100-kilogramm-traunsteiner-metzgereien-schafften-heute-vor-50-jahren-einen-wel-_arid,1029952.html",
    "title": "Ein Leberkäs mit über 100 Kilogramm: Traunsteiner Metzgereien schafften heute vor 50 Jahren einen Weltrekord",
    "teaser": "",
-   "category": "Traunstein",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
@@ -557,46 +597,6 @@
    "teaser": "",
    "category": "Taching am See",
    "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029550": {
-   "sid": 1029550,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-gericht-verurteilte-22jaehrigen-unter-anderem-wegen-versuchten-totschlags-_arid,1029550.html",
-   "title": "Gericht verurteilte 22-Jährigen unter anderem wegen versuchten Totschlags",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029549": {
-   "sid": 1029549,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-seit-jahrzehnten-bei-der-arge-arbeitsgemeinschaft-ehrte-bei-jahresabschlussfeier-langjaehrige-mitglie-_arid,1029549.html",
-   "title": "Seit Jahrzehnten bei der ARGE: Arbeitsgemeinschaft ehrte bei Jahresabschlussfeier langjährige Mitglieder",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029547": {
-   "sid": 1029547,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/seeon-seebruck_artikel,-michael-karney-stellte-dem-gemeinderat-seeonseebruck-das-projekt-bundwerkstadel-in-ischl-vor-_arid,1029547.html",
-   "title": "Michael Karney stellte dem Gemeinderat Seeon-Seebruck das Projekt Bundwerkstadel in Ischl vor",
-   "teaser": "",
-   "category": "Seeon-Seebruck",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029545": {
-   "sid": 1029545,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grassau_artikel,-grassauer-moorerlebnisweg-hat-nun-wieder-ein-attraktives-spielgeraet-_arid,1029545.html",
-   "title": "Grassauer Moorerlebnisweg hat nun wieder ein attraktives Spielgerät",
-   "teaser": "Grassau – Der beliebte Moorerlebnisweg in der Kendlmühlfilzen, vor 15 Jahren 2011 eröffnet, hat nun gleich zu Beginn des Weges wieder ein attraktives Spielgerät. Die Holzburg mit ...",
-   "category": "Grassau",
-   "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-03T01:07:03+00:00"
   },

@@ -1,10 +1,43 @@
 {
  "items": {
+  "3386587976": {
+   "sid": 3386587976,
+   "url": "https://salzburg.orf.at/stories/3382553/",
+   "title": "Familienunternehmen: 80 Jahre Tierklinik Obertrum",
+   "teaser": "Die Tierarztpraxis Karasek in Obertrum (Tennengau) wird seit 1946 von derselben Familie geführt. Der Wandel in der Veterinärmedizin spiegelt sich in der Praxis wider, die nun in dritter Generation von Tobias Karasek geleitet wird.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-05T17:00:00+00:00",
+   "first_seen": "2026-12-05T17:00:00+00:00"
+  },
+  "782409265": {
+   "sid": 782409265,
+   "url": "https://salzburg.orf.at/stories/3382538/",
+   "title": "Krampusmaske aus dem 3D-Drucker in Golling",
+   "teaser": "Die Krampusse sind im 21. Jahrhundert angekommen. Neben Masken aus Holz oder Aluguss, sind beim Krampuslauf am Freitag in Golling (Tennengau) auch das erste Mal Masken aus dem 3-D Drucker dabei gewesen.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-05T15:00:00+00:00",
+   "first_seen": "2026-12-05T15:00:00+00:00"
+  },
+  "753148008": {
+   "sid": 753148008,
+   "url": "https://salzburg.orf.at/stories/3382508/",
+   "title": "Notschlafstellen zu 94 Prozent ausgelastet",
+   "teaser": "In der Stadt Salzburg sind die Notschlafstellen der Caritas aktuell stark ausgelastet: Im November ist die Auslastung bei 94 Prozent gelegen – pro Nacht sind nur ein bis drei Plätze frei.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-05T13:00:00+00:00",
+   "first_seen": "2026-12-05T13:00:00+00:00"
+  },
   "2993098214": {
    "sid": 2993098214,
    "url": "https://salzburg.orf.at/stories/3382506/",
    "title": "Skiopenings sorgen für deutlich mehr Gäste",
-   "teaser": "Mehrere Millionen Euro investieren Salzburgs Tourismusverbände heuer in ihre Skiopenings. Dazu gehören etwa Obertauern, Saalbach/Hinterglemm, Flachau oder Gastein. Dafür werden riesige Bühnen und Tribünen in den Skiorten errichtet. Trotz hoher Ticketpreise sind diese Events aber nicht kostendeckend.",
+   "teaser": "Mehrere Millionen Euro investieren Salzburgs Tourismusverbände heuer in ihre Skiopenings. Dazu gehören etwa Obertauern, Saalbach-Hinterglemm, Flachau oder Gastein. Dafür werden riesige Bühnen und Tribünen in den Skiorten errichtet. Trotz hoher Ticketpreise sind diese Events aber nicht kostendeckend.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -25,8 +58,8 @@
   "2203068404": {
    "sid": 2203068404,
    "url": "https://salzburg.orf.at/stories/3382489/",
-   "title": "Einsatz am Christkindlmarkt soll Fall von „Swatting“ sein",
-   "teaser": "Der Cobraeinsatz nahe des Salzburger Christkindlmarkts am Freitag am Abend dürfte ein Fall von „Swatting“ gewesen sein. Swatting ist ein Phänomen aus den USA, dabei hetzen unbekannte Täter Sondereinheiten der Polizei vorsätzlich auf jemanden. Die Beamten sollen das Opfer überwältigen.",
+   "title": "Fall von „Swatting“: Einsatz am Christkindlmarkt",
+   "teaser": "Der Cobraeinsatz nahe des Salzburger Christkindlmarkts am Freitag am Abend dürfte durch „Swatting“ ausgelöst worden sein. Swatting ist ein Phänomen aus den USA, dabei hetzen unbekannte Täter Sondereinheiten der Polizei vorsätzlich auf jemanden. Die Beamten sollen das Opfer dann während einer Liveübe",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-02T05:00:00+00:00",
    "first_seen": "2026-12-02T05:00:00+00:00"
-  },
-  "1044518570": {
-   "sid": 1044518570,
-   "url": "https://salzburg.orf.at/stories/3381959/",
-   "title": "Kleinkraftwerke: Investoren kritisieren Bürokratie",
-   "teaser": "Salzburg könne und solle noch mehr Strom aus kleinstrukturierter Wasserkraft gewinnen, sagen Experten. Bei der Landesregierung verweist man auf Zuständigkeiten des Bundes. Neue Kleinkraftwerke würden oft lange auf sich warten lassen. Investoren fordern mehr Fördergeld und schnellere Genehmigungen.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-01T18:23:07+00:00",
-   "first_seen": "2026-12-01T18:23:07+00:00"
-  },
-  "1191143572": {
-   "sid": 1191143572,
-   "url": "https://salzburg.orf.at/stories/3381881/",
-   "title": "Tempolimit auf Bundesstraße: Teilerfolg für Anrainer",
-   "teaser": "Im Norden von Lofer (Pinzgau) haben Anrainer der B 178 in ihrem Kampf um ein Tempolimit an der Hauptdurchzugsstraße einen Teilerfolg errungen. Nach Messungen der Behörde wurde an der Engstelle die erlaubte Höchstgeschwindigkeit von 80 auf 70 km/h reduziert. Die Gefährlichkeit bleibe dennoch, sagen A",
-   "category": "Verkehr",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-01T16:56:52+00:00",
-   "first_seen": "2026-12-01T16:56:52+00:00"
-  },
-  "3201540793": {
-   "sid": 3201540793,
-   "url": "https://salzburg.orf.at/stories/3381916/",
-   "title": "Glasenbachklamm nach langem Streit wieder offen",
-   "teaser": "Die Glasenbachklamm in Elsbethen (Flachgau) ist ab sofort wieder begehbar. Nach jahrelangem Streit um Wegerechte, Haftungsfragen und die Sanierung maroder Brücken ist nun die erste Etappe der Bauarbeiten abgeschlossen. Insgesamt hat die Gemeinde 800.000 Euro eingeplant.",
-   "category": "Verkehr",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-01T16:00:00+00:00",
-   "first_seen": "2026-12-01T16:00:00+00:00"
   }
  }
 }
