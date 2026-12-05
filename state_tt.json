@@ -1,5 +1,45 @@
 {
  "items": {
+  "1030265": {
+   "sid": 1030265,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-gasalarm-in-mehrfamilienhaus-drei-menschen-im-krankenhaus-_arid,1030265.html",
+   "title": "Gasalarm in Mehrfamilienhaus – Drei Menschen im Krankenhaus",
+   "teaser": "Waging am See – Ein Gasalarm in einem Mehrparteienhaus in Waging am See löste am Samstagvormittag einen großangelegten Einsatz von Polizei, Feuerwehr und Rettungsdiensten aus.",
+   "category": "Waging am See",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030259": {
+   "sid": 1030259,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-betrunken-am-steuer-_arid,1030259.html",
+   "title": "Betrunken am Steuer",
+   "teaser": "Inzell – 500 Euro Bußgeld und ein einmonatiges Fahrverbot erwarten einen 28-Jährigen, der mit über 0,5 Promille Autogefahren war.",
+   "category": "Inzell",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030258": {
+   "sid": 1030258,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nussdorf_artikel,-21jaehrige-bei-verkehrsunfall-leicht-verletzt-_arid,1030258.html",
+   "title": "21-Jährige bei Verkehrsunfall leicht verletzt",
+   "teaser": "Nußdorf – Leicht verletzt wurde ein 21-Jährige aus Chieming bei einem Verkehrsunfall am Freitagmittag auf der Staatsstraße 2096 in Nußdorf.",
+   "category": "Nußdorf",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030192": {
+   "sid": 1030192,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-von-taschendiebstahl-bis-enkeltrick-_arid,1030192.html",
+   "title": "Von Taschendiebstahl bis Enkeltrick",
+   "teaser": "Traunreut – Die Maschen der Trickbetrüger werden immer dreister und nicht selten haben sie es vor allem auf Senioren abgesehen. Die verschiedensten Methoden aufzuzeigen und davor zu ...",
+   "category": "\"Präventionskabarett »Ned mit mir« informierte unterhaltsam über Betrugsmaschen\"",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
   "1030191": {
    "sid": 1030191,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-familien-ein-schoenes-weihnachtsfest-bescheren-weihnachtsaktion-schenken-und-helfen-des-kinderschutz-_arid,1030191.html",
@@ -10,6 +50,96 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T21:40:53+00:00"
   },
+  "1030189": {
+   "sid": 1030189,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-vergewaltigung-nicht-nachgewiesen-widerspruechliche-opferaussagen-_arid,1030189.html",
+   "title": "Vergewaltigung nicht nachgewiesen – Widersprüchliche Opferaussagen",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030188": {
+   "sid": 1030188,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-braende-erfordern-nachtragshaushalt-einsatzkosten-von-vier-millionen-euro-_arid,1030188.html",
+   "title": "Brände erfordern Nachtragshaushalt – Einsatzkosten von vier Millionen Euro",
+   "teaser": "Traunstein – Trotz der katastrophalen Waldbrände im Mai am Saurüsselkopf bei Ruhpolding sowie im Juli am Lackenberg bei Unterwössen, bei denen jeweils Hunderte von Einsatzkräften ...",
+   "category": "\"Einsatzkosten von vier Millionen Euro - Fast eine »Punktlandung« erzielt - Kreistag stimmte zu\"",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030186": {
+   "sid": 1030186,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-zwei-vorrunden-finden-in-traunstein-statt-_arid,1030186.html",
+   "title": "Zwei Vorrunden finden in Traunstein statt",
+   "teaser": "Nach dem großen Auftakt mit zwölf Runden (davon drei der Zweiten Mannschaften) geht es am zweiten Wochenende der Wieninger-Libella-Hallenturniere für den Fußball-Nachwuchs der Gruppe ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030184": {
+   "sid": 1030184,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-podestplatz-fuer-rees-und-starke-teamleistung-_arid,1030184.html",
+   "title": "Podestplatz für Rees und starke Teamleistung",
+   "teaser": "Einen Podestplatz und mannschaftlich starke Ergebnisse bei den Männern sowie ein Top-Ten-Resultat bei den Frauen gab es bei den ersten Wettkämpfen des IBU-Cups in Sjusjöen (Norwegen) ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030183": {
+   "sid": 1030183,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-der-sport-ist-der-wichtigste-faktor-_arid,1030183.html",
+   "title": "»Der Sport ist der wichtigste Faktor«",
+   "teaser": "Die Temperaturen sind gesunken, der erste Schnee ist gefallen – doch für das Organisationsteam des Biathlon-Weltcups in Ruhpolding hat nun die »heiße Phase« der Vorbereitungen ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030171": {
+   "sid": 1030171,
+   "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-ich-bin-zufrieden-mit-meinem-langen-leben-ludwig-braun-aus-teisendorf-feierte-seinen-90-geburtstag-_arid,1030171.html",
+   "title": "»Ich bin zufrieden mit meinem langen Leben« – Ludwig Braun aus Teisendorf feierte seinen 90. Geburtstag",
+   "teaser": "",
+   "category": "Teisendorf",
+   "plus": true,
+   "topic": "Region/Berchtesgadener Land",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030170": {
+   "sid": 1030170,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nussdorf_artikel,-zwischen-gemueseanbau-und-fernsehkameras-sara-muellner-tischt-bei-der-landfrauenkueche-auf-_arid,1030170.html",
+   "title": "Zwischen Gemüseanbau und Fernsehkameras: Sara Müllner tischt bei der »Landfrauenküche« auf",
+   "teaser": "",
+   "category": "Nußdorf",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030134": {
+   "sid": 1030134,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-so-teuer-wie-moeglich-verkaufen-_arid,1030134.html",
+   "title": "So teuer wie möglich verkaufen",
+   "teaser": "Schwere Auswärtsaufgabe für die Basketballer der DJK Traunstein in der Bayernliga Süd: Der Vorletzte (2 Punkte) muss am heutigen Samstag um 16.30 Uhr beim Tabellenzweiten TSV ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
+  "1030103": {
+   "sid": 1030103,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-heisses-pflaster-fuer-die-chiemgau-panthers-_arid,1030103.html",
+   "title": "Heißes Pflaster für die Chiemgau Panthers",
+   "teaser": "Die Chiemgau Panthers gehen als Tabellenführer der 2. Regionalliga Süd in ihr nächstes Auswärtsspiel. Die Basketballer des TV Traunstein treffen am heutigen Samstag um 19 Uhr in der ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-05T12:00:17+00:00"
+  },
   "1030095": {
    "sid": 1030095,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zwei-vorfaelle-in-traunreut-88jaehrige-beschaedigt-beim-ausparken-fuenf-autos-oesterreicher-wird-betrunke-_arid,1030095.html",
@@ -19,6 +149,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1030088": {
+   "sid": 1030088,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-spaetlese-der-meisterschaft-_arid,1030088.html",
+   "title": "Spätlese der Meisterschaft",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-05T12:00:17+00:00"
   },
   "1030081": {
    "sid": 1030081,
@@ -144,8 +284,8 @@
    "sid": 1029956,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-klares-bekenntnis-zum-bundesstuetzpunkt-inzell-desgpraesident-lobt-zusammenarbeit-mit-gemeinde-und-bue-_arid,1029956.html",
    "title": "Klares Bekenntnis zum Bundesstützpunkt Inzell – DESG-Präsident lobt Zusammenarbeit mit Gemeinde und Bürgermeister",
-   "teaser": "Inzell – Klares Bekenntnis zur Eisschnelllauf-Metropole Inzell: Matthias Große, Präsident der Deutschen Eisschnelllauf- und Shorttrack-Gemeinschaft (DESG), hat sich in der jüngsten ...",
-   "category": "\"DESG-Präsident Große lobt die Zusammenarbeit mit Gemeinde und Bürgermeister: »Gibt nichts besseres«\"",
+   "teaser": "",
+   "category": "Inzell",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
@@ -184,11 +324,21 @@
    "sid": 1029942,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-fahrgast-beleidigt-busfahrer-und-beschaedigt-dessen-handy-_arid,1029942.html",
    "title": "Fahrgast beleidigt Busfahrer und beschädigt dessen Handy",
-   "teaser": "Traunstein – Zu einer Auseinandersetzung zwischen einem Fahrgast und einem Busfahrer kam es am Donnerstagmorgen in einem Linienbus der RVO zwischen Traunreut und Traunstein. Der ...",
-   "category": "Traunstein",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T02:00:28+00:00"
+  },
+  "1029884": {
+   "sid": 1029884,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-alfred-hitchcock-und-die-marx-brothers-neu-gesehen-kuenstlerduo-mueller-schreiner-stellt-im-landratsa-_arid,1029884.html",
+   "title": "Alfred Hitchcock und die Marx Brothers neu gesehen: Künstler-Duo Müller & Schreiner stellt im Landratsamt Traunstein aus",
+   "teaser": "Es waren nicht zuletzt berühmte Künstler-Paare, die der Kunst der Nachkriegszeit ihren Stempel aufgedrückt haben: Neben den beiden Verhüllungsspezialisten Christo und Jeanne Claude und ...",
+   "category": "Kultur aus der Region",
+   "plus": false,
+   "topic": "Kultur",
+   "first_seen": "2026-12-05T12:00:17+00:00"
   },
   "1029881": {
    "sid": 1029881,
@@ -450,42 +600,12 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-03T01:07:03+00:00"
   },
-  "1029543": {
-   "sid": 1029543,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/reit-im-winkl_artikel,-solarstrom-vom-eigenen-dach-fuer-mieter-und-betriebe-_arid,1029543.html",
-   "title": "Solarstrom vom eigenen Dach für Mieter und Betriebe",
-   "teaser": "",
-   "category": "Reit im Winkl",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029542": {
-   "sid": 1029542,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-ruhpoldinger-pfarrzentrum-gemeinderat-haelt-an-plaenen-fuer-kulturzentrum-fest-_arid,1029542.html",
-   "title": "Ruhpoldinger Pfarrzentrum: Gemeinderat hält an Plänen für Kulturzentrum fest",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029540": {
-   "sid": 1029540,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-fledermaeuse-blockieren-arbeiten-arbeiten-an-bergener-kirche-starten-erst-ab-herbst-2027-_arid,1029540.html",
-   "title": "Fledermäuse blockieren Arbeiten: Arbeiten an Bergener Kirche starten erst ab Herbst 2027",
-   "teaser": "",
-   "category": "Bergen",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
   "1029537": {
    "sid": 1029537,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-aufbruchsstimmung-beim-sv-kirchanschoering-simon-wadislohner-tritt-als-spartenchef-zurueck-_arid,1029537.html",
    "title": "Aufbruchsstimmung beim SV Kirchanschöring: Simon Wadislohner tritt als Spartenchef zurück",
-   "teaser": "",
-   "category": "",
+   "teaser": "Von wegen »stade Zeit«: Die Wochen des Um- und Aufbruchs gehen beim Fußball-Bayernligisten SV Kirchanschöring rasant weiter: Die Abteilungsleitung wird künftig auf viele Schultern ...",
+   "category": "Regionalsport TS",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-03T01:07:03+00:00"
@@ -510,32 +630,12 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-03T01:07:03+00:00"
   },
-  "1029477": {
-   "sid": 1029477,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-zwei-auffahrunfaelle-innerhalb-von-20-minuten-an-derselben-stelle-_arid,1029477.html",
-   "title": "Zwei Auffahrunfälle innerhalb von 20 Minuten an derselben Stelle",
-   "teaser": "Waging am See – Innerhalb von 20 Minuten passierten am Montagmorgen auf der Staatsstraße 2105 bei Waging zwei Auffahrunfälle an derselben Stelle. Insgesamt waren sechs Autos beteiligt, ...",
-   "category": "Waging am See",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-02T02:38:41+00:00"
-  },
-  "1029380": {
-   "sid": 1029380,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-unfallflucht-geklaert-85jaehriger-beschaedigte-auto-und-meldete-schaden-nicht-_arid,1029380.html",
-   "title": "Unfallflucht geklärt: 85-Jähriger beschädigte Auto und meldete Schaden nicht",
-   "teaser": "Übersee – Wegen unerlaubten Entfernens vom Unfallort muss sich ein 85-Jähriger verantworten, der am Montag beim Ausparken ein anderes Auto beschädigte, den Schaden jedoch nicht ...",
-   "category": "Übersee",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-01T06:11:14+00:00"
-  },
   "1029375": {
    "sid": 1029375,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-ringer-des-tv-traunstein-feiern-auswaertssieg-_arid,1029375.html",
    "title": "Ringer des TV Traunstein feiern Auswärtssieg",
    "teaser": "Die Ringer des TV Traunstein haben bei der DJK Waldram einen wichtigen 32:24-Auswärtssieg in der Gruppenliga Süd gefeiert. Der Nachwuchs musste sich zwar dem AC Bad Reichenhall mit ...",
-   "category": "Regionalsport TS",
+   "category": "\"Ringer bei der DJK Waldram erfolgreich - Nachwuchs unterliegt Bad Reichenhall\"",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-01T06:11:14+00:00"
@@ -570,26 +670,6 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-01T06:11:14+00:00"
   },
-  "1029369": {
-   "sid": 1029369,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/taching-am-see_artikel,-daniela-geierstanger-ist-neue-ortsbaeuerin-ich-freue-mich-auf-die-vielen-verschiedenen-aufgaben-_arid,1029369.html",
-   "title": "Daniela Geierstanger ist neue Ortsbäuerin: »Ich freue mich auf die vielen verschiedenen Aufgaben«",
-   "teaser": "",
-   "category": "Taching am See",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-02T02:38:41+00:00"
-  },
-  "1029368": {
-   "sid": 1029368,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-250-bestattungen-pro-jahr-im-waldfriedhof-traunsteiner-stadtrat-hat-neue-satzung-beschlossen-_arid,1029368.html",
-   "title": "250 Bestattungen pro Jahr im Waldfriedhof – Traunsteiner Stadtrat hat neue Satzung beschlossen",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-02T02:38:41+00:00"
-  },
   "1029306": {
    "sid": 1029306,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-stefan-zweigs-briefe-und-tagebuecher-als-dreipersonenpasticcio-am-landestheater-_arid,1029306.html",
@@ -614,8 +694,8 @@
    "sid": 1029273,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-arbeitssieg-im-derby-panthers-bleiben-an-der-spitze-_arid,1029273.html",
    "title": "Arbeitssieg im Derby: Panthers bleiben an der Spitze",
-   "teaser": "Die Chiemgau Panthers bleiben Tabellenführer der 2. Regionalliga Süd. Im mit Spannung erwarteten Derby beim SB DJK Rosenheim setzten sich die Basketballer des TV Traunstein in der ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-11-30T15:43:45+00:00"
@@ -910,36 +990,6 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-11-25T05:04:17+00:00"
   },
-  "1028322": {
-   "sid": 1028322,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-sbchandballern-geht-die-luft-aus-ersatzgeschwaechter-bezirksligist-unterliegt-tabellenfuehrer-sv-anzin-_arid,1028322.html",
-   "title": "SBC-Handballern geht die Luft aus: Ersatzgeschwächter Bezirksligist unterliegt Tabellenführer SV Anzing III mit 31:37",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-25T05:04:17+00:00"
-  },
-  "1028319": {
-   "sid": 1028319,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-djk-otting-feiert-ersten-heimsieg-_arid,1028319.html",
-   "title": "DJK Otting feiert ersten Heimsieg",
-   "teaser": "Die Fußballerinnen des SV Saaldorf sind in dieser Saison daheim weiter ungeschlagen. In der letzten Heimpartie des Jahres gab's im Verfolgerduell der Bezirksoberliga ein ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-25T05:04:17+00:00"
-  },
-  "1028309": {
-   "sid": 1028309,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-tsv-siegsdorf-siegt-im-kellerduell-tischtennisverbandsoberligist-bezwingt-den-svdjk-taufkirchen-mit-_arid,1028309.html",
-   "title": "TSV Siegsdorf siegt im Kellerduell: Tischtennis-Verbandsoberligist bezwingt den SV-DJK Taufkirchen mit 7:3",
-   "teaser": "Im Kellerduell der Tischtennis-Verbandsoberliga Süd setzte sich der TSV Siegsdorf mit 25:16 Sätzen und 7:3 Punkten im Heimspiel gegen den Mitaufsteiger SV-DJK Taufkirchen durch. Anders ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-25T15:38:48+00:00"
-  },
   "1028251": {
    "sid": 1028251,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-moepse-erobern-die-ehemalige-wuerstlbude-ausstellung-tribute-to-schorschi-ein-voller-erfolg-_arid,1028251.html",
@@ -948,26 +998,6 @@
    "category": "Kultur aus der Region",
    "plus": false,
    "topic": "Kultur",
-   "first_seen": "2026-11-24T12:32:05+00:00"
-  },
-  "1028144": {
-   "sid": 1028144,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-fsg-traunstein-erhaelt-die-sportplakette-des-bundespraesidenten-_arid,1028144.html",
-   "title": "FSG Traunstein erhält die Sportplakette des Bundespräsidenten",
-   "teaser": "Bayerns Innen- und Sportminister Joachim Herrmann hat in der Orangerie der Ansbacher Residenz die Sportplakette des Bundespräsidenten an vier bayerische Schützenvereine und zwölf ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-24T12:32:05+00:00"
-  },
-  "1028142": {
-   "sid": 1028142,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-dramatische-wende-eishockeybezirksligist-dec-inzell-bezwingt-bisherigen-tabellenfuehrer-mit-43-_arid,1028142.html",
-   "title": "Dramatische Wende: Eishockey-Bezirksligist DEC Inzell bezwingt bisherigen Tabellenführer mit 4:3",
-   "teaser": "Der DEC Inzell hat in einem an Dramatik nicht zu überbietenden Spiel den bisherigen Tabellenführer der Eishockey-Bezirksliga – den EHC Waldkraiburg 1 b – mit 4:3 bezwungen. Die ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-11-24T12:32:05+00:00"
   },
   "1027731": {
