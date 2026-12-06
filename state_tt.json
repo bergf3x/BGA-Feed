@@ -50,6 +50,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-05T12:00:17+00:00"
   },
+  "1030193": {
+   "sid": 1030193,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-die-waginger-kripperlbauerinnen-haben-sich-zum-20-jubilaeum-etwas-besonderes-einfallen-lassen-_arid,1030193.html",
+   "title": "Die Waginger Kripperlbauerinnen haben sich zum 20. Jubiläum etwas Besonderes einfallen lassen",
+   "teaser": "Waging am See – Schon seit 20 Jahren hält dasKrippenteam der Pfarrei St. Martin eine lange Tradition lebendig und feiert dieses runde Jubiläum nun mit einer ganz besonderen ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-06T10:25:47+00:00"
+  },
   "1030192": {
    "sid": 1030192,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-von-taschendiebstahl-bis-enkeltrick-_arid,1030192.html",
@@ -69,6 +79,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T21:40:53+00:00"
+  },
+  "1030190": {
+   "sid": 1030190,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-holz-gegen-putz-gemeinde-plant-verschalung-fuer-exschulhaus-_arid,1030190.html",
+   "title": "Holz gegen Putz: Gemeinde plant Verschalung für Ex-Schulhaus",
+   "teaser": "",
+   "category": "Waging am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-06T10:25:47+00:00"
   },
   "1030189": {
    "sid": 1030189,
@@ -130,6 +150,16 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-05T12:00:17+00:00"
   },
+  "1030180": {
+   "sid": 1030180,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-hauptversammlung-des-kreisverbands-der-freien-waehler-danzer-und-koesterke-berichten-von-herausforderu-_arid,1030180.html",
+   "title": "Hauptversammlung des Kreisverbands der Freien Wähler: Danzer und Kösterke berichten von Herausforderungen",
+   "teaser": "",
+   "category": "Siegsdorf",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-06T10:25:47+00:00"
+  },
   "1030177": {
    "sid": 1030177,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-landtagsabgeordneter-dr-martin-brunnhuber-aus-grabenstaett-steht-nun-an-der-spitze-des-bezirksverband-_arid,1030177.html",
@@ -139,6 +169,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-05T20:32:31+00:00"
+  },
+  "1030172": {
+   "sid": 1030172,
+   "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-zuschuesse-fuer-oertliche-vereine-und-einrichtungen-finanzausschuss-des-marktgemeinderats-in-teisendor-_arid,1030172.html",
+   "title": "Zuschüsse für örtliche Vereine und Einrichtungen – Finanzausschuss des Marktgemeinderats in Teisendorf bewilligte mehrere Anträge",
+   "teaser": "",
+   "category": "Teisendorf",
+   "plus": true,
+   "topic": "Region/Berchtesgadener Land",
+   "first_seen": "2026-12-06T10:25:47+00:00"
   },
   "1030171": {
    "sid": 1030171,
@@ -184,11 +224,21 @@
    "sid": 1030095,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zwei-vorfaelle-in-traunreut-88jaehrige-beschaedigt-beim-ausparken-fuenf-autos-oesterreicher-wird-betrunke-_arid,1030095.html",
    "title": "Zwei Vorfälle in Traunreut: 88-Jährige beschädigt beim Ausparken fünf Autos, Österreicher wird betrunken erwischt",
-   "teaser": "Traunreut – Zwei Verkehrsunfälle beschäftigten am Donnerstag die Polizei in Traunreut. Eine 88-jährige Autofahrerin verwechselte beim Ausparken das Gas- mit dem Bremspedal und ...",
-   "category": "Traunreut",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
+  },
+  "1030090": {
+   "sid": 1030090,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-musik-die-den-advent-spuerbar-werden-laesst-_arid,1030090.html",
+   "title": "Musik, die den Advent spürbar werden lässt",
+   "teaser": "Mit einem abwechslungsreichen Programm geistlicher Chormusik hat der Chor Vokalexpress aus Teisendorf in der Kirche St. Martin in Waging einen musikalischen Auftakt in die Adventszeit ...",
+   "category": "Kultur aus der Region",
+   "plus": false,
+   "topic": "Kultur",
+   "first_seen": "2026-12-06T10:25:47+00:00"
   },
   "1030088": {
    "sid": 1030088,
@@ -568,36 +618,6 @@
    "category": "Teisendorf",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029557": {
-   "sid": 1029557,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-ungarnhilfe-der-feuerwehren-steht-auf-soliden-fuessen-spende-fuer-weihnachtsaktion-noch-moeglich-_arid,1029557.html",
-   "title": "Ungarnhilfe der Feuerwehren steht auf soliden Füßen - Spende für Weihnachtsaktion noch möglich",
-   "teaser": "Im Traunsteiner Gasthaus »Sailer-Keller« fand die Gründungsversammlung des Vereins »Ungarnhilfe der Feuerwehren Traunstein-Surberg e. V.« statt. 21 Interessierte, mehrheitlich ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029554": {
-   "sid": 1029554,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-neuer-polizeichef-kommt-aus-dem-achental-_arid,1029554.html",
-   "title": "Neuer Polizeichef kommt aus dem Achental",
-   "teaser": "Traunstein – Ein neues Gesicht an der Spitze der Polizeiinspektion Traunstein: Polizeioberrat Andreas Nieß übernimmt die Leitung. Der gebürtige Achentaler bringt viel Erfahrung aus ...",
-   "category": "Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029551": {
-   "sid": 1029551,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/taching-am-see_artikel,-gemeinderat-gleicht-ab-2027-gestrichene-staatliche-zuschuesse-aus-_arid,1029551.html",
-   "title": "Gemeinderat gleicht ab 2027 gestrichene staatliche Zuschüsse aus",
-   "teaser": "",
-   "category": "Taching am See",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-03T01:07:03+00:00"
   },
   "1029537": {
@@ -1325,16 +1345,6 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-a-cappella-durchs-all-benefizkonzert-von-al-dente-im-traunreuter-pfarrheim-_arid,1021654.html",
    "title": "A cappella durchs All: Benefizkonzert von Al Dente im Traunreuter Pfarrheim",
    "teaser": "A-cappella-Singen erfordert eine starke Stimme und musikalische Fähigkeiten, um Intonation, Rhythmus und Harmonie zu beherrschen. Das Vokalensemble Al Dente meistert diese Kunst seit ...",
-   "category": "Kultur aus der Region",
-   "plus": false,
-   "topic": "Kultur",
-   "first_seen": "2026-11-21T17:12:25+00:00"
-  },
-  "1021333": {
-   "sid": 1021333,
-   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-anna-babl-und-tim-graewert-veroeffentlichen-ihr-erstes-gemeinsames-lied-teilzeitliebe-in-der-bakery-_arid,1021333.html",
-   "title": "Anna Babl und Tim Graewert veröffentlichen ihr erstes gemeinsames Lied »Teilzeitliebe« in der »bakery«",
-   "teaser": "Es hatte was von einer  Geburtstagsfeier – mit Pizzaschnecken, einem Käseigel (stilecht zum Retro-Ambiente der ehemaligen Bäckerei Thaler an der Scheibenstraße), Schokobons und Chips. ...",
    "category": "Kultur aus der Region",
    "plus": false,
    "topic": "Kultur",

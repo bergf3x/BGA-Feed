@@ -1,10 +1,43 @@
 {
  "items": {
+  "3718600269": {
+   "sid": 3718600269,
+   "url": "https://salzburg.orf.at/stories/3382603/",
+   "title": "Neue Kleidung für Rotes Kreuz um 3,4 Mio. Euro",
+   "teaser": "Fast 3,4 Millionen Euro investiert das Rote Kreuz in neue Dienstkleidung. Mehr als die Hälfte der Kosten trägt das Land Salzburg. 5.000 Einsatzkräfte erhalten jetzt gut 32.000 neue Bekleidungsteile. Die Kleidung hat nun einen höheren Anteil an gelbem Stoff.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-06T09:45:39+00:00",
+   "first_seen": "2026-12-06T09:45:39+00:00"
+  },
+  "4080388761": {
+   "sid": 4080388761,
+   "url": "https://salzburg.orf.at/stories/3382581/",
+   "title": "500 Unterschriften für Öffnung des Mattsee-Rundwegs",
+   "teaser": "In Lochen am See wollen die Grünen mit einer Petition Druck für eine Öffnung des Mattsee-Rundwegs machen. Mehr als 500 Personen haben in den ersten zehn Tagen bereits unterschrieben.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-06T08:04:18+00:00",
+   "first_seen": "2026-12-06T08:04:18+00:00"
+  },
+  "2588612277": {
+   "sid": 2588612277,
+   "url": "https://salzburg.orf.at/stories/3382488/",
+   "title": "Noch immer keine Genehmigung für Radetzky-Denkmal",
+   "teaser": "Für das umstrittene Radetzky-Denkmal gegenüber der Wallfahrtsbasilika Maria Plain in der Flachgauer Gemeinde Bergheim gibt es nach wie vor keine Genehmigung. Der Verein „Radetzky Orden“ hatte die Marmorbüste im April auf einem gut einsehbaren Privatgrundstück aufgestellt.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-06T05:00:00+00:00",
+   "first_seen": "2026-12-06T05:00:00+00:00"
+  },
   "3386587976": {
    "sid": 3386587976,
    "url": "https://salzburg.orf.at/stories/3382553/",
    "title": "Familienunternehmen: 80 Jahre Tierklinik Obertrum",
-   "teaser": "Die Tierarztpraxis Karasek in Obertrum (Tennengau) wird seit 1946 von derselben Familie geführt. Der Wandel in der Veterinärmedizin spiegelt sich in der Praxis wider, die nun in dritter Generation von Tobias Karasek geleitet wird.",
+   "teaser": "Die Tierarztpraxis Karasek in Obertrum (Flachgau) wird seit 1946 von derselben Familie geführt. Der Wandel in der Veterinärmedizin spiegelt sich in der Praxis wider, die nun in dritter Generation von Tobias Karasek geleitet wird.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-02T11:00:16+00:00",
    "first_seen": "2026-12-02T11:00:16+00:00"
-  },
-  "3881320112": {
-   "sid": 3881320112,
-   "url": "https://salzburg.orf.at/stories/3381980/",
-   "title": "Sonderzüge für Dreikönigsspringen noch nicht bestellt",
-   "teaser": "Vor dem Dreikönigsspringen am 6. Jänner in Bischofshofen (Pongau) warnt der Salzburger Verkehrsverbund: Noch sei offen, ob Eintrittskarten auch als Fahrscheine gelten. Vor allem seien die Sonderzüge noch nicht bestellt. Die Zeit dränge.",
-   "category": "Verkehr",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-02T09:50:00+00:00",
-   "first_seen": "2026-12-02T09:50:00+00:00"
-  },
-  "4112468172": {
-   "sid": 4112468172,
-   "url": "https://salzburg.orf.at/stories/3381971/",
-   "title": "Legionellen im Seniorenhaus Farmach nachgewiesen",
-   "teaser": "Im Seniorenhaus Farmach in Saalfelden (Pinzgau) sind Legionellen in stark erhöhter Konzentration im Leitungssystem nachgewiesen worden. Ein 89-jähriger Bewohner musste mit Verdacht auf eine Legionellen-Erkrankung ins Krankenhaus. In einem Trakt des Hauses wurden sämtliche Duschen gesperrt.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-02T06:00:00+00:00",
-   "first_seen": "2026-12-02T06:00:00+00:00"
-  },
-  "4018187747": {
-   "sid": 4018187747,
-   "url": "https://salzburg.orf.at/stories/3381950/",
-   "title": "Widerstand gegen Fast-Food-Kette und Hotel",
-   "teaser": "In St. Michael (Lungau) protestieren Anrainer gegen ein geplantes Großprojekt an der Autobahnabfahrt. Dort sollen die erste Filiale einer Fast-Food-Kette im Lungau, ein Hotel und ein größerer Park-and-Ride-Parkplatz entstehen. Bewohner eines angrenzenden Hauses und die Grünen wehren sich gegen die V",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-02T05:00:00+00:00",
-   "first_seen": "2026-12-02T05:00:00+00:00"
   }
  }
 }
