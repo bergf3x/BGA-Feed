@@ -1,5 +1,16 @@
 {
  "items": {
+  "2202387239": {
+   "sid": 2202387239,
+   "url": "https://www.bgland24.de/wintersport/ski-alpin/ski-alpin-der-kader-des-deutschen-skiverbandes-fuer-die-saison-26-27-zr-94510358.html",
+   "title": "Ski alpin: Der A-Kader des Deutschen Skiverbandes für die Saison 26/27",
+   "teaser": "",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-06T01:54:32+00:00"
+  },
   "28343582": {
    "sid": 28343582,
    "url": "https://www.bgland24.de/wintersport/skispringen/skispringen-die-gesamtwertung-im-weltcup-2026-27-der-herren-zr-94601997.html",
@@ -169,6 +180,18 @@
    "url": "https://www.bgland24.de/stars/kaulitze-starten-wetten-dass-mit-groenemeyer-und-chuba-zr-94624716.html",
    "title": "Kaulitze starten „Wetten, dass...?“ mit Grönemeyer und Chuba",
    "teaser": "Bill und Tom Kaulitz präsentieren den Showklassiker zum ersten Mal. Beim Opening wird es musikalisch - und die Popstars bekommen prominente Unterstützung.",
+   "category": "",
+   "topic": "Nachrichten/Stars",
+   "plus": false,
+   "date": "2026-12-05T14:22:06+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-05T14:22:06+00:00"
+  },
+  "1089067848": {
+   "sid": 1089067848,
+   "url": "https://www.bgland24.de/stars/wetten-dass-in-der-kaulitz-version-bagger-und-po-zr-94624716.html",
+   "title": "„Wetten, dass..?“ in der Kaulitz-Version: Bagger und Po",
+   "teaser": "Die Couch ist noch da, die Moderatoren sind andere: Bill und Tom Kaulitz haben „Wetten, dass..?“ präsentiert. Die Show gerät zwischen Nostalgie, Baggerwette und zuckenden Gesäßmuskeln kurzweilig.",
    "category": "",
    "topic": "Nachrichten/Stars",
    "plus": false,
@@ -4661,30 +4684,6 @@
    "date": "2026-11-28T09:23:47+00:00",
    "sec": "/",
    "first_seen": "2026-11-28T09:23:47+00:00"
-  },
-  "3620838118": {
-   "sid": 3620838118,
-   "url": "https://www.bgland24.de/wintersport/skispringen/skispringen-heute-im-liveticker-einzel-der-herren-am-samstag-zr-94611075.html",
-   "title": "Skispringen heute im Liveticker: Sorgenfalten und Minimalziele – Nächster Anlauf in Ruka",
-   "teaser": "Der Weltcup 2026/27 im Skispringen wird am Samstag fortgesetzt. Dann steht in Ruka ein Einzelspringen der Herren an. chiemgau24.de ist heute im Liveticker dabei.",
-   "category": "",
-   "topic": "Sport/Wintersport",
-   "plus": false,
-   "date": "2026-11-28T08:00:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-11-28T08:00:00+00:00"
-  },
-  "1909885153": {
-   "sid": 1909885153,
-   "url": "https://www.bgland24.de/wirtschaft/neue-steuern-ab-2027-was-fuer-verbraucher-teurer-und-guenstiger-wird-zr-94612522.html",
-   "title": "Bundestag beschließt neue Steuern – was für Millionen Deutsche jetzt teurer wird",
-   "teaser": "Der Bundestag hat neue Steuern und Entlastungen beschlossen. Millionen Haushalte sollen beim Strom sparen, an anderer Stelle drohen höhere Kosten. Eine Übersicht.",
-   "category": "",
-   "topic": "Nachrichten/Wirtschaft",
-   "plus": false,
-   "date": "2026-11-28T06:59:27+00:00",
-   "sec": "/",
-   "first_seen": "2026-11-28T06:59:27+00:00"
   }
  }
 }
