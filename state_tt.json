@@ -1,5 +1,15 @@
 {
  "items": {
+  "1030384": {
+   "sid": 1030384,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-wenn-aus-kleinen-patienten-grosse-gaeste-werden-foerderverein-christoph-14-bereitete-kindern-einen-unv-_arid,1030384.html",
+   "title": "Wenn aus kleinen Patienten große Gäste werden – Förderverein Christoph 14 bereitete Kindern einen unvergesslichen Nachmittag",
+   "teaser": "Traunstein – Eine ganz besondere Freude bereitete das Team rund um Christoph 14 in Traunstein rund 50 Kindern. Auf persönliche Einladung durften sie den Hangar des ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-06T18:53:16+00:00"
+  },
   "1030315": {
    "sid": 1030315,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-wasserschutzpolizei-prien-warnt-vor-gefahren-beim-winterlichen-bootfahren-_arid,1030315.html",
@@ -104,8 +114,8 @@
    "sid": 1030188,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-braende-erfordern-nachtragshaushalt-einsatzkosten-von-vier-millionen-euro-_arid,1030188.html",
    "title": "Brände erfordern Nachtragshaushalt – Einsatzkosten von vier Millionen Euro",
-   "teaser": "Traunstein – Trotz der katastrophalen Waldbrände im Mai am Saurüsselkopf bei Ruhpolding sowie im Juli am Lackenberg bei Unterwössen, bei denen jeweils Hunderte von Einsatzkräften ...",
-   "category": "\"Einsatzkosten von vier Millionen Euro - Fast eine »Punktlandung« erzielt - Kreistag stimmte zu\"",
+   "teaser": "",
+   "category": "Traunstein",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-05T12:00:17+00:00"
@@ -160,6 +170,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-06T10:25:47+00:00"
   },
+  "1030178": {
+   "sid": 1030178,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-stadtwerke-erhoehen-strompreise-arbeitspreis-steigt-um-09-cent-pro-kilowattstunde-_arid,1030178.html",
+   "title": "Stadtwerke erhöhen Strompreise – Arbeitspreis steigt um 0,9 Cent pro Kilowattstunde",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-06T18:53:16+00:00"
+  },
   "1030177": {
    "sid": 1030177,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-landtagsabgeordneter-dr-martin-brunnhuber-aus-grabenstaett-steht-nun-an-der-spitze-des-bezirksverband-_arid,1030177.html",
@@ -169,6 +189,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-05T20:32:31+00:00"
+  },
+  "1030173": {
+   "sid": 1030173,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-verwaltungsgemeinschaft-waging-beschliesst-einstimmig-haushalt-2027-neue-geschaeftsordnung-erlassen-_arid,1030173.html",
+   "title": "Verwaltungsgemeinschaft Waging beschließt einstimmig Haushalt 2027 - Neue Geschäftsordnung erlassen",
+   "teaser": "",
+   "category": "Waging am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-06T18:53:16+00:00"
   },
   "1030172": {
    "sid": 1030172,
@@ -365,7 +395,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-nutzt-die-chance-jobspeeddating-in-ruhpolding-brachte-schueler-und-betriebe-zusammen-_arid,1029957.html",
    "title": "»Nutzt die Chance«: Job-Speed-Dating in Ruhpolding brachte Schüler und Betriebe zusammen",
    "teaser": "Ruhpolding – Überaus erfolgreich war die fünfte Ausgabe des Job-Speed-Datings an der Grund- und Mittelschule in Ruhpolding. Das bewährte Konzept ermöglichte einen dynamischen ...",
-   "category": "Ruhpolding",
+   "category": "\"Job-Speed-Dating in Ruhpolding brachte Schüler und Betriebe zusammen\"",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
@@ -375,7 +405,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-klares-bekenntnis-zum-bundesstuetzpunkt-inzell-desgpraesident-lobt-zusammenarbeit-mit-gemeinde-und-bue-_arid,1029956.html",
    "title": "Klares Bekenntnis zum Bundesstützpunkt Inzell – DESG-Präsident lobt Zusammenarbeit mit Gemeinde und Bürgermeister",
    "teaser": "",
-   "category": "Inzell",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-04T13:41:59+00:00"
@@ -570,16 +600,6 @@
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-04T02:00:28+00:00"
   },
-  "1029688": {
-   "sid": 1029688,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-ehering-kurz-vor-diamantener-hochzeit-verloren-stadt-traunstein-sucht-eigentuemerin-_arid,1029688.html",
-   "title": "Ehering kurz vor diamantener Hochzeit verloren – Stadt Traunstein sucht Eigentümerin",
-   "teaser": "Traunstein – Der 31. Dezember 1966 dürfte für zwei Menschen ein ganz besonderer Tag gewesen sein: ihr Hochzeitstag. Fast 60 Jahre später wurde in der Traunsteiner Innenstadt ein ...",
-   "category": "Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
   "1029671": {
    "sid": 1029671,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-adventliche-vorfreude-im-geiste-von-bach-telemann-und-vivaldi-adventskonzert-in-frauenwoerth-_arid,1029671.html",
@@ -589,26 +609,6 @@
    "plus": true,
    "topic": "Kultur",
    "first_seen": "2026-12-04T02:00:28+00:00"
-  },
-  "1029582": {
-   "sid": 1029582,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-mutter-toetet-vierjaehrige-tochter-gericht-ordnet-unterbringung-in-psychiatrie-an-_arid,1029582.html",
-   "title": "Mutter tötet vierjährige Tochter: Gericht ordnet Unterbringung in Psychiatrie an",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-02T02:38:41+00:00"
-  },
-  "1029560": {
-   "sid": 1029560,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-unbekannte-verteilen-fleischabfaelle-auf-feld-_arid,1029560.html",
-   "title": "Unbekannte verteilen Fleischabfälle auf Feld",
-   "teaser": "Grabenstätt – Unbekannte haben auf einem Feld entlang eines Feldwegs parallel zur Staatsstraße 2096 auf Höhe des Ortsteils Bergen Fleischabfälle verteilt. Die Polizei sucht nun nach ...",
-   "category": "Grabenstätt",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-02T02:38:41+00:00"
   },
   "1029558": {
    "sid": 1029558,
