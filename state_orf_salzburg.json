@@ -1,10 +1,98 @@
 {
  "items": {
+  "3348482548": {
+   "sid": 3348482548,
+   "url": "https://salzburg.orf.at/stories/3382809/",
+   "title": "Gams verfolgt: Hund und Besitzerin saßen fest",
+   "teaser": "Am Hintersee in Faistenau (Flachgau) hat die Bergrettung am Montag eine Frau und ihren Jagdhund aus steilem, eisigem Gelände gerettet. Der Hund war einer Gams nachgelaufen. Als seine Besitzerin ihm helfen wollte, saß auch sie fest. Beide blieben unverletzt.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T17:15:00+00:00",
+   "first_seen": "2026-12-07T17:15:00+00:00"
+  },
+  "673061302": {
+   "sid": 673061302,
+   "url": "https://salzburg.orf.at/stories/3382734/",
+   "title": "8. Dezember: Viele Geschäfte bleiben geschlossen",
+   "teaser": "Der 8. Dezember gilt als intensiver Einkaufstag. Die Mehrheit der Geschäfte im Bundesland bleibt laut Salzburger Wirtschaftskammer am Dienstag aber geschlossen. Geöffnet haben an diesem Feiertag vor allem große Läden in Ballungsräumen und Einkaufszentren. Viele kleinere Geschäfte verzichten wegen de",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T15:00:00+00:00",
+   "first_seen": "2026-12-07T15:00:00+00:00"
+  },
+  "1382040879": {
+   "sid": 1382040879,
+   "url": "https://salzburg.orf.at/stories/3382771/",
+   "title": "Rockhouse Salzburg: Kundendaten erbeutet",
+   "teaser": "Das Konzert- und Veranstaltungszentrum Rockhouse im Salzburger Stadtteil Schallmoos hat bei einer Überprüfung seiner bisherigen IT-Systeme mehrere unbefugte Datenbankzugriffe entdeckt. Betroffen seien bis zu 29.000 Rockhouse-Kunden, heißt es auf ORF-Anfrage. Betroffene wurden am Montag informiert, d",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T13:48:00+00:00",
+   "first_seen": "2026-12-07T13:48:00+00:00"
+  },
+  "129906375": {
+   "sid": 129906375,
+   "url": "https://salzburg.orf.at/stories/3382757/",
+   "title": "Dachstuhlbrand: 14 Personen in Sicherheit gebracht",
+   "teaser": "Wegen eines Dachstuhlbrandes ist am Montag ein Gebäude in der Salzburger Elisabeth-Vorstadt evakuiert worden. Das Gebäude soll demnächst als Hotel genutzt werden, das Feuer dürfte bei Flämmarbeiten ausgebrochen sein.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T13:19:12+00:00",
+   "first_seen": "2026-12-07T13:19:12+00:00"
+  },
+  "877280882": {
+   "sid": 877280882,
+   "url": "https://salzburg.orf.at/stories/3382745/",
+   "title": "Hochkönig: Keine Ermittlungen gegen Deutsche",
+   "teaser": "Das Zurücklassen eines 20-jährigen Deutschen auf dem Hochkönig Anfang November bleibt für dessen zwei Berggefährten ohne strafrechtliche Konsequenzen. Laut Staatsanwaltschaft Salzburg liegt kein strafrechtlicher Anfangsverdacht vor.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T12:00:00+00:00",
+   "first_seen": "2026-12-07T12:00:00+00:00"
+  },
+  "1344732022": {
+   "sid": 1344732022,
+   "url": "https://salzburg.orf.at/stories/3382741/",
+   "title": "Widerstand gegen höhere Studiengebühren",
+   "teaser": "Salzburgs Studierendenvertretungen wehren sich gegen Pläne der Bundes-ÖVP. Diese legte am Wochenende einen Sieben-Punkte-Plan vor. Unter anderem sollen die Studiengebühren für jene deutlich steigen, die länger studieren als vorgesehen.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T11:39:23+00:00",
+   "first_seen": "2026-12-07T11:39:23+00:00"
+  },
+  "702313345": {
+   "sid": 702313345,
+   "url": "https://salzburg.orf.at/stories/3382724/",
+   "title": "Flughafen: Stadtrechnungshof soll Bestellung prüfen",
+   "teaser": "Nach den Postenschacher-Vorwürfen rund um die Besetzung der Geschäftsführung des Salzburger Flughafens sollen dem Stadtrechnungshof heute umfassende Prüfaufträge erteilt werden. Neben dem Bestellungsverfahren am Flughafen sollen auch alle anderen städtischen Beteiligungen geprüft werden.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T11:10:53+00:00",
+   "first_seen": "2026-12-07T11:10:53+00:00"
+  },
+  "1420527556": {
+   "sid": 1420527556,
+   "url": "https://salzburg.orf.at/stories/3382721/",
+   "title": "Auf Glockner erfroren: Berufungsprozess im Februar",
+   "teaser": "Der Berufungsprozess zum Erfrierungstod einer 33-jährigen Frau auf dem Großglockner findet am 17. Februar in Innsbruck statt. Das wurde am Montag bekanntgegeben. Es geht um die nicht rechtskräftige Verurteilung eines nunmehr 38-jährigen Salzburgers, der seine stark geschwächte Freundin bei Nacht auf",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T10:45:42+00:00",
+   "first_seen": "2026-12-07T10:45:42+00:00"
+  },
   "600294005": {
    "sid": 600294005,
    "url": "https://salzburg.orf.at/stories/3382669/",
-   "title": "Noch immer zu wenig Quell- und Grundwasser",
-   "teaser": "In Salzburgs Böden gibt es noch immer zu wenig Grundwasser. Trotz der jüngsten Schneefälle seien die Folgen des Dürresommers weiterhin stark spürbar, sagen Experten. Auch der trockene November habe keine Änderung gebracht. Und die Minusgrade aktuell würden das Versickern von Regenwasser auch verhind",
+   "title": "Wassermangel trifft Hunderte Einzelversorger",
+   "teaser": "Die niedrigen Grundwasserstände bringen in Salzburg Hunderte Einzelwasserversorger in Schwierigkeiten. Etliche Brunnen reichen nicht mehr bis zum Grundwasser, manche Betroffene brauchen Ersatzwasser von der Feuerwehr. Auch die jüngsten Schneefälle haben laut Fachleuten noch keine Entspannung gebrach",
    "category": "Wirtschaft",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -351,94 +439,6 @@
    "plus": false,
    "date": "2026-12-03T15:25:03+00:00",
    "first_seen": "2026-12-03T15:25:03+00:00"
-  },
-  "741663025": {
-   "sid": 741663025,
-   "url": "https://salzburg.orf.at/stories/3382226/",
-   "title": "Vier Einbrecher im Lungau gefasst",
-   "teaser": "Im Lungau konnten bei einem großen Polizeieinsatz mit Spezialkräften der Cobra vier mutmaßliche Einbrecher festgenommen werden. Die Rumänen sollen unmittelbar davor drei Einbrüche in Salzburg und Tirol begangen haben.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T13:31:52+00:00",
-   "first_seen": "2026-12-03T13:31:52+00:00"
-  },
-  "2713717094": {
-   "sid": 2713717094,
-   "url": "https://salzburg.orf.at/stories/3382138/",
-   "title": "Nonntaler Brücke: Kritik an Architekturwettbewerb",
-   "teaser": "Der Architekturwettbewerb zum geplanten Neubau der Nonntaler Brücke in der Stadt Salzburg sorgt für Verstimmung in der Ziviltechnikerkammer. Die Vertretung von Architektur- und Ingenieurberufen will unter den derzeitigen Voraussetzungen nicht wie sonst üblich als Kooperationspartner am Wettbewerb mi",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T12:00:00+00:00",
-   "first_seen": "2026-12-03T12:00:00+00:00"
-  },
-  "705559112": {
-   "sid": 705559112,
-   "url": "https://salzburg.orf.at/stories/3382187/",
-   "title": "Universität Salzburg bereitet sich auf Sparpaket vor",
-   "teaser": "Auf die Universität Salzburg kommt 2028 ein Sparpaket zu: Dann muss sie mit zehn Prozent weniger Budget auskommen. Um die Einsparungen abzufedern, sollen im kommenden Jahr vorerst keine neuen Doktorats- und Postdoc-Stellen ausgeschrieben werden. Auch Professuren, die noch in der Warteschleife sind, ",
-   "category": "Wissenschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T10:50:00+00:00",
-   "first_seen": "2026-12-03T10:50:00+00:00"
-  },
-  "1687029432": {
-   "sid": 1687029432,
-   "url": "https://salzburg.orf.at/stories/3382190/",
-   "title": "Autounfall in Saalfelden: zwei Verletzte",
-   "teaser": "Bei einem Autounfall in Saalfelden am Steinernen Meer (Pinzgau) sind am Donnerstagvormittag zwei Personen verletzt worden, eine davon schwer. Auf der B311, der Pinzgauer Straße, sind drei Autos miteinander kollidiert.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T10:40:00+00:00",
-   "first_seen": "2026-12-03T10:40:00+00:00"
-  },
-  "2802568077": {
-   "sid": 2802568077,
-   "url": "https://salzburg.orf.at/stories/3382168/",
-   "title": "Bei Nachbarschaftsstreit mit Werkzeug verletzt",
-   "teaser": "Ein Streit unter Nachbarn in Leogang (Pinzgau) ist am Mittwoch eskaliert: Ein Mann soll mit einem spitzen Gegenstand auf einen anderen losgegangen sein. Die beiden verletzten sich gegenseitig. Ein Dritter versuchte, die beiden mit einer Holzstange auseinanderzubringen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T09:18:00+00:00",
-   "first_seen": "2026-12-03T09:18:00+00:00"
-  },
-  "138039535": {
-   "sid": 138039535,
-   "url": "https://salzburg.orf.at/stories/3382144/",
-   "title": "Kurzparkzone im Salzburger Süden soll wachsen",
-   "teaser": "In den Salzburger Stadtteilen Nonntal, Gneis und Morzg soll die gebührenfreie Kurzparkzone ausgeweitet werden. Autofahrer dürfen dort künftig höchstens drei Stunden parken. Die Einführung ist für das erste Quartal 2027 geplant.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T07:15:00+00:00",
-   "first_seen": "2026-12-03T07:15:00+00:00"
-  },
-  "1879224879": {
-   "sid": 1879224879,
-   "url": "https://salzburg.orf.at/stories/3382131/",
-   "title": "Salzburg-Lehen: Zimmerbrand im vierten Stock",
-   "teaser": "In einem Mehrparteienhaus im Salzburger Stadtteil Lehen hat es in der Nacht gebrannt. Das Feuer ist in einer Wohnung im vierten Stock ausgebrochen, in der sich jedoch keine Personen befunden haben. Das Feuer ist in der Nacht gegen 23.00 Uhr ausgebrochen. Laut Polizei hat es dabei unabhängig voneinan",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T05:26:04+00:00",
-   "first_seen": "2026-12-03T05:26:04+00:00"
-  },
-  "1525517275": {
-   "sid": 1525517275,
-   "url": "https://salzburg.orf.at/stories/3382122/",
-   "title": "Unbekannte beschädigten Radarkästen",
-   "teaser": "Im Süden der Stadt Salzburg haben unbekannte Täter Radarkästen beschädigt. Die Scheiben wurden mit Schlägen malträtiert. Betroffen waren zwei Ein- und Ausfahrtsstraßen aus der bzw. in die Stadt.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T05:15:00+00:00",
-   "first_seen": "2026-12-03T05:15:00+00:00"
   }
  }
 }
