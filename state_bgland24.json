@@ -1,5 +1,16 @@
 {
  "items": {
+  "1446287610": {
+   "sid": 1446287610,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/verkehrsunfall-in-oberhub-94625698.html",
+   "title": "Verkehrsunfall bei Albaching am Sonntag (6. Oktober)",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-07T01:14:19+00:00"
+  },
   "2052534698": {
    "sid": 2052534698,
    "url": "https://www.bgland24.de/service/tacherting-am-dezember-pkw-prallt-gegen-steinmauer-auf-der-b299-94625452.html",
@@ -256,6 +267,18 @@
    "sec": "/",
    "first_seen": "2026-12-06T13:25:59+00:00"
   },
+  "1400663234": {
+   "sid": 1400663234,
+   "url": "https://www.bgland24.de/politik/sachsen-anhalt-cdu-schlaegt-zieschang-fuer-wahl-vor-zr-94625222.html",
+   "title": "Sachsen-Anhalt: CDU schlägt Zieschang für Wahl vor",
+   "teaser": "Am Dienstag kommt in Magdeburg der Landtag zusammen, um einen Ministerpräsidenten zu wählen. Ulrich Siegmund von der AfD hat nun drei Gegenkandidatinnen.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-12-06T13:25:59+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-06T13:25:59+00:00"
+  },
   "2247065792": {
    "sid": 2247065792,
    "url": "https://www.bgland24.de/welt/news/junger-rosenheimer-18-stuerzt-in-tiroler-skigebiet-30-meter-steilen-hang-hinab-94625212.html",
@@ -408,8 +431,8 @@
   "2308732091": {
    "sid": 2308732091,
    "url": "https://www.bgland24.de/sport/eishockey/starbulls-rosenheim/del2-eishockey-heute-im-liveticker-ecdc-memmingen-indians-gegen-starbulls-rosenheim-94624457.html",
-   "title": "DEL2 jetzt live: Zweites Drittel läuft – Starbulls besser im Spiel, aber immer noch ohne zählbaren Erfolg",
-   "teaser": "Memmingen/Rosenheim: Am Sonntag (6. Dezember) steht in der DEL2 der 23. Spieltag an. Die Starbulls Rosenheim müssen ab 18.30 Uhr auswärts bei den ECDC Memmingen Indians antreten. rosenheim24.de berichtet vom Eishockey heute im Liveticker.",
+   "title": "DEL2: Starbulls verschlafen erstes Drittel komplett – Überraschende Niederlage in Memmingen",
+   "teaser": "Memmingen/Rosenheim: Am Sonntag (6. Dezember) stand in der DEL2 der 23. Spieltag an. Die Starbulls Rosenheim mussten auswärts bei den ECDC Memmingen Indians antreten und verloren beim Tabellenvorletzten nach schwachem Start mit 1:4. Der Liveticker zum Nachlesen:",
    "category": "",
    "topic": "Sport",
    "plus": false,
@@ -422,6 +445,18 @@
    "url": "https://www.bgland24.de/wintersport/ski-alpin/ski-alpin-heute-im-liveticker-riesenslalom-der-herren-am-sonntag-in-beaver-creek-zr-94623076.html",
    "title": "Ski alpin jetzt im Liveticker: Odermatt führt – Alle deutschen Starter in Durchgang Zwei",
    "teaser": "Der Weltcup 2026/27 im Ski alpin wird am Sonntag mit dem Riesenslalom der Herren in Beaver Creek fortgesetzt. chiemgau24.de ist heute im Liveticker dabei.",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "2026-12-06T08:00:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-06T08:00:00+00:00"
+  },
+  "823000680": {
+   "sid": 823000680,
+   "url": "https://www.bgland24.de/wintersport/ski-alpin/ski-alpin-grammel-mit-starkem-lauf-odermatt-gewinnt-in-beaver-creek-zr-94623076.html",
+   "title": "Ski alpin: Grammel mit starkem Lauf – Odermatt gewinnt in Beaver Creek",
+   "teaser": "Marco Odermatt setzt seine beeindruckende Saison fort. Der Schweizer gewinnt den Riesenslalom in Beaver Creek, Colorado.",
    "category": "",
    "topic": "Sport/Wintersport",
    "plus": false,
@@ -4197,17 +4232,6 @@
    "date": "",
    "first_seen": "2026-11-30T15:43:45+00:00"
   },
-  "1613738157": {
-   "sid": 1613738157,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/zoll-einsatz-auf-rosenheimer-christkindlmarkt-die-bilder-94615223.html",
-   "title": "Kontrollen zwischen Lichterglanz: Der Zoll-Einsatz auf dem Rosenheimer Christkindlmarkt in Bildern",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-11-30T15:43:45+00:00"
-  },
   "2949558228": {
    "sid": 2949558228,
    "url": "https://www.bgland24.de/service/verbraucher/901-485-weihnachtslichter-paar-schlaegt-die-usa-video-zr-94615147.html",
@@ -4432,18 +4456,6 @@
    "date": "2026-11-30T07:30:00+00:00",
    "sec": "/",
    "first_seen": "2026-11-30T07:30:00+00:00"
-  },
-  "539033528": {
-   "sid": 539033528,
-   "url": "https://www.bgland24.de/politik/fdp-kippt-brandmauer-bundesvorstand-leitet-kurswechsel-ein-zr-94614171.html",
-   "title": "FDP kippt Brandmauer: Vorstand beschließt Kurswechsel – „Kampf gegen Bedeutungslosigkeit“",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Politik",
-   "plus": false,
-   "date": "2026-11-30T06:39:25+00:00",
-   "sec": "/",
-   "first_seen": "2026-11-30T06:39:25+00:00"
   },
   "914000679": {
    "sid": 914000679,
@@ -4676,18 +4688,6 @@
    "date": "2026-11-29T11:10:00+00:00",
    "sec": "/bgland/region-traunstein/",
    "first_seen": "2026-11-29T11:10:00+00:00"
-  },
-  "2218462204": {
-   "sid": 2218462204,
-   "url": "https://www.bgland24.de/wintersport/skispringen/skispringen-in-ruka-paschke-wird-fuenfter-raimund-enttaeuscht-zr-94612950.html",
-   "title": "Skispringen in Ruka: Paschke rettet DSV-Tag, Embacher feiert Doppelsieg",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport/Wintersport",
-   "plus": false,
-   "date": "2026-11-29T09:00:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-11-29T09:00:00+00:00"
   }
  }
 }
