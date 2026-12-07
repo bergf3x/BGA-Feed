@@ -1,5 +1,27 @@
 {
  "items": {
+  "1191884044": {
+   "sid": 1191884044,
+   "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26",
+   "title": "\"Berge lesen\": Auftakt der Winter-Vortragsreihe am 11. Dezember",
+   "teaser": "",
+   "category": "",
+   "topic": "Region/Nationalpark",
+   "plus": false,
+   "date": "2026-12-07T11:00:00+00:00",
+   "first_seen": "2026-12-07T11:00:00+00:00"
+  },
+  "123917110": {
+   "sid": 123917110,
+   "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=49/26",
+   "title": "Europäischer Naturfotograf des Jahres 2025",
+   "teaser": "",
+   "category": "",
+   "topic": "Region/Nationalpark",
+   "plus": false,
+   "date": "2026-12-04T11:00:00+00:00",
+   "first_seen": "2026-12-04T11:00:00+00:00"
+  },
   "3219043411": {
    "sid": 3219043411,
    "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=48/26",
@@ -417,28 +439,6 @@
    "plus": false,
    "date": "2026-03-19T11:00:00+00:00",
    "first_seen": "2026-03-19T11:00:00+00:00"
-  },
-  "2995393484": {
-   "sid": 2995393484,
-   "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=10/26",
-   "title": "Naturfilmreihe #3 im Haus der Berge am 20. März: Fabelhafte Insekten - Ameisen",
-   "teaser": "",
-   "category": "",
-   "topic": "Region/Nationalpark",
-   "plus": false,
-   "date": "2026-03-13T11:00:00+00:00",
-   "first_seen": "2026-03-13T11:00:00+00:00"
-  },
-  "2852231019": {
-   "sid": 2852231019,
-   "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=8/26",
-   "title": "Neue Studie: Waldschäden nehmen im Klimawandel zu",
-   "teaser": "",
-   "category": "",
-   "topic": "Region/Nationalpark",
-   "plus": false,
-   "date": "2026-03-11T11:00:00+00:00",
-   "first_seen": "2026-03-11T11:00:00+00:00"
   }
  }
 }

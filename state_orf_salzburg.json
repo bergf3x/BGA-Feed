@@ -1,10 +1,43 @@
 {
  "items": {
+  "600294005": {
+   "sid": 600294005,
+   "url": "https://salzburg.orf.at/stories/3382669/",
+   "title": "Noch immer zu wenig Quell- und Grundwasser",
+   "teaser": "In Salzburgs Böden gibt es noch immer zu wenig Grundwasser. Trotz der jüngsten Schneefälle seien die Folgen des Dürresommers weiterhin stark spürbar, sagen Experten. Auch der trockene November habe keine Änderung gebracht. Und die Minusgrade aktuell würden das Versickern von Regenwasser auch verhind",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T06:03:08+00:00",
+   "first_seen": "2026-12-07T06:03:08+00:00"
+  },
+  "2757746362": {
+   "sid": 2757746362,
+   "url": "https://salzburg.orf.at/stories/3382666/",
+   "title": "30 Jahre Weltkulturerbe: Bauen als Streitfrage",
+   "teaser": "Seit 30 Jahren gehört Salzburgs Altstadt zum UNESCO-Weltkulturerbe. Heute vor genau 30 Jahren wurde das historische Stadtzentrum in die globale Liste der schützenswerten Kulturstätten aufgenommen. Immer wieder gerät dieser Status in Konflikt mit der baulichen, wirtschaftlichen und sozialen Weiterent",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T05:37:16+00:00",
+   "first_seen": "2026-12-07T05:37:16+00:00"
+  },
+  "2364954903": {
+   "sid": 2364954903,
+   "url": "https://salzburg.orf.at/stories/3382645/",
+   "title": "Sozialausgaben: Bürgermeister kritisiert Mehrbelastung",
+   "teaser": "Gemeinden könnten sich die Kosten für Pflegedienste, Sozialhilfe und soziale Wohlfahrt kaum noch leisten, sagt Thomas Freylinger, Bürgermeister von Kuchl (Tennengau). Die Aufwendungen für das Sozialbudget haben sich dort innerhalb von zehn Jahren verdoppelt. Anderen Gemeinden gehe es ähnlich.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-07T05:00:00+00:00",
+   "first_seen": "2026-12-07T05:00:00+00:00"
+  },
   "3146722576": {
    "sid": 3146722576,
    "url": "https://salzburg.orf.at/stories/3382637/",
-   "title": "Christian Wehrschütz präsentierte neues Buch",
-   "teaser": "Mehr als 25 Jahre lang hat Christian Wehrschütz für den ORF aus Brennpunkte und Kriegsgebiete berichtet. Der Wahl-Salzburger geht mit Ende des Jahres als Korrespondent des Balkans und der Ukraine in Pension. Davor schrieb er ein neues Buch über seine zum Teil lebensbedrohlichen Erfahrungen.",
+   "title": "Neues Buch des Kriegsreporters Wehrschütz",
+   "teaser": "Mehr als 25 Jahre lang hat Christian Wehrschütz für den ORF aus Kriegsgebieten berichtet. Der Wahl-Salzburger geht Ende des Jahres als Korrespondent für den Balkan und der Ukraine in Pension. Nun publiziert er dazu ein neues Buch über seine zum Teil lebensgefährlichen Einsätze als Reporter.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-03T05:15:00+00:00",
    "first_seen": "2026-12-03T05:15:00+00:00"
-  },
-  "3694289373": {
-   "sid": 3694289373,
-   "url": "https://salzburg.orf.at/stories/3382090/",
-   "title": "Hitzeschutz: Einigung auf Förderung für Gemeinden",
-   "teaser": "Nach dem vergangenen Hitzesommer ist klar, dass für öffentliche Gebäude wie Schulen, Kindergärten oder Seniorenheime mehr Kühlung und Beschattung nötig ist. Am Mittwoch einigten sich das Land Salzburg und der Gemeindebund auf eine Förderung dafür.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T05:00:00+00:00",
-   "first_seen": "2026-12-03T05:00:00+00:00"
-  },
-  "1788696320": {
-   "sid": 1788696320,
-   "url": "https://salzburg.orf.at/stories/3382110/",
-   "title": "Wettbewerb für Neubau von neuralgischer Brücke",
-   "teaser": "Sie ist eine der neuralgischen Verkehrsverbindungen in der Stadt Salzburg: Die Karolinen- oder Nonntaler Brücke über die Salzach. Doch die Brücke muss dringend neu gebaut werden. Am Donnerstag startet dafür der Architektenwettbewerb – mit vielen Vorgaben.",
-   "category": "Verkehr",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-02T17:30:00+00:00",
-   "first_seen": "2026-12-02T17:30:00+00:00"
-  },
-  "1487615362": {
-   "sid": 1487615362,
-   "url": "https://salzburg.orf.at/stories/3382112/",
-   "title": "76-Jährige um mehrere zehntausend Euro betrogen",
-   "teaser": "Unbekannte Täter haben eine 76-Jährige im Flachgau um mehrere zehntausend Euro betrogen. Sie lockten die Pensionistin mit einem Deepfake-Video, das große Gewinne in Aussicht stellte.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-02T16:47:34+00:00",
-   "first_seen": "2026-12-02T16:47:34+00:00"
   }
  }
 }
