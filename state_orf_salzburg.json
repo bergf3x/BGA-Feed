@@ -1,5 +1,38 @@
 {
  "items": {
+  "1768306849": {
+   "sid": 1768306849,
+   "url": "https://salzburg.orf.at/stories/3382835/",
+   "title": "Sonderzug brannte in Bischofshofen",
+   "teaser": "Wegen eines Brands in einem Zugabteil einer historischen Garnitur ist am Dienstag die Feuerwehr Bischofshofen (Pongau) ausgerückt. Starker Rauch kam aus dem Speisewaggon. Der Sonderzug hielt am Bahnhof Bischofshofen.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-08T10:23:08+00:00",
+   "first_seen": "2026-12-08T10:23:08+00:00"
+  },
+  "610340927": {
+   "sid": 610340927,
+   "url": "https://salzburg.orf.at/stories/3382802/",
+   "title": "Stadt vergibt Bauauftrag für Kraftwerk in Maxglan",
+   "teaser": "Die Stadt Salzburg vergibt diese Woche den Bauauftrag für das geplante Wasserkraftwerk in Maxglan. Nach dem Grundsatzbeschluss im Sommer folgt damit der nächste Schritt zur Umsetzung. Die Anlage soll Strom aus der Glan gewinnen und zugleich den Fischaufstieg ermöglichen.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-08T05:30:00+00:00",
+   "first_seen": "2026-12-08T05:30:00+00:00"
+  },
+  "2302464876": {
+   "sid": 2302464876,
+   "url": "https://salzburg.orf.at/stories/3382798/",
+   "title": "Handel setzt am 8. Dezember auf Weihnachtsgeschäft",
+   "teaser": "Jede fünfte Salzburgerin und jeder fünfte Salzburger plant, an diesem Feiertag einkaufen zu gehen. Für den heimischen Handel ist der 8. Dezember ein wichtiger Umsatzbringer, betont die Wirtschaftskammer – auch im Wettbewerb mit dem Onlinehandel.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-08T05:00:00+00:00",
+   "first_seen": "2026-12-08T05:00:00+00:00"
+  },
   "3348482548": {
    "sid": 3348482548,
    "url": "https://salzburg.orf.at/stories/3382809/",
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-04T06:55:06+00:00",
    "first_seen": "2026-12-04T06:55:06+00:00"
-  },
-  "3206564201": {
-   "sid": 3206564201,
-   "url": "https://salzburg.orf.at/stories/3382288/",
-   "title": "Neuer Strompreis zahlt sich nicht für alle aus",
-   "teaser": "Die Salzburg AG informiert ihre Stromkundinnen und -kunden aktuell darüber, den Tarif „Strom-Privat-24“ um ein weiteres Jahr zu verlängern. Damit sei der Strompreis gedeckelt – auf zwölf Cent brutto pro kWh. Allerdings gilt das nur für die ersten 1.500 kWh, darauf weist die Arbeiterkammer Salzburg h",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-04T05:00:00+00:00",
-   "first_seen": "2026-12-04T05:00:00+00:00"
-  },
-  "1171235299": {
-   "sid": 1171235299,
-   "url": "https://salzburg.orf.at/stories/3382282/",
-   "title": "Größere Kursauswahl im Gymnasium",
-   "teaser": "Eine neue Möglichkeit im Schulrecht wird jetzt in immer mehr Gymnasien im Land Salzburg umgesetzt: Statt Wahlpflichtfächern gibt es in der Oberstufe verschiedene Wahlkurse, zwischen denen man in den letzten drei Schuljahren entscheiden kann. Für die Schülerinnen und Schüler bringt das mehr Möglichke",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T17:46:09+00:00",
-   "first_seen": "2026-12-03T17:46:09+00:00"
-  },
-  "832744642": {
-   "sid": 832744642,
-   "url": "https://salzburg.orf.at/stories/3382247/",
-   "title": "Transparente Wartelisten für Operationen gefordert",
-   "teaser": "Wer im Bundesland Salzburg eine Operation will, der muss geduldig sein, denn die Wartelisten sind lang. Im benachbarten Oberösterreich haben allerdings manche eine Abkürzung genommen, etwa über eine Privatordination oder durch eine Zusatzahlung. Die ÖGK verurteilt das und fordert transparente OP-War",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-03T15:25:03+00:00",
-   "first_seen": "2026-12-03T15:25:03+00:00"
   }
  }
 }
