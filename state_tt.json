@@ -30,6 +30,26 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-07T23:50:47+00:00"
   },
+  "1030616": {
+   "sid": 1030616,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-hoffnung-in-schweren-zeiten-gemeinsamkeiten-zwischen-dem-juedischen-chanukkafest-und-dem-christlichen-_arid,1030616.html",
+   "title": "Hoffnung in schweren Zeiten: Gemeinsamkeiten zwischen dem jüdischen Chanukkafest und dem christlichen Advent aufgezeigt",
+   "teaser": "Traunstein – Die Gemeinsamkeiten, aber auch Unterschiede zwischen dem jüdischen Chanukkafest und dem christlichen Advent waren am Sonntagabend in der gut besuchten Stadtpfarrkirche St. ...",
+   "category": "\"Gemeinsamkeiten zwischen dem jüdischen Chanukkafest und dem christlichen Advent aufgezeigt\"",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-08T22:25:46+00:00"
+  },
+  "1030615": {
+   "sid": 1030615,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/staudach-egerndach_artikel,-rueckblick-auf-projekte-des-jahres-wasserversorgung-von-staudachegerndach-neu-aufgestellt-_arid,1030615.html",
+   "title": "Rückblick auf Projekte des Jahres: Wasserversorgung von Staudach-Egerndach neu aufgestellt",
+   "teaser": "",
+   "category": "Staudach-Egerndach",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-08T22:25:46+00:00"
+  },
   "1030614": {
    "sid": 1030614,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grassau_artikel,-neuer-altar-fuer-die-pfarrkirche-st-michael-in-rottau-weihbischof-rupert-graf-zu-stolberg-spendete-d-_arid,1030614.html",
@@ -49,6 +69,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-08T10:57:31+00:00"
+  },
+  "1030608": {
+   "sid": 1030608,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-zuschuss-einstimmig-befuerwortet-gemeinde-foerdert-die-musikalische-ausbildung-von-kindern-und-jugendl-_arid,1030608.html",
+   "title": "Zuschuss einstimmig befürwortet: Gemeinde fördert die musikalische Ausbildung von Kindern und Jugendlichen",
+   "teaser": "",
+   "category": "Übersee",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-08T22:25:46+00:00"
   },
   "1030605": {
    "sid": 1030605,
@@ -79,6 +109,16 @@
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-08T10:57:31+00:00"
+  },
+  "1030590": {
+   "sid": 1030590,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-michael-altinger-begeistert-im-k1-parforceritt-durch-die-maennerklischees-_arid,1030590.html",
+   "title": "Michael Altinger begeistert im k1: Parforce-Ritt durch die Männer-Klischees",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-08T22:25:46+00:00"
   },
   "1030587": {
    "sid": 1030587,
@@ -480,16 +520,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-05T20:32:31+00:00"
   },
-  "1030173": {
-   "sid": 1030173,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-verwaltungsgemeinschaft-waging-beschliesst-einstimmig-haushalt-2027-neue-geschaeftsordnung-erlassen-_arid,1030173.html",
-   "title": "Verwaltungsgemeinschaft Waging beschließt einstimmig Haushalt 2027 - Neue Geschäftsordnung erlassen",
-   "teaser": "",
-   "category": "Waging am See",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-06T18:53:16+00:00"
-  },
   "1030172": {
    "sid": 1030172,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-zuschuesse-fuer-oertliche-vereine-und-einrichtungen-finanzausschuss-des-marktgemeinderats-in-teisendor-_arid,1030172.html",
@@ -508,16 +538,6 @@
    "category": "Teisendorf",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
-   "first_seen": "2026-12-05T12:00:17+00:00"
-  },
-  "1030170": {
-   "sid": 1030170,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nussdorf_artikel,-zwischen-gemueseanbau-und-fernsehkameras-sara-muellner-tischt-bei-der-landfrauenkueche-auf-_arid,1030170.html",
-   "title": "Zwischen Gemüseanbau und Fernsehkameras: Sara Müllner tischt bei der »Landfrauenküche« auf",
-   "teaser": "",
-   "category": "Nußdorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-05T12:00:17+00:00"
   },
   "1030134": {
@@ -539,16 +559,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-05T12:00:17+00:00"
-  },
-  "1030095": {
-   "sid": 1030095,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zwei-vorfaelle-in-traunreut-88jaehrige-beschaedigt-beim-ausparken-fuenf-autos-oesterreicher-wird-betrunke-_arid,1030095.html",
-   "title": "Zwei Vorfälle in Traunreut: 88-Jährige beschädigt beim Ausparken fünf Autos, Österreicher wird betrunken erwischt",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-04T13:41:59+00:00"
   },
   "1030090": {
    "sid": 1030090,
@@ -1355,16 +1365,6 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-mitreissende-momente-anheizholz-spielt-im-kulturforum-klosterkirche-_arid,1021799.html",
    "title": "Mitreißende Momente –Anheizholz spielt im Kulturforum Klosterkirche",
    "teaser": "Mitreißende Mitsing-Momente und ein begeisterter Schlussapplaus haben das Konzert von Anheizholz im Kulturforum Klosterkirche in Traunstein geprägt.",
-   "category": "Kultur aus der Region",
-   "plus": false,
-   "topic": "Kultur",
-   "first_seen": "2026-11-21T17:12:25+00:00"
-  },
-  "1021656": {
-   "sid": 1021656,
-   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-kunstausstellung-zur-schoepfungsgeschichte-christine-olbrich-stellt-ihre-sehenswerten-radierungen-aus-_arid,1021656.html",
-   "title": "Kunstausstellung zur Schöpfungsgeschichte: Christine Olbrich stellt ihre sehenswerten Radierungen aus",
-   "teaser": "Eine sehenswerte Kunstausstellung zur Schöpfungsgeschichte ist noch bis Sonntag im Kreisaltenheim Grabenstätt zu sehen. Die Chiemgauer Künstlerin Christine Olbrich präsentiert 13 ...",
    "category": "Kultur aus der Region",
    "plus": false,
    "topic": "Kultur",

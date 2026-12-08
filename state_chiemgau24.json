@@ -1,5 +1,44 @@
 {
  "items": {
+  "820172127": {
+   "sid": 820172127,
+   "url": "https://www.chiemgau24.de/chiemgau/chiemsee/bad-endorf-ort49941/unfall-auf-der-st2095-bei-bad-endorf-94629626.html",
+   "title": "Spektakulärer Unfall auf St2095 bei Bad Endorf – BMW überschlägt sich – zwei Verletzte",
+   "teaser": "Bad Endorf – Auf der St2095 zwischen Bergham und Innthal hat sich am Dienstagabend (8. Dezember) ein Unfall ereignet. Ein BMW überschlug sich.",
+   "category": "",
+   "topic": "Region/Chiemsee",
+   "plus": false,
+   "date": "2026-12-08T18:53:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-08T18:53:00+00:00"
+  },
+  "1329602735": {
+   "sid": 1329602735,
+   "url": "https://www.chiemgau24.de/chiemgau/chiemsee/bernau-am-chiemsee-ort45178/blitzer-in-bernau-am-chiemsee-von-unbekannten-beklebt-94629292.html",
+   "title": "Mit provokanten Sprüchen zugeklebt: Unbekannte sabotieren Kameras von mobilem Blitzer in Bernau",
+   "teaser": "In der Nacht zum Sonntag (6. Dezember) haben Unbekannte einen Blitzer in Bernau sabotiert. Sie beklebten die Kameras des Blitzers, sodass dieser außer Betrieb gesetzt war. Die Botschaften auf den dafür verwendeten Zetteln war provokant. Warum der mobile Blitzer dort steht und wer für den Ausfall zah",
+   "category": "",
+   "topic": "Region/Chiemsee",
+   "plus": true,
+   "date": "2026-12-08T16:12:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-08T16:12:00+00:00"
+  },
+  "1819224954": {
+   "sid": 1819224954,
+   "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/tacherting-17-000-euro-schaden-nach-unfall-94628981.html",
+   "title": "Unfall auf der TS8 bei Tacherting: Opel und BMW stoßen zusammen – 17.000 Euro Schaden",
+   "teaser": "Zwischen Emertsham und Engelsberg sind am Montagabend zwei Autos auf der Kreisstraße TS 8 zusammengestoßen. Verletzt wurde glücklicherweise niemand – der Sachschaden fällt jedoch beträchtlich aus.",
+   "category": "",
+   "topic": "Region/Polizeimeldungen",
+   "plus": false,
+   "date": "2026-12-08T13:50:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-08T13:50:00+00:00"
+  },
   "1074630723": {
    "sid": 1074630723,
    "url": "https://www.chiemgau24.de/chiemgau/chiemsee/gstadt-am-chiemsee-ort118608/gstadt-am-chiemsee-vier-auszeichnungen-bei-nd-awards-94626674.html",
@@ -2106,32 +2145,6 @@
    "pc": 2,
    "first_seen": "2026-11-19T05:36:28+00:00"
   },
-  "2660815727": {
-   "sid": 2660815727,
-   "url": "https://www.chiemgau24.de/chiemgau/chiemsee/chiemsee-ort28526/praedikat-erholungsort-kann-die-fraueninsel-so-den-schleichenden-niedergang-stoppen-94597375.html",
-   "title": "„Muss wieder mehr los sein“: Wie die Fraueninsel den schleichenden Niedergang stoppen will",
-   "teaser": "Früher gab es Schulen, viele Handwerker und sogar eine Bäckerei auf der Fraueninsel im Chiemsee – doch das alles ist Geschichte. Auch im Gastro-Bereich gibt es Krisen-Anzeichen. Wie Insel-Bürgermeister Georg Klampfleuthner dagegen ankämpfen will.",
-   "category": "",
-   "topic": "Region/Chiemsee",
-   "plus": true,
-   "date": "2026-11-19T04:49:00+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-11-19T04:49:00+00:00"
-  },
-  "16828002": {
-   "sid": 16828002,
-   "url": "https://www.chiemgau24.de/chiemgau/chiemsee/aschau-im-chiemgau-ort79357/einblicke-ins-aschauer-gaga-haus-hinter-vorurteilen-beginnt-ein-weg-zurueck-ins-leben-94594988.html",
-   "title": "Ein „Gaga-Haus“? Gründer wehrt sich gegen böse Gerüchte – wer in Aschau Schutz findet",
-   "teaser": "„Gaga-Haus“ wird die Einrichtung an manchen Stammtischen abschätzig genannt. Dabei finden traumatisierte Menschen im „Zentrum Aschau“ Schutz und professionelle Hilfe. Im Gemeinderat berichtete Sozialpädagoge Karim Barakat über steinige Weg zurück ins Leben – dem OVB gewährte er exklusive Einblicke.",
-   "category": "",
-   "topic": "Region/Chiemsee",
-   "plus": true,
-   "date": "2026-11-18T16:06:00+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-11-18T16:06:00+00:00"
-  },
   "3632640278": {
    "sid": 3632640278,
    "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/saaldorf-surheim-ort63093/saaldorf-surheim-neue-kindergartengebuehren-und-hoehere-geschwisterermaessigung-ab-2027-94591702.html",
@@ -2624,19 +2637,6 @@
    "date": "2026-11-09T16:14:00+00:00",
    "sec": "/chiemgau/achental/",
    "first_seen": "2026-11-09T16:14:00+00:00",
-   "pc": 2
-  },
-  "2392827080": {
-   "sid": 2392827080,
-   "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/grassau-giftkoeder-frau-entdeckt-verdaechtige-fleischabfaelle-94581690.html",
-   "title": "Giftköder in Grassau? Hundehalterin (66) entdeckt verdächtige Fleischabfälle",
-   "teaser": "Am Montag (9. November) sorgte Fleischabfall entlang der Eichetstraße in Grassau für Aufsehen. Eine Hundehalterin aus dem Landkreis Rosenheim hatte Giftköder vermutet und die Polizei alarmiert.",
-   "category": "",
-   "topic": "Region/Polizeimeldungen",
-   "plus": false,
-   "date": "2026-11-09T15:14:40+00:00",
-   "sec": "/chiemgau/polizeimeldungen/",
-   "first_seen": "2026-11-09T15:14:40+00:00",
    "pc": 2
   },
   "2838975544": {
