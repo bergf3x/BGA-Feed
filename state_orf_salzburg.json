@@ -1,10 +1,98 @@
 {
  "items": {
+  "559108406": {
+   "sid": 559108406,
+   "url": "https://salzburg.orf.at/stories/3383048/",
+   "title": "Austria Salzburg verlost Stadionnamen",
+   "teaser": "Auf der Suche nach Sponsoreinnahmen hat Fußball-Zweitligist SV Austria Salzburg am Mittwoch eine ungewöhnliche Aktion gestartet: Der Stadionname wird verlost, interessierte Unternehmen können sich ab sofort Lose kaufen.",
+   "category": "Sport",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T18:16:55+00:00",
+   "first_seen": "2026-12-09T18:16:55+00:00"
+  },
+  "3686578620": {
+   "sid": 3686578620,
+   "url": "https://salzburg.orf.at/stories/3383042/",
+   "title": "Skepsis zu zweitem verpflichtenden Kindergartenjahr",
+   "teaser": "Ein Ergebnis der Reformpartnerschaft – nämlich das zweite verpflichtende Kindergartenjahr – sorgt bei den Zuständigen in Salzburg für Skepsis. Für die Gemeinden sei die Umsetzung bereits im Herbst 2027 „eine große Herausforderung“.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T17:47:39+00:00",
+   "first_seen": "2026-12-09T17:47:39+00:00"
+  },
+  "2743360380": {
+   "sid": 2743360380,
+   "url": "https://salzburg.orf.at/stories/3383037/",
+   "title": "Mayr-Melnhof-Nachfolge in Jägerschaft neu geregelt",
+   "teaser": "Nach den Turbulenzen innerhalb der Salzburger Jägerschaft ist am Mittwoch ein neuer Kandidat als Nachfolger von Landesjägermeister Max Mayr-Melnhof vorgeschlagen worden. Klaus Gollhofer-Berger ist 55 Jahre alt und wohnt in Hallein-Rif (Tennengau)",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T17:14:55+00:00",
+   "first_seen": "2026-12-09T17:14:55+00:00"
+  },
+  "3372418226": {
+   "sid": 3372418226,
+   "url": "https://salzburg.orf.at/stories/3382924/",
+   "title": "Lawinen-Warnbericht wurde überarbeitet",
+   "teaser": "Der Wetterumschwung bringt in der Nacht auf Donnerstag teils ergiebigen Neuschnee in Salzburg. Damit steigt auch die Lawinengefahr auf „erheblich“. Gleichzeitig wurde das Lawinenwarnsystem überarbeitet, um es klarer verständlich zu machen.",
+   "category": "Wetter",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T16:11:00+00:00",
+   "first_seen": "2026-12-09T16:11:00+00:00"
+  },
+  "1776526431": {
+   "sid": 1776526431,
+   "url": "https://salzburg.orf.at/stories/3382998/",
+   "title": "Mehr Geschäfte in Altstadt-„Randzonen“",
+   "teaser": "Zufrieden mit der Entwicklung der Geschäfte in der Salzburger Altstadt ist der Altstadtverband. Vor allem in der „Randzone“ der Innenstadt sieht er einen Boom. In und rund um die Altstadt hätten sich heuer fast 80 neue Unternehmen angesiedelt, so der Verband: 30 gastronomische Betriebe und rund 50 G",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T15:10:50+00:00",
+   "first_seen": "2026-12-09T15:10:50+00:00"
+  },
+  "2316795284": {
+   "sid": 2316795284,
+   "url": "https://salzburg.orf.at/stories/3382993/",
+   "title": "Schwangere getreten: Freispruch",
+   "teaser": "Am Salzburger Landesgericht ist am Mittwoch ein 30-Jähriger freigesprochen worden. Ihm warf die Anklage vor, dass er seine am Boden liegende, schwangere Freundin in den Bauch getreten haben soll.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T14:12:27+00:00",
+   "first_seen": "2026-12-09T14:12:27+00:00"
+  },
+  "2112523318": {
+   "sid": 2112523318,
+   "url": "https://salzburg.orf.at/stories/3382894/",
+   "title": "Pflegebonus im Gesetz: Für SPÖ „voller Erfolg“",
+   "teaser": "Dass am Mittwoch der Ministerrat eine Gesetzesvorlage beschlossen hat, den Pflegebonus abzusichern, sieht die Salzburger SPÖ als „vollen Erfolg“ für sich. Die Proteste gegen die Streichung des Bonus durch die Salzburger Landesregierung im Vorjahr hätten Wirkung gezeigt.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T12:49:00+00:00",
+   "first_seen": "2026-12-09T12:49:00+00:00"
+  },
+  "2969144389": {
+   "sid": 2969144389,
+   "url": "https://salzburg.orf.at/stories/3382941/",
+   "title": "18-jähriger Alkolenker bei Unfall verletzt",
+   "teaser": "In der Nacht auf Mittwoch ist in Seekirchen-Mödlham (Flachgau) ein alkoholisierter 18-Jähriger mit seinem Auto in einem Waldstück gelandet. Der Flachgauer wurde dabei verletzt, seinen Probeführerschein musste er abgeben.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T11:25:13+00:00",
+   "first_seen": "2026-12-09T11:25:13+00:00"
+  },
   "712130951": {
    "sid": 712130951,
    "url": "https://salzburg.orf.at/stories/3382882/",
    "title": "Warnstreiks im Salzburger Handel",
-   "teaser": "Am Mittwoch gibt es im Salzburger Handel umfassende Warnstreiks. Der Schwerpunkt liegt in Hallein. Wegen eines geplanten Demonstrationszuges sind dort auch die Autobahnauf- und -abfahrt gesperrt.",
+   "teaser": "Am Mittwoch hat es im Salzburger Handel umfassende Warnstreiks gegeben. Der Schwerpunkt lag in Hallein (Tennengau). Wegen eines Demonstrationszuges war dort auch der Autobahnanschluss knapp zwei Stunden lang gesperrt.",
    "category": "Wirtschaft",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -14,8 +102,8 @@
   "1961915730": {
    "sid": 1961915730,
    "url": "https://salzburg.orf.at/stories/3382854/",
-   "title": "Sohn soll Vater um 60.000 Euro geprellt haben",
-   "teaser": "Ein Mann aus der Stadt Salzburg, der als Erwachsenenvertreter für seinen Vater tätig ist, muss sich am Mittwoch vor Gericht verantworten. Ihm wird vorgeworfen, fast 60.000 Euro des Vermögens seines Vaters nicht für diesen, sondern für sich selbst und seine Frau verwendet zu haben.",
+   "title": "Geld des Vaters veruntreut? Sohn freigesprochen",
+   "teaser": "Vom Vorwurf, dass er 60.000 Euro seines Vaters veruntreut haben soll, ist ein Mann aus der Stadt Salzburg am Mittwoch rechtskräftig freigesprochen worden. Der Sohn ist Erwachsenenvertreter seines Vaters. In diesem Fall wäre eine Privatanklage nötig, entschied das Gericht.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -70,7 +158,7 @@
    "sid": 336710884,
    "url": "https://salzburg.orf.at/stories/3382830/",
    "title": "Rauriser Literaturpreis: Vier Frauen nominiert",
-   "teaser": "Das Land Salzburg hat die Shortlist für den Rauriser Literaturpreis 2027 präsentiert und eines ist sicher: Eine Frau bekommt den begehrten Preis. Leh-Wei Liao, Janica Irina Madjar, Marlen Mairhofer und Sarah Wipauer schreiben alle erst seit Kurzem Romane.",
+   "teaser": "Das Land Salzburg hat die Shortlist für den Rauriser Literaturpreis 2027 präsentiert. Und eines ist sicher: Eine Frau wird den begehrten Preis bekommen. Leh-Wei Liao, Janica Irina Madjar, Marlen Mairhofer und Sarah Wipauer schreiben Romane – und alle erst seit Kurzem.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -351,94 +439,6 @@
    "plus": false,
    "date": "2026-12-05T13:00:00+00:00",
    "first_seen": "2026-12-05T13:00:00+00:00"
-  },
-  "2993098214": {
-   "sid": 2993098214,
-   "url": "https://salzburg.orf.at/stories/3382506/",
-   "title": "Skiopenings sorgen für deutlich mehr Gäste",
-   "teaser": "Mehrere Millionen Euro investieren Salzburgs Tourismusverbände heuer in ihre Skiopenings. Dazu gehören etwa Obertauern, Saalbach-Hinterglemm, Flachau oder Gastein. Dafür werden riesige Bühnen und Tribünen in den Skiorten errichtet. Trotz hoher Ticketpreise sind diese Events aber nicht kostendeckend.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-05T11:15:00+00:00",
-   "first_seen": "2026-12-05T11:15:00+00:00"
-  },
-  "2399520789": {
-   "sid": 2399520789,
-   "url": "https://salzburg.orf.at/stories/3382439/",
-   "title": "Land setzt stationären Lärmblitzer ein",
-   "teaser": "Das Land Salzburg will strenger gegen Tuner und ihre lauten Autos vorgehen. Zu diesem Zweck soll jetzt ein stationärer Lärmblitzer installiert werden. Offiziell zugelassen sind diese Blitzer noch nicht, deshalb wird beim Auslösen auch nicht automatisch gestraft.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-05T09:30:00+00:00",
-   "first_seen": "2026-12-05T09:30:00+00:00"
-  },
-  "2203068404": {
-   "sid": 2203068404,
-   "url": "https://salzburg.orf.at/stories/3382489/",
-   "title": "Fall von „Swatting“: Einsatz am Christkindlmarkt",
-   "teaser": "Der Cobraeinsatz nahe des Salzburger Christkindlmarkts am Freitag am Abend dürfte durch „Swatting“ ausgelöst worden sein. Swatting ist ein Phänomen aus den USA, dabei hetzen unbekannte Täter Sondereinheiten der Polizei vorsätzlich auf jemanden. Die Beamten sollen das Opfer dann während einer Liveübe",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-05T08:07:02+00:00",
-   "first_seen": "2026-12-05T08:07:02+00:00"
-  },
-  "1012954291": {
-   "sid": 1012954291,
-   "url": "https://salzburg.orf.at/stories/3382464/",
-   "title": "Firmen geben immer weniger für Weihnachtsfeiern aus",
-   "teaser": "Weihnachtsfeiern mit Sparmenu: Firmen geben im heurigen Advent bei den Weihnachtsfeiern für Speisen und Getränken deutlich weniger aus, berichten Salzburgs Wirte. Ein Trend, der sich seit Jahren wiederholt.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-05T05:00:00+00:00",
-   "first_seen": "2026-12-05T05:00:00+00:00"
-  },
-  "1506728832": {
-   "sid": 1506728832,
-   "url": "https://salzburg.orf.at/stories/3382470/",
-   "title": "Neue Gondelbahnen in Eben und Wagrain eröffnet",
-   "teaser": "Im Pongau sind am Freitag zwei neue Gondelbahnen eröffnet worden. Eine revitalisierte Gondel in Eben im Skigebiet Monte Popolo und eine neue 10er-Kabinenbahn in Wagrain sollen den Wintersportbetrieb optimieren.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-04T18:25:14+00:00",
-   "first_seen": "2026-12-04T18:25:14+00:00"
-  },
-  "524645754": {
-   "sid": 524645754,
-   "url": "https://salzburg.orf.at/stories/3382399/",
-   "title": "Landwirtschaftskammer beschloss Sparbudget",
-   "teaser": "Die Vollversammlung der Landwirtschaftskammer hat am Freitag im Heffterhof in Salzburg-Parsch ihr Sparbudget für das kommende Jahr beschlossen. 16 Millionen Euro soll es betragen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-04T16:59:07+00:00",
-   "first_seen": "2026-12-04T16:59:07+00:00"
-  },
-  "331373506": {
-   "sid": 331373506,
-   "url": "https://salzburg.orf.at/stories/3382407/",
-   "title": "Rupertuskreuz kehrt in DomQuartier zurück",
-   "teaser": "Knapp zwei Jahre ist das wertvolle Rupertuskreuz untersucht und restauriert worden, nun ist es wieder im Salzburger DomQuartier zu sehen. Das kunstvoll verzierte große Metallkreuz wird ab Samstag in einer neuen Sonderausstellung im Nordoratorium des Doms präsentiert.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-04T13:31:43+00:00",
-   "first_seen": "2026-12-04T13:31:43+00:00"
-  },
-  "213936433": {
-   "sid": 213936433,
-   "url": "https://salzburg.orf.at/stories/3382378/",
-   "title": "Würdigung der Stadt: 108.000 Euro zurückgegeben",
-   "teaser": "Giorgi Shavadze und Georgi Bolkvadze haben 108.000 Euro, die ihnen versehentlich ausgezahlt wurden, an die Salzburger Sparkasse zurückgegeben. Bürgermeister Bernhard Auinger (SPÖ) würdigte am Freitag ihre Ehrlichkeit mit einer Dankbarkeitsurkunde.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-04T13:00:00+00:00",
-   "first_seen": "2026-12-04T13:00:00+00:00"
   }
  }
 }
