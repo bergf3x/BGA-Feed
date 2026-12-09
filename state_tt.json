@@ -1,5 +1,55 @@
 {
  "items": {
+  "1030794": {
+   "sid": 1030794,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-erfolgreicher-saisonabschluss-boogiewoogietaenzer-angela-lex-und-christian-wagner-auf-platz-fuenf-_arid,1030794.html",
+   "title": "Erfolgreicher Saisonabschluss: Boogie-Woogie-Tänzer Angela Lex und Christian Wagner auf Platz fünf",
+   "teaser": "Das Boogie–Woogie-Tanzpaar Angela Lex (Grabenstätt) und Christian Wagner (Straubing) von den Dancin‘ Shoes Trostberg hat beim Weltcup-Finale im tschechischen Jihlava den fünften Platz ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-09T07:12:33+00:00"
+  },
+  "1030792": {
+   "sid": 1030792,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-aufholjagd-bleibt-ohne-lohn-handballer-des-sbc-traunstein-verlieren-gegen-raubling-mit-3132-_arid,1030792.html",
+   "title": "Aufholjagd bleibt ohne Lohn: Handballer des SBC Traunstein verlieren gegen Raubling mit 31:32",
+   "teaser": "Was für eine Dramatik! Im Nachholspiel der Handball-Bezirksliga 2 gegen den TuS Raubling lagen die Handballer des SB Chiemgau Traunstein meist in Rückstand, in der 56. Minute betrug ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-09T07:12:33+00:00"
+  },
+  "1030791": {
+   "sid": 1030791,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-wieningerlibellahallenturniere-bjunioren-des-tus-traunreut-erreichen-die-endrunde-_arid,1030791.html",
+   "title": "Wieninger-Libella-Hallenturniere: B-Junioren des TuS Traunreut erreichen die Endrunde",
+   "teaser": "Die Nachwuchsfußballer des SBC Traunstein haben ihren Heimvorteil genutzt: Bei den Wieninger-Libella-Hallenturnieren der E- und F-Junioren in der Landkreishalle haben sich die beiden ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-09T07:12:33+00:00"
+  },
+  "1030788": {
+   "sid": 1030788,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nussdorf_artikel,-antrittsbesuch-im-landkreis-wirtschaftsminister-tobias-gotthardt-zu-gast-bei-der-firma-eberl-_arid,1030788.html",
+   "title": "»Antrittsbesuch« im Landkreis: Wirtschaftsminister Tobias Gotthardt zu Gast bei der Firma Eberl",
+   "teaser": "Nußdorf – Der neue Bayerische Wirtschaftsminister Tobias Gotthardt, der nach dem Tod von Hubert Aiwanger seit 24. November im Amt ist, hatte einen seiner ersten Besuchstermine seit der ...",
+   "category": "Nußdorf",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-09T07:12:33+00:00"
+  },
+  "1030781": {
+   "sid": 1030781,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-sitzung-des-kreistags-reorganisation-des-kreisjugendamts-und-personelle-veraenderungen-_arid,1030781.html",
+   "title": "Sitzung des Kreistags: Reorganisation des Kreisjugendamts und personelle Veränderungen",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-09T07:12:33+00:00"
+  },
   "1030697": {
    "sid": 1030697,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/unterwoessen_artikel,-zwischen-gastfreundschaft-und-digitalisierung-200-teilnehmer-diskutieren-ueber-die-zukunft-des-touris-_arid,1030697.html",
@@ -500,26 +550,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-06T10:25:47+00:00"
   },
-  "1030178": {
-   "sid": 1030178,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-stadtwerke-erhoehen-strompreise-arbeitspreis-steigt-um-09-cent-pro-kilowattstunde-_arid,1030178.html",
-   "title": "Stadtwerke erhöhen Strompreise – Arbeitspreis steigt um 0,9 Cent pro Kilowattstunde",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-06T18:53:16+00:00"
-  },
-  "1030177": {
-   "sid": 1030177,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-landtagsabgeordneter-dr-martin-brunnhuber-aus-grabenstaett-steht-nun-an-der-spitze-des-bezirksverband-_arid,1030177.html",
-   "title": "Landtagsabgeordneter Dr. Martin Brunnhuber aus Grabenstätt steht nun an der Spitze des Bezirksverbands Oberbayern der Freien Wähler",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-05T20:32:31+00:00"
-  },
   "1030172": {
    "sid": 1030172,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-zuschuesse-fuer-oertliche-vereine-und-einrichtungen-finanzausschuss-des-marktgemeinderats-in-teisendor-_arid,1030172.html",
@@ -724,8 +754,8 @@
    "sid": 1029536,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-sbchandballer-gehen-erneut-leer-aus-kueblboeck-mit-sieben-treffern-bester-traunsteiner-_arid,1029536.html",
    "title": "SBC-Handballer gehen erneut leer aus – Küblböck mit sieben Treffern bester Traunsteiner",
-   "teaser": "Nach der ersten Saisonniederlage in der Bezirksliga 2 gegen Spitzenreiter SV Anzing III missglückte den Handballern des SB Chiemgau Traunstein die Wiedergutmachung gegen den Absteiger ...",
-   "category": "\"Bezirksligist unterliegt Bruckmühl - Küblböck mit sieben Treffern bester Traunsteiner\"",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-03T01:07:03+00:00"
@@ -995,36 +1025,6 @@
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-ordentliches-weltcupdebuet-fuer-voelker-inzeller-eisschnelllaeuferin-mischt-auch-in-obihiro-gut-mit-_arid,1028542.html",
    "title": "Ordentliches Weltcup-Debüt für Völker – Inzeller Eisschnellläuferin mischt auch in Obihiro gut mit",
    "teaser": "Mit ordentlichen Ergebnissen haben die Inzeller Eisschnellläufer den Weltcup in Obihiro in Japan abgeschlossen. Vor allem Gabriel Groß glänzte. Wie eine Woche zuvor in Peking wurde er ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-26T08:23:41+00:00"
-  },
-  "1028541": {
-   "sid": 1028541,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-radrennfahrerin-bachl-mit-neuem-team-staerken-ausbauen-und-von-erfahrenen-leuten-lernen-_arid,1028541.html",
-   "title": "Radrennfahrerin Bachl mit neuem Team: »Stärken ausbauen und von erfahrenen Leuten lernen«",
-   "teaser": "Die Inzellerin Julia Bachl wird im kommenden Jahr für das österreichische Team Tirol Women Cycling starten. Die 23-Jährige war zuletzt für das Team Liv-Uplus-Nwvg aus den Niederlanden ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-26T08:23:41+00:00"
-  },
-  "1028540": {
-   "sid": 1028540,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-gute-entwicklung-beim-heimischen-nachwuchsbiathleten-laesst-das-trainerteam-hoffen-_arid,1028540.html",
-   "title": "Gute Entwicklung beim heimischen Nachwuchs-Biathleten lässt das Trainerteam hoffen",
-   "teaser": "Mitte Dezember beginnt für die heimischen Nachwuchs-Biathleten die Saison mit Deutschland- und Bayerischem Schülercup. Die beiden Trainingsgruppen haben sich über den Sommer intensiv ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-26T08:23:41+00:00"
-  },
-  "1028539": {
-   "sid": 1028539,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-markus-kretz-ist-total-zufrieden-ottings-damentrainer-zieht-eine-positive-bilanz-_arid,1028539.html",
-   "title": "Markus Kretz ist »total zufrieden« – Ottings Damen-Trainer zieht eine positive Bilanz",
-   "teaser": "Noch einmal sind die Fußballerinnen in den höheren Klassen an diesem Wochenende gefordert. Mit dem 11. Spieltag wird sowohl in der Bezirksoberliga als auch in der Bezirksliga 1 die ...",
    "category": "Regionalsport TS",
    "plus": false,
    "topic": "Sport/Sport aus der Region",

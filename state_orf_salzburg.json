@@ -1,5 +1,38 @@
 {
  "items": {
+  "712130951": {
+   "sid": 712130951,
+   "url": "https://salzburg.orf.at/stories/3382882/",
+   "title": "Warnstreiks im Salzburger Handel",
+   "teaser": "Am Mittwoch gibt es im Salzburger Handel umfassende Warnstreiks. Der Schwerpunkt liegt in Hallein. Wegen eines geplanten Demonstrationszuges sind dort auch die Autobahnauf- und -abfahrt gesperrt.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T05:14:09+00:00",
+   "first_seen": "2026-12-09T05:14:09+00:00"
+  },
+  "1961915730": {
+   "sid": 1961915730,
+   "url": "https://salzburg.orf.at/stories/3382854/",
+   "title": "Sohn soll Vater um 60.000 Euro geprellt haben",
+   "teaser": "Ein Mann aus der Stadt Salzburg, der als Erwachsenenvertreter für seinen Vater tätig ist, muss sich am Mittwoch vor Gericht verantworten. Ihm wird vorgeworfen, fast 60.000 Euro des Vermögens seines Vaters nicht für diesen, sondern für sich selbst und seine Frau verwendet zu haben.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T05:00:00+00:00",
+   "first_seen": "2026-12-09T05:00:00+00:00"
+  },
+  "3269123953": {
+   "sid": 3269123953,
+   "url": "https://salzburg.orf.at/stories/3382879/",
+   "title": "Integrationsleitbild wird demnächst umgesetzt",
+   "teaser": "Die Umsetzung des neuen Integrationsleitbildes des Landes befinde sich in der Zielgeraden. Es folge dem Prinzip des Förderns und Forderns, erklärte die ressortzuständige Landeshauptfrau-Stellvertreterin Marlene Svazek (FPÖ).",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-09T05:00:00+00:00",
+   "first_seen": "2026-12-09T05:00:00+00:00"
+  },
   "3657663495": {
    "sid": 3657663495,
    "url": "https://salzburg.orf.at/stories/3382868/",
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-04T13:00:00+00:00",
    "first_seen": "2026-12-04T13:00:00+00:00"
-  },
-  "337195591": {
-   "sid": 337195591,
-   "url": "https://salzburg.orf.at/stories/3382369/",
-   "title": "Hunderte Saisonarbeitskräfte fehlen",
-   "teaser": "Seit 1. Dezember gilt in Österreich eine neue Kontingentverordnung für Saisonniers. Sie soll eine flexiblere Verteilung der verfügbaren Arbeitskräfte ermöglichen. In der Tourismus- und Freizeitwirtschaft gibt es weiterhin Kritik: Vor allem in Westösterreich fehlen hunderte Saisonarbeitskräfte. Auch ",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-04T11:45:48+00:00",
-   "first_seen": "2026-12-04T11:45:48+00:00"
-  },
-  "2300496807": {
-   "sid": 2300496807,
-   "url": "https://salzburg.orf.at/stories/3382347/",
-   "title": "Ex-Landespolitiker Schnöll wechselt zu Mateschitz",
-   "teaser": "Der ehemalige Landeshauptmann-Stellvertreter und Verkehrs-, Kultur- und Tourismus-Referent Stefan Schnöll hat einen neuen Job. Red Bull-Boss Mark Mateschitz holt den 38 jährigen Ex-ÖVP-Mann für die gesamten Kunst- und Kultur-Agenden in der Mateschitz-Gruppe.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-04T11:24:21+00:00",
-   "first_seen": "2026-12-04T11:24:21+00:00"
-  },
-  "177092388": {
-   "sid": 177092388,
-   "url": "https://salzburg.orf.at/stories/3382285/",
-   "title": "Mutter erhebt schwere Vorwürfe gegen Tauernklinikum",
-   "teaser": "Schwere Vorwürfe gegen das Tauernklinikum Zell am See (Pinzgau) erhebt eine Pinzgauer Mutter, deren Sohn nach einer komplikationsreichen Geburt lebenslang beeinträchtigt ist. Die Eltern klagten und wollten bei dem Prozess am Landesgericht eine halbe Million Euro Schadenersatz. Eine Entscheidung fiel",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-04T11:13:00+00:00",
-   "first_seen": "2026-12-04T11:13:00+00:00"
   }
  }
 }
