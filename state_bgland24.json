@@ -1,5 +1,506 @@
 {
  "items": {
+  "2873818034": {
+   "sid": 2873818034,
+   "url": "https://www.bgland24.de/bayern/warngau-fotos-und-bilder-vom-polizeieinsatz-auf-der-b318-am-10-dezember-94633567.html",
+   "title": "Polizeieinsatz auf B318 bei Oberwarngau",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1064631586": {
+   "sid": 1064631586,
+   "url": "https://www.bgland24.de/politik/eu-kommission-vonderleyen-kommissare-2024-kommission-neu-europaeische-union-fotos-ueberblick-zr-93435075.html",
+   "title": "Promis, Premieren und Problemfälle: Das ist Ursula von der Leyens neue EU-Kommission",
+   "teaser": "",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1741122539": {
+   "sid": 1741122539,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/rosenheims-jugendbeirat-sorge-vor-der-afd-kampf-gegen-rechts-94620374.html",
+   "title": "Sorge vor der AfD: Wie Rosenheimer Jugendliche gegen den Rechtsruck kämpfen wollen",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "2733906436": {
+   "sid": 2733906436,
+   "url": "https://www.bgland24.de/welt/wissen/neues-abnehmmittel-koennte-das-staerkste-abnehmmedikament-sein-das-wir-haben-zr-94633361.html",
+   "title": "Experte: Neues Abnehmmittel könnte „das stärkste Abnehmmedikament sein, das wir haben“",
+   "teaser": "",
+   "category": "",
+   "topic": "Nachrichten/Welt",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "2145557864": {
+   "sid": 2145557864,
+   "url": "https://www.bgland24.de/welt/wissen/nancy-grace-roman-teleskop-nasa-mir-kamen-ein-wenig-die-traenen-erste-bilder-zr-94633174.html",
+   "title": "„Mir kamen ein wenig die Tränen“: Erste Bilder des neuen NASA-Teleskops",
+   "teaser": "",
+   "category": "",
+   "topic": "Nachrichten/Welt",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "3816266674": {
+   "sid": 3816266674,
+   "url": "https://www.bgland24.de/wirtschaft/ki-cyberangriffe-fed-chef-warnt-vor-gefahr-fuers-finanzsystem-zr-94632413.html",
+   "title": "„Wir haben allen Grund zur Sorge“: Fed-Chef Warsh warnt vor KI-Angriffen auf das Finanzsystem",
+   "teaser": "",
+   "category": "",
+   "topic": "Nachrichten/Wirtschaft",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "2348495887": {
+   "sid": 2348495887,
+   "url": "https://www.bgland24.de/bayern/landkreis-muehldorf/erharting-diskussion-zur-zukunft-der-pflegeversicherung-94627354.html",
+   "title": "Pflegeversicherung vor dem Kollaps: CSU-Politikerin Staffer gibt in Erharting Fehler der Politik zu",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Mühldorf",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "773346014": {
+   "sid": 773346014,
+   "url": "https://www.bgland24.de/wintersport/biathlon/biathlon-furiose-kink-rettet-dsv-damen-pleite-fuer-hettich-walz-zr-94631047.html",
+   "title": "Biathlon: Furiose Kink rettet DSV-Damen – Pleite für Tannheimer und Hettich-Walz",
+   "teaser": "",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1072255213": {
+   "sid": 1072255213,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/fotos-einsatz-am-karolinengymnasium-in-rosenheim-am-10-dezember-2026-94632362.html",
+   "title": "Einsatz am Karolinen-Gymnasium in Rosenheim am 10. Dezember 2026",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1786346283": {
+   "sid": 1786346283,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/bezirk-oberbayern-beschliesst-milliarden-rekordhaushalt-94632471.html",
+   "title": "Rekordetat von 3,3 Milliarden Euro: Bezirk Oberbayern senkt Umlage für Kommunen",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1969356886": {
+   "sid": 1969356886,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/fotos-die-weihnachtsbeleuchtung-von-familie-krizanac-aus-rosenheim-94094793.html",
+   "title": "Die Weihnachtsbeleuchtung von Familie Krizanac aus Rosenheim im Detail",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "2478154310": {
+   "sid": 2478154310,
+   "url": "https://www.bgland24.de/bayern/weihnachtsbeleuchtung-wer-hat-die-schoenste-in-der-region-94624360.html",
+   "title": "Weihnachtsbeleuchtung: Wer hat die schönste in der Region?",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "200975081": {
+   "sid": 200975081,
+   "url": "https://www.bgland24.de/leben/tiere/katze-nimmt-vogel-ins-visier-doch-ein-welpe-funkt-dazwischen-video-verhalten-jagd-zr-94631764.html",
+   "title": "Viraler Netz-Hit: Katze schleicht sich an Vogel heran – doch ein süßer Störenfried crasht die Jagd",
+   "teaser": "",
+   "category": "",
+   "topic": "Nachrichten/Leben",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "3029297812": {
+   "sid": 3029297812,
+   "url": "https://www.bgland24.de/bayern/fotos-grosseinsatz-in-bodenkirchen-am-donnerstag-10-dezember-94633020.html",
+   "title": "Großeinsatz in Bodenkirchen am Donnerstag (10. Dezember)",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "432870072": {
+   "sid": 432870072,
+   "url": "https://www.bgland24.de/bayern/landkreis-muehldorf/fotos-unfall-auf-der-a94-richtung-passau-am-donnerstag-10-dezember-94632551.html",
+   "title": "Unfall auf der A94 Richtung Passau am Donnerstag (10. Dezember)",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Mühldorf",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1498139651": {
+   "sid": 1498139651,
+   "url": "https://www.bgland24.de/sport/beinschuss/jugendfussball/schonstett-vogtareuth-bringen-maedchenfussball-in-der-region-voran-94632879.html",
+   "title": "SG Schonstett/Vogtareuth geht weiteren Schritt zur Förderung des Mädchenfußballs in der Region",
+   "teaser": "",
+   "category": "",
+   "topic": "Sport",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1053596858": {
+   "sid": 1053596858,
+   "url": "https://www.bgland24.de/politik/spd-machtkampf-klingbeil-wirbt-um-bovenschulte-gegen-heil-zr-94633517.html",
+   "title": "Machtkampf alter Rivalen: Klingbeil schmiedet Geheimpakt gegen Heil – mit Überraschungskandidat",
+   "teaser": "Im Machtkampf um den SPD-Vorsitz eskaliert die Rivalität: Lars Klingbeil will Hubertus Heil offenbar verhindern und wirbt um Bremens Bürgermeister Andreas Bovenschulte.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-12-10T21:04:51+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T21:04:51+00:00"
+  },
+  "3356853769": {
+   "sid": 3356853769,
+   "url": "https://www.bgland24.de/bayern/warngau-polizeieinsatz-auf-b318-bundesstrasse-gesperrt-94633519.html",
+   "title": "Polizeieinsatz bei Oberwarngau: Bundesstraße gesperrt – Hintergründe weitgehend unklar",
+   "teaser": "Am Donnerstag (10. Dezember) lief bei Oberwarngau ein größerer Polizeieinsatz an, weshalb auch die B318 gesperrt werden musste. Die Hintergründe sind noch weitgehend unklar.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-10T20:15:05+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T20:15:05+00:00"
+  },
+  "1342772089": {
+   "sid": 1342772089,
+   "url": "https://www.bgland24.de/politik/von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren-zr-94633488.html",
+   "title": "„Zeit, mich etwas anderem zuzuwenden“: Ursula von der Leyen hört 2029 als EU-Chefin auf",
+   "teaser": "Die Entscheidung scheint gefallen: Kommissionschefin Ursula von der Leyen will keine dritte Amtszeit. Sie kündigte an, sich 2029 vom Top-Posten zurückzuziehen.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-12-10T20:03:03+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T20:03:03+00:00"
+  },
+  "458074457": {
+   "sid": 458074457,
+   "url": "https://www.bgland24.de/sport/eishockey/starbulls-rosenheim/del2-rosenheims-louis-mueller-weckt-erinnerungen-an-papa-robert-94633080.html",
+   "title": "Knapp 26 Jahre nach Papa Robert: Louis Müller debütiert für Rosenheim – und weckt Erinnerungen",
+   "teaser": "Louis Müller feierte in Dresden ein emotionales Debüt. Mit der „80 plus eins“ auf dem Rücken feierte er dabei seinen ersten Sieg. Ein besonderes Erlebnis für den 19-Jährigen, das Erinnerungen an seinen Vater weckt.",
+   "category": "",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-10T18:30:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T18:30:00+00:00"
+  },
+  "3070585458": {
+   "sid": 3070585458,
+   "url": "https://www.bgland24.de/bayern/kritische-lawinenlage-in-den-alpen-und-der-region-experten-raten-zu-grosser-vorsicht-94633425.html",
+   "title": "Kritische Lawinenlage in den Alpen und der Region: Experten raten zu großer Vorsicht",
+   "teaser": "Viel Neuschnee und eine instabile Schneedecke sorgen in den nächsten Tagen für hohe Lawinengefahr in den bayerischen Bergen.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-10T18:00:34+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T18:00:34+00:00"
+  },
+  "3643997830": {
+   "sid": 3643997830,
+   "url": "https://www.bgland24.de/sport/fussball/kompassmodell-kommt-regionalligisten-wohl-mit-dfb-einig-zr-94633359.html",
+   "title": "Kompassmodell kommt: Regionalligisten wohl mit DFB einig",
+   "teaser": "Die Regionalverbände und das DFB-Präsidium haben sich auf ein angepasstes Modell geeinigt. Dieses soll die Streitereien rund um die Aufsteiger in die 3. Liga beenden.",
+   "category": "",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-10T17:11:56+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T17:11:56+00:00"
+  },
+  "128896417": {
+   "sid": 128896417,
+   "url": "https://www.bgland24.de/bgland/region-traunstein/traunstein-ort29586/traunstein-traunreut-masseur-wegen-missbrauch-und-vergewaltigung-weiter-vor-gericht-94632953.html",
+   "title": "„Bin ein seriöser Mensch aus gehobener Familie“: Masseur wegen Missbrauchs weiter vor Gericht",
+   "teaser": "Je länger der Prozess dauert, umso enger wird es für einen Masseur vor Gericht: Er soll Patientinnen in Traunreut und Traunstein sexuell missbraucht haben. Auch eine Vergewaltigung ist angeklagt. Jetzt sagten die nächsten Zeuginnen, unter anderem frühere Arbeitskolleginnen, aus – und wirre Briefe au",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": false,
+   "date": "2026-12-10T16:12:00+00:00",
+   "sec": "/bgland/region-traunstein/",
+   "first_seen": "2026-12-10T16:12:00+00:00"
+  },
+  "3679043708": {
+   "sid": 3679043708,
+   "url": "https://www.bgland24.de/bayern/skelett-im-ebersberger-forst-wer-ist-der-tote-der-vor-zehn-jahren-dort-gefunden-wurde-94632512.html",
+   "title": "Unbekannter Toter im Ebersberger Forst – Polizei veröffentlicht Zeichnung und Fahndungsaufruf",
+   "teaser": "Seit 2016 ermittelt die Polizei zum Fund eines männlichen Skeletts im Ebersberger Forst – ohne Ergebnis. Nun erneuert sie ihren Fahndungsaufruf und sucht Hinweise zur Identität des Toten. Wurde der Mann aus dem Forst Opfer einer Gewalttat?",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-10T16:10:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T16:10:00+00:00"
+  },
+  "2050203012": {
+   "sid": 2050203012,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/residenz-winkler-in-aschau-meldet-insolvenz-an-so-geht-es-weiter-94633043.html",
+   "title": "Schock in Aschau: „Residenz Winkler“ insolvent – Wie es mit Luxushotel und Sterneküche weitergeht",
+   "teaser": "Schock in Aschau im Chiemgau: Die „Residenz Winkler“ hat Insolvenz angemeldet. Bürgermeister und Tourismuschef sind bestürzt. Der erbitterte Erbstreit erschüttert nun auch die berühmte Residenz. Wie es mit Sterneküche und Luxushotel weitergeht.",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "2026-12-10T16:07:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T16:07:00+00:00"
+  },
+  "2476962113": {
+   "sid": 2476962113,
+   "url": "https://www.bgland24.de/welt/news/schock-vor-weihnachten-luxushotel-in-den-alpen-schliesst-gaeste-warten-auf-geld-94633070.html",
+   "title": "Luxushotel in den Alpen macht plötzlich dicht – Urlauber bangen um Tausende Euro",
+   "teaser": "Der Skiurlaub über Weihnachten oder Silvester war längst gebucht, teilweise wurden Tausende Euro angezahlt. Doch ein Fünf-Sterne-Hotel in den italienischen Alpen schließt völlig überraschend. Warum, weiß offenbar nicht einmal der Tourismusverband.",
+   "category": "",
+   "topic": "Nachrichten/Welt",
+   "plus": false,
+   "date": "2026-12-10T16:05:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T16:05:00+00:00"
+  },
+  "1510888690": {
+   "sid": 1510888690,
+   "url": "https://www.bgland24.de/bgland/region-berchtesgaden/berchtesgaden-ort28361/obersalzberg-hitler-karikaturen-von-achim-greser-94632279.html",
+   "title": "Darf man über Hitler lachen? „Titanic“-Karikaturen am Obersalzberg loten Grenzen des Humors aus",
+   "teaser": "In Berchtesgaden hat die Dokumentation Obersalzberg eine Schau mit Hitler-Karikaturen von Achim Greser eröffnet. Die Ausstellung ist aus einem kleinen Bürowunsch entstanden – wo die Grenzen des Humors liegen, beschäftigt dort nun die Besucher.",
+   "category": "",
+   "topic": "Region/Berchtesgaden",
+   "plus": true,
+   "date": "2026-12-10T16:03:00+00:00",
+   "sec": "/bgland/region-berchtesgaden/",
+   "pc": 2,
+   "first_seen": "2026-12-10T16:03:00+00:00"
+  },
+  "2150831820": {
+   "sid": 2150831820,
+   "url": "https://www.bgland24.de/bayern/landkreis-muehldorf/wasserstoff-zug-brb-bricht-test-ab-neustart-in-muehldorf-94630108.html",
+   "title": "BRB bricht Versuch mit Wasserstoff-Zug ab: Doch Neustart steht bevor – auf Mühldorfer Strecke",
+   "teaser": "Zwei Jahre lang testete die BRB den Wasserstoffzug – nun zieht sie vorzeitig den Stecker. Über die Gründe schweigt das Unternehmen, doch die Probleme sind kein Geheimnis. Jetzt startet das Projekt bei Mühldorf neu. Doch auch dort läuft nicht alles nach Plan.",
+   "category": "",
+   "topic": "Bayern/Mühldorf",
+   "plus": false,
+   "date": "2026-12-10T16:02:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T16:02:00+00:00"
+  },
+  "1022230333": {
+   "sid": 1022230333,
+   "url": "https://www.bgland24.de/bayern/schoenberg-kollegin-soll-in-kaffee-gespuckt-haben-anzeige-94633066.html",
+   "title": "Ekel-Alarm am Arbeitsplatz in Bayern: Frau (56) zeigt jüngere Kollegin an",
+   "teaser": "Ein Kaffee am Arbeitsplatz sorgt in Niederbayern für einen ungewöhnlichen Polizeifall. Eine 56-Jährige erfährt, was ihre jüngere Kollegin mit ihrem Getränk gemacht haben soll – und erstattet Anzeige.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-10T16:00:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T16:00:00+00:00"
+  },
+  "733907958": {
+   "sid": 733907958,
+   "url": "https://www.bgland24.de/bgland/polizeimeldungen/unfall-bei-grassau-fahrer-fluechtet-nach-zusammenstoss-94633115.html",
+   "title": "Unfall bei Grassau: Fahrer flüchtet nach Zusammenstoß",
+   "teaser": "Nach einem Unfall auf der St2096 bei Grassau fuhr ein unbekannter Fahrer weiter. Die Polizei sucht Zeugen.",
+   "category": "",
+   "topic": "Region/Polizeimeldungen",
+   "plus": false,
+   "date": "2026-12-10T15:47:48+00:00",
+   "sec": "/bgland/",
+   "first_seen": "2026-12-10T15:47:48+00:00"
+  },
+  "1545901060": {
+   "sid": 1545901060,
+   "url": "https://www.bgland24.de/wintersport/biathlon/biathlon-im-liveticker-sprint-der-herren-am-freitag-zr-94633090.html",
+   "title": "Biathlon im Liveticker: Drei können planen – Drei müssen sich beweisen",
+   "teaser": "Der Weltcup 2026/27 im Biathlon wird am Freitag fortgesetzt. Im französischen Le Grand-Bornand steht ein Sprint der Herren auf dem Programm. chiemgau24.de ist im Liveticker dabei.",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "2026-12-10T15:39:51+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T15:39:51+00:00"
+  },
+  "308863161": {
+   "sid": 308863161,
+   "url": "https://www.bgland24.de/bayern/landkreis-traunstein/vollsperrung-aufgehoben-strasse-zwischen-hassmoning-und-truchtlaching-wieder-freigegeben-94633010.html",
+   "title": "Vollsperrung aufgehoben: Straße zwischen Haßmoning und Truchtlaching wieder freigegeben",
+   "teaser": "Die Straße zwischen Haßmoning und Truchtlaching ist ab sofort wieder befahrbar. Der erste Bauabschnitt wurde eine Woche früher fertig als geplant.",
+   "category": "",
+   "topic": "Bayern/Traunstein",
+   "plus": false,
+   "date": "2026-12-10T15:10:58+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T15:10:58+00:00"
+  },
+  "121348005": {
+   "sid": 121348005,
+   "url": "https://www.bgland24.de/politik/afd-antrag-in-sachsen-anhalt-aus-fuer-rundfunkstaatsvertraege-94632848.html",
+   "title": "Vorstoß in Magdeburg: AfD beantragt Kündigung der Rundfunkstaatsverträge",
+   "teaser": "Im Landtag von Sachsen-Anhalt steht eine brisante Debatte über die Zukunft des öffentlich-rechtlichen Rundfunks bevor: Die AfD-Fraktion drängt auf einen Ausstieg aus den gemeinsamen Ländervereinbarungen – doch ein Beschluss allein hätte noch keine unmittelbaren Folgen.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-12-10T14:16:57+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T14:16:57+00:00"
+  },
+  "2544662249": {
+   "sid": 2544662249,
+   "url": "https://www.bgland24.de/bayern/kontrolle-eskaliert-junge-frau-18-beisst-bundespolizisten-in-den-hintern-94632725.html",
+   "title": "Kontrolle eskaliert: Junge Frau (18) beißt Bundespolizisten in den Hintern",
+   "teaser": "Ein Einsatz der Bundespolizei am Bahnhof Siegelsdorf endete mit mehreren Ermittlungsverfahren. Eine 18-Jährige und ihr Begleiter sollen erheblichen Widerstand geleistet haben.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-10T14:00:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T14:00:00+00:00"
+  },
+  "1605628954": {
+   "sid": 1605628954,
+   "url": "https://www.bgland24.de/bgland/region-salzburg/ein-stadionname-fuer-500-euro-kuriose-lotterie-in-salzburg-macht-es-moeglich-94632723.html",
+   "title": "Ein Stadionname für 500 Euro? Kuriose Lotterie in Salzburg macht es möglich",
+   "teaser": "Eine Profi-Fußball-Arena mit dem eigenen Namen – in Salzburg ist das in Kürze und mit einer gehörigen Portion Glück möglich. Der SV Austria verlost die Namensrechte für das erste Halbjahr 2027.",
+   "category": "",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-10T13:55:00+00:00",
+   "sec": "/bgland/region-salzburg/",
+   "first_seen": "2026-12-10T13:55:00+00:00"
+  },
+  "916266027": {
+   "sid": 916266027,
+   "url": "https://www.bgland24.de/wirtschaft/bundestag-beschliesst-neue-regeln-fuer-wind-und-solarstrom-zr-94632759.html",
+   "title": "Bundestag beschließt neue Regeln für Wind- und Solarstrom",
+   "teaser": "Nach monatelangem Hin und Her hat der Bundestag neue Vorgaben für Wind- und Solarstrom beschlossen. Änderungen gibt es unter anderem für Windpark-Projekte im Süden und bei Netzengpässen.",
+   "category": "",
+   "topic": "Nachrichten/Wirtschaft",
+   "plus": false,
+   "date": "2026-12-10T13:52:26+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T13:52:26+00:00"
+  },
+  "1024345": {
+   "sid": 1024345,
+   "url": "https://www.bgland24.de/wintersport/skispringen/skispringen-im-liveticker-teamspringen-der-herren-am-freitag-zr-94632709.html",
+   "title": "Skispringen im Liveticker: Erstes Teamspringen der Saison – Chance und Risiko",
+   "teaser": "Der Weltcup 2026/27 im Skispringen wird am Freitag fortgesetzt. Dann steht in Titisee-Neustadt ein Teamspringen der Herren an. chiemgau24.de ist im Liveticker dabei.",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "2026-12-10T13:32:48+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T13:32:48+00:00"
+  },
+  "354100376": {
+   "sid": 354100376,
+   "url": "https://www.bgland24.de/politik/sachsen-anhalts-finanzminister-erlaesst-haushaltssperre-zr-94632590.html",
+   "title": "Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
+   "teaser": "Einen Tag nach seiner Amtsübernahme hat Sachsen-Anhalts neuer Finanzminister Kurth eine Haushaltssperre verhängt. Das hat massive Auswirkungen.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-12-10T12:48:06+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T12:48:06+00:00"
+  },
+  "2599069048": {
+   "sid": 2599069048,
+   "url": "https://www.bgland24.de/politik/machtwechsel-in-israel-gadi-eisenkot-vor-abstimmung-zr-94632560.html",
+   "title": "Machtwechsel in Israel: Eisenkot löst Netanjahu ab – Merz und Trump reagieren",
+   "teaser": "In Jerusalem kommt es zum Machtwechsel. Gadi Eisenkot löst Benjamin Netanjahu als Ministerpräsident ab – mit Folgen für Gaza, Libanon und den Westen.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-12-10T12:35:55+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T12:35:55+00:00"
+  },
+  "2180492682": {
+   "sid": 2180492682,
+   "url": "https://www.bgland24.de/bayern/angriff-in-bayern-schwer-verletzter-lkw-fahrer-faehrt-100-km-94632425.html",
+   "title": "Nach Angriff in Bayern: Schwerstverletzter Lkw-Fahrer fährt noch 100 Kilometer weiter",
+   "teaser": "Ein Streit zwischen zwei Lkw-Fahrern im oberfränkischen Wunsiedel hat dramatische Folgen: Ein 62-Jähriger schwebt nach einer mutmaßlichen Attacke in Lebensgefahr. Gegen seinen Kollegen erging bereits Haftbefehl.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-10T12:32:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T12:32:00+00:00"
+  },
+  "3646987816": {
+   "sid": 3646987816,
+   "url": "https://www.bgland24.de/bayern/busunfall-in-obernzell-buergermeister-reagiert-mit-ruehrenden-worten-94632243.html",
+   "title": "Nach schwerem Busunfall in Obernzell – Bürgermeister reagiert mit rührenden Worten",
+   "teaser": "Nach dem schweren Schulbusunfall in Obernzell in Niederbayern am Mittwoch (9. Dezember) bei dem viele Kinder verletzt wurden, hat Bürgermeister Stefan Liebl in emotionalen Worten Stellung bezogen.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-10T12:30:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T12:30:00+00:00"
+  },
+  "639541808": {
+   "sid": 639541808,
+   "url": "https://www.bgland24.de/wirtschaft/volkswagen-bietet-bis-zu-50-000-euro-bonus-fuer-freiwillige-aufhebungsvertraege-zr-94632545.html",
+   "title": "VW macht Tempo beim Stellenabbau: Bis zu 50.000 Euro extra für frühe Abschiede",
+   "teaser": "VW will in Deutschland kurzfristig rund 7.500 Stellen abbauen. Dabei setzt der Konzern auf finanzielle Anreize. Austritte setzen eine Einigung voraus.",
+   "category": "",
+   "topic": "Nachrichten/Wirtschaft",
+   "plus": false,
+   "date": "2026-12-10T12:28:58+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T12:28:58+00:00"
+  },
+  "1924384282": {
+   "sid": 1924384282,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/herzenswunsch-von-wasserburgerin-maria-stechers-87-geht-in-erfuellung-94632429.html",
+   "title": "Zu Besuch in Reit im Winkl – Maria Stechers (87) Herzenswunsch geht in Erfüllung",
+   "teaser": "Noch einmal auf die Winklmoosalm – das war der große Herzenswunsch von Maria Stecher aus Wasserburg. Die Malteser machten es möglich.",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "2026-12-10T12:28:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T12:28:00+00:00"
+  },
   "1576300623": {
    "sid": 1576300623,
    "url": "https://www.bgland24.de/deutschland/fotos-schwerer-feuerunfall-auf-b32-bei-ravensburg-am-09-dezember-94631701.html",
@@ -14,8 +515,8 @@
   "713565544": {
    "sid": 713565544,
    "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/grosseinsatz-am-karolinengymnasium-in-rosenheim-reizgas-im-schulgebaeude-versprueht-94632269.html",
-   "title": "Großeinsatz am Karolinengymnasium in Rosenheim: Reizgas im Schulgebäude versprüht",
-   "teaser": "",
+   "title": "Pfefferspray in Toilette versprüht: Zwei Schüler zur Untersuchung im Klinikum Rosenheim",
+   "teaser": "Rosenheim – Zahlreiche Rettungskräfte, Feuerwehr und die Polizei wurden am Donnerstagvormittag (10. Dezember) zum Karolinen-Gymnasium alarmiert.",
    "category": "",
    "topic": "Bayern/Rosenheim",
    "plus": false,
@@ -289,11 +790,23 @@
    "sec": "/",
    "first_seen": "2026-12-10T07:30:54+00:00"
   },
+  "219745066": {
+   "sid": 219745066,
+   "url": "https://www.bgland24.de/politik/kein-weihnachtsfrieden-fuer-siegmund-auf-der-berliner-buehne-zr-94631774.html",
+   "title": "Kein Weihnachtsfrieden für Siegmund auf der Berliner Bühne",
+   "teaser": "Zwei Tage nach seiner Wahl tritt der AfD-Regierungschef erstmals auf der Berliner Bühne auf. Vor Beginn der Ministerpräsidentenkonferenz inszeniert er sich - und stößt auf viel Ablehnung.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-12-10T07:30:54+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-10T07:30:54+00:00"
+  },
   "1739939818": {
    "sid": 1739939818,
    "url": "https://www.bgland24.de/bayern/wilderer-schiesst-auf-gams-und-haut-ab-verwesung-am-lebendigen-leib-tierquaelerei-mittenwald-94631242.html",
    "title": "Gräueltat in Bayerns Alpen: Wilderer schießt auf Gams und haut ab – Verwesung am lebendigen Leib",
-   "teaser": "Oberhalb der Bundeswehr-Kasernen von Mittenwald entdeckt ein Jäger eine Gams mit heraus hängendem Vormagen und auf 14 Kilogramm abgemagert. Das sichergestellte Projektil wird nun vom Landeskriminalamt untersucht.",
+   "teaser": "",
    "category": "",
    "topic": "Bayern",
    "plus": false,
@@ -305,7 +818,7 @@
    "sid": 3330680402,
    "url": "https://www.bgland24.de/bayern/rueckruf-bei-traditionshersteller-aus-bayern-diese-lebkuchen-koennen-plastik-enthalten-94631735.html",
    "title": "Ausgerechnet vor Weihnachten: Bayerische Traditionsfirma ruft Lebkuchen zurück",
-   "teaser": "Ausgerechnet kurz vor Weihnachten muss ein bekannter Traditionshersteller aus Bayern zwei Lebkuchensorten zurückrufen. In den Süßigkeiten könnte ein Kunststoffteil stecken. Welche Packungen betroffen sind und was Käufer jetzt tun sollten.",
+   "teaser": "",
    "category": "",
    "topic": "Bayern",
    "plus": false,
@@ -329,7 +842,7 @@
    "sid": 2168512908,
    "url": "https://www.bgland24.de/welt/news/narooma-toedlicher-hai-angriff-in-australien-surfer-von-weissem-hai-erwischt-94631673.html",
    "title": "Fürchterlicher Angriff am Traumstrand: Weißer Hai reißt Surfer Philipp (†22) ins Meer – tot",
-   "teaser": "Tödliche Attacke am Traumstrand: In Australien ist ein begabter Surfer von einem Hai ins Meer gerissen und getötet worden. Die Ermittlungen laufen.",
+   "teaser": "",
    "category": "",
    "topic": "Nachrichten/Welt",
    "plus": false,
@@ -341,7 +854,7 @@
    "sid": 1587040543,
    "url": "https://www.bgland24.de/deutschland/kreuzfahrt-schock-vor-weihnachten-tui-streicht-zwei-beliebte-urlaubsinseln-94631671.html",
    "title": "„Mein Schiff 3“ ändert Weihnachts-Kreuzfahrt – zwei Traumziele fallen weg",
-   "teaser": "Weihnachten und Silvester auf hoher See, anschließend Sonne auf den Kanaren: Darauf hatten sich die Gäste der „Mein Schiff 3“ gefreut. Doch nach einer Havarie muss TUI Cruises die Route erheblich ändern. Gleich zwei beliebte Inseln fallen aus.",
+   "teaser": "",
    "category": "",
    "topic": "Nachrichten/Deutschland",
    "plus": false,
@@ -353,7 +866,7 @@
    "sid": 3675259598,
    "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/rosenheim-stau-nach-blockabfertigung-a9-und-a93-dicht-94631228.html",
    "title": "Stau-Horror um Rosenheim: Autobahnen nach Blockabfertigung dicht – wie die Polizei reagierte",
-   "teaser": "Brutaler Stau in der Region Rosenheim: Weil die Österreicher am Mittwoch (9. Dezember) mal wieder die Blockabfertigung durchführten, legte der Rückstau von der Grenze den Verkehr rund um das Inntaldreieck lahm. Welche Straßen bei Rosenheim besonders betroffen waren – und wie die Polizei reagierte.",
+   "teaser": "",
    "category": "",
    "topic": "Bayern/Rosenheim",
    "plus": false,
@@ -438,7 +951,7 @@
    "sid": 3527179357,
    "url": "https://www.bgland24.de/wirtschaft/ergaenzung-zum-bargeld-eu-macht-weg-frei-fuer-digitalen-euro-zr-94631652.html",
    "title": "Ergänzung zum Bargeld: EU macht Weg frei für digitalen Euro",
-   "teaser": "Der digitale Euro rückt nach jahrelangen Vorbereitungen näher: EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen geeinigt. Wie und wann kann damit bezahlt werden?",
+   "teaser": "",
    "category": "",
    "topic": "Nachrichten/Wirtschaft",
    "plus": false,
@@ -757,7 +1270,7 @@
    "sid": 45994860,
    "url": "https://www.bgland24.de/sport/beinschuss/jugendfussball/bayern-treffer-jamie-naujoks-von-der-jfg-oetting-nominiert-94630632.html",
    "title": "17-jähriger Bursche aus der Region für Bayern-Treffer des Monats November nominiert",
-   "teaser": "Jamie Naujoks von der JFG Ötting/Inn ist für den Bayern-Treffer des Monats November nominiert. Hier findest du alle Infos zum Tor und zur Abstimmung bis 14. Dezember.",
+   "teaser": "",
    "category": "",
    "topic": "Sport",
    "plus": false,
@@ -852,7 +1365,7 @@
   "3244372836": {
    "sid": 3244372836,
    "url": "https://www.bgland24.de/bayern/immenstadt-24-jaehrige-bei-streit-lebensgefaehrlich-verletzt-94630830.html",
-   "title": "Bis zur Bewusstlosigkeit gewürgt: Frau (24) in Bayern lebensgefährlich verletzt",
+   "title": "Nach brutaler Würgeattacke in Bayern: Junge Frau (24) im Krankenhaus verstorben",
    "teaser": "",
    "category": "",
    "topic": "Bayern",
@@ -2245,18 +2758,6 @@
    "date": "",
    "first_seen": "2026-12-07T23:50:47+00:00"
   },
-  "1285434108": {
-   "sid": 1285434108,
-   "url": "https://www.bgland24.de/bayern/hausham-falsche-polizisten-machen-bei-seniorin-rund-100-000-euro-beute-94627829.html",
-   "title": "Miese Masche nahe der Region: Falsche Polizisten machen bei Seniorin rund 100.000 Euro Beute",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-07T20:24:14+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-07T20:24:14+00:00"
-  },
   "3753254482": {
    "sid": 3753254482,
    "url": "https://www.bgland24.de/bayern/landkreis-traunstein/hund-in-obing-angeschossen-projektil-steckt-tief-im-bauchraum-94626253.html",
@@ -2268,18 +2769,6 @@
    "date": "2026-12-07T16:12:00+00:00",
    "sec": "/",
    "first_seen": "2026-12-07T16:12:00+00:00"
-  },
-  "83469462": {
-   "sid": 83469462,
-   "url": "https://www.bgland24.de/bayern/horror-crash-auf-landstrasse-bei-mindelheim-frau-tot-und-zwei-menschen-schwer-verletzt-94625803.html",
-   "title": "Riesiges Trümmerfeld nach Horror-Crash in Bayern: Frau (†33) tot – zwei Schwerverletzte",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-07T16:10:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-07T16:10:00+00:00"
   },
   "2293762497": {
    "sid": 2293762497,
@@ -2474,18 +2963,6 @@
    "sec": "/",
    "first_seen": "2026-12-07T10:29:08+00:00"
   },
-  "3777869125": {
-   "sid": 3777869125,
-   "url": "https://www.bgland24.de/bayern/oberbayern-radfahrer-40-in-schongau-von-auto-frontal-erfasst-94626259.html",
-   "title": "Tödlicher Unfall in Oberbayern: Radfahrer (40) frontal von Auto erfasst",
-   "teaser": "Ein 40-jähriger Radfahrer ist am Montagmorgen bei einem schweren Verkehrsunfall in Schongau ums Leben gekommen. Der Mann wurde beim Überqueren einer Staatsstraße vom Auto einer 23-Jährigen frontal erfasst.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-07T10:16:28+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-07T10:16:28+00:00"
-  },
   "59772828": {
    "sid": 59772828,
    "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/rimsting-erhoehung-des-geschwisterbonus-fuer-kitas-94623922.html",
@@ -2623,41 +3100,6 @@
    "date": "",
    "first_seen": "2026-12-07T09:54:05+00:00"
   },
-  "3851559383": {
-   "sid": 3851559383,
-   "url": "https://www.bgland24.de/bayern/christkindlmarkt-benediktbeuern-tausende-besucher-bei-51-auflage-zr-94625874.html",
-   "title": "Altbayerischer Christkindlmarkt: Aufnahmen aus Benediktbeuern ziehen Besucher an",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-07T09:54:05+00:00"
-  },
-  "527330217": {
-   "sid": 527330217,
-   "url": "https://www.bgland24.de/bayern/oberbayern-polizei-macht-groesseren-drogenfund-in-tegernsee-94626096.html",
-   "title": "Fahrzeugkontrolle als Auslöser: Polizei macht größeren Drogenfund in Oberbayern",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-07T09:21:09+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-07T09:21:09+00:00"
-  },
-  "3192096370": {
-   "sid": 3192096370,
-   "url": "https://www.bgland24.de/bayern/suedostbayern-das-aendert-sich-fuer-fahrgaeste-in-der-region-94626012.html",
-   "title": "Fahrplanwechsel bei der Südostbayernbahn: Das ändert sich für Fahrgäste in der Region",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-07T08:53:28+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-07T08:53:28+00:00"
-  },
   "2754072044": {
    "sid": 2754072044,
    "url": "https://www.bgland24.de/politik/vor-ministerpraesidenten-wahl-gruene-erzielen-erfolg-vor-gericht-stimmzettel-unzulaessig-zr-94625885.html",
@@ -2669,18 +3111,6 @@
    "date": "2026-12-07T07:55:24+00:00",
    "sec": "/",
    "first_seen": "2026-12-07T07:55:24+00:00"
-  },
-  "419756519": {
-   "sid": 419756519,
-   "url": "https://www.bgland24.de/bayern/wuerzburg-kollision-zwischen-schulbus-und-lkw-mehrere-kinder-verletzt-94625850.html",
-   "title": "Sattelzug stößt in Bayern mit Schulbus zusammen – Zwei Kinder verletzt",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-07T07:38:24+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-07T07:38:24+00:00"
   },
   "394471061": {
    "sid": 394471061,
@@ -2900,30 +3330,6 @@
    "date": "",
    "first_seen": "2026-12-06T18:53:16+00:00"
   },
-  "276097007": {
-   "sid": 276097007,
-   "url": "https://www.bgland24.de/bayern/muenchen/klinik-beben-in-muenchen-das-steckt-hinter-den-neuen-plaene-fuer-grosshadern-und-rechts-der-isar-zr-94625551.html",
-   "title": "Klinik-Beben in München: Das steckt hinter den neuen Plänen für Großhadern und Rechts der Isar",
-   "teaser": "Paukenschlag in der Münchner Spitzenmedizin: Das LMU Klinikum und das TUM Klinikum bekommen neue Chefs. Das sind die Hintergründe der neuen Pläne.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-06T18:05:57+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-06T18:05:57+00:00"
-  },
-  "2654260049": {
-   "sid": 2654260049,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/schwelbrand-in-brettschleipfen-100-rettungskraefte-im-einsatz-94625489.html",
-   "title": "Mehr als 100 Einsatzkräfte bekämpfen Brand in Brettschleipfen – unter Explosionsgefahr",
-   "teaser": "Mehr als 100 Einsatzkräfte rückten in der Nacht auf Samstag nach Brettschleipfen aus. In einer Werkstatt war ein Schwelbrand im Dachstuhl ausgebrochen. Die schwierige Löschwasserversorgung und gelagerte Gasflaschen machten den vierstündigen Einsatz zur Herausforderung.",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "2026-12-06T17:23:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-06T17:23:00+00:00"
-  },
   "2547269367": {
    "sid": 2547269367,
    "url": "https://www.bgland24.de/bayern/landkreis-traunstein/hunde-toeten-hasen-kienberg-wie-duerfen-halter-wehren-94623213.html",
@@ -2984,18 +3390,6 @@
    "sec": "/bgland/region-berchtesgaden/",
    "pc": 2,
    "first_seen": "2026-12-06T16:10:00+00:00"
-  },
-  "532038910": {
-   "sid": 532038910,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/rosenheim-experte-klaert-ueber-lawinengefahr-im-winter-auf-94623462.html",
-   "title": "143 Lawinentote im vergangenen Winter: Experte warnt in Rosenheim vor Gefahren am Berg",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "2026-12-06T16:08:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-06T16:08:00+00:00"
   },
   "3890478280": {
    "sid": 3890478280,
@@ -3129,18 +3523,6 @@
    "sec": "/bgland/rupertiwinkel/",
    "first_seen": "2026-12-06T10:48:00+00:00"
   },
-  "3684719828": {
-   "sid": 3684719828,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/rosenheim-foto-von-ovb-fotograf-im-maximilianeum-wie-es-dazu-kam-94623585.html",
-   "title": "Wie ein Kardinal und eine Kuh ins Maximilianeum kamen: OVB-Fotograf von Fachjury ausgewählt",
-   "teaser": "Damit hatte Rainer Nitzsche nicht gerechnet: Der Fotograf und freie Mitarbeiter des OVBs war auf der Kampenwand für einen Standard-Termin. Doch ein Bild ging schlussendlich durch die Decke. Jetzt steht es im Maximilianeum in München. Wie es dazu kam.",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "2026-12-06T10:47:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-06T10:47:00+00:00"
-  },
   "4059077782": {
    "sid": 4059077782,
    "url": "https://www.bgland24.de/bgland/polizeimeldungen/pkw-brennt-in-garage-in-tacherting-flammen-beschaedigen-wohnhaus-am-dezember-94624675.html",
@@ -3254,18 +3636,6 @@
    "sec": "/",
    "first_seen": "2026-12-06T08:00:00+00:00"
   },
-  "4183818446": {
-   "sid": 4183818446,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/junger-mann-21-stuerzt-in-pang-drei-meter-ab-schwer-verletzt-94624836.html",
-   "title": "Wollte Lichterkette aufhängen: Junger Mann (21) stürzt in Pang drei Meter ab – schwer verletzt",
-   "teaser": "Im Rosenheimer Stadtteil Pang ist es am Freitag (4. Dezember) zu einem Unglück gekommen. Ein junger Mann (21) wurde schwer verletzt.",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "2026-12-06T07:33:38+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-06T07:33:38+00:00"
-  },
   "3692395577": {
    "sid": 3692395577,
    "url": "https://www.bgland24.de/wintersport/skispringen/skispringen-heute-im-liveticker-einzel-der-herren-am-sonntag-zr-94624755.html",
@@ -3289,18 +3659,6 @@
    "date": "2026-12-06T07:00:00+00:00",
    "sec": "/",
    "first_seen": "2026-12-06T07:00:00+00:00"
-  },
-  "342780779": {
-   "sid": 342780779,
-   "url": "https://www.bgland24.de/bayern/33-millionen-euro-fuer-ein-haus-deutschlands-teuerste-villa-steht-in-oberbayern-94624813.html",
-   "title": "33 Millionen Euro für eine Luxus-Immobilie: In Oberbayern steht Deutschlands teuerste Villa",
-   "teaser": "Ein eigener Seezugang, 15 Zimmer und ein unverbaubarer Blick bis zu den Alpen: In Oberbayern steht Deutschlands teuerste angebotene Villa des Jahres. Auch andere Immobilien aus der Region erreichen unglaubliche Preise.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-06T06:32:47+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-06T06:32:47+00:00"
   },
   "2881436687": {
    "sid": 2881436687,
@@ -3337,18 +3695,6 @@
    "date": "2026-12-06T06:22:00+00:00",
    "sec": "/bgland/region-traunstein/",
    "first_seen": "2026-12-06T06:22:00+00:00"
-  },
-  "1888801185": {
-   "sid": 1888801185,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/keine-organspende-in-rosenheim-oberarzt-schlaegt-alarm-94592652.html",
-   "title": "Mehr Herz zeigen: Rosenheimer Oberarzt über enormen Mangel an Spenderorganen",
-   "teaser": "Über 8.000 Menschen warten in Deutschland auf ein Spenderorgan. Dabei ist das Thema Organspende im Alltag kaum präsent. Im Interview spricht Oberarzt Florian Heinz über die Situation in der Region, über Ängste und Vorurteile – und warum eine klare Entscheidung zu Lebzeiten auch für die Angehörigen w",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "2026-12-06T06:20:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-06T06:20:00+00:00"
   },
   "970850312": {
    "sid": 970850312,
@@ -3429,18 +3775,6 @@
    "date": "",
    "first_seen": "2026-12-05T20:32:31+00:00"
   },
-  "4272682728": {
-   "sid": 4272682728,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/chiemsee-polizeieinsatz-wegen-kajak-ohne-licht-94624682.html",
-   "title": "Unbeleuchtetes Kajak auf dem Chiemsee löst Polizeieinsatz aus",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "2026-12-05T18:17:30+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-05T18:17:30+00:00"
-  },
   "2467647890": {
    "sid": 2467647890,
    "url": "https://www.bgland24.de/wirtschaft/mercedes-benz-will-alle-werke-in-deutschland-erhalten-zr-94624645.html",
@@ -3487,18 +3821,6 @@
    "plus": false,
    "date": "2026-12-05T16:15:00+00:00",
    "sec": "/bgland/",
-   "first_seen": "2026-12-05T16:15:00+00:00"
-  },
-  "2057187300": {
-   "sid": 2057187300,
-   "url": "https://www.bgland24.de/bayern/christkindlmarkt-check-das-kosten-gluehwein-und-co-in-der-region-bratwurst-94623511.html",
-   "title": "Der große Christkindlmarkt-Check: Das kosten Glühwein, Bratwurst und Co. in der Region",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-05T16:15:00+00:00",
-   "sec": "/",
    "first_seen": "2026-12-05T16:15:00+00:00"
   },
   "2547675519": {
@@ -3720,17 +4042,6 @@
    "date": "",
    "first_seen": "2026-12-05T12:00:17+00:00"
   },
-  "1968340502": {
-   "sid": 1968340502,
-   "url": "https://www.bgland24.de/welt/news/kaelteste-orte-der-welt-15-orte-mit-extremen-minusgraden-zr-94618539.html",
-   "title": "Unglaubliche Kälte: Hier trotzen Menschen bis zu minus 55 Grad im Schnitt",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Welt",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-05T12:00:17+00:00"
-  },
   "1402814068": {
    "sid": 1402814068,
    "url": "https://www.bgland24.de/politik/absturz-nahe-hormus-us-drohnenboot-rettet-16-piloten-zr-94624472.html",
@@ -3742,30 +4053,6 @@
    "date": "2026-12-05T11:38:16+00:00",
    "sec": "/",
    "first_seen": "2026-12-05T11:38:16+00:00"
-  },
-  "3769746815": {
-   "sid": 3769746815,
-   "url": "https://www.bgland24.de/welt/news/achenkirch-krampus-steht-in-tirol-in-flammen-teenager-19-erleidet-schwere-verbrennungen-94624378.html",
-   "title": "Krampus steht in Tirol in Flammen – Teenager (19) erleidet schwere Verbrennungen",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Welt",
-   "plus": false,
-   "date": "2026-12-05T10:55:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-05T10:55:00+00:00"
-  },
-  "3095775044": {
-   "sid": 3095775044,
-   "url": "https://www.bgland24.de/welt/news/strenges-verbot-in-den-alpen-skitourengehern-drohen-anzeigen-security-kontrolliert-94624446.html",
-   "title": "„Extrem gefährlich“: Beliebtes Skigebiet in den Alpen greift durch – Security kontrolliert",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Welt",
-   "plus": false,
-   "date": "2026-12-05T10:53:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-05T10:53:00+00:00"
   },
   "888241355": {
    "sid": 888241355,
@@ -4221,30 +4508,6 @@
    "sec": "/",
    "first_seen": "2026-12-04T10:36:06+00:00"
   },
-  "4212742987": {
-   "sid": 4212742987,
-   "url": "https://www.bgland24.de/politik/koalition-entschaerft-umstrittene-pflegereform-zr-94622696.html",
-   "title": "Koalition entschärft umstrittene Pflegereform",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Politik",
-   "plus": false,
-   "date": "2026-12-04T10:36:06+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-04T10:36:06+00:00"
-  },
-  "3849787319": {
-   "sid": 3849787319,
-   "url": "https://www.bgland24.de/politik/nvidia-affaere-demokrat-fordert-amtsenthebung-von-howard-lutnick-zr-94622664.html",
-   "title": "Schwere Vorwürfe gegen Trumps Handelsminister Lutnick – Demokrat fordert Amtsenthebung",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Politik",
-   "plus": false,
-   "date": "2026-12-04T10:21:34+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-04T10:21:34+00:00"
-  },
   "2242352641": {
    "sid": 2242352641,
    "url": "https://www.bgland24.de/bgland/region-traunstein/traunreut-ort47574/tote-fische-im-pertensteiner-muehlbach-bei-traunreut-untersuchungsergebnis-des-lfu-94621068.html",
@@ -4294,18 +4557,6 @@
    "pc": 2,
    "first_seen": "2026-12-04T10:00:00+00:00"
   },
-  "4152748204": {
-   "sid": 4152748204,
-   "url": "https://www.bgland24.de/politik/regierungsbildung-in-israel-eisenkot-verhandelt-koalition-ohne-bennett-zr-94622375.html",
-   "title": "Israel vor Regierungswechsel: Eisenkot verhandelt Minderheitskabinett – „Erkläre heute: ‚Mission erfüllt‘“",
-   "teaser": "Nach zähen Verhandlungen steht in Israel eine neue Koalition im Raum: Gadi Eisenkot verhandelt Grundsätze – doch Bündnispartner Bennett blockiert.",
-   "category": "",
-   "topic": "Nachrichten/Politik",
-   "plus": false,
-   "date": "2026-12-04T09:20:19+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-04T09:20:19+00:00"
-  },
   "3650011732": {
    "sid": 3650011732,
    "url": "https://www.bgland24.de/sport/eishockey/starbulls-rosenheim/del2-heute-im-liveticker-starbulls-rosenheim-gegen-dresdner-eisloewen-94622192.html",
@@ -4317,18 +4568,6 @@
    "date": "2026-12-04T09:00:00+00:00",
    "sec": "/",
    "first_seen": "2026-12-04T09:00:00+00:00"
-  },
-  "2223720790": {
-   "sid": 2223720790,
-   "url": "https://www.bgland24.de/politik/atomzentrum-in-sarow-meldet-unfall-mit-schweren-folgen-zr-94622280.html",
-   "title": "Zwischenfall mit fünf Toten in russischem Atomzentrum – neue Details",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Politik",
-   "plus": false,
-   "date": "2026-12-04T08:38:26+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-04T08:38:26+00:00"
   },
   "1162563334": {
    "sid": 1162563334,
@@ -4413,28 +4652,6 @@
    "date": "",
    "first_seen": "2026-12-04T02:00:28+00:00"
   },
-  "989588274": {
-   "sid": 989588274,
-   "url": "https://www.bgland24.de/politik/epstein-akten-ob-trump-das-gesetz-unterschreibt-ist-noch-offen-zr-94620316.html",
-   "title": "Trump vor schwieriger Entscheidung: Muss er jetzt alle Epstein-Akten offenlegen?",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Politik",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-04T02:00:28+00:00"
-  },
-  "3159469316": {
-   "sid": 3159469316,
-   "url": "https://www.bgland24.de/politik/pete-hegseth-trump-erkundigt-sich-nach-moeglichen-nachfolgern-zr-94620226.html",
-   "title": "Trump fragte Verbündete, wer Hegseth im Pentagon ersetzen könnte",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Politik",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-04T02:00:28+00:00"
-  },
   "73593351": {
    "sid": 73593351,
    "url": "https://www.bgland24.de/wirtschaft/in-diesem-staedten-geben-mieter-den-groessten-teil-ihres-einkommens-fuer-miete-aus-zr-94136570.html",
@@ -4456,235 +4673,6 @@
    "plus": false,
    "date": "",
    "first_seen": "2026-12-04T02:00:28+00:00"
-  },
-  "415549217": {
-   "sid": 415549217,
-   "url": "https://www.bgland24.de/leben/tiere/fotostrecke-shire-horses-pferde-kaltblut-rasse-eindruecke-impressionen-besonderheiten-zr-94616778.html",
-   "title": "Giganten auf vier Hufen: Shire Horses sind die weltweit größten Pferde",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Leben",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-04T02:00:28+00:00"
-  },
-  "3629871722": {
-   "sid": 3629871722,
-   "url": "https://www.bgland24.de/bgland/region-berchtesgaden/ramsau-bei-berchtesgaden-ort478523/ramsau-bei-berchtesgaden-barfuss-bergsteiger-am-watzmann-94616469.html",
-   "title": "Zoff um Watzmann-Kraxler: Ohne Schuhe durch den Schnee auf 2600 Metern Höhe",
-   "teaser": "Auf bloßen Sohlen ist ein Alpinist am Watzmann bei Ramsau bei Berchtesgaden durch den Schnee am Grat gestiegen und hat das gefilmt. Seine Aufnahmen gingen im Netz prompt viral, riefen unter Bergsteigern und Rettern jedoch heftige Kritik hervor.",
-   "category": "",
-   "topic": "Region/Berchtesgaden",
-   "plus": true,
-   "date": "2026-12-03T16:12:00+00:00",
-   "sec": "/bgland/region-berchtesgaden/",
-   "pc": 2,
-   "first_seen": "2026-12-03T16:12:00+00:00"
-  },
-  "1982856090": {
-   "sid": 1982856090,
-   "url": "https://www.bgland24.de/bgland/region-traunstein/traunstein-ort29586/csu-oberbayern-folgt-dobrindt-oder-kaniber-auf-ilse-aigner-94620939.html",
-   "title": "Dobrindt oder Kaniber: Läuft die CSU auf einen Zweikampf beim Bezirksvorsitz zu?",
-   "teaser": "Weil Ilse Aigner höchstwahrscheinlich nach Berlin wechselt, wird ihre Stelle im CSU-Bezirksvorsitz frei. Nun ringen offenbar Michaela Kaniber und Alexander Dobrindt um die Nachfolge. Was CSU-Politiker aus Südostbayern dazu sagen und wer aus der Region womöglich seinen Hut in den Ring wirft.",
-   "category": "",
-   "topic": "Region/Traunstein",
-   "plus": false,
-   "date": "2026-12-03T16:03:00+00:00",
-   "sec": "/bgland/region-traunstein/",
-   "first_seen": "2026-12-03T16:03:00+00:00"
-  },
-  "2689633182": {
-   "sid": 2689633182,
-   "url": "https://www.bgland24.de/bgland/region-bad-reichenhall/landkreis-berchtesgadener-land-ort77362/b304-im-bgl-und-bahnstrecke-rosenheim-freilassing-mehrere-monate-dicht-94621219.html",
-   "title": "B304 im BGL und Bahnstrecke Rosenheim-Freilassing mehrere Monate dicht",
-   "teaser": "Die B304 zwischen Hörafing und Straß und die Bahnstrecke Rosenheim–Freilassing werden 2027 für mehrere Monate voll gesperrt.",
-   "category": "",
-   "topic": "Region/Bad Reichenhall",
-   "plus": false,
-   "date": "2026-12-03T16:02:00+00:00",
-   "sec": "/bgland/",
-   "first_seen": "2026-12-03T16:02:00+00:00"
-  },
-  "3128444142": {
-   "sid": 3128444142,
-   "url": "https://www.bgland24.de/sport/beinschuss/regionalliga-bayern/1860-muenchen-will-buchbachs-stuermer-tobias-stossberger-94621553.html",
-   "title": "Stoßberger im Visier von 1860 München: Buchbach stellt sich auf längere Transfer-Poker ein",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-03T16:00:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T16:00:00+00:00"
-  },
-  "3289843220": {
-   "sid": 3289843220,
-   "url": "https://www.bgland24.de/politik/wahl-in-sachsen-anhalt-gegenkandidatin-gegen-afd-mann-zr-94621609.html",
-   "title": "„Nicht vorstellbar“: Siegmund-Gegenkandidatin von SPD und Grünen droht bereits an CDU zu scheitern",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Politik",
-   "plus": false,
-   "date": "2026-12-03T15:44:47+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T15:44:47+00:00"
-  },
-  "3124708329": {
-   "sid": 3124708329,
-   "url": "https://www.bgland24.de/tv-kino/nach-rosenheim-cops-aus-marisa-burger-ueberrascht-mit-suessen-baby-news-sind-wirklich-happy-94620428.html",
-   "title": "Nach „Rosenheim-Cops“-Aus: Marisa Burger überrascht mit süßen Baby-News – „Sind wirklich happy“",
-   "teaser": "Erst der emotionale Abschied von den „Rosenheim-Cops“, jetzt ein ganz neues Kapitel im Privatleben: Marisa Burger hat überraschend Familienzuwachs verkündet. Die 53-Jährige schwärmt von ihrer neuen Rolle.",
-   "category": "",
-   "topic": "TV & Kino",
-   "plus": false,
-   "date": "2026-12-03T14:00:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T14:00:00+00:00"
-  },
-  "3289493089": {
-   "sid": 3289493089,
-   "url": "https://www.bgland24.de/sport/beinschuss/magazin/muenchen-missbrauchsvorwuerfe-gegen-ehemaligen-jugendtrainer-94621049.html",
-   "title": "Schwere Missbrauchsvorwürfe gegen Jugendtrainer (44) in Oberbayern – Anklage erhoben",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-03T14:00:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T14:00:00+00:00"
-  },
-  "2152443891": {
-   "sid": 2152443891,
-   "url": "https://www.bgland24.de/stars/ernuechterung-fuer-royals-kein-polizeischutz-auf-staatskosten-fuer-harry-und-meghan-94621028.html",
-   "title": "Gremium hat entschieden: Kein Polizeischutz auf Staatskosten für Harry und seine Familie",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Stars",
-   "plus": false,
-   "date": "2026-12-03T13:55:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T13:55:00+00:00"
-  },
-  "2767289430": {
-   "sid": 2767289430,
-   "url": "https://www.bgland24.de/wintersport/biathlon/biathlon-im-liveticker-zwei-sprints-am-freitag-in-hochfilzen-zr-94620942.html",
-   "title": "Biathlon im Liveticker: Nicht nur sportlich – Richtungsweisender Tag in Tirol",
-   "teaser": "Der Weltcup 2026/27 im Biathlon wird am Freitag fortgesetzt. In Hochfilzen wird zunächst der Sprint der Damen gelaufen, gefolgt von den Herren. chiemgau24.de ist im Liveticker dabei.",
-   "category": "",
-   "topic": "Sport/Wintersport",
-   "plus": false,
-   "date": "2026-12-03T13:05:54+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T13:05:54+00:00"
-  },
-  "1104290581": {
-   "sid": 1104290581,
-   "url": "https://www.bgland24.de/sport/dfb-trikot-erste-fotos-von-mutmasslichem-nike-heimtrikot-geleakt-94620824.html",
-   "title": "Erste Fotos aufgetaucht: Zeigt dieser Leak das neue Nike-Heimtrikot des DFB?",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-03T12:10:10+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T12:10:10+00:00"
-  },
-  "2462709912": {
-   "sid": 2462709912,
-   "url": "https://www.bgland24.de/wintersport/was-geht-wintersport-da-hat-deutschland-einen-klaren-nachteil-zr-94620749.html",
-   "title": "Was geht, Wintersport? „Da hat Deutschland einen klaren Nachteil - macht aber unheimlich viel draus“",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport/Wintersport",
-   "plus": false,
-   "date": "2026-12-03T11:43:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T11:43:00+00:00"
-  },
-  "1620365672": {
-   "sid": 1620365672,
-   "url": "https://www.bgland24.de/tv-kino/die-bergretter-heute-nicht-im-zdf-wann-es-weitergeht-94620407.html",
-   "title": "ZDF streicht „Die Bergretter“ am Donnerstag: Wann die neue Folge läuft und was passiert",
-   "teaser": "",
-   "category": "",
-   "topic": "TV & Kino",
-   "plus": false,
-   "date": "2026-12-03T10:05:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T10:05:00+00:00"
-  },
-  "3749394426": {
-   "sid": 3749394426,
-   "url": "https://www.bgland24.de/bgland/region-berchtesgaden/ramsau-bei-berchtesgaden-ort478523/ramsau-zweiter-maedlsflohmarkt-im-gasthof-oberwirt-94617382.html",
-   "title": "„Wie Vinted, nur live“: Zweiter Ramsauer Mädlsflohmarkt begeistert – Was folgt als Nächstes?",
-   "teaser": "Beim Gasthof Oberwirt in Ramsau bei Berchtesgaden haben Secondhand-Liebhaber ausgiebig gestöbert: Der zweite Mädlsflohmarkt hat zahlreiche Besucher angelockt, während im verschneiten Gastgarten vorweihnachtliche Stimmung herrschte.",
-   "category": "",
-   "topic": "Region/Berchtesgaden",
-   "plus": true,
-   "date": "2026-12-03T10:04:00+00:00",
-   "sec": "/bgland/region-berchtesgaden/",
-   "pc": 2,
-   "first_seen": "2026-12-03T10:04:00+00:00"
-  },
-  "979195748": {
-   "sid": 979195748,
-   "url": "https://www.bgland24.de/bgland/rupertiwinkel/laufen-ort478592/laufen-freispruch-nach-streit-um-freilaufenden-hund-94616574.html",
-   "title": "Ärger beim Gassigehen in Ainring: Wüste Beleidigungen landen vor Laufener Amtsgericht",
-   "teaser": "Ein Streit unter Hundehaltern in Ainring sorgte für ein juristisches Nachspiel vor dem Amtsgericht Laufen. Nach gegenseitigen Vorwürfen und verbalen Entgleisungen stand am Ende Aussage gegen Aussage – mit klaren Folgen für das Urteil.",
-   "category": "",
-   "topic": "Region/Rupertiwinkel",
-   "plus": false,
-   "date": "2026-12-03T10:04:00+00:00",
-   "sec": "/bgland/rupertiwinkel/",
-   "first_seen": "2026-12-03T10:04:00+00:00"
-  },
-  "3787187022": {
-   "sid": 3787187022,
-   "url": "https://www.bgland24.de/stars/michael-schanze-umzug-nach-sturz-abschied-aus-muenchen-zr-94620038.html",
-   "title": "Umzug nach Sturz: Michael Schanze kehrt München den Rücken – und zahlt doppelt Miete",
-   "teaser": "Michael Schanze lebt nicht mehr in Obermenzing. Statt der geplanten Wohnung zieht es ihn an den Starnberger See. Ein weiterer Sturz hat alles verändert.",
-   "category": "",
-   "topic": "Nachrichten/Stars",
-   "plus": false,
-   "date": "2026-12-03T07:32:20+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T07:32:20+00:00"
-  },
-  "886744525": {
-   "sid": 886744525,
-   "url": "https://www.bgland24.de/stars/hawaii-five-star-chi-mcbride-ploetzlich-gestorben-er-wurde-nur-65-jahre-alt-94619957.html",
-   "title": "„Hawaii Five-0“-Star Chi McBride plötzlich gestorben – er wurde nur 65 Jahre alt",
-   "teaser": "Millionen Fernsehzuschauer kannten ihn als Captain Lou Grover aus „Hawaii Five-0“. Jetzt ist Schauspieler Chi McBride im Alter von nur 65 Jahren gestorben. Für seine Familie kam der Tod völlig unerwartet.",
-   "category": "",
-   "topic": "Nachrichten/Stars",
-   "plus": false,
-   "date": "2026-12-03T05:45:40+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T05:45:40+00:00"
-  },
-  "1016878203": {
-   "sid": 1016878203,
-   "url": "https://www.bgland24.de/deutschland/bad-oeynhausen-mutter-37-und-tochter-sterben-bei-brand-94619920.html",
-   "title": "„Tief betroffen und fassungslos“: Mutter (†37) und Tochter (†7) sterben bei Feuer in Wohnhaus",
-   "teaser": "Bei einem Hausbrand am Mittwoch (2. Dezember) in Bad Oeynhausen (Nordrhein-Westfalen) sind eine 37-jährige Mutter und ihre siebenjährige Tochter ums Leben gekommen. Der 38-jährige Vater und der 19-jährige Sohn wurden verletzt, der 63-jährige Großvater konnte sich ebenfalls selbst ins Freie retten.",
-   "category": "",
-   "topic": "Nachrichten/Deutschland",
-   "plus": false,
-   "date": "2026-12-03T04:48:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-03T04:48:00+00:00"
-  },
-  "3969537212": {
-   "sid": 3969537212,
-   "url": "https://www.bgland24.de/bgland/region-traunstein/traunstein-ort29586/landgericht-traunstein-mit-falscher-kleidung-vor-die-tuer-zur-strafe-vergewaltigt-94619917.html",
-   "title": "Mit „falscher“ Kleidung vor die Tür – zur Strafe vergewaltigt? Frau (26) belastet Ex schwer",
-   "teaser": "Er holte seine Frau aus dem Iran nach Traunstein, aber die Rechte und Freiheiten hierzulande gingen einem 25-Jährigen wohl zu weit – denn als Strafe für ihr selbstbestimmtes Verhalten vergewaltigte und schlug er seine Ex, wie sie jetzt vor Gericht angab. Das sind die Hintergründe und so lief der Pro",
-   "category": "",
-   "topic": "Region/Traunstein",
-   "plus": false,
-   "date": "2026-12-03T04:47:00+00:00",
-   "sec": "/bgland/region-traunstein/",
-   "first_seen": "2026-12-03T04:47:00+00:00"
   }
  }
 }

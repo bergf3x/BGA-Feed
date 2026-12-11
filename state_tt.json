@@ -1,5 +1,15 @@
 {
  "items": {
+  "1031145": {
+   "sid": 1031145,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/taching-am-see_artikel,-warnschild-statt-temposchwelle-gemeinderat-sprach-ueber-verkehrssituation-am-sportheim-des-sv-taching-_arid,1031145.html",
+   "title": "Warnschild statt Temposchwelle: Gemeinderat sprach über Verkehrssituation am Sportheim des SV Taching",
+   "teaser": "",
+   "category": "Taching am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
   "1031052": {
    "sid": 1031052,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-ford-prallt-an-mittelleitplanke-feuerwehreinsatz-auf-der-autobahn-bei-grabenstaett-_arid,1031052.html",
@@ -20,6 +30,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-10T10:50:41+00:00"
   },
+  "1030983": {
+   "sid": 1030983,
+   "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-ehrenamtliche-helfer-gesucht-wer-moechte-die-zukunft-der-kinderkrebshilfe-berchtesgadener-landtraunst-_arid,1030983.html",
+   "title": "Ehrenamtliche Helfer gesucht: Wer möchte die Zukunft der Kinderkrebshilfe Berchtesgadener Land-Traunstein mitgestalten?",
+   "teaser": "Teisendorf – Rund 70 betroffene Familien werden aktuell von der Kinderkrebshilfe Berchtesgadener Land-Traunstein betreut, mehr als 290 Familien wurde bisher geholfen. Die Unterstützung ...",
+   "category": "Teisendorf",
+   "plus": false,
+   "topic": "Region/Berchtesgadener Land",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
   "1030981": {
    "sid": 1030981,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/fridolfing_artikel,-moeglicher-bergaderneubau-bei-achengruppe-grosses-thema-etwa-260-000-kubikmeter-zusaetzlicher-wasserbe-_arid,1030981.html",
@@ -29,6 +49,26 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-10T10:50:41+00:00"
+  },
+  "1030980": {
+   "sid": 1030980,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-kuriere-mit-40-kilogramm-kokain-unterwegs-angeblicher-logistiker-schweigt-_arid,1030980.html",
+   "title": "Kuriere mit 40 Kilogramm Kokain unterwegs: Angeblicher Logistiker schweigt",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1030978": {
+   "sid": 1030978,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-schlaegerei-zwischen-freund-und-dem-ex-26jaehriger-und-sein-cousin-muessen-sich-vor-gericht-verantworte-_arid,1030978.html",
+   "title": "Schlägerei zwischen Freund und dem »Ex«: 26-Jähriger und sein Cousin müssen sich vor Gericht verantworten",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-11T04:26:29+00:00"
   },
   "1030976": {
    "sid": 1030976,
@@ -49,6 +89,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-10T10:50:41+00:00"
+  },
+  "1030971": {
+   "sid": 1030971,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-crossmediapreis-fuer-chgschueler-gestaltung-der-theatertage-ueberzeugte-jury-_arid,1030971.html",
+   "title": "Crossmedia-Preis für ChG-Schüler: Gestaltung der Theatertage überzeugte Jury",
+   "teaser": "Traunstein – Für die Gestaltung der Theatertage der bayerischen Gymnasien, die im Juli am Chiemgau-Gymnasium (ChG) in Traunstein stattfanden, erhielt nun eine Gruppe Schüler des ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-11T04:26:29+00:00"
   },
   "1030965": {
    "sid": 1030965,
@@ -480,36 +530,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-07T23:50:47+00:00"
   },
-  "1030422": {
-   "sid": 1030422,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-josef-mayer-arbeitete-49-jahre-fuer-elektrizitaetsgenossenschaft-eva-verabschiedet-technischen-geschaef-_arid,1030422.html",
-   "title": "Josef Mayer arbeitete 49 Jahre für Elektrizitätsgenossenschaft: EVA verabschiedet technischen Geschäftsführer",
-   "teaser": "Siegsdorf – Die Betriebsfeier der Elektrizitätsgenossenschaft Vogling & Angrenzer (EVA) im Klostergasthof Maria Eck war geprägt von der Verabschiedung und der Ehrung langjähriger ...",
-   "category": "Siegsdorf",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-07T23:50:47+00:00"
-  },
-  "1030420": {
-   "sid": 1030420,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-landrat-andreas-danzer-fordert-zusammenhalt-von-kommunen-und-landkreis-aufgaben-werden-nicht-wenige-_arid,1030420.html",
-   "title": "Landrat Andreas Danzer fordert Zusammenhalt von Kommunen und Landkreis – Aufgaben werden nicht weniger",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-07T09:54:05+00:00"
-  },
-  "1030419": {
-   "sid": 1030419,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-nikolaus-besuchte-den-traunsteiner-christkindlmarkt-_arid,1030419.html",
-   "title": "Nikolaus besuchte den Traunsteiner Christkindlmarkt",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-07T09:54:05+00:00"
-  },
   "1030416": {
    "sid": 1030416,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-markus-walter-ist-dorfschuetzenkoenig-in-ruhpolding-_arid,1030416.html",
@@ -519,16 +539,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-07T09:54:05+00:00"
-  },
-  "1030384": {
-   "sid": 1030384,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-wenn-aus-kleinen-patienten-grosse-gaeste-werden-foerderverein-christoph-14-bereitete-kindern-einen-unv-_arid,1030384.html",
-   "title": "Wenn aus kleinen Patienten große Gäste werden – Förderverein Christoph 14 bereitete Kindern einen unvergesslichen Nachmittag",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-06T18:53:16+00:00"
   },
   "1030186": {
    "sid": 1030186,
