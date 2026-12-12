@@ -1,5 +1,115 @@
 {
  "items": {
+  "1031438": {
+   "sid": 1031438,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-autofahrerin-faehrt-schuelerin-an-beschimpft-sie-und-fluechtet-_arid,1031438.html",
+   "title": "Autofahrerin fährt Schülerin an, beschimpft sie und flüchtet",
+   "teaser": "Traunstein – Eine Autofahrerin hat am Freitagmorgen eine 15-jährige Schülerin aus Laufen angefahren. Statt sich um die Verletzte zu kümmern, beschimpfte die Frau das Mädchen und fuhr ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031434": {
+   "sid": 1031434,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-audi-prallt-an-umgestuerzten-baum-beifahrerin-verletzt-und-80-000-euro-schaden-_arid,1031434.html",
+   "title": "Audi prallt an umgestürzten Baum: Beifahrerin verletzt und 80 000 Euro Schaden",
+   "teaser": "Inzell – Ein 64-jähriger Münchner ist am Freitagabend mit seinem Audi auf der Bundesstraße 306 bei Inzell an einen umgestürzten Baum geprallt. Während der Fahrer unverletzt blieb, ...",
+   "category": "Inzell",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031382": {
+   "sid": 1031382,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-nachwuchsfussballerinnen-am-ball-_arid,1031382.html",
+   "title": "Nachwuchsfußballerinnen am Ball",
+   "teaser": "Bei den Wieninger-Libella-Hallenturnieren stehen am heutigen Samstag die einzigen beiden Runden für Nachwuchsfußballerinnen auf dem Programm. In Obing treten die insgesamt 18 ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031381": {
+   "sid": 1031381,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-gut-vorbereitet-zum-deutschlandpokal-_arid,1031381.html",
+   "title": "Gut vorbereitet zum Deutschlandpokal",
+   "teaser": "Gut vorbereitet gehen die heimischen Skilangläufer in den Deutschlandpokal, der am heutigen Samstag und morgigen Sonntag (jeweils ab 9.30 Uhr) in Oberhof ausgetragen wird. Neben den ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031380": {
+   "sid": 1031380,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-als-trainer-und-als-spieler-herausragend-adi-gruener-wird-90-eine-absolute-autoritaetsperson-_arid,1031380.html",
+   "title": "Als Trainer und als Spieler herausragend: Adi Grüner wird 90 – »Eine absolute Autoritätsperson«",
+   "teaser": "Als die Redaktion Adi Grüner im Pallinger Kreisaltenheim besuchte, hatte er Tränen in den Augen. »Schön, dass ihr mich nicht vergessen habt«, sagte er. Adi Grüner hat Fußballgeschichte ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031372": {
+   "sid": 1031372,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-von-traunstein-zum-verkaufshit-fuers-oktoberfest-_arid,1031372.html",
+   "title": "Von Traunstein zum Verkaufshit fürs Oktoberfest",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031369": {
+   "sid": 1031369,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/wonneberg_artikel,-vorstellung-der-2026-gefoerderten-oekokleinprojekte-von-autotandemmelkstand-bis-vakuumiergeraet-_arid,1031369.html",
+   "title": "Vorstellung der 2026 geförderten Öko-Kleinprojekte: Von Autotandem-Melkstand bis Vakuumiergerät",
+   "teaser": "",
+   "category": "Wonneberg",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031355": {
+   "sid": 1031355,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-djkbasketballer-vor-schwerer-aufgabe-_arid,1031355.html",
+   "title": "DJK-Basketballer vor schwerer Aufgabe",
+   "teaser": "Die Basketballer der DJK Traunstein (11. Platz/1:8 Siege) müssen erneut auswärts antreten. Sie sind am morgigen Sonntag (17 Uhr) beim SB DJK München II (4./6:2) gefordert. Das heißt, ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031352": {
+   "sid": 1031352,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-eine-starke-stimme-fuer-unsere-region-neues-epaperangebot-und-anpassung-der-abopreise-_arid,1031352.html",
+   "title": "Eine starke Stimme für unsere Region: Neues E-Paper-Angebot und Anpassung der Abopreise",
+   "teaser": "Es ist eine wahre Nachrichtenflut, die in der digitalen Welt von heute täglich auf uns einprasselt. Wichtige Informationen aktuell, zuverlässig, objektiv und übersichtlich für Sie ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031350": {
+   "sid": 1031350,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-kreiskulturausschuss-tagte-430-000-euro-fuer-sechs-sing-und-musikschulen-_arid,1031350.html",
+   "title": "Kreiskulturausschuss tagte: 430 000 Euro für sechs Sing- und Musikschulen",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031348": {
+   "sid": 1031348,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-mit-einem-seesack-in-die-grosse-welt-mit-15-ging-lorenz-eisenberger-zur-see-ueberlebte-einen-schiffsun-_arid,1031348.html",
+   "title": "Mit einem Seesack in die große Welt: Mit 15 ging Lorenz Eisenberger zur See, überlebte einen Schiffsuntergang und wurde Kapitän",
+   "teaser": "Ruhpolding – Ein 25 Liter großer Seesack, die zögerliche Zustimmung seiner Mutter und der Wunsch, die Welt kennenzulernen – viel mehr hatte Lorenz Eisenberger nicht, als er im November ...",
+   "category": "\"Mit 15 ging Lorenz Eisenberger zur See, überlebte einen Schiffsuntergang und wurde Kapitän\"",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-12T11:31:49+00:00"
+  },
   "1031343": {
    "sid": 1031343,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-neun-verkehrsunfaelle-innerhalb-von-zwei-stunden-winterliche-strassenverhaeltnisse-sorgen-fuer-einsaetze-_arid,1031343.html",
@@ -24,8 +134,8 @@
    "sid": 1031165,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-stadt-traunstein-zieht-positive-bilanz-ueber-neue-ferienbetreuung-32-kinder-nahmen-teil-_arid,1031165.html",
    "title": "Stadt Traunstein zieht positive Bilanz über neue Ferienbetreuung – 32 Kinder nahmen teil",
-   "teaser": "Traunstein – Erstmals organisierte die Stadt Traunstein in den Herbstferien mit dem Diakonischen Werk ein Betreuungsprogramm, das in der Grundschule angeboten wurde. Die 32 ...",
-   "category": "\"Stadt Traunstein zieht positive Bilanz über neue Ferienbetreuung - 32 Kinder nahmen teil\"",
+   "teaser": "",
+   "category": "Traunstein",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-11T21:29:23+00:00"
@@ -174,8 +284,8 @@
    "sid": 1031093,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-panthers-wollen-das-jahr-mit-einem-heimsieg-kroenen-tvtbasketballer-empfangen-die-ts-herzogenaurach-_arid,1031093.html",
    "title": "Panthers wollen das Jahr mit einem Heimsieg krönen: TVT-Basketballer empfangen die TS Herzogenaurach",
-   "teaser": "Zum Jahresabschluss empfangen die Chiemgau Panthers am morgigen Samstag um 18.30 Uhr die TS Herzogenaurach in der AKG-Sportarena. Die Basketballer des TV Traunstein gehen als ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-11T21:29:23+00:00"
@@ -284,8 +394,8 @@
    "sid": 1030971,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-crossmediapreis-fuer-chgschueler-gestaltung-der-theatertage-ueberzeugte-jury-_arid,1030971.html",
    "title": "Crossmedia-Preis für ChG-Schüler: Gestaltung der Theatertage überzeugte Jury",
-   "teaser": "Traunstein – Für die Gestaltung der Theatertage der bayerischen Gymnasien, die im Juli am Chiemgau-Gymnasium (ChG) in Traunstein stattfanden, erhielt nun eine Gruppe Schüler des ...",
-   "category": "Traunstein",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-11T04:26:29+00:00"
@@ -344,8 +454,8 @@
    "sid": 1030792,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-aufholjagd-bleibt-ohne-lohn-handballer-des-sbc-traunstein-verlieren-gegen-raubling-mit-3132-_arid,1030792.html",
    "title": "Aufholjagd bleibt ohne Lohn: Handballer des SBC Traunstein verlieren gegen Raubling mit 31:32",
-   "teaser": "",
-   "category": "",
+   "teaser": "Was für eine Dramatik! Im Nachholspiel der Handball-Bezirksliga 2 gegen den TuS Raubling lagen die Handballer des SB Chiemgau Traunstein meist in Rückstand, in der 56. Minute betrug ...",
+   "category": "Regionalsport TS",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-09T07:12:33+00:00"
@@ -460,66 +570,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-07T23:50:47+00:00"
   },
-  "1030616": {
-   "sid": 1030616,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-hoffnung-in-schweren-zeiten-gemeinsamkeiten-zwischen-dem-juedischen-chanukkafest-und-dem-christlichen-_arid,1030616.html",
-   "title": "Hoffnung in schweren Zeiten: Gemeinsamkeiten zwischen dem jüdischen Chanukkafest und dem christlichen Advent aufgezeigt",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-08T22:25:46+00:00"
-  },
-  "1030615": {
-   "sid": 1030615,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/staudach-egerndach_artikel,-rueckblick-auf-projekte-des-jahres-wasserversorgung-von-staudachegerndach-neu-aufgestellt-_arid,1030615.html",
-   "title": "Rückblick auf Projekte des Jahres: Wasserversorgung von Staudach-Egerndach neu aufgestellt",
-   "teaser": "",
-   "category": "Staudach-Egerndach",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-08T22:25:46+00:00"
-  },
-  "1030614": {
-   "sid": 1030614,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grassau_artikel,-neuer-altar-fuer-die-pfarrkirche-st-michael-in-rottau-weihbischof-rupert-graf-zu-stolberg-spendete-d-_arid,1030614.html",
-   "title": "Neuer Altar für die Pfarrkirche St. Michael in Rottau – Weihbischof Rupert Graf zu Stolberg spendete den kirchlichen Segen",
-   "teaser": "",
-   "category": "Grassau",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-08T10:57:31+00:00"
-  },
-  "1030611": {
-   "sid": 1030611,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-unter-wasser-vor-drei-kindern-onaniert-traunsteiner-gericht-verurteilt-48jaehrigen-_arid,1030611.html",
-   "title": "Unter Wasser vor drei Kindern onaniert: Traunsteiner Gericht verurteilt 48-Jährigen",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-08T10:57:31+00:00"
-  },
-  "1030608": {
-   "sid": 1030608,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-zuschuss-einstimmig-befuerwortet-gemeinde-foerdert-die-musikalische-ausbildung-von-kindern-und-jugendl-_arid,1030608.html",
-   "title": "Zuschuss einstimmig befürwortet: Gemeinde fördert die musikalische Ausbildung von Kindern und Jugendlichen",
-   "teaser": "",
-   "category": "Übersee",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-08T22:25:46+00:00"
-  },
-  "1030605": {
-   "sid": 1030605,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nussdorf_artikel,-buergerversammlung-kritik-am-aiginger-spielplatz-offene-fragen-zum-radweg-und-probleme-bei-der-schuele-_arid,1030605.html",
-   "title": "Bürgerversammlung: Kritik am Aiginger Spielplatz, offene Fragen zum Radweg und Probleme bei der Schülerbeförderung",
-   "teaser": "",
-   "category": "Nußdorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-08T10:57:31+00:00"
-  },
   "1030603": {
    "sid": 1030603,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-fussballbayernligist-verpflichtet-jungen-stuermer-benedict-fink-verstaerkt-den-sv-kirchanschoering-_arid,1030603.html",
@@ -570,16 +620,6 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-08T10:57:31+00:00"
   },
-  "1030534": {
-   "sid": 1030534,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-erfolgreiche-suche-traunsteiner-ehepaar-hat-seinen-ring-zurueck-_arid,1030534.html",
-   "title": "Erfolgreiche Suche: Traunsteiner Ehepaar hat seinen Ring zurück",
-   "teaser": "Traunstein – „Das ist wirklich unser Weihnachtswunder“, sagen Heidi und Axel B. aus Traunstein. Nach mehreren Tagen der Suche ist der in der Innenstadt gefundene Ehering wieder bei ...",
-   "category": "Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-07T23:50:47+00:00"
-  },
   "1030526": {
    "sid": 1030526,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-musicalvergnuegen-fuer-die-ganze-familie-landestheater-bringt-kinohit-tschitti-tschitti-baeng-baeng-auf-_arid,1030526.html",
@@ -594,8 +634,8 @@
    "sid": 1030521,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-achter-sieg-in-serie-in-der-2-regionalliga-sued-chiemgau-panthers-bleiben-das-mass-der-liga-_arid,1030521.html",
    "title": "Achter Sieg in Serie in der 2. Regionalliga Süd: Chiemgau Panthers bleiben das Maß der Liga",
-   "teaser": "Die Chiemgau Panthers bleiben in der 2. Regionalliga Süd das Team der Stunde. Beim VfL Treuchtlingen setzten sich die Basketballer des TV Traunstein in der Halle der Senefelder-Schule ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-08T10:57:31+00:00"
@@ -1009,46 +1049,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-11-28T10:56:11+00:00"
-  },
-  "1028929": {
-   "sid": 1028929,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-folgt-jetzt-der-erste-heimsieg-_arid,1028929.html",
-   "title": "Folgt jetzt der erste Heimsieg?",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-28T10:56:11+00:00"
-  },
-  "1028928": {
-   "sid": 1028928,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-das-ist-ein-direkter-gegner-_arid,1028928.html",
-   "title": "»Das ist ein direkter Gegner«",
-   "teaser": "Für den DEC Inzell steht am morgigen Sonntag um 17 Uhr das nächste Heimspiel in der Eishockey-Bezirksliga an. Zu Gast sind die Blackbears aus Freising.",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-28T10:56:11+00:00"
-  },
-  "1028927": {
-   "sid": 1028927,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-nachwuchs-mit-guten-leistungen-_arid,1028927.html",
-   "title": "Nachwuchs mit guten Leistungen",
-   "teaser": "Rund 250 Nachwuchssportler waren beim fünften Markus-Eicher-Gedächtniscup in der Inzeller Max-Aicher-Arena am Start gewesen. Die Eisschnellläufer zwischen sieben und 17 Jahren kamen ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-28T10:56:11+00:00"
-  },
-  "1028761": {
-   "sid": 1028761,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-ein-ganz-harter-brocken-tsv-siegsdorf-trifft-in-der-verbandsoberliga-auf-den-tabellenfuehrer-_arid,1028761.html",
-   "title": "Ein ganz harter Brocken: TSV Siegsdorf trifft in der Verbandsoberliga auf den Tabellenführer",
-   "teaser": "Ein ganz harter Brocken gibt am morgigen Samstag (19 Uhr) seine Visitenkarte in Siegsdorf ab. Mit der DJK Bad Höhenstadt erwartet der TSV Siegsdorf den Tabellenführer der ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-27T10:54:22+00:00"
   },
   "1028744": {
    "sid": 1028744,
