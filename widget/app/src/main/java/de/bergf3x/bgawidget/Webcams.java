@@ -125,6 +125,12 @@ final class Webcams {
         return c;
     }
 
+    /** Kamera mit kamera-genauer Seite (kein Hinweis auf eine gemeinsame Seite). */
+    private static Cam exact(Cam c) {
+        c.generic = false;
+        return c;
+    }
+
     private static Cam link(String id, String name, String source, String page) {
         return new Cam("lk_" + id, name, source, page, false);
     }
@@ -178,6 +184,8 @@ final class Webcams {
             windy(1249475916L, "Ramsau Malerwinkl – Kapelle", "Ramsau bei Berchtesgaden Malerwinkl Kapelle", MB + "watzmann_deutschland_2813594"),
             windy(1373532646L, "Ramsau – Watzmann, Steinberg, Hochkalter", "Ramsau bei Berchtesgaden Gästehaus Amort Watzmann Steinberg Hochkalter", MB + "watzmann_deutschland_2813594"),
             windy(1414766053L, "Ramsau Hintersee", "Ramsau bei Berchtesgaden Hintersee Ufer", MB + "watzmann_deutschland_2813594"),
+            exact(windy(1250002741L, "Kehlsteinhaus", "Kehlsteinhaus Kehlstein Obersalzberg Berchtesgaden feratel Kamera 3003",
+                    "https://webtvfc.feratel.com/webtv/?cam=3003")),
             // Windy-Kameras der Alpen (Namen und Seiten von meteoblue)
             windy(1697038975L, "Fieschertal – Jungfraujoch", "Fieschertal: Jungfraujoch Eiger Jungfrau", MB + "eiger_schweiz_2660928"),
             windy(1793918049L, "Fieschertal – Lauterbrunnen, Jungfraujoch - Jungfraujoch (1)", "Fieschertal: Lauterbrunnen, Jungfraujoch - Jungfraujoch Eiger Jungfrau", MB + "eiger_schweiz_2660928"),
@@ -311,7 +319,6 @@ final class Webcams {
             new Cam("lk_obersalzberg", "Obersalzberg – Watzmann im Blick", "blickfix", "https://www.blickfix.com/webcams/webcam-obersalzberg-watzmann-im-blick?type=17023", false,
                     "https://www.blickfix.com/fileadmin/storage01.blickfix.com/BI03CAM01/BI03CAM01-webcam-current-small.jpg"),
             link("hochlenzer", "Hochlenzer – Schönau und Watzmann", "Nur Webseite · bergfex", "https://www.bergfex.com/berchtesgaden-gutshof-obersalzberg/webcams/c2341/"),
-            link("kehlstein", "Kehlstein", "Nur Webseite · bergfex", "https://www.bergfex.com/jenner-schoenau-am-koenigssee/webcams/c18989/"),
             link("nationalpark", "Nationalpark: Jenner, Funtensee, Ramsau", "Nur Webseite · Nationalpark", "https://nationalpark-berchtesgaden.bayern.de/english/service/media/webcam/index.htm"),
             link("dir_schoenau", "Alle Webcams Schönau", "Nur Webseite · bergfex", "https://www.bergfex.com/bayern/langlaufen/schoenau-am-koenigssee/webcams/"),
             link("dir_bgd", "Alle Webcams Berchtesgaden", "Nur Webseite · berchtesgaden.de", "https://www.berchtesgaden.de/webcams"),
@@ -363,7 +370,7 @@ final class Webcams {
      */
     private static final String[][] REGIONS = {
             {"Jenner und Königssee", "Jenner", "fw_jenner-sued fw_jenner-ost ls_koenigssee fe_3004 fe_3009 fe_3345 wy_1583261246 wy_1598784562 lk_jenner_berg", ""},
-            {"Berchtesgaden und Obersalzberg", "Berchtesgaden", "th_hoegl fe_3005 px_rossfeld fw_windbeutelbaron fe_3007 lk_obersalzberg lk_hochlenzer lk_kehlstein", ""},
+            {"Berchtesgaden und Obersalzberg", "Berchtesgaden", "th_hoegl fe_3005 px_rossfeld fw_windbeutelbaron fe_3007 wy_1250002741 lk_obersalzberg lk_hochlenzer", ""},
             {"Ramsau und Hintersee", "Ramsau", "th_hintersee fe_3006 th_stoisser-alm wy_1414766053 wy_1249475916 wy_1373532646", "vorderloiplsau"},
             {"Nationalpark und Hütten", "Nationalpark", "wy_1366494908 wy_1366494503 fw_funtenseetauern fw_funtensee fw_stoehrhaus fw_stahlhaus th_neue-traunsteiner-huette lk_nationalpark", ""},
             {"Bad Reichenhall", "Bad Reichenhall", "", "hochstaufen salzburg"},

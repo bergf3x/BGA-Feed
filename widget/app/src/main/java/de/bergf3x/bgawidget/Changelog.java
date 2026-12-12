@@ -10,6 +10,8 @@ final class Changelog {
     private Changelog() { }
 
     static final String[][] LOG = {
+            {"1.60",
+                    "+ Kehlsteinhaus ist wieder da: aktuelles Bild der Feratel-Kamera (über windy.com) in Berchtesgaden und Obersalzberg; „Webseite“ öffnet direkt den Feratel-Player dieser Kamera. Die Link-Zeile „Kehlstein“ (bergfex) entfällt"},
             {"1.59",
                     "~ Die App heißt jetzt „Alpen Wetter & News“ (bisher „BGL Wetter & News“); das Wetter-Widget heißt „Alpen Wetter“. Einstellungen und Widgets bleiben erhalten"},
             {"1.58",
