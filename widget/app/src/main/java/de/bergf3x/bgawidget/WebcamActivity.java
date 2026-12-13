@@ -995,9 +995,7 @@ public class WebcamActivity extends Activity {
         camCount.setText((camPos + 1) + " / " + camList.length);
         camSource.setText("Quelle: " + cam.source + (cam.small ? "  ·  nur kleines Vorschaubild" : ""));
         camLink.setText(cam.page.replace("https://", "").replace("www.", ""));
-        camNote.setText(cam.generic
-                ? "Hinweis: Dieser Link führt auf die gemeinsame Webcam-Seite dieser Gegend, nicht auf genau diese Kamera."
-                : cam.pano
+        camNote.setText(cam.pano
                 ? "Ausschnitt aus dem 360°-Panorama  ·  Vollbild zeigt das ganze Bild (Spreizen = zoomen, Ziehen = verschieben)"
                 : "Tippen aufs Bild = Vollbild  ·  Wischen = nächste Kamera");
         camShownTaken = -1;

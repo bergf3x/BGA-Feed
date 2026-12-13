@@ -10,6 +10,8 @@ final class Changelog {
     private Changelog() { }
 
     static final String[][] LOG = {
+            {"1.61",
+                    "~ „Webseite öffnen“ führt jetzt direkt zur jeweiligen Kamera: bei den Feratel-Kameras in Berchtesgaden (Jennerbahn, Jenneralm, Högl, Hochschwarzeck, Lockstein, Götschen) auf deren Live-Player, beim Königssee auf den Player der Kamera, bei den Kameras von windy.com auf deren Windy-Seite. Der Hinweis „gemeinsame Seite“ entfällt"},
             {"1.60",
                     "+ Kehlsteinhaus ist wieder da: aktuelles Bild der Feratel-Kamera (über windy.com) in Berchtesgaden und Obersalzberg; „Webseite“ öffnet direkt den Feratel-Player dieser Kamera. Die Link-Zeile „Kehlstein“ (bergfex) entfällt"},
             {"1.59",
