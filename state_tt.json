@@ -70,6 +70,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-12T11:31:49+00:00"
   },
+  "1031361": {
+   "sid": 1031361,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-verein-matoke-unterstuetzt-kinder-in-uganda-und-ermoeglicht-ihnen-den-schulbesuch-jaehrlich-werden-700-_arid,1031361.html",
+   "title": "Verein Matoke unterstützt Kinder in Uganda und ermöglicht ihnen den Schulbesuch - Jährlich werden 7000 Euro für Schulgelder benötigt",
+   "teaser": "Nußdorf – Ein bewegtes Jahr liegt hinter dem Verein Matoke, wie Projektleiterin und zweite Vorsitzende Christa Gromotka aus Nußdorf berichtet.",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-13T03:20:07+00:00"
+  },
   "1031355": {
    "sid": 1031355,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-djkbasketballer-vor-schwerer-aufgabe-_arid,1031355.html",
@@ -99,6 +109,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-12T11:31:49+00:00"
+  },
+  "1031349": {
+   "sid": 1031349,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-gemeinderat-genehmigt-jahresrechnung-2025-_arid,1031349.html",
+   "title": "Gemeinderat genehmigt Jahresrechnung 2025",
+   "teaser": "",
+   "category": "Siegsdorf",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-13T03:20:07+00:00"
   },
   "1031348": {
    "sid": 1031348,
@@ -550,26 +570,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-08T10:57:31+00:00"
   },
-  "1030619": {
-   "sid": 1030619,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-musik-engerl-und-waermender-gluehwein-christkindlmarkt-war-ein-lebendiger-treffpunkt-fuer-jung-und-alt-_arid,1030619.html",
-   "title": "Musik, Engerl und wärmender Glühwein: Christkindlmarkt war ein lebendiger Treffpunkt für Jung und Alt",
-   "teaser": "Siegsdorf – Wie schon in den vergangenen Jahren, zeigte sich der Siegsdorfer Christkindlmarkt auf dem Rathausplatz auch heuer wieder als lebendiger Treffpunkt für Jung und Alt. Die ...",
-   "category": "Siegsdorf",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-08T10:57:31+00:00"
-  },
-  "1030618": {
-   "sid": 1030618,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-vorbildlich-reagiert-polizei-zeichnet-elfjaehrige-mit-einem-anerkennungsschreiben-aus-_arid,1030618.html",
-   "title": "Vorbildlich reagiert: Polizei zeichnet Elfjährige mit einem Anerkennungsschreiben aus",
-   "teaser": "Eine Anerkennungsurkunde der Polizei erhielt jetzt die elfjährige Tiana aus Siegsdorf. Der Grund: Als ihre Mutter am 7. Oktober bewusstlos wurde, bewies Tiana großen Mut und ...",
-   "category": "Siegsdorf",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-07T23:50:47+00:00"
-  },
   "1030603": {
    "sid": 1030603,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-fussballbayernligist-verpflichtet-jungen-stuermer-benedict-fink-verstaerkt-den-sv-kirchanschoering-_arid,1030603.html",
@@ -643,9 +643,9 @@
   "1030433": {
    "sid": 1030433,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-der-nikolaus-kam-gleich-zweimal-teisenberger-kramperl-trieben-ihre-spaesse-auf-dem-marktplatz-_arid,1030433.html",
-   "title": "Der Nikolaus kam gleich zweimal – Teisenberger Kramperl trieben ihre Späße auf dem Marktplatz",
-   "teaser": "Teisendorf – Nach Teisendorf auf den Marktplatz kam der Nikolaus mit seinen Engerln in diesem Jahr gleich zweimal – und zwar am Samstag und am Sonntag.",
-   "category": "Teisendorf",
+   "title": "Der Nikolaus kam gleich zweimal – Teisenberger Kramperl trieben ihre Späße auf dem Marktplatz",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-07T09:54:05+00:00"
