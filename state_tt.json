@@ -30,6 +30,46 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-13T18:31:11+00:00"
   },
+  "1031604": {
+   "sid": 1031604,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-gut-besuchter-christkindlmarkt-in-der-ortsmitte-erloes-fuer-ueberseer-kinder-_arid,1031604.html",
+   "title": "Gut besuchter Christkindlmarkt in der Ortsmitte: Erlös für Überseer Kinder",
+   "teaser": "Übersee – Trotz des feuchtkalten Wetters war der kleine Christkindlmarkt in der Ortsmitte am dritten Adventswochenende ein großer Erfolg. Veranstalter war die Gemeinde Übersee, die den ...",
+   "category": "Übersee",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-14T08:18:55+00:00"
+  },
+  "1031603": {
+   "sid": 1031603,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grassau_artikel,-ein-weihnachtsmarkt-fuer-alle-sinne-grassauer-advent-lockte-mit-vielen-attraktionen-_arid,1031603.html",
+   "title": "Ein Weihnachtsmarkt für alle Sinne: Grassauer Advent lockte mit vielen Attraktionen",
+   "teaser": "Grassau – Winterliches, weihnachtliches Ambiente vor dem Hefterstadel mit Blick auf die »angezuckerten« Berge und Verkaufshütten im Lichterschein, dazu Musik aus dem Hefterstadel, ...",
+   "category": "Grassau",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-14T08:18:55+00:00"
+  },
+  "1031602": {
+   "sid": 1031602,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-135-000-euro-fuer-mueckenfruehwarnsystem-dr-martin-brunnhuber-bringt-forschungsprojekt-auf-den-weg-_arid,1031602.html",
+   "title": "135 000 Euro für Mückenfrühwarnsystem: Dr. Martin Brunnhuber bringt Forschungsprojekt auf den Weg",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-14T08:18:55+00:00"
+  },
+  "1031595": {
+   "sid": 1031595,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-panthers-ueberrollen-herzogenaurach-tvtbasketballer-gewinnen-mit-10275-und-bleiben-tabellenfuehrer-_arid,1031595.html",
+   "title": "Panthers überrollen Herzogenaurach: TVT-Basketballer gewinnen mit 102:75 und bleiben Tabellenführer",
+   "teaser": "Die Basketballer des TV Traunstein (TVT) haben ihren Fans zum Jahresabschluss ein echtes Basketballfest beschert. Vor rund 600 Zuschauern in der voll besetzten Sportarena am ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-14T08:18:55+00:00"
+  },
   "1031557": {
    "sid": 1031557,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-ehemalige-schreinerei-in-nunhausen-in-vollbrand-personen-aus-wohnhaus-gerettet-weitere-infos-und-b-_arid,1031557.html",
@@ -95,7 +135,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-audi-prallt-an-umgestuerzten-baum-beifahrerin-verletzt-und-80-000-euro-schaden-_arid,1031434.html",
    "title": "Audi prallt an umgestürzten Baum: Beifahrerin verletzt und 80 000 Euro Schaden",
    "teaser": "Inzell – Ein 64-jähriger Münchner ist am Freitagabend mit seinem Audi auf der Bundesstraße 306 bei Inzell an einen umgestürzten Baum geprallt. Während der Fahrer unverletzt blieb, ...",
-   "category": "Inzell",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-12T11:31:49+00:00"
@@ -434,8 +474,8 @@
    "sid": 1031093,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-panthers-wollen-das-jahr-mit-einem-heimsieg-kroenen-tvtbasketballer-empfangen-die-ts-herzogenaurach-_arid,1031093.html",
    "title": "Panthers wollen das Jahr mit einem Heimsieg krönen: TVT-Basketballer empfangen die TS Herzogenaurach",
-   "teaser": "",
-   "category": "",
+   "teaser": "Zum Jahresabschluss empfangen die Chiemgau Panthers am morgigen Samstag um 18.30 Uhr die TS Herzogenaurach in der AKG-Sportarena. Die Basketballer des TV Traunstein gehen als ...",
+   "category": "Regionalsport TS",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-11T21:29:23+00:00"
@@ -500,36 +540,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-10T10:50:41+00:00"
   },
-  "1030980": {
-   "sid": 1030980,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-kuriere-mit-40-kilogramm-kokain-unterwegs-angeblicher-logistiker-schweigt-_arid,1030980.html",
-   "title": "Kuriere mit 40 Kilogramm Kokain unterwegs: Angeblicher Logistiker schweigt",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T04:26:29+00:00"
-  },
-  "1030978": {
-   "sid": 1030978,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-schlaegerei-zwischen-freund-und-dem-ex-26jaehriger-und-sein-cousin-muessen-sich-vor-gericht-verantworte-_arid,1030978.html",
-   "title": "Schlägerei zwischen Freund und dem »Ex«: 26-Jähriger und sein Cousin müssen sich vor Gericht verantworten",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T04:26:29+00:00"
-  },
-  "1030976": {
-   "sid": 1030976,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/seeon-seebruck_artikel,-unser-nepomuk-gehoert-einfach-zu-seeon-historische-statue-zurueck-in-der-nische-der-aussenmauer-von-st-_arid,1030976.html",
-   "title": "»Unser Nepomuk gehört einfach zu Seeon«: Historische Statue zurück in der Nische der Außenmauer von St. Walburg",
-   "teaser": "",
-   "category": "Seeon-Seebruck",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-10T10:50:41+00:00"
-  },
   "1030965": {
    "sid": 1030965,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-erstklassige-leistungen-und-atemberaubende-stimmung-_arid,1030965.html",
@@ -583,9 +593,9 @@
   "1030597": {
    "sid": 1030597,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-historischer-kreuzweg-restauriert-pfarrer-klein-segnet-im-bergbaumuseum-achthal-die-15-bilder-_arid,1030597.html",
-   "title": "Historischer Kreuzweg restauriert: Pfarrer Klein segnet im Bergbaumuseum Achthal die 15 Bilder",
+   "title": "Historischer Kreuzweg restauriert: Pfarrer Klein segnet im Bergbaumuseum Achthal die 15 Bilder",
    "teaser": "",
-   "category": "Teisendorf",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-08T10:57:31+00:00"
@@ -604,8 +614,8 @@
    "sid": 1030587,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-hohe-auswaertsniederlage-fuer-die-djk-traunsteiner-basketballer-unterliegen-in-der-bayernliga-beim-tsv-_arid,1030587.html",
    "title": "Hohe Auswärtsniederlage für die DJK: Traunsteiner Basketballer unterliegen in der Bayernliga beim TSV Vaterstetten mit 83:110",
-   "teaser": "Die Basketballer der DJK Traunstein (11. Platz/1:8 Siege) haben beim Tabellenzweiten der Bayernliga Süd, dem TSV Vaterstetten (8:1), eine 83:110-Niederlage kassiert. Zwar wurde die ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-08T10:57:31+00:00"
@@ -1039,16 +1049,6 @@
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-11-28T18:58:19+00:00"
-  },
-  "1028930": {
-   "sid": 1028930,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-gerry-strasshofer-zieht-viel-positives-aus-den-bisherigen-spielen-_arid,1028930.html",
-   "title": "Gerry Straßhofer zieht »viel Positives aus den bisherigen Spielen«",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-11-28T10:56:11+00:00"
   },
   "1028744": {
    "sid": 1028744,

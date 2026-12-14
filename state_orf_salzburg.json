@@ -1,9 +1,64 @@
 {
  "items": {
+  "3995400151": {
+   "sid": 3995400151,
+   "url": "https://salzburg.orf.at/stories/3383572/",
+   "title": "Unfallwagen setzt automatisch Notruf ab",
+   "teaser": "Auf winterlicher Fahrbahn ist in der Nacht auf Montag ein Auto auf der B311 in Schwarzach (Pongau) verunglückt. Laut Einsatzkräften wurde mehrere Insassen unbestimmten Grades verletzt. Den Notruf setzte das schwer beschädigte Fahrzeug selbst ab.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-14T07:00:00+00:00",
+   "first_seen": "2026-12-14T07:00:00+00:00"
+  },
+  "3305743380": {
+   "sid": 3305743380,
+   "url": "https://salzburg.orf.at/stories/3383571/",
+   "title": "Verkehrspolizei verstärkt Drogenkontrollen",
+   "teaser": "Acht Autolenker unter Rauschgifteinfluss haben Polizisten in Stadt und Land Salzburg innerhalb der vergangenen Woche aus dem Verkehr gezogen. Bei den verstärkten Drogenkontrollen achten die Beamten besonders auf verdächtiges Fahrverhalten und körperliche Beeinträchtigungen durch Rauschgiftkonsum.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-14T06:30:00+00:00",
+   "first_seen": "2026-12-14T06:30:00+00:00"
+  },
+  "2459003301": {
+   "sid": 2459003301,
+   "url": "https://salzburg.orf.at/stories/3383567/",
+   "title": "„Gesundheitszentren schwierig zu betreiben“",
+   "teaser": "Zusätzliche Gesundheitszentren zu gründen – wie sie die vergangene Woche von Bund, Ländern und Gemeinden beschlossene Reformpartnerschaft vorsieht – um Spitäler zu entlasten, sei im Land Salzburg sehr schwierig umzusetzen, gibt nun die Salzburger Ärztekammer zu bedenken.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-14T05:15:00+00:00",
+   "first_seen": "2026-12-14T05:15:00+00:00"
+  },
+  "2737037129": {
+   "sid": 2737037129,
+   "url": "https://salzburg.orf.at/stories/3383545/",
+   "title": "Weihnachtsfeier im Jänner statt Dezember",
+   "teaser": "Eine Weihnachtsfeier nach Weihnachten, ist in Ebenau (Flachgau) kein Scherz sondern Realität. Die Gemeindekasse ist derart leer, dass man sich die Feier im Dezember nicht mehr leisten kann.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-14T05:00:00+00:00",
+   "first_seen": "2026-12-14T05:00:00+00:00"
+  },
+  "2434121163": {
+   "sid": 2434121163,
+   "url": "https://salzburg.orf.at/stories/3383547/",
+   "title": "Wolfsabschuss auch nächstes Jahr erlaubt",
+   "teaser": "Auch im kommenden Jahr dürfen in Salzburg wieder zwei Wölfe erlegt werden – noch bevor sie Tiere gerissen haben. Im vergangenen Jahr war diese Maßnahme erstmals erlaubt. Bisher wurde aber nur ein Wolf getötet. Das Kontingent wurde damit nicht erfüllt.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-14T05:00:00+00:00",
+   "first_seen": "2026-12-14T05:00:00+00:00"
+  },
   "3246708902": {
    "sid": 3246708902,
    "url": "https://salzburg.orf.at/stories/3383511/",
-   "title": "Nanovesikel im Kampf gegen Krebs",
+   "title": "Forschung: Nanovesikel im Kampf gegen Krebs",
    "teaser": "Volkskrankheiten wie Krebs oder Alzheimer gezielt und vor allem schonend behandeln zu können, daran arbeiten die Wissenschaftler am Ludwig-Boltzmann-Institut in Salzburg. Dafür forschen sie an Nanovesikeln. Diese körpereigenen Transporter sollen Wirkstoffe direkt in kranke Zellen schicken können.",
    "category": "Wissenschaft",
    "topic": "Region/Salzburg",
@@ -384,61 +439,6 @@
    "plus": false,
    "date": "2026-12-10T15:09:00+00:00",
    "first_seen": "2026-12-10T15:09:00+00:00"
-  },
-  "2167827749": {
-   "sid": 2167827749,
-   "url": "https://salzburg.orf.at/stories/3383159/",
-   "title": "Tödlicher Radunfall: „Plagiatsjäger“ klagt Stadt",
-   "teaser": "Der selbsternannte „Plagiatsjäger“ Stefan Weber hat eine Amtshaftungsklage gegen die Stadt Salzburg eingebracht. Hintergrund ist ein tödlicher Fahrradunfall seines Vaters vor drei Jahren nahe des Hauptbahnhofs. Weber kritisiert die dortige Ampelsituation, die seiner Ansicht nach zum Unfall beigetrag",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-10T13:00:00+00:00",
-   "first_seen": "2026-12-10T13:00:00+00:00"
-  },
-  "456670233": {
-   "sid": 456670233,
-   "url": "https://salzburg.orf.at/stories/3383137/",
-   "title": "Zeugenaufruf nach Zusammenstoß auf Skipiste",
-   "teaser": "In Wagrain (Pongau) sucht die Polizei nach Zeugen eines Skiunfalls vom 6. Dezember. Dort sind eine 45-Jährige Pongauerin und ein 18-jähriger Skifahrer aus Wien kollidiert. Die Frau musste danach ins Krankenhaus nach Schwarzach gebracht werden.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-10T11:36:35+00:00",
-   "first_seen": "2026-12-10T11:36:35+00:00"
-  },
-  "3070816235": {
-   "sid": 3070816235,
-   "url": "https://salzburg.orf.at/stories/3383096/",
-   "title": "Mehr Geld für Klettern, Fußball und Radsport",
-   "teaser": "Im Kulturausschuss der Stadt Salzburg sind am Donnerstag die Fördergelder für Vereine, Veranstaltungen und Nachwuchsarbeit beschlossen worden. Insgesamt 155.000 Euro werden im kommenden Jahr ausbezahlt. Unterstützt werden unter anderem der Sportverein Kletterhalle Salzburg oder die Fußballnachwuchsf",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-10T10:23:32+00:00",
-   "first_seen": "2026-12-10T10:23:32+00:00"
-  },
-  "2098349892": {
-   "sid": 2098349892,
-   "url": "https://salzburg.orf.at/stories/3383103/",
-   "title": "Autofahrer fährt Siebenjährige an und flüchtet",
-   "teaser": "Die Polizei in Straßwalchen (Flachgau) sucht einen fahrerflüchtigen Autolenker, der am Mittwochmittag ein Schulkind auf einem Schutzweg angefahren haben soll. Laut Zeugenaussagen soll der etwa 70-jährige Lenker aus einem Kreisverkehr kommend dem Mädchen auf dem Schutzweg über den linken Fuß gefahren",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-10T09:19:01+00:00",
-   "first_seen": "2026-12-10T09:19:01+00:00"
-  },
-  "3926789968": {
-   "sid": 3926789968,
-   "url": "https://salzburg.orf.at/stories/3383060/",
-   "title": "Nächtliche Überprüfung der Nonntaler Brücke",
-   "teaser": "Die Mitarbeiter der Brückenmeisterei des Landes Salzburg betreuen rund 1.500 Brücken im gesamten Bundesland. Diese werden in regelmäßigen Abständen überprüft und bei Bedarf instand gehalten. In der Nacht auf Donnerstag wurde auch die Nonntaler Brücke in der Stadt Salzburg einer statischen Überprüfun",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-10T07:28:55+00:00",
-   "first_seen": "2026-12-10T07:28:55+00:00"
   }
  }
 }
