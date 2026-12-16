@@ -1,10 +1,43 @@
 {
  "items": {
+  "2413763500": {
+   "sid": 2413763500,
+   "url": "https://salzburg.orf.at/stories/3383971/",
+   "title": "FPÖ vor ÖVP: Umfrage zeigt neue Kräfteverhältnisse",
+   "teaser": "Blau vor Schwarz: Im aktuellen Politbarometer von „MeinBezirk“ liegt die FPÖ in Salzburg mit 31 Prozent vor der ÖVP mit 26 Prozent. Die übrigen Parteien liegen weitgehend nahe ihrem Ergebnis bei der letzten Landtagswahl. Einzig die KPÖ verliert knapp drei Prozentpunkte. Bis zur Wahl 2028 bleibt aber",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-16T18:00:00+00:00",
+   "first_seen": "2026-12-16T18:00:00+00:00"
+  },
+  "1554231282": {
+   "sid": 1554231282,
+   "url": "https://salzburg.orf.at/stories/3384000/",
+   "title": "Fassadenteile von Altstadthaus heruntergestürzt",
+   "teaser": "Vom Altstadthaus in der Salzburger Kaigasse 28 sind am Dienstag Fassadenteile heruntergestürzt. Das Gebäude wurde ohne entsprechende Bewilligungen entkernt. Laut Stadt ist der Eigentümerin die Wiederherstellung aufgetragen worden.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-16T15:35:40+00:00",
+   "first_seen": "2026-12-16T15:35:40+00:00"
+  },
+  "3777885090": {
+   "sid": 3777885090,
+   "url": "https://salzburg.orf.at/stories/3383995/",
+   "title": "Skiunfall mit Fahrerflucht in Obertauern",
+   "teaser": "Bei einem Skiunfall auf der Lungauer Seite in Obertauern ist am Mittwochvormittag eine 61-jährige Deutsche schwer verletzt worden. Der andere beteiligte Skifahrer setzte laut Polizei seine Fahrt fort und flüchtete. Die Polizei bittet um Hinweise.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-16T15:09:00+00:00",
+   "first_seen": "2026-12-16T15:09:00+00:00"
+  },
   "2416961542": {
    "sid": 2416961542,
    "url": "https://salzburg.orf.at/stories/3383920/",
-   "title": "Landtag fordert Erhalt des Salzburger Unfallkrankenhauses",
-   "teaser": "Alle Parteien im Salzburger Landtag fordern die Erhaltung des Unfallkrankenhauses in der Landeshauptstadt. Bei der Ursache für die wirtschaftlichen Probleme des Spitals gibt es durchaus unterschiedliche Ansichten.",
+   "title": "UKH-Verkauf vorerst vom Tisch",
+   "teaser": "Der geplante Verkauf des Gebäudes des Salzburger Unfallkrankenhauses (UKH) hat im Verwaltungsrat der Allgemeinen Unfallversicherungsanstalt (AUVA) vorerst keine Mehrheit gefunden. Wegen krankheitsbedingter Ausfälle fehlte der Dienstgeberseite die Mehrheit. Ende Jänner könnten die Sparpläne aber besc",
    "category": "Politik Inland",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -58,8 +91,8 @@
   "1040011715": {
    "sid": 1040011715,
    "url": "https://salzburg.orf.at/stories/3383891/",
-   "title": "„Lumumba“ sorgt für Rassismus-Debatte",
-   "teaser": "Ein heißer Kakao mit Rum sorgt auf dem Salzburger Christkindlmarkt für Diskussionen. Der Name „Lumumba“ soll auf den ermordeten kongolesischen Unabhängigkeitskämpfer und Politiker Patrice Lumumba zurückgehen. Kritiker halten die Bezeichnung für pietätlos und rassistisch. Während andere Weihnachtsmär",
+   "title": "Christkindlmarkt verzichtet auf „Lumumba“",
+   "teaser": "Der Salzburger Christkindlmarkt wird die Getränkebezeichnung „Lumumba“ nicht mehr verwenden. Das teilte der veranstaltende Verein am Mittwochabend nach einem Austausch mit der Antidiskriminierungsstelle der Stadt Salzburg mit. Zuvor hatte die Bezeichnung für heißen Kakao mit Rum eine Rassismus-Debat",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-13T17:28:00+00:00",
    "first_seen": "2026-12-13T17:28:00+00:00"
-  },
-  "4067479571": {
-   "sid": 4067479571,
-   "url": "https://salzburg.orf.at/stories/3383503/",
-   "title": "Keine Entwarnung: Lawinengefahr groß",
-   "teaser": "In Salzburg gilt immer noch Lawinenwarnstufe 4. Die Gefahr sei „groß“, heißt es im aktuellen Lawinenbericht. Experten warnen deshalb vor allem in der Region vom Hagengebirge im südlichen Tennengau, im Hochköniggebiet sowie nördlich von Leogang vor Skitouren im freien Gelände.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-13T16:12:00+00:00",
-   "first_seen": "2026-12-13T16:12:00+00:00"
-  },
-  "3965864334": {
-   "sid": 3965864334,
-   "url": "https://salzburg.orf.at/stories/3383542/",
-   "title": "Salzburger Christbäume laden zum Singen ein",
-   "teaser": "An einigen Salzburger Christbäumen hängt heuer wieder besonderer Schmuck – nämlich Liedblätter zum Selberpflücken. 41 solcher Weihnachtsliederbäume sind im ganzen Land aufgestellt. Mit der Aktion will das Salzburger Volksliedwerk zum gemeinsamen Singen im Advent und in der Weihnachtszeit einladen.",
-   "category": "Kultur",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-13T15:52:20+00:00",
-   "first_seen": "2026-12-13T15:52:20+00:00"
-  },
-  "3254783176": {
-   "sid": 3254783176,
-   "url": "https://salzburg.orf.at/stories/3383531/",
-   "title": "Austria Salzburg: Trainer Schaider tritt zurück",
-   "teaser": "Christian Schaider ist nicht mehr Trainer von Austria Salzburg. Am Sonntag bestätigte der Verein auf Instagram seinen Rücktritt.",
-   "category": "Sport",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-13T14:42:02+00:00",
-   "first_seen": "2026-12-13T14:42:02+00:00"
   }
  }
 }
