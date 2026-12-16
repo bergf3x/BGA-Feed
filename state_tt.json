@@ -1,5 +1,125 @@
 {
  "items": {
+  "1032089": {
+   "sid": 1032089,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-tiefstehende-sonne-fuehrt-zu-verkehrsunfall-auf-der-b306-drei-leichtverletzte-in-inzell-_arid,1032089.html",
+   "title": "Tiefstehende Sonne führt zu Verkehrsunfall auf der B306 – Drei Leichtverletzte in Inzell",
+   "teaser": "Inzell – Bei einem Verkehrsunfall auf der B306 in Inzell sind drei Menschen leicht verletzt worden. Offenbar könnte die tiefstehende Sonne eine Rolle bei dem Zusammenstoß gespielt ...",
+   "category": "Inzell",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031948": {
+   "sid": 1031948,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-so-soll-das-gruen-in-der-stadt-dem-klimawandel-trotzen-stadtgaertnerei-setzt-auf-neue-baumarten-und-p-_arid,1031948.html",
+   "title": "So soll das Grün in der Stadt dem Klimawandel trotzen – Stadtgärtnerei setzt auf neue Baumarten und Pflanzmethoden",
+   "teaser": "Traunstein – Noch stehen die gerade erst gepflanzten Bäume, die das neu gestaltete Teilstück der Bahnhofstraße durch den Stadtpark säumen, sprichwörtlich im Schatten der alten ...",
+   "category": "\"- Mehr naturnahe Flächen werden geschaffen\"",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031939": {
+   "sid": 1031939,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-maedchen-missbraucht-haft-und-sicherungsverwahrung-fuer-32jaehrigen-_arid,1031939.html",
+   "title": "Mädchen missbraucht: Haft und Sicherungsverwahrung für 32-Jährigen",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031930": {
+   "sid": 1031930,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/wonneberg_artikel,-gemeinderat-wonneberg-stimmt-vertragsumstellung-zu-fundtierpauschale-bis-ende-2030-gesichert-_arid,1031930.html",
+   "title": "Gemeinderat Wonneberg stimmt Vertragsumstellung zu: Fundtierpauschale bis Ende 2030 gesichert",
+   "teaser": "",
+   "category": "Wonneberg",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031929": {
+   "sid": 1031929,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-oderberg-plant-bis-zu-70-bauparzellen-einheimische-familien-sollen-bevorzugt-werden-_arid,1031929.html",
+   "title": "Oderberg plant bis zu 70 Bauparzellen – Einheimische Familien sollen bevorzugt werden",
+   "teaser": "Traunreut – Ohne längere Diskussion wurde in der jüngsten Stadtratssitzung die Bauleitplanung für die Ausweisung von Baugrundstücken in Oderberg auf den Weg gebracht. Wie berichtet, ...",
+   "category": "",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031928": {
+   "sid": 1031928,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nussdorf_artikel,-nussdorfer-einhorn-fuer-franz-purzeller-gemeinde-wuerdigt-damit-seine-vielfaeltigen-verdienste-_arid,1031928.html",
+   "title": "»Nußdorfer Einhorn« für Franz Purzeller – Gemeinde würdigt damit seine vielfältigen Verdienste",
+   "teaser": "",
+   "category": "Nußdorf",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031927": {
+   "sid": 1031927,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/seeon-seebruck_artikel,-gemeinderat-blickt-auf-bewegtes-jahr-zurueck-malerwinkel-bleibt-auf-der-agenda-_arid,1031927.html",
+   "title": "Gemeinderat blickt auf bewegtes Jahr zurück – Malerwinkel bleibt auf der Agenda",
+   "teaser": "",
+   "category": "Seeon-Seebruck",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031926": {
+   "sid": 1031926,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-beachvolleyballplatz-auf-der-liegewiese-wird-erweitert-gemeinde-stellt-bis-zu-60000-euro-bereit-neu-_arid,1031926.html",
+   "title": "Beachvolleyballplatz auf der Liegewiese wird erweitert – Gemeinde stellt bis zu 60.000 Euro bereit, neue Spielböden für Tischtennis- und Basketballplatz geplant",
+   "teaser": "Chieming – Der Beachvolleyballplatz auf der Liegewiese am Chiemseeufer wird erweitert. Die CSU-Fraktion hatte im Oktober einen entsprechenden Antrag im Gemeinderat eingebracht, der nun ...",
+   "category": "Chieming",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031924": {
+   "sid": 1031924,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-tvtringer-verlieren-beim-tsv-sulzberg-tabellenplatz-fuenf-in-der-gruppenliga-sued-_arid,1031924.html",
+   "title": "TVT-Ringer verlieren beim TSV Sulzberg - Tabellenplatz fünf in der Gruppenliga Süd",
+   "teaser": "Zum Abschluss der Ringersaison musste sich der TV Traunstein beim TSV Sulzberg mit 20:35 geschlagen geben. Doch trotz der Niederlage fällt das Fazit der Traunsteiner positiv aus: Im ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031923": {
+   "sid": 1031923,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-handballderby-beim-tus-gaeste-setzen-sich-mit-3124-durch-grosses-rahmenprogramm-mit-wmbaellen-_arid,1031923.html",
+   "title": "Handball-Derby beim TuS: Gäste setzen sich mit 31:24 durch - Großes Rahmenprogramm mit WM-Bällen",
+   "teaser": "Der TuS Traunreut musste sich im Derby der Handball-Bezirksliga 2 zwar dem SB Chiemgau Traunstein mit 24:31 (6:12) geschlagen geben, dennoch war es ein gelungener Heimspieltag für die ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031922": {
+   "sid": 1031922,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-souveraen-zum-erfolg-ueberseer-handballerinnen-setzten-sich-gegen-vaterstetten-ii-durch-_arid,1031922.html",
+   "title": "Souverän zum Erfolg: Überseer Handballerinnen setzten sich gegen Vaterstetten II durch",
+   "teaser": "Die Damen des TSV Übersee haben ihr Heimspiel in der Handball-Bezirksliga 2 gegen den TSV Vaterstetten II deutlich mit 30:19 (17:11) zu ihren Gunsten entschieden.",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031921": {
+   "sid": 1031921,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-knappe-entscheidungen-beim-nachwuchs-_arid,1031921.html",
+   "title": "Knappe Entscheidungen beim Nachwuchs",
+   "teaser": "Bei den Wieninger-Libella-Hallenturnieren sind weitere Plätze für die End- und Zwischenrunden vergeben worden – bei den C-, D-, F- und G-Junioren ging es ums Weiterkommen. Dabei musste ...",
+   "category": "Regionalsport BGD",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-16T12:53:59+00:00"
+  },
   "1031783": {
    "sid": 1031783,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/wonneberg_artikel,-wonneberg-plant-investitionen-fuer-2027-geld-fuer-strassen-bruecke-und-friedhof-trotz-angespannter-finan-_arid,1031783.html",
@@ -44,8 +164,8 @@
    "sid": 1031772,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-von-kulturpanther-bis-kulturmonolith-dr-birgit-loeffler-gab-rueckblick-und-praesentierte-vorhaben-fuer-2-_arid,1031772.html",
    "title": "Von Kulturpanther bis Kulturmonolith: Dr. Birgit Löffler gab Rückblick und präsentierte Vorhaben für 2027",
-   "teaser": "Traunstein – Nach einem breit gefächerten Kulturprogramm für 2026 in der Region Traunstein beginnen sich für das nächste Jahr wieder spannende Höhepunkte abzuzeichnen. In der letzten ...",
-   "category": "\"Sachgebietsleiterin Dr. Birgit Löffler gab Rückblick und präsentierte Vorhaben für 2027 - Ausschuss tagte im Landratsamt\"",
+   "teaser": "",
+   "category": "Traunstein",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-15T05:42:49+00:00"
@@ -144,8 +264,8 @@
    "sid": 1031608,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-ueber-550-kramperl-zogen-durch-traunstein-_arid,1031608.html",
    "title": "Über 550 Kramperl zogen durch Traunstein",
-   "teaser": "Traunstein – Ein schauriges Spektakel in Traunstein: Rund 550 Krampusse zogen am Sonntagabend beim Traunsteiner Krampuslauf durch die Innenstadt.\nÜber die Maxstraße, den Maxplatz und ...",
-   "category": "Traunstein",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-13T18:31:11+00:00"
@@ -214,8 +334,8 @@
    "sid": 1031557,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-ehemalige-schreinerei-in-nunhausen-in-vollbrand-personen-aus-wohnhaus-gerettet-weitere-infos-und-b-_arid,1031557.html",
    "title": "Ehemalige Schreinerei in Nunhausen in Vollbrand – Personen aus Wohnhaus gerettet – Weitere Infos und Bilder vom Einsatz",
-   "teaser": "Traunreut – Der Brand einer ehemaligen Schreinerei in Nunhausen bei Matzing hat am Sonntagmittag einen Großeinsatz von Feuerwehr und Rettungsdienst ausgelöst. Mehrere Personen mussten ...",
-   "category": "Traunreut",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-13T18:31:11+00:00"
@@ -225,7 +345,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-runter-von-der-couch-rausgehen-einmischen-rund-250-menschen-gingen-gegen-rechtsextremismus-auf-die-s-_arid,1031549.html",
    "title": "Runter von der Couch, rausgehen, einmischen: Rund 250 Menschen gingen gegen Rechtsextremismus auf die Straße",
    "teaser": "",
-   "category": "Traunstein",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-13T18:31:11+00:00"
@@ -274,7 +394,7 @@
    "sid": 1031434,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-audi-prallt-an-umgestuerzten-baum-beifahrerin-verletzt-und-80-000-euro-schaden-_arid,1031434.html",
    "title": "Audi prallt an umgestürzten Baum: Beifahrerin verletzt und 80 000 Euro Schaden",
-   "teaser": "Inzell – Ein 64-jähriger Münchner ist am Freitagabend mit seinem Audi auf der Bundesstraße 306 bei Inzell an einen umgestürzten Baum geprallt. Während der Fahrer unverletzt blieb, ...",
+   "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
@@ -304,8 +424,8 @@
    "sid": 1031380,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-als-trainer-und-als-spieler-herausragend-adi-gruener-wird-90-eine-absolute-autoritaetsperson-_arid,1031380.html",
    "title": "Als Trainer und als Spieler herausragend: Adi Grüner wird 90 – »Eine absolute Autoritätsperson«",
-   "teaser": "Als die Redaktion Adi Grüner im Pallinger Kreisaltenheim besuchte, hatte er Tränen in den Augen. »Schön, dass ihr mich nicht vergessen habt«, sagte er. Adi Grüner hat Fußballgeschichte ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-12T11:31:49+00:00"
@@ -355,7 +475,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-stadt-uebernimmt-wegfallende-100-euro-bis-2030-sollen-beitraege-dann-durch-eine-staffelung-angepasst-_arid,1031363.html",
    "title": "Stadt übernimmt wegfallende 100 Euro – Bis 2030 sollen Beiträge dann durch eine Staffelung angepasst werden",
    "teaser": "",
-   "category": "Traunreut",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-13T18:31:11+00:00"
@@ -420,92 +540,12 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-12T11:31:49+00:00"
   },
-  "1031349": {
-   "sid": 1031349,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-gemeinderat-genehmigt-jahresrechnung-2025-_arid,1031349.html",
-   "title": "Gemeinderat genehmigt Jahresrechnung 2025",
-   "teaser": "",
-   "category": "Siegsdorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T03:20:07+00:00"
-  },
-  "1031348": {
-   "sid": 1031348,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-mit-einem-seesack-in-die-grosse-welt-mit-15-ging-lorenz-eisenberger-zur-see-ueberlebte-einen-schiffsun-_arid,1031348.html",
-   "title": "Mit einem Seesack in die große Welt: Mit 15 ging Lorenz Eisenberger zur See, überlebte einen Schiffsuntergang und wurde Kapitän",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-12T11:31:49+00:00"
-  },
-  "1031343": {
-   "sid": 1031343,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-neun-verkehrsunfaelle-innerhalb-von-zwei-stunden-winterliche-strassenverhaeltnisse-sorgen-fuer-einsaetze-_arid,1031343.html",
-   "title": "Neun Verkehrsunfälle innerhalb von zwei Stunden – winterliche Straßenverhältnisse sorgen für Einsätze",
-   "teaser": "Glatte und winterliche Straßenverhältnisse haben am Morgen des 11. Dezember im Zuständigkeitsbereich der Polizeiinspektion Traunstein zu zahlreichen Verkehrsunfällen geführt.",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T21:29:23+00:00"
-  },
-  "1031167": {
-   "sid": 1031167,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-missbrauchsvorwuerfe-gegen-masseur-kolleginnen-im-zeugenstand-aus-allen-wolken-gefallen-_arid,1031167.html",
-   "title": "Missbrauchsvorwürfe gegen Masseur – Kolleginnen im Zeugenstand: »Aus allen Wolken gefallen«",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T21:29:23+00:00"
-  },
-  "1031165": {
-   "sid": 1031165,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-stadt-traunstein-zieht-positive-bilanz-ueber-neue-ferienbetreuung-32-kinder-nahmen-teil-_arid,1031165.html",
-   "title": "Stadt Traunstein zieht positive Bilanz über neue Ferienbetreuung – 32 Kinder nahmen teil",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T21:29:23+00:00"
-  },
-  "1031163": {
-   "sid": 1031163,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-keine-schuld-am-tod-vom-rauhaardackel-glasklarer-freispruch-fuer-76jaehrige-autofahrerin-_arid,1031163.html",
-   "title": "Keine Schuld am Tod vom Rauhaardackel: »Glasklarer Freispruch« für 76-jährige Autofahrerin",
-   "teaser": "Der Freispruch für eine 76-jährige Autofahrerin, die in Breitbrunn einen Rauhaardackel totgefahren haben soll, ist nun rechtskräftig. Die Seniorin stimmte der Rücknahme der Berufung ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T21:29:23+00:00"
-  },
-  "1031162": {
-   "sid": 1031162,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-vapes-vom-automaten-jugendliche-aus-waging-kam-in-klinik-suchtberatung-warnt-behoerden-sind-ziemlich-_arid,1031162.html",
-   "title": "Vapes vom Automaten: Jugendliche aus Waging kam in Klinik – Suchtberatung warnt, Behörden sind ziemlich machtlos",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T21:29:23+00:00"
-  },
-  "1031160": {
-   "sid": 1031160,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/surberg_artikel,-kindergartengebuehren-bleiben-konstant-surberg-will-zunaechst-die-hoehe-der-neuen-betriebskostenfoerderu-_arid,1031160.html",
-   "title": "Kindergartengebühren bleiben konstant: Surberg will zunächst die Höhe der neuen Betriebskosten-Förderung abwarten",
-   "teaser": "",
-   "category": "Surberg",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T21:29:23+00:00"
-  },
   "1031143": {
    "sid": 1031143,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-bahnvollsperrung-wirft-ihre-schatten-voraus-geschwindigkeitskontrollen-an-bundesstrasse-und-konzept-f-_arid,1031143.html",
-   "title": "Bahnvollsperrung wirft ihre Schatten voraus: Geschwindigkeitskontrollen an Bundesstraße und Konzept für Parkplätze angedacht",
-   "teaser": "",
-   "category": "Teisendorf",
+   "title": "Bahnvollsperrung wirft ihre Schatten voraus: Geschwindigkeitskontrollen an Bundesstraße und Konzept für Parkplätze angedacht",
+   "teaser": "Teisendorf – Die von Februar bis Juli 2027 angekündigte Vollsperrung der Bahnstrecke Rosenheim-Salzburg beschäftigte den Marktgemeinderat. Denn durch den Schienenersatzverkehr und den ...",
+   "category": "\"Geschwindigkeitskontrollen an Bundesstraße und Konzept für Parkplätze angedacht\"",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-11T21:29:23+00:00"
@@ -514,8 +554,8 @@
    "sid": 1031141,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-spitzenspiel-fuer-die-handballer-des-tsv-uebersee-in-der-bezirksoberliga-fc-bayern-muenchen-zu-gast-_arid,1031141.html",
    "title": "Spitzenspiel für die Handballer des TSV Übersee in der Bezirksoberliga – FC Bayern München zu Gast",
-   "teaser": "Ein echtes Spitzenspiel erwartet die Handballer des TSV Übersee am Samstag um 20 Uhr in der Bezirksoberliga. Mit dem FC Bayern München (3. Platz/16:4 Punkte) gastiert ein ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-11T21:29:23+00:00"
@@ -534,8 +574,8 @@
    "sid": 1031139,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-spannendes-derby-in-traunreut-tushandballer-empfangen-traunstein-aktion-wmbaelle-auf-tour-_arid,1031139.html",
    "title": "Spannendes Derby in Traunreut: TuS-Handballer empfangen Traunstein – Aktion »WM-Bälle auf Tour«",
-   "teaser": "Vier offizielle Spielbälle der Handball-WM 2027 reisen über vier verschiedene Routen durch Deutschland zu den Vorrundenspielorten München, Stuttgart, Kiel und Magdeburg und machen Halt ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-11T21:29:23+00:00"
@@ -544,8 +584,8 @@
    "sid": 1031113,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-ein-echter-topspieler-fussballbayernligist-sv-kirchanschoering-holt-luca-schmitzberger-zurueck-_arid,1031113.html",
    "title": "Ein echter »Topspieler«: Fußball-Bayernligist SV Kirchanschöring holt Luca Schmitzberger zurück",
-   "teaser": "Wenn das kein Statement im Abstiegskampf der Bayernliga Süd ist: Der SV Kirchanschöring holt Luca Schmitzberger zurück. Mit Schmitzberger verpflichteten die Gelb-Schwarzen nicht nur ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-11T21:29:23+00:00"
@@ -554,8 +594,8 @@
    "sid": 1031093,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-panthers-wollen-das-jahr-mit-einem-heimsieg-kroenen-tvtbasketballer-empfangen-die-ts-herzogenaurach-_arid,1031093.html",
    "title": "Panthers wollen das Jahr mit einem Heimsieg krönen: TVT-Basketballer empfangen die TS Herzogenaurach",
-   "teaser": "Zum Jahresabschluss empfangen die Chiemgau Panthers am morgigen Samstag um 18.30 Uhr die TS Herzogenaurach in der AKG-Sportarena. Die Basketballer des TV Traunstein gehen als ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-11T21:29:23+00:00"
@@ -949,46 +989,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029536": {
-   "sid": 1029536,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-sbchandballer-gehen-erneut-leer-aus-kueblboeck-mit-sieben-treffern-bester-traunsteiner-_arid,1029536.html",
-   "title": "SBC-Handballer gehen erneut leer aus – Küblböck mit sieben Treffern bester Traunsteiner",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029534": {
-   "sid": 1029534,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-in-persoenlicher-bestzeit-zum-sieg-eisschnelllaeuferin-nele-neumann-gewinnt-ueber-3000-meter-_arid,1029534.html",
-   "title": "In persönlicher Bestzeit zum Sieg: Eisschnellläuferin Nele Neumann gewinnt über 3000 Meter",
-   "teaser": "Beim Eisschnelllauf-Weltcup der Junioren und »Neos« im kanadischen Quebec hat Nele Neumann vom DEC Inzell den Sieg über 3000 Meter geholt. Die 21-Jährige lief dabei in 4:13,02 Minuten ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-03T01:07:03+00:00"
-  },
-  "1029375": {
-   "sid": 1029375,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-ringer-des-tv-traunstein-feiern-auswaertssieg-_arid,1029375.html",
-   "title": "Ringer des TV Traunstein feiern Auswärtssieg",
-   "teaser": "Die Ringer des TV Traunstein haben bei der DJK Waldram einen wichtigen 32:24-Auswärtssieg in der Gruppenliga Süd gefeiert. Der Nachwuchs musste sich zwar dem AC Bad Reichenhall mit ...",
-   "category": "\"Ringer bei der DJK Waldram erfolgreich - Nachwuchs unterliegt Bad Reichenhall\"",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-01T06:11:14+00:00"
-  },
-  "1029374": {
-   "sid": 1029374,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-dec-inzell-setzt-sich-in-der-eishockeybezirksliga-souveraen-mit-62-gegen-freising-durch-_arid,1029374.html",
-   "title": "DEC Inzell setzt sich in der Eishockey-Bezirksliga souverän mit 6:2 gegen Freising durch",
-   "teaser": "Der DEC Inzell hat in der Eishockey-Bezirksliga Gruppe B gegen die Blackbears aus Freising mit 6:2 gewonnen. Vor rund 200 Zuschauern in der Max-Aicher-Arena zeigten die Hausherren im ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-01T06:11:14+00:00"
   },
   "1029306": {
    "sid": 1029306,
