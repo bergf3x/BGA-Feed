@@ -1,5 +1,15 @@
 {
  "items": {
+  "1031783": {
+   "sid": 1031783,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/wonneberg_artikel,-wonneberg-plant-investitionen-fuer-2027-geld-fuer-strassen-bruecke-und-friedhof-trotz-angespannter-finan-_arid,1031783.html",
+   "title": "Wonneberg plant Investitionen für 2027: Geld für Straßen, Brücke und Friedhof trotz angespannter Finanzlage",
+   "teaser": "",
+   "category": "Wonneberg",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T01:36:18+00:00"
+  },
   "1031780": {
    "sid": 1031780,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-arbeitskreis-sammelt-unterschriften-rund-200-neue-wohnungen-auf-exdeutzgelaende-seien-zu-viel-buerger-_arid,1031780.html",
@@ -13,12 +23,22 @@
   "1031776": {
    "sid": 1031776,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/surberg_artikel,-alpakas-bosna-und-geschenkideen-grosses-angebot-und-schoenes-rahmenprogramm-lockten-viele-besucher-zum-_arid,1031776.html",
-   "title": "Alpakas, Bosna und Geschenkideen: Großes Angebot und schönes Rahmenprogramm lockten viele Besucher zum vierten »Surberger Advent«",
+   "title": "Alpakas, Bosna und Geschenkideen: Großes Angebot lockte viele Besucher zum vierten »Surberger Advent«",
    "teaser": "Surberg – Bereits zum vierten Mal verwandelte sich der Dorfplatz in Surberg für ein Wochenende beim »Surberger Advent« in einen kleinen, aber feinen Christkindlmarkt. Mit langen ...",
    "category": "Surberg",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-15T05:42:49+00:00"
+  },
+  "1031775": {
+   "sid": 1031775,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-hoehere-zufuehrung-als-geplant-jahresrechnung-von-2025-festgestellt-mit-lob-an-den-kaemmerer-_arid,1031775.html",
+   "title": "Höhere Zuführung als geplant: Jahresrechnung von 2025 festgestellt mit Lob an den Kämmerer",
+   "teaser": "",
+   "category": "Bergen",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-16T01:36:18+00:00"
   },
   "1031772": {
    "sid": 1031772,
@@ -480,26 +500,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-11T21:29:23+00:00"
   },
-  "1031159": {
-   "sid": 1031159,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-fast-wie-ein-eigenes-kind-bericht-von-pflegeeltern-ueber-die-entscheidung-einen-buben-aufzunehmen-_arid,1031159.html",
-   "title": "Fast wie ein eigenes Kind: Bericht von Pflegeeltern über die Entscheidung, einen Buben aufzunehmen",
-   "teaser": "Die vier Kinder von Sarah und Simon Brandl (Namen geändert) sind alle Frühaufsteher. Kaum aus den Betten, jagen Lena (7), Paula (5), Anton (4) und Anna (2) einander um den weiß-blauen ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T21:29:23+00:00"
-  },
-  "1031158": {
-   "sid": 1031158,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/marquartstein_artikel,-neue-urnenfelder-fuer-den-friedhof-geplant-verwaltung-soll-umsetzung-angehen-_arid,1031158.html",
-   "title": "Neue Urnenfelder für den Friedhof geplant – Verwaltung soll Umsetzung angehen",
-   "teaser": "",
-   "category": "Marquartstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-11T21:29:23+00:00"
-  },
   "1031143": {
    "sid": 1031143,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-bahnvollsperrung-wirft-ihre-schatten-voraus-geschwindigkeitskontrollen-an-bundesstrasse-und-konzept-f-_arid,1031143.html",
@@ -583,9 +583,9 @@
   "1030983": {
    "sid": 1030983,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-ehrenamtliche-helfer-gesucht-wer-moechte-die-zukunft-der-kinderkrebshilfe-berchtesgadener-landtraunst-_arid,1030983.html",
-   "title": "Ehrenamtliche Helfer gesucht: Wer möchte die Zukunft der Kinderkrebshilfe Berchtesgadener Land-Traunstein mitgestalten?",
-   "teaser": "Teisendorf – Rund 70 betroffene Familien werden aktuell von der Kinderkrebshilfe Berchtesgadener Land-Traunstein betreut, mehr als 290 Familien wurde bisher geholfen. Die Unterstützung ...",
-   "category": "Teisendorf",
+   "title": "Ehrenamtliche Helfer gesucht: Wer möchte die Zukunft der Kinderkrebshilfe Berchtesgadener Land-Traunstein mitgestalten?",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-11T04:26:29+00:00"
