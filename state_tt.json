@@ -1,5 +1,35 @@
 {
  "items": {
+  "1032360": {
+   "sid": 1032360,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-grosser-feuerwehreinsatz-in-uebersee-_arid,1032360.html",
+   "title": "Großer Feuerwehreinsatz in Übersee",
+   "teaser": "Übersee – Ein großer Feuerwehreinsatz läuft derzeit in Übersee. Nach ersten Informationen unserer Zeitung soll ein Gebäude in der Nähe der Kirche brennen.\nZahlreiche Rettungskräfte ...",
+   "category": "Übersee",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T19:59:44+00:00"
+  },
+  "1032354": {
+   "sid": 1032354,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-autofahrer-erfasst-zwei-16jaehrige-radfahrerinnen-und-fluechtet-_arid,1032354.html",
+   "title": "Autofahrer erfasst zwei 16-jährige Radfahrerinnen und flüchtet",
+   "teaser": "Traunstein – Zwei 16-jährige Radfahrerinnen sind am Donnerstagmorgen bei einem Verkehrsunfall in Traunstein leicht verletzt worden. Der beteiligte Autofahrer erkundigte sich noch kurz ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T19:59:44+00:00"
+  },
+  "1032353": {
+   "sid": 1032353,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/unterwoessen_artikel,-vorfahrt-missachtet-7000-euro-schaden-bei-unfall-in-unterwoessen-_arid,1032353.html",
+   "title": "Vorfahrt missachtet: 7000 Euro Schaden bei Unfall in Unterwössen",
+   "teaser": "Unterwössen – Ein Lastwagen und ein Skoda sind am Mittwochnachmittag im Einmündungsbereich der Alten Dorfstraße und der Raitener Straße in Unterwössen zusammengestoßen. Verletzt wurde ...",
+   "category": "Unterwössen",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T19:59:44+00:00"
+  },
   "1032302": {
    "sid": 1032302,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/kirchanschoering_artikel,-unbekannte-beschaedigen-erneut-tisch-und-bank-_arid,1032302.html",
@@ -10,6 +40,26 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T15:24:15+00:00"
   },
+  "1032223": {
+   "sid": 1032223,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zwischen-wirklichkeit-und-wunder-marco-miele-und-pablo-zibes-liessen-die-grenzen-der-wahrnehmung-vers-_arid,1032223.html",
+   "title": "Zwischen Wirklichkeit und Wunder: Marco Miele und Pablo Zibes ließen die Grenzen der Wahrnehmung verschwimmen",
+   "teaser": "Traunreut – Zwischen ehrfürchtigem Staunen, herzhaftem Lachen und gelegentlichem Kreischen schwankte das Publikum bei der Panto-Magic-Show im k1. Marco Miele und Pablo Zibes wechselten ...",
+   "category": "\"Marco Miele und Pablo Zibes ließen bei ihrer Panto-Magic-Show im k1 die Grenzen der Wahrnehmung verschwimmen\"",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T19:59:44+00:00"
+  },
+  "1032217": {
+   "sid": 1032217,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-wenn-die-engerl-bossa-nova-tanzen-virtuoses-fest-aus-weihnachtsklaengen-und-wiener-schmaeh-mit-cobario-_arid,1032217.html",
+   "title": "Wenn die Engerl Bossa Nova tanzen: Virtuoses Fest aus Weihnachtsklängen und Wiener Schmäh mit Cobario",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-17T19:59:44+00:00"
+  },
   "1032216": {
    "sid": 1032216,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-urteil-gefallen-lebenslanges-berufsverbot-und-haftstrafe-fuer-masseur-_arid,1032216.html",
@@ -19,6 +69,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T08:29:15+00:00"
+  },
+  "1032215": {
+   "sid": 1032215,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-traunsteiner-callboyverfahren-bgh-bestaetigt-siebeneinhalb-jahre-haft-fuer-zwei-maenner-_arid,1032215.html",
+   "title": "Traunsteiner Callboy-Verfahren: BGH bestätigt siebeneinhalb Jahre Haft für zwei Männer",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T19:59:44+00:00"
   },
   "1032152": {
    "sid": 1032152,
@@ -34,8 +94,8 @@
    "sid": 1032151,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-wohnberatung-des-roten-kreuzes-unterstuetzt-senioren-kreisausschuss-gewaehrt-30-000-euro-zuschuss-_arid,1032151.html",
    "title": "Wohnberatung des Roten Kreuzes unterstützt Senioren – Kreisausschuss gewährt 30 000 Euro Zuschuss",
-   "teaser": "Traunstein – Die Wohnberatung des BRK bekommt auch weiterhin 30 000 Euro Zuschuss vom Landkreis Traunstein – und nicht mehr. Das beschloss der Kreisausschuss in seiner Sitzung am ...",
-   "category": "\"Wohnberatung des Roten Kreuzes unterstützt Senioren - Kreisausschuss gewährt 30 000 Euro Zuschuss\"",
+   "teaser": "",
+   "category": "Traunstein",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T08:29:15+00:00"
@@ -110,6 +170,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T15:24:15+00:00"
   },
+  "1032126": {
+   "sid": 1032126,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/surberg_artikel,-surberger-gemeinderat-befuerwortete-bauvorhaben-30erzone-zum-kindergarten-in-lauter-_arid,1032126.html",
+   "title": "Surberger Gemeinderat befürwortete Bauvorhaben – 30er-Zone zum Kindergarten in Lauter",
+   "teaser": "",
+   "category": "Surberg",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T19:59:44+00:00"
+  },
   "1032089": {
    "sid": 1032089,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-tiefstehende-sonne-fuehrt-zu-verkehrsunfall-auf-der-b306-drei-leichtverletzte-in-inzell-_arid,1032089.html",
@@ -125,7 +195,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-so-soll-das-gruen-in-der-stadt-dem-klimawandel-trotzen-stadtgaertnerei-setzt-auf-neue-baumarten-und-p-_arid,1031948.html",
    "title": "So soll das Grün in der Stadt dem Klimawandel trotzen – Stadtgärtnerei setzt auf neue Baumarten und Pflanzmethoden",
    "teaser": "",
-   "category": "Traunstein",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-16T12:53:59+00:00"
@@ -194,8 +264,8 @@
    "sid": 1031929,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-oderberg-plant-bis-zu-70-bauparzellen-einheimische-familien-sollen-bevorzugt-werden-_arid,1031929.html",
    "title": "Oderberg plant bis zu 70 Bauparzellen – Einheimische Familien sollen bevorzugt werden",
-   "teaser": "Traunreut – Ohne längere Diskussion wurde in der jüngsten Stadtratssitzung die Bauleitplanung für die Ausweisung von Baugrundstücken in Oderberg auf den Weg gebracht. Wie berichtet, ...",
-   "category": "",
+   "teaser": "",
+   "category": "Traunreut",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-16T12:53:59+00:00"
@@ -469,66 +539,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-14T08:18:55+00:00"
-  },
-  "1031592": {
-   "sid": 1031592,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-wenn-der-krampus-aus-dem-sommerschlaf-erwacht-waginger-seedeifen-schreiben-ihre-eigene-kramperlgesch-_arid,1031592.html",
-   "title": "Wenn der Krampus aus dem Sommerschlaf erwacht: Waginger Seedeifen schreiben ihre eigene Kramperlgeschichte",
-   "teaser": "Waging am See – Heimeliges Hüttentreiben, stimmungsvolle Musik und diese unvergleichliche Atmosphäre eines kleinen Weihnachtsdorfs: Der Christkindlmarkt im Waginger Kurpark stimmte ...",
-   "category": "Waging am See",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031557": {
-   "sid": 1031557,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-ehemalige-schreinerei-in-nunhausen-in-vollbrand-personen-aus-wohnhaus-gerettet-weitere-infos-und-b-_arid,1031557.html",
-   "title": "Ehemalige Schreinerei in Nunhausen in Vollbrand – Personen aus Wohnhaus gerettet – Weitere Infos und Bilder vom Einsatz",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "1031549": {
-   "sid": 1031549,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-runter-von-der-couch-rausgehen-einmischen-rund-250-menschen-gingen-gegen-rechtsextremismus-auf-die-s-_arid,1031549.html",
-   "title": "Runter von der Couch, rausgehen, einmischen: Rund 250 Menschen gingen gegen Rechtsextremismus auf die Straße",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "1031521": {
-   "sid": 1031521,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-drei-unfaelle-unter-alkoholeinfluss-und-brennender-altpapiercontainer-_arid,1031521.html",
-   "title": "Drei Unfälle unter Alkoholeinfluss und brennender Altpapiercontainer",
-   "teaser": "Drei Verkehrsunfälle unter Alkoholeinfluss beschäftigten die Polizei am Wochenende in Übersee, Palling und Seebruck. Zwei Menschen wurden leicht verletzt, der entstandene Sachschaden ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "1031520": {
-   "sid": 1031520,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-am-bahnhof-drei-maenner-schlagen-auf-18jaehrigen-polizei-sucht-zeugen-_arid,1031520.html",
-   "title": "Am Bahnhof: Drei Männer schlagen auf 18-Jährigen – Polizei sucht Zeugen",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "1031519": {
-   "sid": 1031519,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-betrunkene-autofahrerin-ueberfaehrt-kreisverkehr-in-siegsdorf-_arid,1031519.html",
-   "title": "Betrunkene Autofahrerin überfährt Kreisverkehr in Siegsdorf",
-   "teaser": "Siegsdorf – Eine alkoholisierte Autofahrerin hat am Samstagabend einen Kreisverkehr in Siegsdorf überfahren und ist mit ihrem Wagen in einer angrenzenden Wiese zum Stehen gekommen. ...",
-   "category": "Siegsdorf",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T18:31:11+00:00"
   },
   "1031382": {
    "sid": 1031382,
@@ -1374,16 +1384,6 @@
    "sid": 1022530,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-musikkabarettist-roland-hefter-begeistert-in-der-ausverkauften-traunreuter-theaterfabrik-_arid,1022530.html",
    "title": "Musikkabarettist Roland Hefter begeistert in der ausverkauften Traunreuter Theaterfabrik",
-   "teaser": "",
-   "category": "Kultur aus der Region",
-   "plus": true,
-   "topic": "Kultur",
-   "first_seen": "2026-11-21T17:12:25+00:00"
-  },
-  "1022202": {
-   "sid": 1022202,
-   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-tiroler-fotograf-lois-hechenblaikner-zeigt-kehrseite-des-skitourismus-volles-haus-bei-kunstsprechstu-_arid,1022202.html",
-   "title": "Tiroler Fotograf Lois Hechenblaikner zeigt Kehrseite des Skitourismus: Volles Haus bei Kunstsprechstunde",
    "teaser": "",
    "category": "Kultur aus der Region",
    "plus": true,
