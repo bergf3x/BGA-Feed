@@ -1,5 +1,38 @@
 {
  "items": {
+  "1592070571": {
+   "sid": 1592070571,
+   "url": "https://salzburg.orf.at/stories/3384030/",
+   "title": "Neuer Tourismusdirektor will Gäste besser leiten",
+   "teaser": "Eine bessere Besucherleitung der Gäste und eine Entzerrung der Touristenströme in der Landeshauptstadt: Das sind Ziele des neuen Geschäftsführers der stadteigenen Tourismusgesellschaft TSG, Gregor Matjan.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-17T06:39:22+00:00",
+   "first_seen": "2026-12-17T06:39:22+00:00"
+  },
+  "567565239": {
+   "sid": 567565239,
+   "url": "https://salzburg.orf.at/stories/3384005/",
+   "title": "Zwei Klimatickets, aber keine durchgehende Fahrt",
+   "teaser": "Eine Studentin pendelt von der Steiermark nach Salzburg und besitzt für beide Bundesländer ein Klimaticket. Trotzdem darf sie die Tickets nicht für eine durchgehende Zugfahrt kombinieren. In Radstadt heißt es für sie: aussteigen oder Strafe zahlen. Die Pendlerinitiative Salzburg kritisiert die Regel",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-17T05:00:00+00:00",
+   "first_seen": "2026-12-17T05:00:00+00:00"
+  },
+  "1868015431": {
+   "sid": 1868015431,
+   "url": "https://salzburg.orf.at/stories/3384012/",
+   "title": "Maria Alm stimmt über Umwidmung für Hotel ab",
+   "teaser": "17.000 Quadratmeter Grünland sollen in Maria Alm (Pinzgau) zu Bauland werden. Die Gemeindevertretung stimmt am Donnerstag über die Änderung des Flächenumwidmungsplans ab. Geplant sind ein Hotel und drei Bauparzellen für Einheimische. Die SPÖ ist dagegen. Eine Bürgerbefragung zu den Vorhaben lehnt de",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-17T05:00:00+00:00",
+   "first_seen": "2026-12-17T05:00:00+00:00"
+  },
   "2413763500": {
    "sid": 2413763500,
    "url": "https://salzburg.orf.at/stories/3383971/",
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-14T05:15:00+00:00",
    "first_seen": "2026-12-14T05:15:00+00:00"
-  },
-  "2737037129": {
-   "sid": 2737037129,
-   "url": "https://salzburg.orf.at/stories/3383545/",
-   "title": "Weihnachtsfeier im Jänner statt Dezember",
-   "teaser": "Eine Weihnachtsfeier nach Weihnachten ist in Ebenau (Flachgau) kein Scherz, sondern Realität. Die Gemeindekasse ist derart leer, dass man sich die Feier im Dezember nicht mehr leisten kann.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-14T05:00:00+00:00",
-   "first_seen": "2026-12-14T05:00:00+00:00"
-  },
-  "2434121163": {
-   "sid": 2434121163,
-   "url": "https://salzburg.orf.at/stories/3383547/",
-   "title": "Wolfsabschuss auch nächstes Jahr erlaubt",
-   "teaser": "Auch im kommenden Jahr dürfen in Salzburg wieder zwei Wölfe erlegt werden – noch bevor sie Tiere gerissen haben. Heuer war diese Maßnahme ja erstmals erlaubt. Bisher wurde aber nur ein Wolf getötet. Das Kontingent wurde damit nicht erfüllt.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-14T05:00:00+00:00",
-   "first_seen": "2026-12-14T05:00:00+00:00"
-  },
-  "3246708902": {
-   "sid": 3246708902,
-   "url": "https://salzburg.orf.at/stories/3383511/",
-   "title": "Forschung: Nanovesikel im Kampf gegen Krebs",
-   "teaser": "Volkskrankheiten wie Krebs oder Alzheimer gezielt und vor allem schonend behandeln zu können, daran arbeiten die Wissenschaftler am Ludwig-Boltzmann-Institut in Salzburg. Dafür forschen sie an Nanovesikeln. Diese körpereigenen Transporter sollen Wirkstoffe direkt in kranke Zellen schicken können.",
-   "category": "Wissenschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-13T17:28:00+00:00",
-   "first_seen": "2026-12-13T17:28:00+00:00"
   }
  }
 }

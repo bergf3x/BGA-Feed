@@ -5,7 +5,34 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:56:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:29:15 +0000</lastBuildDate>
+    <item>
+      <title>Neuer Tourismusdirektor will Gäste besser leiten</title>
+      <link>https://salzburg.orf.at/stories/3384030/</link>
+      <guid isPermaLink="false">orf_salzburg-1592070571</guid>
+      <pubDate>Thu, 17 Dec 2026 06:39:22 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Eine bessere Besucherleitung der Gäste und eine Entzerrung der Touristenströme in der Landeshauptstadt: Das sind Ziele des neuen Geschäftsführers der stadteigenen Tourismusgesellschaft TSG, Gregor Matjan.</description>
+    </item>
+    <item>
+      <title>Zwei Klimatickets, aber keine durchgehende Fahrt</title>
+      <link>https://salzburg.orf.at/stories/3384005/</link>
+      <guid isPermaLink="false">orf_salzburg-567565239</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Eine Studentin pendelt von der Steiermark nach Salzburg und besitzt für beide Bundesländer ein Klimaticket. Trotzdem darf sie die Tickets nicht für eine durchgehende Zugfahrt kombinieren. In Radstadt heißt es für sie: aussteigen oder Strafe zahlen. Die Pendlerinitiative Salzburg kritisiert die Regel</description>
+    </item>
+    <item>
+      <title>Maria Alm stimmt über Umwidmung für Hotel ab</title>
+      <link>https://salzburg.orf.at/stories/3384012/</link>
+      <guid isPermaLink="false">orf_salzburg-1868015431</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+      <category>Politik Inland</category>
+      <topic>Region/Salzburg</topic>
+      <description>17.000 Quadratmeter Grünland sollen in Maria Alm (Pinzgau) zu Bauland werden. Die Gemeindevertretung stimmt am Donnerstag über die Änderung des Flächenumwidmungsplans ab. Geplant sind ein Hotel und drei Bauparzellen für Einheimische. Die SPÖ ist dagegen. Eine Bürgerbefragung zu den Vorhaben lehnt de</description>
+    </item>
     <item>
       <title>FPÖ vor ÖVP: Umfrage zeigt neue Kräfteverhältnisse</title>
       <link>https://salzburg.orf.at/stories/3383971/</link>
@@ -338,33 +365,6 @@
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
       <description>Zusätzliche Gesundheitszentren zu gründen – wie sie die vergangene Woche von Bund, Ländern und Gemeinden beschlossene Reformpartnerschaft vorsieht – um Spitäler zu entlasten, sei im Land Salzburg sehr schwierig umzusetzen, gibt nun die Salzburger Ärztekammer zu bedenken.</description>
-    </item>
-    <item>
-      <title>Weihnachtsfeier im Jänner statt Dezember</title>
-      <link>https://salzburg.orf.at/stories/3383545/</link>
-      <guid isPermaLink="false">orf_salzburg-2737037129</guid>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
-      <category>Politik Inland</category>
-      <topic>Region/Salzburg</topic>
-      <description>Eine Weihnachtsfeier nach Weihnachten ist in Ebenau (Flachgau) kein Scherz, sondern Realität. Die Gemeindekasse ist derart leer, dass man sich die Feier im Dezember nicht mehr leisten kann.</description>
-    </item>
-    <item>
-      <title>Wolfsabschuss auch nächstes Jahr erlaubt</title>
-      <link>https://salzburg.orf.at/stories/3383547/</link>
-      <guid isPermaLink="false">orf_salzburg-2434121163</guid>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
-      <category>Politik Inland</category>
-      <topic>Region/Salzburg</topic>
-      <description>Auch im kommenden Jahr dürfen in Salzburg wieder zwei Wölfe erlegt werden – noch bevor sie Tiere gerissen haben. Heuer war diese Maßnahme ja erstmals erlaubt. Bisher wurde aber nur ein Wolf getötet. Das Kontingent wurde damit nicht erfüllt.</description>
-    </item>
-    <item>
-      <title>Forschung: Nanovesikel im Kampf gegen Krebs</title>
-      <link>https://salzburg.orf.at/stories/3383511/</link>
-      <guid isPermaLink="false">orf_salzburg-3246708902</guid>
-      <pubDate>Sun, 13 Dec 2026 17:28:00 +0000</pubDate>
-      <category>Wissenschaft</category>
-      <topic>Region/Salzburg</topic>
-      <description>Volkskrankheiten wie Krebs oder Alzheimer gezielt und vor allem schonend behandeln zu können, daran arbeiten die Wissenschaftler am Ludwig-Boltzmann-Institut in Salzburg. Dafür forschen sie an Nanovesikeln. Diese körpereigenen Transporter sollen Wirkstoffe direkt in kranke Zellen schicken können.</description>
     </item>
   </channel>
 </rss>
