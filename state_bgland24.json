@@ -1,5 +1,39 @@
 {
  "items": {
+  "74480227": {
+   "sid": 74480227,
+   "url": "https://www.bgland24.de/bayern/landkreis-traunstein/uebersee-am-chiemsee-grossbrand-am-17-dezember-94644789.html",
+   "title": "Großbrand in Übersee am Chiemsee am 17. Dezember",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Traunstein",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-17T23:39:17+00:00"
+  },
+  "3641173954": {
+   "sid": 3641173954,
+   "url": "https://www.bgland24.de/bgland/region-traunstein/nussdorf-im-chiemgau-ort478541/fotos-posch-bau-almbaustelle-auf-100-metern-hoehe-94634087.html",
+   "title": "Bauen auf 1.100 Metern: Ein besonderes Projekt von Posch Bau",
+   "teaser": "",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-17T23:39:17+00:00"
+  },
+  "1798313355": {
+   "sid": 1798313355,
+   "url": "https://www.bgland24.de/bayern/landkreis-traunstein/uebersee-am-chiemsee-grossbrand-zerstoert-teile-eines-wohnhauses-94644791.html",
+   "title": "Großbrand in Übersee: Dachstuhl und Obergeschoss offenbar vollständig zerstört",
+   "teaser": "Ein Großbrand in einem Wohnhaus in Übersee hat am Donnerstagabend (17. Dezember) für einen Einsatz von rund 120 Feuerwehrkräften gesorgt.",
+   "category": "",
+   "topic": "Bayern/Traunstein",
+   "plus": false,
+   "date": "2026-12-17T21:04:29+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-17T21:04:29+00:00"
+  },
   "3626756776": {
    "sid": 3626756776,
    "url": "https://www.bgland24.de/politik/midterms-2026-die-groessten-skandale-und-die-wichtigsten-duelle-zr-94559103.html",
@@ -320,7 +354,7 @@
   "1673634371": {
    "sid": 1673634371,
    "url": "https://www.bgland24.de/bayern/muenchen/muenchen-vermummter-klettert-an-trainingsgelaende-des-fc-bayern-auf-mast-94644236.html",
-   "title": "Einsatz beim FC Bayern – Vermummter klettert auf Mast und fordert Gespräch mit Kimmich",
+   "title": "Polizeieinsatz beim FC Bayern – Vermummter klettert auf Mast und fordert Gespräch mit Kimmich",
    "teaser": "München – Am Trainingsgelände des FC Bayern München kam es am Donnerstag (17. Dezember) zu einem größeren Einsatz, unter anderem auch mit dem SEK.",
    "category": "",
    "topic": "Bayern",
@@ -716,7 +750,7 @@
    "sid": 3101300615,
    "url": "https://www.bgland24.de/politik/trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein-zr-94642953.html",
    "title": "Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
-   "teaser": "Vor gut einem Jahr unterschrieb Trump nach erheblichem Druck ein Gesetz zur Freigabe der Epstein-Akten. Einem neuen Gesetz zur Aufarbeitung des Missbrauchsskandals schiebt er einen Riegel vor. Warum?",
+   "teaser": "",
    "category": "",
    "topic": "Nachrichten/Politik",
    "plus": false,
@@ -4651,41 +4685,6 @@
    "plus": false,
    "date": "",
    "first_seen": "2026-12-11T04:26:29+00:00"
-  },
-  "432870072": {
-   "sid": 432870072,
-   "url": "https://www.bgland24.de/bayern/landkreis-muehldorf/fotos-unfall-auf-der-a94-richtung-passau-am-donnerstag-10-dezember-94632551.html",
-   "title": "Unfall auf der A94 Richtung Passau am Donnerstag (10. Dezember)",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern/Mühldorf",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-11T04:26:29+00:00"
-  },
-  "1498139651": {
-   "sid": 1498139651,
-   "url": "https://www.bgland24.de/sport/beinschuss/jugendfussball/schonstett-vogtareuth-bringen-maedchenfussball-in-der-region-voran-94632879.html",
-   "title": "SG Schonstett/Vogtareuth geht weiteren Schritt zur Förderung des Mädchenfußballs in der Region",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-11T04:26:29+00:00"
-  },
-  "424283010": {
-   "sid": 424283010,
-   "url": "https://www.bgland24.de/bgland/region-berchtesgaden/berchtesgaden-ort28361/berchtesgaden-neues-zu-ermittlungen-bei-kehlsteinhaus-brand-94633569.html",
-   "title": "Nach Kehlsteinhaus-Brand: Motorradfahrer (33) sitzt weiter in Psychiatrie – Ermittlungen laufen",
-   "teaser": "Der Großbrand des Kehlsteinhauses am 24. Oktober beschäftigt weiter die Behörden. Während gleich sechs Ministerien des Freistaates darüber beraten, ob und wie das Kehlsteinhaus wieder aufgebaut werden soll, gibt die Staatsanwaltschaft Auskunft zum Stand der Ermittlungen.",
-   "category": "",
-   "topic": "Region/Berchtesgaden",
-   "plus": true,
-   "date": "2026-12-11T04:25:00+00:00",
-   "sec": "/bgland/region-berchtesgaden/",
-   "pc": 2,
-   "first_seen": "2026-12-11T04:25:00+00:00"
   }
  }
 }
