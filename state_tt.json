@@ -1,5 +1,15 @@
 {
  "items": {
+  "1032302": {
+   "sid": 1032302,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/kirchanschoering_artikel,-unbekannte-beschaedigen-erneut-tisch-und-bank-_arid,1032302.html",
+   "title": "Unbekannte beschädigen erneut Tisch und Bank",
+   "teaser": "Kirchanschöring – Erneut haben Unbekannte im Waldstück zwischen dem Waldkindergarten und der Hans-Straßer-Halle in Kirchanschöring gewütet. Die Täter beschädigten einen Holztisch und ...",
+   "category": "Kirchanschöring",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T15:24:15+00:00"
+  },
   "1032216": {
    "sid": 1032216,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-urteil-gefallen-lebenslanges-berufsverbot-und-haftstrafe-fuer-masseur-_arid,1032216.html",
@@ -79,6 +89,26 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T08:29:15+00:00"
+  },
+  "1032135": {
+   "sid": 1032135,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-60-beleuchtete-krippen-saeumen-den-kripperlweg-in-uebersee-_arid,1032135.html",
+   "title": "60 beleuchtete Krippen säumen den Kripperlweg in Übersee",
+   "teaser": "Übersee – Der vierte Kripperlweg am Oberen Buchwald ist eröffnet. Gut 60 Krippen sind entlang des Wegs aufgestellt.",
+   "category": "Übersee",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T15:24:15+00:00"
+  },
+  "1032131": {
+   "sid": 1032131,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-ein-jahr-voller-herausforderungen-buergermeister-blickte-im-gemeinderat-zurueck-_arid,1032131.html",
+   "title": "Ein Jahr voller Herausforderungen: Bürgermeister blickte im Gemeinderat zurück",
+   "teaser": "",
+   "category": "Bergen",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-17T15:24:15+00:00"
   },
   "1032089": {
    "sid": 1032089,
@@ -500,26 +530,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-13T18:31:11+00:00"
   },
-  "1031438": {
-   "sid": 1031438,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-autofahrerin-faehrt-schuelerin-an-beschimpft-sie-und-fluechtet-_arid,1031438.html",
-   "title": "Autofahrerin fährt Schülerin an, beschimpft sie und flüchtet",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-12T11:31:49+00:00"
-  },
-  "1031434": {
-   "sid": 1031434,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-audi-prallt-an-umgestuerzten-baum-beifahrerin-verletzt-und-80-000-euro-schaden-_arid,1031434.html",
-   "title": "Audi prallt an umgestürzten Baum: Beifahrerin verletzt und 80 000 Euro Schaden",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-12T11:31:49+00:00"
-  },
   "1031382": {
    "sid": 1031382,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-nachwuchsfussballerinnen-am-ball-_arid,1031382.html",
@@ -548,16 +558,6 @@
    "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-12T11:31:49+00:00"
-  },
-  "1031372": {
-   "sid": 1031372,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-von-traunstein-zum-verkaufshit-fuers-oktoberfest-_arid,1031372.html",
-   "title": "Von Traunstein zum Verkaufshit fürs Oktoberfest",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-12T11:31:49+00:00"
   },
   "1031355": {
