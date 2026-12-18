@@ -1,5 +1,35 @@
 {
  "items": {
+  "1032599": {
+   "sid": 1032599,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug-_arid,1032599.html",
+   "title": "»Wir sind nicht dumm«: Trump droht Südkorea mit Truppenabzug",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-18T23:55:21+00:00"
+  },
+  "1032595": {
+   "sid": 1032595,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gutes-omen-dhbfrauen-treffen-im-emfinale-auf-frankreich-_arid,1032595.html",
+   "title": "Gutes Omen: DHB-Frauen treffen im EM-Finale auf Frankreich",
+   "teaser": "Kattowitz (dpa) - Frankreich entthront Titelverteidiger Norwegen und trifft im EM-Finale erneut auf Deutschland. In der Hauptrunde siegten die DHB-Frauen. Gelingt Antje Döll und Co. ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-18T23:55:21+00:00"
+  },
+  "1032592": {
+   "sid": 1032592,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-stuetzle-und-ottawa-verlieren-nhlspektakel-in-duesseldorf-_arid,1032592.html",
+   "title": "Stützle und Ottawa verlieren NHL-Spektakel in Düsseldorf",
+   "teaser": "Düsseldorf (dpa) - Die NHL baut bei ihrem Gastspiel in Düsseldorf auf Tim Stützle, doch der Topstar der Ottawa Senators enttäuscht im ersten von zwei Spielen gegen Underdog Chicago.",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-18T23:55:21+00:00"
+  },
   "1032589": {
    "sid": 1032589,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-cottbus-stoppt-kieler-siegesserie-cigerci-vor-dem-aus-_arid,1032589.html",
@@ -44,7 +74,7 @@
    "sid": 1032583,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-goldtraum-lebt-handballerinnen-stehen-im-emfinale-_arid,1032583.html",
    "title": "Gold-Traum lebt: Handballerinnen stehen im EM-Finale",
-   "teaser": "Kattowitz (dpa) - Erst WM-Silber, jetzt EM-Gold? Die deutschen Handballerinnen stehen vor der historischen Krönung ihres Siegeszugs. Im Finale könnte es zur Neuauflage des WM-Endspiels ...",
+   "teaser": "Kattowitz (dpa) - Erst WM-Silber, jetzt EM-Gold? Die deutschen Handballerinnen stehen vor der historischen Krönung ihres Siegeszugs. Im Finale kommt es zum Wiedersehen mit Frankreich.",
    "category": "Sport",
    "plus": false,
    "topic": "Sport",
@@ -214,10 +244,10 @@
    "sid": 1032515,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schweres-erdbeben-vor-japans-kueste-_arid,1032515.html",
    "title": "Schweres Erdbeben vor Japans Küste",
-   "teaser": "",
-   "category": "",
+   "teaser": "Tokio (dpa) - Vor Japan kommt es immer wieder zu Beben. Das jüngste vor der zweitgrößten Insel Hokkaido ist mit einer vorläufig geschätzten Stärke von 7,2 besonders stark. Die Folgen ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
   "1032514": {
@@ -813,8 +843,8 @@
   "1032381": {
    "sid": 1032381,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-toedlichen-schuessen-strafe-fuer-mangione-wird-verkuendet-_arid,1032381.html",
-   "title": "Nach tödlichen Schüssen: Strafe für Mangione wird verkündet",
-   "teaser": "New York (dpa) - Die Tötung eines US-Versicherungschefs erschütterte 2024 die USA - machte den Täter für viele Menschen aber auch zum Helden. Luigi Mangione bekannte sich schuldig - ...",
+   "title": "US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
+   "teaser": "New York (dpa) - Die Tötung eines US-Versicherungschefs erschütterte 2024 die USA. Viele Menschen feierten den Täter aber auch als Helden. Luigi Mangione bekannte sich schuldig - und ...",
    "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
@@ -1690,16 +1720,6 @@
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-17T08:29:15+00:00"
   },
-  "1032222": {
-   "sid": 1032222,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zahl-der-pflegebeduerftigen-deutlich-gestiegen-_arid,1032222.html",
-   "title": "Zahl der Pflegebedürftigen deutlich gestiegen",
-   "teaser": "Wiesbaden (dpa) - Zum Jahresende 2025 waren rund 6,4 Millionen Menschen in Deutschland pflegebedürftig. Wie viele von ihnen zu Hause versorgt wurden.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-17T08:29:15+00:00"
-  },
   "1032217": {
    "sid": 1032217,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wenn-die-engerl-bossa-nova-tanzen-virtuoses-fest-aus-weihnachtsklaengen-und-wiener-schmaeh-mit-cobario-_arid,1032217.html",
@@ -2348,26 +2368,6 @@
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
-   "first_seen": "2026-12-16T12:53:59+00:00"
-  },
-  "1032024": {
-   "sid": 1032024,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nba-wembanyamagala-fuehrt-spurs-zu-seltenem-auswaertssieg-_arid,1032024.html",
-   "title": "NBA: Wembanyama-Gala führt Spurs zu seltenem Auswärtssieg",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-16T12:53:59+00:00"
-  },
-  "1032020": {
-   "sid": 1032020,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-dhbspielerin-beklagt-vertragsende-wegen-schwangerschaft-_arid,1032020.html",
-   "title": "DHB-Spielerin beklagt Vertragsende wegen Schwangerschaft",
-   "teaser": "Kattowitz (dpa) - Schwanger und plötzlich arbeitslos: Handball-Vizeweltmeisterin Julia Maidhof wird nach eigener Aussage wegen ihrer Schwangerschaft in Rumänien gekündigt. Sie hofft ...",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
    "first_seen": "2026-12-16T12:53:59+00:00"
   },
   "1032014": {
