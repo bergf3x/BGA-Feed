@@ -1,5 +1,456 @@
 {
  "items": {
+  "3502241021": {
+   "sid": 3502241021,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/bund-erwirbt-haelfte-am-panzerbauer-knds,VeBSgkt",
+   "title": "Bund erwirbt Hälfte am Panzerbauer KNDS",
+   "teaser": "Der deutsch-französische Panzerbauer KNDS geht vollständig in Staatsbesitz über. Der Bund übernimmt 50 Prozent der Anteile. Damit sollen Schlüsseltechnologien, Arbeitsplätze und Standorte in Deutschland gesichert werden.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T19:54:03+00:00",
+   "first_seen": "2026-12-18T19:54:03+00:00"
+  },
+  "3183084631": {
+   "sid": 3183084631,
+   "url": "https://www.br.de/nachrichten/sport/fussball-2-bundesliga-16-spieltag-1-fc-nuernberg-gegen-vfl-osnabrueck,VeArk2x",
+   "title": "Wieder kein Sieg: Club rettet gegen Osnabrück knapp ein Remis",
+   "teaser": "Der Club bleibt auch im fünften Spiel in Folge sieglos. Am 16. Spieltag der 2. Bundesliga gibt der 1. FC Nürnberg die Führung gegen den VfL Osnabrück aus der Hand. Die Mittelfranken gehen mit einem 2:2-Unentschieden (1:0) in die Winterpause.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-18T19:37:26+00:00",
+   "first_seen": "2026-12-18T19:37:26+00:00"
+  },
+  "1734883041": {
+   "sid": 1734883041,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/aussenministertreffen-in-berlin-iran-krieg-diplomatisch-loesen,VeBA5dF",
+   "title": "Außenministertreffen in Berlin: Iran-Krieg diplomatisch lösen?",
+   "teaser": "Bemühungen der USA für eine Lösung im Konflikt mit dem Iran treten auf der Stelle. In Berlin fordern Europäer und regionale Partner das Land zu Diplomatie, mehr Transparenz beim Atomprogramm und freier Schifffahrt auf – doch Iran reagiert verärgert.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T19:33:58+00:00",
+   "first_seen": "2026-12-18T19:33:58+00:00"
+  },
+  "2517390103": {
+   "sid": 2517390103,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/afd-verbotspruefung-dobrindt-will-wohl-arbeitsgruppe-stoppen,VeB3x30",
+   "title": "AfD-Verbotsprüfung: Dobrindt will wohl Arbeitsgruppe stoppen",
+   "teaser": "Zwölf Bundesländer wollen die Chancen eines AfD-Verbotsverfahrens prüfen lassen. Doch Bundesinnenminister Dobrindt will die dafür vorgesehene Arbeitsgruppe einem Medienbericht zufolge nicht einberufen. Er hat einen anderen Vorschlag.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T18:29:54+00:00",
+   "first_seen": "2026-12-18T18:29:54+00:00"
+  },
+  "3696336642": {
+   "sid": 3696336642,
+   "url": "https://www.br.de/nachrichten/sport/basketball-legende-wolfgang-reichmann-mit-79-jahren-gestorben,VeAmYD2",
+   "title": "Basketball-Legende Wolfgang Reichmann mit 79 Jahren gestorben",
+   "teaser": "Der frühere Basketball-Nationalspieler Wolfgang Reichmann ist mit 79 Jahren gestorben. Er prägte den Sport in der Region Bamberg. Bekannt war er aber auch als langjähriger Reporter des Bayerischen Rundfunks.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-18T18:25:02+00:00",
+   "first_seen": "2026-12-18T18:25:02+00:00"
+  },
+  "2113535897": {
+   "sid": 2113535897,
+   "url": "https://www.br.de/nachrichten/bayern/scharfe-kritik-an-bayerns-votum-zur-afd-im-bundesrat-fehler,VeA5fRn",
+   "title": "Scharfe Kritik an Bayerns Votum zur AfD im Bundesrat: \"Fehler\"",
+   "teaser": "\"Armutszeugnis\", \"beschämend\", \"nicht nachvollziehbar\": Dass im Bundesrat neben Sachsen-Anhalt einzig Bayern gegen eine Bund-Länder-Arbeitsgruppe zur AfD-Prüfung gestimmt hat, stößt auf deutliche Kritik. Die Staatsregierung weist die Vorwürfe zurück.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T17:38:23+00:00",
+   "first_seen": "2026-12-18T17:38:23+00:00"
+  },
+  "3560486267": {
+   "sid": 3560486267,
+   "url": "https://www.br.de/nachrichten/bayern/pfoa-belastung-burghausen-reicht-klage-gegen-unternehmen-ein,VeAT8MY",
+   "title": "PFOA-Belastung: Burghausen reicht Klage gegen Unternehmen ein",
+   "teaser": "Jahrzehntelang war bei Firmen im Chemiepark Gendorf die inzwischen verbotene und krebserregende Chemikalie PFOA im Einsatz. Das Erdreich ist vielerorts mit PFOA belastet. Die Stadt hat jetzt Klage gegen das Chemieunternehmen Dyneon eingereicht.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T17:35:22+00:00",
+   "first_seen": "2026-12-18T17:35:22+00:00"
+  },
+  "1139470162": {
+   "sid": 1139470162,
+   "url": "https://www.br.de/nachrichten/bayern/toetungsdelikt-guellegruben-fuer-ermittlungen-abgepumpt,Ve9o3OS",
+   "title": "Tötungsdelikt? Güllegruben für Ermittlungen abgepumpt",
+   "teaser": "Bei den Ermittlungen zu einem mutmaßlichen Tötungsdelikt um einen verschwundenen Mann hat die Polizei eine umfangreiche Durchsuchung durchgeführt. Selbst in Güllegruben fahndeten die Beamten nach Beweismitteln.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T16:59:28+00:00",
+   "first_seen": "2026-12-18T16:59:28+00:00"
+  },
+  "2055802651": {
+   "sid": 2055802651,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/wertheim-raetselhafte-reifenschaeden-auch-streifenwagen-betroffen,Ve9XUZW",
+   "title": "Rätselhafte Reifenschäden – auch Streifenwagen betroffen",
+   "teaser": "Innerhalb von gut drei Stunden bleiben mindestens zwölf Fahrzeuge auf derselben Straße liegen – darunter auch ein Streifenwagen. Die Ursache gibt der Polizei Rätsel auf.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T16:47:14+00:00",
+   "first_seen": "2026-12-18T16:47:14+00:00"
+  },
+  "1494001572": {
+   "sid": 1494001572,
+   "url": "https://www.br.de/nachrichten/bayern/newcastle-krankheit-als-todesursache-bei-tauben-bestaetigt,VeABsyr",
+   "title": "Newcastle-Krankheit als Todesursache bei Tauben bestätigt",
+   "teaser": "Rund 40 tote und kranke Tauben wurden in Starnberg gefunden. Nun steht fest, dass die Tiere die Newcastle-Krankheit hatten. Was Geflügelhalter beachten sollten.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T16:45:57+00:00",
+   "first_seen": "2026-12-18T16:45:57+00:00"
+  },
+  "330041138": {
+   "sid": 330041138,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/bundesrat-billigt-haertere-strafen-fuer-taten-mit-k-o-tropfen,VeAX2jI",
+   "title": "Bundesrat billigt härtere Strafen für Taten mit K.o.-Tropfen",
+   "teaser": "Wer K.o.-Tropfen bei Vergewaltigungen oder Raubtaten einsetzt, muss künftig mit mindestens fünf Jahren Haft rechnen. Der Bundesrat hat einer Strafverschärfung zugestimmt. Warum die Substanzen so gefährlich sind.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T16:32:36+00:00",
+   "first_seen": "2026-12-18T16:32:36+00:00"
+  },
+  "815189092": {
+   "sid": 815189092,
+   "url": "https://www.br.de/nachrichten/kultur/haftbefehl-ueberrascht-fans-mit-zwei-neuen-alben,VeA4CHg",
+   "title": "Haftbefehl überrascht Fans mit zwei neuen Alben",
+   "teaser": "Zuletzt musste man sich Sorgen machen um Haftbefehl: Eine Doku zeigte ihn als suchtkranken Musiker, zwei als Comeback geplante Konzerte sagte der Rapper ab. Jetzt überrascht er mit gleich zwei neuen Alben und einem Kurzfilm.",
+   "category": "Kultur",
+   "topic": "Kultur",
+   "plus": false,
+   "date": "2026-12-18T16:15:02+00:00",
+   "first_seen": "2026-12-18T16:15:02+00:00"
+  },
+  "540279482": {
+   "sid": 540279482,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/wirecard-prozess-bellenhaus-verteidiger-fordern-strafmilderung,VeA7uME",
+   "title": "Wirecard-Prozess: Bellenhaus-Verteidiger fordern Strafmilderung",
+   "teaser": "Staatsanwaltschaft und die Verteidigung von Markus Braun haben plädiert. Am Freitag war die Verteidigung von Oliver Bellenhaus mit ihrem Schlussvortrag im Wirecard-Prozess dran. Und die übte scharfe Kritik – unter anderem an der Staatsanwaltschaft.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T16:06:35+00:00",
+   "first_seen": "2026-12-18T16:06:35+00:00"
+  },
+  "3003490562": {
+   "sid": 3003490562,
+   "url": "https://www.br.de/nachrichten/bayern/anklage-gegen-mutmassliches-mitglied-von-hackergruppe,VeA87lj",
+   "title": "Anklage gegen mutmaßliches Mitglied von Hackergruppe",
+   "teaser": "Ein Mann aus Amberg soll der Ransomware-Gruppe \"BlackNevas\" geholfen haben, Unternehmen weltweit digital zu erpressen. Nun hat die Zentralstelle Cybercrime mit Sitz in Bamberg Anklage gegen den 37-Jährigen erhoben. Was ihm nun droht.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T15:36:08+00:00",
+   "first_seen": "2026-12-18T15:36:08+00:00"
+  },
+  "4213259248": {
+   "sid": 4213259248,
+   "url": "https://www.br.de/nachrichten/bayern/th-deggendorf-praesident-tritt-ueberraschend-zurueck,VeA0BGb",
+   "title": "TH Deggendorf: Präsident tritt überraschend zurück",
+   "teaser": "Waldemar Berg, Präsident der Technischen Hochschule Deggendorf, tritt zurück. Eigentlich wäre seine Amtszeit erst 2030 zu Ende gegangen. Wie Berg seinen Rückzug begründet – und warum die TH zuletzt in die Kritik geraten ist.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T15:14:46+00:00",
+   "first_seen": "2026-12-18T15:14:46+00:00"
+  },
+  "573167687": {
+   "sid": 573167687,
+   "url": "https://www.br.de/nachrichten/sport/pavlovic-faellt-aus-verletzungspech-beim-fc-bayern-geht-weiter,VeAGiwX",
+   "title": "Pavlovic fällt aus: Verletzungspech beim FC Bayern geht weiter",
+   "teaser": "Die Personalprobleme beim FC Bayern spitzen sich vor dem letzten Bundesligaspiel des Jahres gegen Werder Bremen weiter zu. Nun fällt offenbar auch Aleksandar Pavlovic aus. Besonders im defensiven Mittelfeld wird es eng.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-18T15:06:10+00:00",
+   "first_seen": "2026-12-18T15:06:10+00:00"
+  },
+  "1109607137": {
+   "sid": 1109607137,
+   "url": "https://www.br.de/nachrichten/sport/relegations-wahnsinn-als-der-tsv-1860-um-den-aufstieg-zitterte,Ve9xRdX",
+   "title": "Relegations-Wahnsinn: Als der TSV 1860 um den Aufstieg zitterte",
+   "teaser": "Der DFB hat die Regionalliga-Reform beschlossen. Künftig steigen alle Meister direkt auf. Wie dramatisch die bisherige Regelung sein konnte, erlebte der TSV 1860 2018 gegen Saarbrücken. Sascha Mölders blickt auf zwei denkwürdige Spiele zurück.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-18T14:49:11+00:00",
+   "first_seen": "2026-12-18T14:49:11+00:00"
+  },
+  "2230148697": {
+   "sid": 2230148697,
+   "url": "https://www.br.de/nachrichten/bayern/smartphone-freie-klasse-gemeinsam-offline-als-erfolgsrezept,Ve9zSOj",
+   "title": "Smartphone-freie Klasse: Gemeinsam offline als Erfolgsrezept?",
+   "teaser": "Am Gymnasium Herrsching hat in der Klasse 5B kein Kind ein eigenes Smartphone. Schule und Eltern haben sich entsprechend abgesprochen, damit kein Schüler ausgegrenzt werden. Ein Konzept mit immer mehr Nachfrage.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T14:40:45+00:00",
+   "first_seen": "2026-12-18T14:40:45+00:00"
+  },
+  "3962725833": {
+   "sid": 3962725833,
+   "url": "https://www.br.de/nachrichten/bayern/frueh-ausgebremst-junge-sportler-haeufiger-und-schwerer-verletzt,VdwoWwq",
+   "title": "Früh ausgebremst: Junge Sportler häufiger und schwerer verletzt?",
+   "teaser": "Drei Meniskusschäden und zwei Kreuzbandrisse: Mit gerade einmal 22 Jahren steht Konstantin Ott vor dem Aus seiner Fußballkarriere. Dabei ist er kein Einzelfall. Erleiden immer mehr junge Menschen in Bayern Knieverletzungen? Und wenn ja – warum?",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T14:38:46+00:00",
+   "first_seen": "2026-12-18T14:38:46+00:00"
+  },
+  "3317258310": {
+   "sid": 3317258310,
+   "url": "https://www.br.de/nachrichten/bayern/wichtel-christkind-and-co-sollten-eltern-die-wahrheit-sagen,Ve9gCR5",
+   "title": "Wichtel, Christkind & Co.: Sollten Eltern die Wahrheit sagen?",
+   "teaser": "Der Wichtel spielt Streiche, vom Christkind gibt es Geschenke: Kinder lieben das Magische der Weihnachtszeit. Aber irgendwann fangen sie an, das zu hinterfragen. Sollen Eltern das Entzaubern zulassen? Wieviel Magie sollen sie ihren Kindern bieten?",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T14:24:06+00:00",
+   "first_seen": "2026-12-18T14:24:06+00:00"
+  },
+  "219469319": {
+   "sid": 219469319,
+   "url": "https://www.br.de/nachrichten/bayern/immer-kuerzere-winter-sind-weisse-weihnachten-schnee-von-gestern,Ve990UQ",
+   "title": "Immer kürzere Winter: Sind weiße Weihnachten Schnee von gestern?",
+   "teaser": "Die Winter in Europa werden immer kürzer. Jedes Jahr aufs Neue stellt sich die Frage: Werden wir an Weihnachten weiße Weihnacht haben? BR24 berichtet live um 16 Uhr.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T14:22:48+00:00",
+   "first_seen": "2026-12-18T14:22:48+00:00"
+  },
+  "3734628548": {
+   "sid": 3734628548,
+   "url": "https://www.br.de/nachrichten/bayern/tut-der-seele-gut-wenn-gemeinschaft-gegen-einsamkeit-hilft,Ve4YcVH",
+   "title": "\"Tut der Seele gut\": Wenn Gemeinschaft gegen Einsamkeit hilft",
+   "teaser": "Ein gemütlicher Spaziergang über den Weihnachtsmarkt – mit Glühwein, Mandeln und ausgelassenen Gesprächen. Für viele selbstverständlich. Andere können sich das kaum leisten oder haben niemanden, der sie begleitet. Ein Verein tut etwas dagegen.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T14:20:04+00:00",
+   "first_seen": "2026-12-18T14:20:04+00:00"
+  },
+  "1795462036": {
+   "sid": 1795462036,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/epstein-akten-wie-trumps-macht-schwindet,Ve9whBi",
+   "title": "Epstein-Akten: Wie Trumps Macht schwindet",
+   "teaser": "Der Kongress kippt mit überwältigender Mehrheit Trumps Veto zum Epstein-Gesetz. Gleichzeitig gerät sein Handelsminister unter Druck. Nach der Niederlage bei den Zwischenwahlen gehen die Republikaner auf Distanz zum Präsidenten.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T14:16:34+00:00",
+   "first_seen": "2026-12-18T14:16:34+00:00"
+  },
+  "3856975913": {
+   "sid": 3856975913,
+   "url": "https://www.br.de/nachrichten/bayern/fehlende-markierung-aerger-um-gluehwein-tassen-in-bayreuth,Ve9DbGq",
+   "title": "Bayreuth: Was an diesen Glühwein-Tassen für Ärger sorgt",
+   "teaser": "Auf den ersten Blick scheint mit seiner Feuerzangenbowle alles in Ordnung zu sein: Trotzdem muss ein Standbetreiber auf dem Bayreuther Christkindlesmarkt seine Tassen ausrangieren. Der Grund: eine fehlende Markierung, an der sich das Eichamt stört.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T14:00:37+00:00",
+   "first_seen": "2026-12-18T14:00:37+00:00"
+  },
+  "476610447": {
+   "sid": 476610447,
+   "url": "https://www.br.de/nachrichten/bayern/fc-bayern-vs-viagogo-was-bedeutet-die-entscheidung-fuer-fans,Ve97gMF",
+   "title": "FC Bayern vs. Viagogo: Was bedeutet die Entscheidung für Fans?",
+   "teaser": "Die Ticketbörse Viagogo steht wegen ihrer Geschäftspraktiken immer wieder in der Kritik. Nachdem die Bundesliga im Sommer einen juristischen Erfolg erzielt hatte, ging es nun um eine Klage des FC Bayern. Die Entscheidung ist vorerst gefallen.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T13:44:37+00:00",
+   "first_seen": "2026-12-18T13:44:37+00:00"
+  },
+  "1745647694": {
+   "sid": 1745647694,
+   "url": "https://www.br.de/nachrichten/sport/kompassmodell-kommt-dfb-beschliesst-reform-der-regionalligen,Ve97U41",
+   "title": "Regionalligareform kommt - \"Es wird bayerisch bleiben\"",
+   "teaser": "Der Deutsche Fußball-Bund hat die Regionalliga-Reform beschlossen. Georg Hanslmaier vom TSV Buchbach begrüßt eine Einigung und glaubt, dass der bayerische Fußball auch in Zukunft gut gewappnet ist.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-18T13:29:17+00:00",
+   "first_seen": "2026-12-18T13:29:17+00:00"
+  },
+  "3339856075": {
+   "sid": 3339856075,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/standardbrief-der-post-kostet-ab-januar-1-15-euro,Ve924YZ",
+   "title": "Standardbrief der Post kostet ab Januar 1,15 Euro",
+   "teaser": "Schon vergangenen Oktober kündigte die Post AG eine drastische Porto-Erhöhung für den Standardbrief an. Ab Januar kostet er 20 Cent mehr. Auch andere Portopreise steigen. Anders sei der \"flächendeckende Universaldienst\" nicht erfüllbar.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T13:01:00+00:00",
+   "first_seen": "2026-12-18T13:01:00+00:00"
+  },
+  "2391819058": {
+   "sid": 2391819058,
+   "url": "https://www.br.de/nachrichten/kultur/augsburger-puppenkiste-war-gruender-oehmichen-ein-nazi,Ve9FjKK",
+   "title": "Augsburger Puppenkiste: War Gründer Oehmichen ein Nazi?",
+   "teaser": "Die Augsburger Puppenkiste steht für Toleranz und Menschlichkeit. Doch verschweigt die Puppenkiste, dass ihr Gründer Walter Oehmichen mehr als ein Mitläufer war im Nationalsozialismus? Das behauptet ein Augsburger Literaturwissenschaftler.",
+   "category": "Kultur",
+   "topic": "Kultur",
+   "plus": false,
+   "date": "2026-12-18T12:48:24+00:00",
+   "first_seen": "2026-12-18T12:48:24+00:00"
+  },
+  "3117045663": {
+   "sid": 3117045663,
+   "url": "https://www.br.de/nachrichten/bayern/jva-kaisheim-erneute-razzia-wegen-drogen-und-handyschmuggel,Ve96WGR",
+   "title": "JVA Kaisheim: Erneute Razzia wegen Drogen- und Handyschmuggel",
+   "teaser": "In der JVA Kaisheim wird offenbar in größerem Umfang geschmuggelt als bisher bekannt. Inzwischen stehen zwei Bedienstete unter Verdacht, Drogen und Handys in die Anstalt gebracht zu haben. Mehrere Häftlinge verkauften sie dort mutmaßlich weiter.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T12:37:04+00:00",
+   "first_seen": "2026-12-18T12:37:04+00:00"
+  },
+  "3421926864": {
+   "sid": 3421926864,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/soeder-rechtsextrem-heisst-nicht-verfassungsfeindlich,Ve8WWEu",
+   "title": "Söder: Rechtsextrem \"heißt nicht verfassungsfeindlich\"",
+   "teaser": "Bayerns Ministerpräsident Söder sieht weiter keine Chance für ein AfD-Verbot. Nicht einmal die Einstufung als rechtsextrem sei bestätigt, sagt er dem BR. Rechts- oder linksextrem \"heißt auch nicht verfassungsfeindlich\". Zwölf Länder sehen das anders.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T12:23:19+00:00",
+   "first_seen": "2026-12-18T12:23:19+00:00"
+  },
+  "3551823998": {
+   "sid": 3551823998,
+   "url": "https://www.br.de/nachrichten/bayern/risiko-und-stress-mit-18-jahren-im-harten-christbaum-geschaeft,Vds0Q6a",
+   "title": "Risiko und Stress: Mit 18 Jahren im harten Christbaum-Geschäft",
+   "teaser": "Im Christbaumdorf Mittelsinn läuft die Produktion auf Hochtouren. Für den 18-jährigen Finn Klug ist es die erste Saison als Co-Geschäftsführer. Nach einem schweren Schicksalsschlag trägt er plötzlich große Verantwortung. Wie meistert er den Druck?",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T12:14:55+00:00",
+   "first_seen": "2026-12-18T12:14:55+00:00"
+  },
+  "1807061490": {
+   "sid": 1807061490,
+   "url": "https://www.br.de/nachrichten/kultur/harter-alltag-als-fernfahrerin-seelsorge-auf-rastplaetzen,VdrQGVe",
+   "title": "Harter Alltag als Fernfahrerin – Seelsorge auf Rastplätzen",
+   "teaser": "Lange Strecken, fehlende Parkplätze und von der Familie getrennt: Lkw-Fahrerinnen und -Fahrer haben einen herausfordernden Beruf. Unterstützung bekommen sie von Seelsorgern, die direkt an den Rastplätzen das Gespräch mit ihnen suchen.",
+   "category": "Kultur",
+   "topic": "Kultur",
+   "plus": false,
+   "date": "2026-12-18T12:14:00+00:00",
+   "first_seen": "2026-12-18T12:14:00+00:00"
+  },
+  "4089153592": {
+   "sid": 4089153592,
+   "url": "https://www.br.de/nachrichten/wissen/supermond-groesster-vollmond-in-der-nacht-zum-24-dezember-2026,VareVYb",
+   "title": "Supermond: Größter Vollmond in der Nacht zum 24. Dezember 2026",
+   "teaser": "In der Nacht vom 23. auf den 24. Dezember 2026 steht der größte Vollmond des Jahres am Himmel. Ein sogenannter Supermond. Den Größenunterschied zu einem normalen Vollmond können Sie allerdings nicht erkennen. Aber heller ist dieser Vollmond.",
+   "category": "Wissen",
+   "topic": "Nachrichten/Wissenschaft",
+   "plus": false,
+   "date": "2026-12-18T11:33:19+00:00",
+   "first_seen": "2026-12-18T11:33:19+00:00"
+  },
+  "4023406599": {
+   "sid": 4023406599,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/bundesrat-will-rechtlichen-umgang-mit-afd-pruefen-lassen,Ve8b8vY",
+   "title": "Bundesrat will rechtlichen Umgang mit AfD prüfen lassen",
+   "teaser": "Liegen Voraussetzungen für ein AfD-Parteiverbot vor? Welche rechtlichen Möglichkeiten gibt es im Umgang mit der Partei? Um das zu klären, hat der Bundesrat jetzt dafür gestimmt, eine Arbeitsgruppe aus Bund und Ländern einzurichten.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T11:30:33+00:00",
+   "first_seen": "2026-12-18T11:30:33+00:00"
+  },
+  "1644368904": {
+   "sid": 1644368904,
+   "url": "https://www.br.de/nachrichten/wissen/nase-richtig-putzen-warum-sie-nicht-trompeten-sollten,VAFqwnG",
+   "title": "Nase richtig putzen: Warum Sie nicht trompeten sollten",
+   "teaser": "Die Nase zu \"trompeten\" schadet nicht nur den Nerven anderer, sondern auch der eigenen Gesundheit: Schleim und Erreger können in die Nebenhöhlen gedrückt werden und aus einem Schnupfen eine Sinusitis machen. Aber wie putzt man sich die Nase richtig?",
+   "category": "Wissen",
+   "topic": "Nachrichten/Wissenschaft",
+   "plus": false,
+   "date": "2026-12-18T11:07:56+00:00",
+   "first_seen": "2026-12-18T11:07:56+00:00"
+  },
+  "1414941164": {
+   "sid": 1414941164,
+   "url": "https://www.br.de/nachrichten/wissen/sport-bei-extremer-kaelte-das-muessen-sie-beachten,V7cZKWM",
+   "title": "Sport bei Kälte: Das müssen Sie beachten",
+   "teaser": "Sport bei Kälte – ist das noch gesund? Wer ein paar Tipps beherzigt, kann auch im Winter draußen sporteln. Das stärkt Kreislauf, Stimmung und Immunsystem. Wichtig sind die Ausrüstung, moderates Training und sorgfältige Vorbereitung.",
+   "category": "Wissen",
+   "topic": "Nachrichten/Wissenschaft",
+   "plus": false,
+   "date": "2026-12-18T11:00:40+00:00",
+   "first_seen": "2026-12-18T11:00:40+00:00"
+  },
+  "3886584370": {
+   "sid": 3886584370,
+   "url": "https://www.br.de/nachrichten/wissen/urlaubsplanung-2027-bruecken-und-feiertage-gut-und-clever-nutzen,VOmGiSX",
+   "title": "Urlaubsplanung 2027: Brücken- und Feiertage clever nutzen",
+   "teaser": "Steht die Urlaubsplanung für 2027 schon? Wir haben die bayerischen Feiertage des kommenden Jahres mal genauer unter die Lupe genommen. Wie Sie mit wenigen Urlaubstagen viel Freizeit herausschlagen.",
+   "category": "Wissen",
+   "topic": "Nachrichten/Wissenschaft",
+   "plus": false,
+   "date": "2026-12-18T10:52:09+00:00",
+   "first_seen": "2026-12-18T10:52:09+00:00"
+  },
+  "2283552732": {
+   "sid": 2283552732,
+   "url": "https://www.br.de/nachrichten/wissen/eichhoernchen-im-winter-dann-baruchen-sie-unsere-hilfe,VXMGfvj",
+   "title": "Eichhörnchen im Winter: Wann sie unsere Hilfe brauchen",
+   "teaser": "Flink, neugierig und mit einer Nuss zwischen den Pfoten erobern Eichhörnchen schnell unsere Herzen. Im Herbst beginnt für sie die große Vorratssuche. Wie wir ihnen dabei helfen können und wann ein Tier tatsächlich unsere Hilfe braucht.",
+   "category": "Wissen",
+   "topic": "Nachrichten/Wissenschaft",
+   "plus": false,
+   "date": "2026-12-18T10:50:45+00:00",
+   "first_seen": "2026-12-18T10:50:45+00:00"
+  },
+  "1140251530": {
+   "sid": 1140251530,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/putins-provokationen-kann-uns-die-nato-schuetzen,Ve4EhpR",
+   "title": "Putins Provokationen: Kann uns die NATO schützen?",
+   "teaser": "Moskau provoziert – und schürt damit die Angst vor einem Krieg gegen die NATO. Militärisch wäre das Bündnis Russland überlegen. Doch Experten warnen: Entscheidend könnte am Ende nicht die Truppenstärke sein.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-18T10:45:24+00:00",
+   "first_seen": "2026-12-18T10:45:24+00:00"
+  },
+  "1759205068": {
+   "sid": 1759205068,
+   "url": "https://www.br.de/nachrichten/bayern/mutmasslicher-anlagebetrug-polizei-nimmt-ex-firmenchef-fest,Ve66E6B",
+   "title": "Mutmaßlicher Anlagebetrug: Polizei nimmt Ex-Firmenchef fest",
+   "teaser": "Sie seien um ihre Ersparnisse gebracht worden: Im Frühjahr hatten Kunden der \"Wirtschaftsmanufaktur Catalano & Kollegen\" im BR schwere Vorwürfe erhoben. Nun hat die Polizei die Hauptperson der insolventen Firma aus Augsburg festgenommen.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-18T10:40:46+00:00",
+   "first_seen": "2026-12-18T10:40:46+00:00"
+  },
+  "1904166525": {
+   "sid": 1904166525,
+   "url": "https://www.br.de/nachrichten/kultur/blockbuster-koenig-steven-spielberg-zum-80-geburtstag,Ve4FITu",
+   "title": "Blockbuster-König: Steven Spielberg zum 80. Geburtstag",
+   "teaser": "Zusammengerechnet elf Milliarden Dollar Einspielergebnis an den Kinokassen: Steven Spielberg ist der kommerziell erfolgreichste Regisseur aller Zeiten – dessen Filme aber auch erzählerische und ästhetische Großtaten sind.",
+   "category": "Kultur",
+   "topic": "Kultur",
+   "plus": false,
+   "date": "2026-12-18T09:34:14+00:00",
+   "first_seen": "2026-12-18T09:34:14+00:00"
+  },
   "2000993069": {
    "sid": 2000993069,
    "url": "https://www.br.de/nachrichten/wissen/nachhaltige-geschenke-tipps-zu-weihnachten,Rjg1Jzs",
@@ -80,8 +531,8 @@
   "3697164816": {
    "sid": 3697164816,
    "url": "https://www.br.de/nachrichten/bayern/12-uhr-regel-beim-tanken-vor-dem-aus-werden-ueberhaupt-noch-strafen-verhaengt,Vds3B0c",
-   "title": "12-Uhr-Spritpreis-Regel vor Aus: Werden noch Strafen verhängt?",
-   "teaser": "Die 12-Uhr-Regel ist eingeführt worden, um die Benzinpreise stabiler zu halten. Bei Verstößen sollten Bußgelder fällig werden. BR24-User wollen wissen: Wurden inzwischen Strafen verhängt? Und: Was passiert, wenn die Regel gekippt wird?",
+   "title": "12-Uhr-Regel wird abgeschafft: Werden noch Strafen verhängt?",
+   "teaser": "Die 12-Uhr-Regel ist eingeführt worden, um die Benzinpreise stabiler zu halten. Bei Verstößen sollten Bußgelder fällig werden. BR24-User wollen wissen: Wurden schon Strafen verhängt? Und: Was passiert im neuen Jahr, wenn die Regel nicht mehr gilt?",
    "category": "Bayern",
    "topic": "Bayern",
    "plus": false,
@@ -715,39 +1166,6 @@
    "date": "2026-12-16T16:58:05+00:00",
    "first_seen": "2026-12-16T16:58:05+00:00"
   },
-  "653854292": {
-   "sid": 653854292,
-   "url": "https://www.br.de/nachrichten/bayern/parken-in-muenchen-wird-deutlich-teurer,Vdye5QB",
-   "title": "Parken in München wird deutlich teurer",
-   "teaser": "Parken in München wird noch teurer als zuerst geplant. Bis zu 3,60 Euro pro Stunde müssen Autofahrer künftig auf Kurzzeitplätzen zahlen. Das hat der Stadtrat beschlossen. Die künftigen Preise für Anwohnerparken sind noch offen.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T16:53:57+00:00",
-   "first_seen": "2026-12-16T16:53:57+00:00"
-  },
-  "204794816": {
-   "sid": 204794816,
-   "url": "https://www.br.de/nachrichten/bayern/geburtenkrise-forscher-fordern-anreiz-fuer-kinderreiche-familien,Vdy99Ic",
-   "title": "Geburtenkrise: Forscher fordern Anreiz für kinderreiche Familien",
-   "teaser": "Deutschland fehlt es an Kindern. Die neue Folge des BR24-Magazins \"KLAR\" geht der Frage nach, welche Auswirkungen der Geburtenmangel hat und was laut Experten zur Lösung beitragen könnte: mehr Unterstützung für kinderreiche Familien.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T16:06:05+00:00",
-   "first_seen": "2026-12-16T16:06:05+00:00"
-  },
-  "1371142083": {
-   "sid": 1371142083,
-   "url": "https://www.br.de/nachrichten/bayern/17-jaehriger-droht-frau-in-regionalzug-mit-jagdmesser,Vdyei4v",
-   "title": "17-Jähriger droht Frau in Regionalzug mit Jagdmesser",
-   "teaser": "Weil sie seine Annäherungsversuche zurückwies, soll ein 17-Jähriger am Freitag eine Frau in einem Regionalzug bei Ingolstadt mit einem Jagdmesser bedroht haben. Die Polizei nahm ihn später fest. Die Bundespolizei sucht nun Zeugen des Vorfalls.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T15:36:04+00:00",
-   "first_seen": "2026-12-16T15:36:04+00:00"
-  },
   "2817200118": {
    "sid": 2817200118,
    "url": "https://www.br.de/nachrichten/deutschland-welt/mit-stimmen-von-afd-und-bsw-landtag-in-sachsen-anhalt-fuer-kuendigung-der-rundfunkstaatsvertraege,VdyH7pu",
@@ -758,28 +1176,6 @@
    "plus": false,
    "date": "2026-12-16T15:23:51+00:00",
    "first_seen": "2026-12-16T15:23:51+00:00"
-  },
-  "1287887568": {
-   "sid": 1287887568,
-   "url": "https://www.br.de/nachrichten/bayern/naturschuetzer-fassungslos-viele-voegel-in-bayern-vergiftet,VdyaWNI",
-   "title": "Naturschützer fassungslos: Viele Vögel in Bayern vergiftet",
-   "teaser": "Auch 2026 wurden nach Angaben von Naturschützern zahlreiche Vögel in Bayern vergiftet und einige auch erschossen. Meist geht es um Greifvögel, aber auch Saatkrähen wurden getötet. Viele der Tiere sind streng geschützt.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T15:15:27+00:00",
-   "first_seen": "2026-12-16T15:15:27+00:00"
-  },
-  "558833526": {
-   "sid": 558833526,
-   "url": "https://www.br.de/nachrichten/bayern/oktoberfest-muenchner-stadtrat-macht-weg-frei-fuer-neues-wiesn-bier,VdyRref",
-   "title": "Münchner Stadtrat macht Weg frei für neues Wiesn-Bier",
-   "teaser": "Der Beschluss war nur noch Formsache: Der Stadtrat hat die erstmals genau definierten Zulassungskriterien für Brauereien auf dem Oktoberfest beschlossen. Vor allem bei einer relativ jungen Brauerei scharrt man jetzt mit den Hufen.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T15:04:51+00:00",
-   "first_seen": "2026-12-16T15:04:51+00:00"
   },
   "927387529": {
    "sid": 927387529,
@@ -825,17 +1221,6 @@
    "date": "2026-12-16T13:58:58+00:00",
    "first_seen": "2026-12-16T13:58:58+00:00"
   },
-  "1463368079": {
-   "sid": 1463368079,
-   "url": "https://www.br.de/nachrichten/bayern/digitaler-fuehrerschein-was-autofahrer-wissen-muessen,VdxQag4",
-   "title": "Digitaler Führerschein – Was Autofahrer wissen müssen",
-   "teaser": "Der digitale Führerschein ist da – per i-Kfz-App des Kraftfahrt-Bundesamts. Wie er funktioniert, wo er gültig ist und was bei leerem Handy-Akku passiert.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T13:43:22+00:00",
-   "first_seen": "2026-12-16T13:43:22+00:00"
-  },
   "1304887299": {
    "sid": 1304887299,
    "url": "https://www.br.de/nachrichten/sport/vom-gegner-als-schwachstelle-erkannt-stanisic-im-formtief,VdxXDxc",
@@ -847,17 +1232,6 @@
    "date": "2026-12-16T13:34:01+00:00",
    "first_seen": "2026-12-16T13:34:01+00:00"
   },
-  "1828442607": {
-   "sid": 1828442607,
-   "url": "https://www.br.de/nachrichten/bayern/kein-interesse-am-wehrdienst-trotzdem-einladung-zur-musterung,Vdy3OZ8",
-   "title": "Kein Interesse am Wehrdienst – trotzdem Einladung zur Musterung",
-   "teaser": "Seit Januar befragt die Bundeswehr 18-Jährige per Fragebogen zu ihrer Bereitschaft zum Wehrdienst. Auch von denen, die kein Interesse bekunden, werden manche zur Musterung eingeladen. Warum das so ist und ob die Bundeswehr ihre Ziele erreicht.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T13:27:03+00:00",
-   "first_seen": "2026-12-16T13:27:03+00:00"
-  },
   "2840940841": {
    "sid": 2840940841,
    "url": "https://www.br.de/nachrichten/wirtschaft/vw-aufsichtsrat-genehmigt-neues-audi-werk-in-den-usa,Vdxl57d",
@@ -868,28 +1242,6 @@
    "plus": false,
    "date": "2026-12-16T12:51:44+00:00",
    "first_seen": "2026-12-16T12:51:44+00:00"
-  },
-  "1422381004": {
-   "sid": 1422381004,
-   "url": "https://www.br.de/nachrichten/bayern/liebe-ohne-tabus-das-phaenomen-dark-romance,VcqZfk0",
-   "title": "Liebe ohne Tabus: Das Phänomen Dark Romance",
-   "teaser": "Dominante Männer, obsessive Liebe und Geschichten jenseits moralischer Grenzen: Das Buchgenre Dark Romance kennt kaum Tabus. Doch was fasziniert an den Büchern – und wann werden sie problematisch?",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T12:37:42+00:00",
-   "first_seen": "2026-12-16T12:37:42+00:00"
-  },
-  "382379599": {
-   "sid": 382379599,
-   "url": "https://www.br.de/nachrichten/bayern/uebernahme-in-nuernberg-eine-der-groessten-geburtskliniken-entsteht,VdxWifs",
-   "title": "Klinik-Übernahme in Nürnberg: Chefärzte sehen \"nur Vorteile\"",
-   "teaser": "Das Klinikum Nürnberg wird größer. Am 1. Januar übernimmt es die Kliniken Hallerwiese und Cnopf'sche Kinderklinik. Damit entstehen sowohl eine der bundesweit größten Geburtskliniken als auch eines der größten kindermedizinischen Zentren des Landes.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T11:24:57+00:00",
-   "first_seen": "2026-12-16T11:24:57+00:00"
   },
   "1877372769": {
    "sid": 1877372769,
@@ -924,17 +1276,6 @@
    "date": "2026-12-16T10:39:33+00:00",
    "first_seen": "2026-12-16T10:39:33+00:00"
   },
-  "1735613188": {
-   "sid": 1735613188,
-   "url": "https://www.br.de/nachrichten/bayern/toedliche-fluchtfahrt-in-sailauf-maenner-waren-berauscht,Vdwezy4",
-   "title": "Tödliche Fluchtfahrt in Sailauf: Männer waren berauscht",
-   "teaser": "Zwei Männer flüchten in einem Auto mit hoher Geschwindigkeit vor der Polizei. Eine 13-Jährige wird im unterfränkischen Sailauf tödlich verletzt. Jetzt steht fest: Die beiden Tatverdächtigen waren nicht betrunken, aber berauscht unterwegs.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T10:28:34+00:00",
-   "first_seen": "2026-12-16T10:28:34+00:00"
-  },
   "69347604": {
    "sid": 69347604,
    "url": "https://www.br.de/nachrichten/sport/lipowitz-verzichtet-auf-tour-start-auch-fuer-den-team-frieden,Vdx6OLb",
@@ -956,28 +1297,6 @@
    "plus": false,
    "date": "2026-12-16T09:39:35+00:00",
    "first_seen": "2026-12-16T09:39:35+00:00"
-  },
-  "300645347": {
-   "sid": 300645347,
-   "url": "https://www.br.de/nachrichten/bayern/92-tote-ziegen-auf-ehemaligem-vorzeigehof-warum,VdwiR4r",
-   "title": "92 tote Ziegen auf Vorzeigehof: Hätte man das verhindern können?",
-   "teaser": "Dutzende Ziegen tot und verscharrt, über 100 Tiere zunächst noch vermisst. Die beiden Halter wurden inzwischen verurteilt. Der Fall sorgte für Schlagzeilen – und immer wieder kommt die Frage auf: Wie hätte man das Tierleid verhindern können?",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T08:38:01+00:00",
-   "first_seen": "2026-12-16T08:38:01+00:00"
-  },
-  "3688313572": {
-   "sid": 3688313572,
-   "url": "https://www.br.de/nachrichten/bayern/deutschlands-groesster-hopfenpflanzer-gibt-auf-nach-hitzesommer,VdVkdIO",
-   "title": "Nach Hitzesommer: Deutschlands größter Hopfenpflanzer gibt auf",
-   "teaser": "Es war eine der schlechtesten Ernten seit Jahren – diese Bilanz zieht der Verband Deutscher Hopfenpflanzer nach dem vergangenen Hitzesommer. Selbst der größte Hopfenbetrieb Deutschlands muss aufgeben. Was ihn zu diesem Schritt bewogen hat.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T08:16:25+00:00",
-   "first_seen": "2026-12-16T08:16:25+00:00"
   },
   "3356391926": {
    "sid": 3356391926,
@@ -1001,17 +1320,6 @@
    "date": "2026-12-16T07:37:00+00:00",
    "first_seen": "2026-12-16T07:37:00+00:00"
   },
-  "2611509798": {
-   "sid": 2611509798,
-   "url": "https://www.br.de/nachrichten/bayern/toetungsdelikt-erlenbach-verdaechtiger-kommt-in-forensik,VdwKZic",
-   "title": "Tötungsdelikt Erlenbach: Verdächtiger kommt in Forensik",
-   "teaser": "Nach dem gewaltsamen Tod eines 72-Jährigen in Erlenbach am Main wird der Tatverdächtige in einer geschlossenen forensischen Einrichtung untergebracht. Die Staatsanwaltschaft wirft dem 45-Jährigen Totschlag und Brandstiftung vor.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T06:54:04+00:00",
-   "first_seen": "2026-12-16T06:54:04+00:00"
-  },
   "1269793088": {
    "sid": 1269793088,
    "url": "https://www.br.de/nachrichten/sport/ein-schotte-als-geheimwaffe-wie-die-dsv-maenner-im-riesenslalom-wieder-die-spur-fanden,VdmexoT",
@@ -1034,17 +1342,6 @@
    "date": "2026-12-16T04:05:13+00:00",
    "first_seen": "2026-12-16T04:05:13+00:00"
   },
-  "4014880331": {
-   "sid": 4014880331,
-   "url": "https://www.br.de/nachrichten/bayern/aerger-um-laerm-schmutz-und-kot-augsburg-vergraemt-saatkraehen,VdladP1",
-   "title": "Ärger um Lärm, Schmutz und Kot: Augsburg vergrämt Saatkrähen",
-   "teaser": "Seit Jahren sorgen Kolonien von Saatkrähen in Augsburg für genervte Anwohner, die sich über Lärm, Schmutz und Kot beschweren. Die Augsburger Stadtverwaltung will in einem Pilotversuch die Saatkrähen vergrämen - unter strengen Voraussetzungen.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T04:02:54+00:00",
-   "first_seen": "2026-12-16T04:02:54+00:00"
-  },
   "969706394": {
    "sid": 969706394,
    "url": "https://www.br.de/nachrichten/wissen/co-melder-wer-einen-braucht-und-was-er-kostet,Vdri999",
@@ -1055,28 +1352,6 @@
    "plus": false,
    "date": "2026-12-16T04:02:03+00:00",
    "first_seen": "2026-12-16T04:02:03+00:00"
-  },
-  "1329540181": {
-   "sid": 1329540181,
-   "url": "https://www.br.de/nachrichten/bayern/wetter-in-bayern-weihnachtstauwetter-war-es-das-erst-mal-mit-dem-schnee,VdroNWo",
-   "title": "War es das erst mal mit dem Schnee?",
-   "teaser": "13 Grad und Nieselregen – das typische Weihnachtstauwetter scheint fast schon programmiert. Doch eine ungewöhnliche Wetterlage könnte in Bayern dieses Jahr für eine Überraschung zu den Festtagen sorgen. Bis dahin bleibt es meist trocken und mild.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T04:01:19+00:00",
-   "first_seen": "2026-12-16T04:01:19+00:00"
-  },
-  "108458866": {
-   "sid": 108458866,
-   "url": "https://www.br.de/nachrichten/bayern/nrw-oder-bayern-wer-hat-mehr-glasfaser,VbFOxlf",
-   "title": "NRW oder Bayern: Wer hat mehr Glasfaser?",
-   "teaser": "Ob Miete, Kauf oder Unternehmen – bei der Immobiliensuche entscheiden zunehmend Glasfaseranschlüsse über die Standortwahl. Wie läuft der Ausbau im Süden, wie im Westen? Ein Vergleich von Bayern und Nordrhein-Westfalen.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-16T03:59:52+00:00",
-   "first_seen": "2026-12-16T03:59:52+00:00"
   },
   "1472272166": {
    "sid": 1472272166,
@@ -1224,8 +1499,8 @@
   "2788263196": {
    "sid": 2788263196,
    "url": "https://www.br.de/nachrichten/wirtschaft/kassenbeitraege-bleiben-stabil-aok-bayern-fasst-beschluss,Vdryz6R",
-   "title": "Krankenkassen: Auch AOK Bayern hält Beiträge stabil",
-   "teaser": "Die Bundesregierung hat ihr Ziel erreicht, die Kassenbeiträge zum Jahreswechsel stabil zu halten. Die mit Abstand größte Kasse in Bayern, die AOK, entschied jetzt, dass sie nicht teurer wird. Einige Kassen senken ihre Beiträge sogar.",
+   "title": "Nur wenige Erhöhungen: Kassenbeiträge bleiben im Schnitt stabil",
+   "teaser": "Für die meisten Kassenpatienten in Bayern bleibt der Beitragssatz stabil. Die Bundesregierung hat damit ihr Ziel erreicht, den jahrelangen Anstieg zu stoppen. Einige Kassen senken ihren Beitragssatz sogar, einige andere werden teurer.",
    "category": "Wirtschaft",
    "topic": "Nachrichten/Wirtschaft",
    "plus": false,
@@ -1345,8 +1620,8 @@
   "2838657929": {
    "sid": 2838657929,
    "url": "https://www.br.de/nachrichten/deutschland-welt/usa-israel-iran-krieg-im-news-ticker-vom-14-bis-20-dezember,Vdlnrpl",
-   "title": "Nahost-Ticker: Festnahmen bei Protesten gegen Eisenkot-Regierung",
-   "teaser": "In Israel ist es bei Protesten gegen die neue Regierung von Ministerpräsident Eisenkot erneut zu Ausschreitungen gekommen. Mindestens zehn Demonstranten wurden an verschiedenen Orten des Landes festgenommen. Alle News im Ticker.",
+   "title": "Nahost-Ticker: Eisenkot - Einsatz in Gaza wird noch lange dauern",
+   "teaser": "Nach Auffassung des neuen israelischen Regierungschefs Gadi Eisenkot dürfte der Einsatz in Gaza noch lange dauern. Für Samstag ist eine Großdemonstration gegen die neue Regierung geplant. Alle News im Ticker.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -1408,22 +1683,11 @@
    "date": "2026-12-14T15:15:58+00:00",
    "first_seen": "2026-12-14T15:15:58+00:00"
   },
-  "4151745160": {
-   "sid": 4151745160,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/erschoepfte-wanderer-im-neuschnee-per-hubschrauber-gerettet,Vdmn8GU",
-   "title": "Kräfte überschätzt: Erschöpfte Männer aus Schneetreiben gerettet",
-   "teaser": "Vier junge Männer aus Bayern haben am Wochenende Neuschnee und eigene Kräfte falsch eingeschätzt und mussten ihre Wanderungen in Österreich per Notruf beenden. In einem Fall mussten die Bergretter wegen Lawinengefahr mit dem Hubschrauber ausrücken.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T14:49:02+00:00",
-   "first_seen": "2026-12-14T14:49:02+00:00"
-  },
   "1489025476": {
    "sid": 1489025476,
    "url": "https://www.br.de/nachrichten/sport/wintersport-live-ticker-alle-news-vom-14-bis-20-dezember,VdlbgO9",
-   "title": "Wintersport-Ticker: Hirscher setzt Comeback in Alta Badia fort",
-   "teaser": "Skistar Marcel Hirscher geht auch beim Riesenslalom in Alta Badia an den Start. Luis Vogt und Simon Jocher schaffen es bei der Abfahrt von Gröden in die Punkte - der Sieg geht an Dominik Paris. Alle News aus dem Wintersport im Ticker.",
+   "title": "Wintersport-Ticker: Freitag kommt bei Sturz mit Prellungen davon",
+   "teaser": "Selina Freitag ist bei einem Sturz wohl mit Prellungen und beschädigten Sprungski davongekommen. Für Emma Aicher läuft es derzeit nicht rund. Im Super-G scheidet sie nach Bestzeit aus. Alle News aus dem Wintersport im Ticker.",
    "category": "Sport",
    "topic": "Sport",
    "plus": false,
@@ -1463,28 +1727,6 @@
    "date": "2026-12-14T13:04:28+00:00",
    "first_seen": "2026-12-14T13:04:28+00:00"
   },
-  "2499557706": {
-   "sid": 2499557706,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/putin-per-video-beim-g20-gipfel-ein-geschenk-trumps,VdmHaW8",
-   "title": "Putin per Video beim G20-Gipfel – ein Geschenk Trumps",
-   "teaser": "Beim G20-Gipfel in Miami ist Kremlchef Putin per Video zugeschaltet – auf ausdrücklichen Wunsch von US-Präsident Trump. Der ukrainische Präsident Selenskyj ist dagegen gar nicht eingeladen. Was steckt dahinter? Eine Analyse.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T12:48:05+00:00",
-   "first_seen": "2026-12-14T12:48:05+00:00"
-  },
-  "614368035": {
-   "sid": 614368035,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/ereignisse-im-usa-israel-iran-krieg-aus-kw-50-im-rueckblick,Vd7qQp0",
-   "title": "Ereignisse im USA-Israel-Iran-Krieg aus KW 50 im Rückblick",
-   "teaser": "Entwicklungen, Reaktionen und Nachrichten zum USA-Israel-Iran-Krieg vom 7. bis 13. Dezember im Rückblick.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T10:35:24+00:00",
-   "first_seen": "2026-12-14T10:35:24+00:00"
-  },
   "1335830331": {
    "sid": 1335830331,
    "url": "https://www.br.de/nachrichten/wissen/weihnachten-darum-feiern-auch-manche-muslime,Vd7gf2M",
@@ -1507,17 +1749,6 @@
    "date": "2026-12-14T10:02:00+00:00",
    "first_seen": "2026-12-14T10:02:00+00:00"
   },
-  "3289751104": {
-   "sid": 3289751104,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/stoerungen-bei-whatsapp-instagram-und-facebook-behoben,VdkxQz8",
-   "title": "Störungen bei WhatsApp, Instagram und Facebook behoben",
-   "teaser": "Wer heute Früh etwas bei Instagram posten wollte, der hatte Probleme. Und nicht nur da – auch bei Facebook und WhatsApp. Störungsseiten haben weltweit Tausende Meldungen verzeichnet. Inzwischen sind die Störungen wieder behoben.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T10:00:02+00:00",
-   "first_seen": "2026-12-14T10:00:02+00:00"
-  },
   "746247326": {
    "sid": 746247326,
    "url": "https://www.br.de/nachrichten/wissen/geminiden-sternschnuppen-beeindruckend-viele-heute-14-dezember,VarPy0V",
@@ -1528,17 +1759,6 @@
    "plus": false,
    "date": "2026-12-14T09:59:22+00:00",
    "first_seen": "2026-12-14T09:59:22+00:00"
-  },
-  "1037853682": {
-   "sid": 1037853682,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/kuerzungen-bei-pflegeversicherung-das-kommt-auf-betroffene-zu,VdPGOiT",
-   "title": "Kürzungen bei Pflegeversicherung: Was auf Betroffene zukommt",
-   "teaser": "Der Bundestag hat am Freitag dem Pflegeneuordnungsgesetz zugestimmt, das unter anderem weniger Geld für häusliche Pflege durch Angehörige vorsieht. Wer auf ambulante Pflegedienstleister zurückgreift, muss nun draufzahlen oder verzichten.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T09:56:59+00:00",
-   "first_seen": "2026-12-14T09:56:59+00:00"
   },
   "3880126662": {
    "sid": 3880126662,
@@ -1551,28 +1771,6 @@
    "date": "2026-12-14T09:52:41+00:00",
    "first_seen": "2026-12-14T09:52:41+00:00"
   },
-  "3673215791": {
-   "sid": 3673215791,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/bundeswehrverband-wehrpflicht-wird-bald-wieder-notwendig-sein,VdlPKHf",
-   "title": "Bundeswehrverband: Wehrpflicht wird bald wieder notwendig sein",
-   "teaser": "Im Gegensatz zu Verteidigungsminister Pistorius hält der Vorsitzende des Bundeswehrverbands André Wüstner eine reine Freiwilligkeit nicht für ausreichend, die Personalziele der Bundeswehr zu erreichen. Er sieht eine Wehrpflicht bald wieder kommen.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T09:07:10+00:00",
-   "first_seen": "2026-12-14T09:07:10+00:00"
-  },
-  "1131917672": {
-   "sid": 1131917672,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/russland-ukraine-krieg-im-news-ticker-vom-14-bis-20-dezember,VdkkAEe",
-   "title": "Ukraine-Ticker: Ukraine greift erneut Krim-Brücke an",
-   "teaser": "Die Ukraine hat nach russischen Angaben erneut die strategisch wichtige Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr auf der für die russische Besatzungsmacht wichtigen Verbindung ist derzeit unterbrochen. Alle News im Ticker.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T08:09:27+00:00",
-   "first_seen": "2026-12-14T08:09:27+00:00"
-  },
   "1461045419": {
    "sid": 1461045419,
    "url": "https://www.br.de/nachrichten/sport/being-uli-hoeness-so-offen-spricht-seine-familie,VdJKHeB",
@@ -1584,17 +1782,6 @@
    "date": "2026-12-14T07:51:17+00:00",
    "first_seen": "2026-12-14T07:51:17+00:00"
   },
-  "552161099": {
-   "sid": 552161099,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/weltweit-stoerungen-bei-whatsapp-instagram-und-facebook,VdkxQz8",
-   "title": "Weltweit Störungen bei WhatsApp, Instagram und Facebook",
-   "teaser": "Wer heute Früh etwas bei Instagram posten wollte, der hatte Probleme. Und nicht nur da – auch bei Facebook und WhatsApp. Störungsseiten haben weltweit Tausende Meldungen verzeichnet. Aktuell gehen sie aber wieder zurück.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T07:06:13+00:00",
-   "first_seen": "2026-12-14T07:06:13+00:00"
-  },
   "2195079797": {
    "sid": 2195079797,
    "url": "https://www.br.de/nachrichten/sport/fussball-bundesliga-der-fc-bayern-taumelt-in-die-winterpause-das-k-wort-geht-um,VdhyvSb",
@@ -1605,17 +1792,6 @@
    "plus": false,
    "date": "2026-12-14T06:12:37+00:00",
    "first_seen": "2026-12-14T06:12:37+00:00"
-  },
-  "3721907594": {
-   "sid": 3721907594,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/ecuador-ruft-wegen-el-nino-dreimonatigen-notstand-aus,VdkYV89",
-   "title": "Ecuador ruft wegen El Niño dreimonatigen Notstand aus",
-   "teaser": "Heftige Regenfälle, Erdrutsche und Überschwemmungen halten Ecuador seit Wochen in Atem. Mindestens 63 Menschen kamen bereits ums Leben. Aus Sorge vor weiteren schweren Folgen von El Niño hat die Regierung nun den nationalen Notstand ausgerufen.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T05:46:58+00:00",
-   "first_seen": "2026-12-14T05:46:58+00:00"
   },
   "2607894402": {
    "sid": 2607894402,
@@ -1650,17 +1826,6 @@
    "date": "2026-12-14T04:15:18+00:00",
    "first_seen": "2026-12-14T04:15:18+00:00"
   },
-  "3057139184": {
-   "sid": 3057139184,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/winterurlaub-in-italien-warmes-zimmer-nur-nach-stundenplan,VdCRW0w",
-   "title": "Winterurlaub in Italien – Warmes Zimmer nur nach Stundenplan",
-   "teaser": "Je nach Region kann der Winterurlaub in Italien in diesem Jahr frostig werden: Strenge Heizregeln begrenzen die Heizzeiten teils auf wenige Stunden täglich. Viele Urlauber wissen davon nichts – und könnten eine böse Überraschung erleben.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-14T04:14:06+00:00",
-   "first_seen": "2026-12-14T04:14:06+00:00"
-  },
   "2573518359": {
    "sid": 2573518359,
    "url": "https://www.br.de/nachrichten/sport/fussball-bundesliga-tsg-1899-hoffenheim-besiegelt-horrorwoche-beim-fc-bayern-muenchen-fcb-pleite,VdgITf2",
@@ -1671,17 +1836,6 @@
    "plus": false,
    "date": "2026-12-13T18:27:19+00:00",
    "first_seen": "2026-12-13T18:27:19+00:00"
-  },
-  "3615264387": {
-   "sid": 3615264387,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/katastrophe-in-serbien-was-hat-die-explosionen-ausgeloest,Vdf1QYW",
-   "title": "Katastrophe in Serbien: Was hat die Explosionen ausgelöst?",
-   "teaser": "Nach den verheerenden Explosionen mit mehreren Toten und knapp 1.800 Verletzten in Serbien läuft weiter die Ursachenforschung. Es wird von einer Kettenreaktion mit Sprengstoff ausgegangen. Im Land hat derweil eine dreitägige Staatstrauer begonnen.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-13T18:16:04+00:00",
-   "first_seen": "2026-12-13T18:16:04+00:00"
   },
   "3534810492": {
    "sid": 3534810492,
@@ -2035,28 +2189,6 @@
    "date": "2026-12-11T20:30:05+00:00",
    "first_seen": "2026-12-11T20:30:05+00:00"
   },
-  "569210024": {
-   "sid": 569210024,
-   "url": "https://www.br.de/nachrichten/sport/2-bundesliga-1-fc-nuernberg-ringt-magdeburg-einen-punkt-ab-club-erzielt-spaet-den-ausgleich,VdVBLeZ",
-   "title": "Verrückte Schlussphase: Nürnberg bremst Magdeburg aus",
-   "teaser": "Der 1. FC Nürnberg hat am 15. Spieltag der 2. Bundesliga seine vierte Niederlage am Stück verhindert. Am Freitagabend retteten die Franken im Topspiel beim 1. FC Magdeburg (1:1) in einer verrückten Schlussphase noch einen Punkt.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-11T20:02:03+00:00",
-   "first_seen": "2026-12-11T20:02:03+00:00"
-  },
-  "3134526072": {
-   "sid": 3134526072,
-   "url": "https://www.br.de/nachrichten/sport/fussball-wm-2027-deutschland-kennt-seine-gruppengegner-duelle-mit-suedkorea-und-norwegen,VdV9ZpF",
-   "title": "Schmerzvolle Erinnerungen: DFB-Frauen kennen ihre WM-Gruppe",
-   "teaser": "Die deutsche Frauen-Nationalmannschaft kennt ihre Gruppengegner bei der Weltmeisterschaft 2027 in Brasilien. Kapitänin Giulia Gwinn und Co. treffen während ihrer Jagd nach ihrem dritten WM-Titel zunächst unter anderem auf ihren jüngsten WM-Schreck.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-11T18:01:59+00:00",
-   "first_seen": "2026-12-11T18:01:59+00:00"
-  },
   "3035470221": {
    "sid": 3035470221,
    "url": "https://www.br.de/nachrichten/wissen/shamonda-virus-wie-gefaehrlich-ist-es-fuer-menschen,VYr0YmE",
@@ -2178,17 +2310,6 @@
    "date": "2026-12-11T05:52:04+00:00",
    "first_seen": "2026-12-11T05:52:04+00:00"
   },
-  "4070064340": {
-   "sid": 4070064340,
-   "url": "https://www.br.de/nachrichten/sport/ein-lubach-macht-noch-keinen-zoma-warum-es-beim-fcn-kriselt,VdDALhU",
-   "title": "Ein Lubach macht noch keinen Zoma: Warum es beim FCN kriselt",
-   "teaser": "Der 1. FC Nürnberg hat gegen den VfL Bochum die vierte Saisonniederlage kassiert und ist von den Aufstiegsrängen gerutscht. Nicht nur der Blick in die Statistiken zeigt, wie sehr die Mittelfranken den verletzten Mohamed Ali Zoma vermissen.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-11T03:56:01+00:00",
-   "first_seen": "2026-12-11T03:56:01+00:00"
-  },
   "2311763915": {
    "sid": 2311763915,
    "url": "https://www.br.de/nachrichten/kultur/finale-staffel-maxton-hall-was-die-serie-so-erfolgreich-macht,VdOY3gu",
@@ -2211,17 +2332,6 @@
    "date": "2026-12-10T18:28:42+00:00",
    "first_seen": "2026-12-10T18:28:42+00:00"
   },
-  "544249272": {
-   "sid": 544249272,
-   "url": "https://www.br.de/nachrichten/sport/fussball-regionalliga-reform-auf-zielgeraden-verbaende-einigen-sich-auf-kompass-modell,VdQ6lNa",
-   "title": "Durchbruch gelungen: Regionalliga-Reform auf der Zielgeraden",
-   "teaser": "Seit Jahren fordern viele Vereine und Fans eine Reform der Regionalligen. Wenige Tage vor seinem außerordentlichen Bundestag vermeldete der DFB einen Durchbruch in der Debatte rund um die Aufstiegsfrage.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-10T17:45:39+00:00",
-   "first_seen": "2026-12-10T17:45:39+00:00"
-  },
   "1435585159": {
    "sid": 1435585159,
    "url": "https://www.br.de/nachrichten/wirtschaft/immer-mehr-stress-bayerische-azubis-zunehmend-unzufrieden,VdPPxtm",
@@ -2232,17 +2342,6 @@
    "plus": false,
    "date": "2026-12-10T17:33:08+00:00",
    "first_seen": "2026-12-10T17:33:08+00:00"
-  },
-  "2193492179": {
-   "sid": 2193492179,
-   "url": "https://www.br.de/nachrichten/sport/fc-bayern-blitzt-vor-gericht-ab-kimmich-bleibt-gesperrt,VdPOQGU",
-   "title": "FC Bayern blitzt vor Gericht ab: Kimmich bleibt gesperrt",
-   "teaser": "Der FC Bayern muss weiter auf Joshua Kimmich verzichten: Der Rekordmeister scheiterte mit seinem Einspruch gegen die Drei-Spiele-Sperre.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-10T16:10:20+00:00",
-   "first_seen": "2026-12-10T16:10:20+00:00"
   },
   "4220094607": {
    "sid": 4220094607,
@@ -2365,50 +2464,6 @@
    "date": "2026-12-09T12:41:14+00:00",
    "first_seen": "2026-12-09T12:41:14+00:00"
   },
-  "1299634775": {
-   "sid": 1299634775,
-   "url": "https://www.br.de/nachrichten/wissen/der-siegmund-faktor-wie-maechtig-ist-tiktok-im-wahlkampf,VdDhebh",
-   "title": "Der \"Siegmund-Faktor\": Wie mächtig ist TikTok im Wahlkampf?",
-   "teaser": "Ulrich Siegmund, der erste Ministerpräsident der AfD, ist auf TikTok sehr umtriebig. Eine neue Untersuchung zeigt, wie viele Menschen er mit seinen Videos erreicht. Doch wie viel Einfluss haben solche Videos wirklich auf Wahlentscheidungen?",
-   "category": "Wissen",
-   "topic": "Nachrichten/Wissenschaft",
-   "plus": false,
-   "date": "2026-12-09T12:27:17+00:00",
-   "first_seen": "2026-12-09T12:27:17+00:00"
-  },
-  "166088366": {
-   "sid": 166088366,
-   "url": "https://www.br.de/nachrichten/wissen/musikantenknochen-warum-er-so-schmerzt,UW5qMAQ",
-   "title": "Warum der Musikantenknochen schmerzt - und was dahintersteckt",
-   "teaser": "Ein leichter Stoß am Ellenbogen und ein brennender Schmerz durchzieht den Arm. Es hat den sogenannten Musikantenknochen erwischt. Aber warum tut er so fies weh? Und woher hat er seinen merkwürdigen Namen? Hier kommen die Antworten.",
-   "category": "Wissen",
-   "topic": "Nachrichten/Wissenschaft",
-   "plus": false,
-   "date": "2026-12-09T08:23:19+00:00",
-   "first_seen": "2026-12-09T08:23:19+00:00"
-  },
-  "1866010077": {
-   "sid": 1866010077,
-   "url": "https://www.br.de/nachrichten/wissen/zoo-kurator-als-job-neues-haus-fuer-schildkroeten,Vbtk85Q",
-   "title": "Traumjob Zoo-Kurator: Ein neues Haus für Riesenschildkröten",
-   "teaser": "Was haben Skorpione, Papierkram und 300-Kilo-Schildkröten gemeinsam? Sie gehören zum Alltag von Zoo-Kurator Joshua. Zwischen Artenschutz und Tiertransporten stemmt er sein bisher größtes Projekt: ein Haus für Riesenschildkröten.",
-   "category": "Wissen",
-   "topic": "Nachrichten/Wissenschaft",
-   "plus": false,
-   "date": "2026-12-09T08:22:27+00:00",
-   "first_seen": "2026-12-09T08:22:27+00:00"
-  },
-  "2349549317": {
-   "sid": 2349549317,
-   "url": "https://www.br.de/nachrichten/wissen/heizung-an-kosten-runter-das-ist-beim-heizen-wichtig,VXGbytd",
-   "title": "Heizung an, Kosten runter: Was beim Heizen wichtig ist",
-   "teaser": "Draußen ist es kalt und die Heizungen laufen wieder täglich. Da lohnt sich ein genauer Blick: Werden alle Heizkörper richtig warm? Gluckert es irgendwo? Oft reichen schon einfache Handgriffe, um effizienter zu heizen und Energie zu sparen.",
-   "category": "Wissen",
-   "topic": "Nachrichten/Wissenschaft",
-   "plus": false,
-   "date": "2026-12-09T06:59:19+00:00",
-   "first_seen": "2026-12-09T06:59:19+00:00"
-  },
   "3146629842": {
    "sid": 3146629842,
    "url": "https://www.br.de/nachrichten/kultur/medieval-maxxing-warum-das-mittelalter-ploetzlich-pop-ist,VckJXgB",
@@ -2441,17 +2496,6 @@
    "plus": false,
    "date": "2026-12-09T04:15:00+00:00",
    "first_seen": "2026-12-09T04:15:00+00:00"
-  },
-  "2267584715": {
-   "sid": 2267584715,
-   "url": "https://www.br.de/nachrichten/wissen/prognose-geburtenrueckgang-bietet-chance-fuer-bessere-betreuung,VdDwvaO",
-   "title": "Prognose: Geburtenrückgang bietet Chance für bessere Betreuung",
-   "teaser": "Bis 2035 wird es in Deutschland ein Fünftel weniger Kinder unter sechs Jahren geben. Eigentlich könnte das die Personalsituation in Kitas entspannen. Laut einer aktuellen Prognose der Bertelsmann Stiftung wird es aber weiter zu Engpässen kommen.",
-   "category": "Wissen",
-   "topic": "Nachrichten/Wissenschaft",
-   "plus": false,
-   "date": "2026-12-09T04:13:31+00:00",
-   "first_seen": "2026-12-09T04:13:31+00:00"
   },
   "1433616453": {
    "sid": 1433616453,
@@ -2738,50 +2782,6 @@
    "plus": false,
    "date": "2026-12-05T07:54:07+00:00",
    "first_seen": "2026-12-05T07:54:07+00:00"
-  },
-  "1381758828": {
-   "sid": 1381758828,
-   "url": "https://www.br.de/nachrichten/kultur/kaulitz-brueder-popstars-die-wetten-dass-moderieren,Vcdwh4l",
-   "title": "Kaulitz-Brüder: Popstars, die \"Wetten, dass..?\" moderieren",
-   "teaser": "Wenn jemand weiß, wie man die ganz große Bühne bespielt, dann sind es Bill und Tom Kaulitz. Gerade haben sie mit ihrer Band Tokio Hotel ihre Arena Tour gespielt. Und schon am Samstag werden sie \"Wetten, dass..?\" moderieren.",
-   "category": "Kultur",
-   "topic": "Kultur",
-   "plus": false,
-   "date": "2026-12-05T04:19:05+00:00",
-   "first_seen": "2026-12-05T04:19:05+00:00"
-  },
-  "3332230277": {
-   "sid": 3332230277,
-   "url": "https://www.br.de/nachrichten/kultur/schlagerkoenig-und-taktgeber-des-esc-ralph-siegel-ist-tot,SksDkZI",
-   "title": "\"Schlagerkönig\" und Taktgeber des ESC: Ralph Siegel ist tot",
-   "teaser": "Der unbestrittene \"Schlagerkönig\" Ralph Siegel ist tot. Seine Tops und Flops beim Eurovision Song Contest hielten die Öffentlichkeit jahrzehntelang in Atem. Ihm gelangen zahlreiche große Hits. Nun ist der Münchner im Alter von 81 Jahren gestorben.",
-   "category": "Kultur",
-   "topic": "Kultur",
-   "plus": false,
-   "date": "2026-12-04T20:06:16+00:00",
-   "first_seen": "2026-12-04T20:06:16+00:00"
-  },
-  "2312333514": {
-   "sid": 2312333514,
-   "url": "https://www.br.de/nachrichten/kultur/galerien-orchester-theater-muenchen-kuerzt-bei-der-kultur,VcpanlQ",
-   "title": "Museen, Orchester, Theater – München kürzt bei der Kultur",
-   "teaser": "Klammer Haushalt: 14 Millionen Euro will München 2027 bei der Kultur einsparen. Das ist weniger als zunächst befürchtet, trifft aber neben großen Kulturinstitutionen auch verstärkt die freie Szene. Was bedeutet das für das Kulturangebot der Stadt?",
-   "category": "Kultur",
-   "topic": "Kultur",
-   "plus": false,
-   "date": "2026-12-04T14:33:22+00:00",
-   "first_seen": "2026-12-04T14:33:22+00:00"
-  },
-  "2720382843": {
-   "sid": 2720382843,
-   "url": "https://www.br.de/nachrichten/kultur/harry-potter-weihnachtsmarkt-der-marketingtrick-hinter-dem-hype,Vckfh1g",
-   "title": "Harry-Potter-Weihnachtsmarkt: Der Marketingtrick hinter dem Hype",
-   "teaser": "Obwohl Influencer vom \"Mega-Fail\" sprachen, zieht es nach wie vor Tausende auf den Harry-Potter-Weihnachtsmarkt in München. Dabei ist Harry Potter eigentlich gar keine Weihnachtsgeschichte. Dass sie so verkauft wird, ist Kalkül von HBO. Eine Analyse.",
-   "category": "Kultur",
-   "topic": "Kultur",
-   "plus": false,
-   "date": "2026-12-04T14:02:30+00:00",
-   "first_seen": "2026-12-04T14:02:30+00:00"
   },
   "1031797313": {
    "sid": 1031797313,

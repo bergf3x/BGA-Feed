@@ -1,5 +1,15 @@
 {
  "items": {
+  "1032535": {
+   "sid": 1032535,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/petting_artikel,-unverstaendnis-im-gemeinderat-sachbeschaedigung-in-oeffentlicher-toilette-in-petting-_arid,1032535.html",
+   "title": "Unverständnis im Gemeinderat: Sachbeschädigung in öffentlicher Toilette in Petting",
+   "teaser": "Petting – Für Ärger und Unverständnis sorgt ein Fall von mutwilliger Sachbeschädigung in der öffentlichen Toilette an der Turnhalle in Petting. Bürgermeister Karl Lanzinger berichtete ...",
+   "category": "Petting",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-18T20:33:08+00:00"
+  },
   "1032432": {
    "sid": 1032432,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-rekordetat-mit-einem-volumen-von-108-millionen-euro-stadtrat-verabschiedete-haushalt-schulden-steig-_arid,1032432.html",
@@ -13,8 +23,8 @@
   "1032360": {
    "sid": 1032360,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-grosser-feuerwehreinsatz-in-uebersee-_arid,1032360.html",
-   "title": "Großbrand in Übersee: 120 Einsatzkräfte kämpfen gegen die Flammen – Haus unbewohnbar",
-   "teaser": "Übersee - Zu einem Großeinsatz der Feuerwehren und Rettungskräfte kam es am Donnerstag gegen 18.50 Uhr an der Ringstraße. In einem Wohnhaus war ein Feuer ausgebrochen, das den ...",
+   "title": "Großbrand in Übersee: Wohnung und Dachstuhl zerstört – Kreisfeuerwehrverband gibt Update",
+   "teaser": "Übersee – Ein verheerender Brand hat am frühen Donnerstagabend eine Wohnung mit Dachterrasse und den darüberliegenden Dachstuhl eines Gebäudekomplexes in der Ringstraße vollständig ...",
    "category": "Übersee",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
@@ -100,6 +110,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-18T08:53:47+00:00"
   },
+  "1032339": {
+   "sid": 1032339,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/seeon-seebruck_artikel,-renaturierung-der-ischler-achen-geht-weiter-voran-landkreis-und-oertliche-partner-sichern-lebensraum-_arid,1032339.html",
+   "title": "Renaturierung der Ischler Achen geht weiter voran – Landkreis und örtliche Partner sichern Lebensraum für die Bachmuschel",
+   "teaser": "",
+   "category": "Seeon-Seebruck",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-18T20:33:08+00:00"
+  },
   "1032338": {
    "sid": 1032338,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-kommunalwahl-als-besonderer-einschnitt-traunreuts-buergermeister-erinnert-in-jahresabschlussrede-an-v-_arid,1032338.html",
@@ -110,6 +130,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-18T08:53:47+00:00"
   },
+  "1032337": {
+   "sid": 1032337,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-unterm-sternenhimmel-mit-kuscheltieren-herzenswunschhospizmobil-ermoeglicht-vorweihnachtliche-auszeit-_arid,1032337.html",
+   "title": "Unterm Sternenhimmel mit Kuscheltieren: Herzenswunsch-Hospizmobil ermöglicht vorweihnachtliche Auszeit für Jan",
+   "teaser": "Die Ehrenamtlichen Rosi Helliel und Marianne Schader vom Herzenswunsch-Hospizmobil des Roten Kreuzes fuhren mit dem schwer kranken Jan in ein Familienressort in Hinterglemm. Dort ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-18T20:33:08+00:00"
+  },
   "1032302": {
    "sid": 1032302,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/kirchanschoering_artikel,-unbekannte-beschaedigen-erneut-tisch-und-bank-_arid,1032302.html",
@@ -119,6 +149,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T15:24:15+00:00"
+  },
+  "1032239": {
+   "sid": 1032239,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-was-fuer-ein-kasperltheater-oktett-des-symphonieorchesters-des-br-begleitete-puppenspiel-_arid,1032239.html",
+   "title": "Was für ein Kasperltheater: Oktett des Symphonieorchesters des BR begleitete Puppenspiel",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-18T20:33:08+00:00"
   },
   "1032223": {
    "sid": 1032223,
@@ -165,7 +205,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-immer-mehr-kunstwerke-auf-der-plattform-digitaler-monolith-zeigt-nun-auch-arbeiten-von-hechenblaikne-_arid,1032152.html",
    "title": "Immer mehr Kunstwerke auf der Plattform: »Digitaler Monolith« zeigt nun auch Arbeiten von Hechenblaikner sowie »Müller & Schreiner«",
    "teaser": "",
-   "category": "Traunstein",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T08:29:15+00:00"
@@ -520,16 +560,6 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-15T05:42:49+00:00"
   },
-  "1031738": {
-   "sid": 1031738,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-einbruch-in-elektronikunternehmen-unbekannte-stehlen-fuenfstelligen-geldbetrag-in-der-feldwies-_arid,1031738.html",
-   "title": "Einbruch in Elektronikunternehmen: Unbekannte stehlen fünfstelligen Geldbetrag in der Feldwies",
-   "teaser": "Übersee – Bislang Unbekannte sind in der Nacht auf Montag in ein Elektronikunternehmen in der Feldwies eingebrochen. Aus einem Tresor stahlen sie einen niedrigen fünfstelligen ...",
-   "category": "Übersee",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
   "1031730": {
    "sid": 1031730,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-vom-dunkel-ins-licht-ensemble-classico-gestaltet-musikalischen-weg-durch-erwartung-staunen-und-weihn-_arid,1031730.html",
@@ -539,26 +569,6 @@
    "plus": true,
    "topic": "Kultur",
    "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031619": {
-   "sid": 1031619,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/seeon-seebruck_artikel,-auto-ueberschlaegt-sich-mehrfach-bei-pavolding-fahrer-mittelschwer-verletzt-_arid,1031619.html",
-   "title": "Auto überschlägt sich mehrfach bei Pavolding – Fahrerin mittelschwer verletzt",
-   "teaser": "Seeon-Seebruck – Ein Autofahrerin hat am späten Sonntagnachmittag bei einem Verkehrsunfall auf der Kreisstraße TS 33 zwischen Pavolding und Eggstätt mittelschwere Verletzungen ...",
-   "category": "Seeon-Seebruck",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "1031611": {
-   "sid": 1031611,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-schaeferhund-verletzt-rehkitz-in-ruhpolding-tier-muss-erloest-werden-_arid,1031611.html",
-   "title": "Nach Angriff auf Rehkitz in Ruhpolding: Hundehalter meldet sich bei Polizei",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T18:31:11+00:00"
   },
   "1031595": {
    "sid": 1031595,
@@ -1374,16 +1384,6 @@
    "sid": 1022914,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-bildende-kunst-literatur-livemusik-und-vielfaeltige-mitmachaktionen-4-kunst-und-kulturwochenende-in-t-_arid,1022914.html",
    "title": "Bildende Kunst, Literatur, Live-Musik und vielfältige Mitmachaktionen: 4. Kunst- und Kulturwochenende in Traunstein",
-   "teaser": "",
-   "category": "Kultur aus der Region",
-   "plus": true,
-   "topic": "Kultur",
-   "first_seen": "2026-11-21T17:12:25+00:00"
-  },
-  "1022530": {
-   "sid": 1022530,
-   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-musikkabarettist-roland-hefter-begeistert-in-der-ausverkauften-traunreuter-theaterfabrik-_arid,1022530.html",
-   "title": "Musikkabarettist Roland Hefter begeistert in der ausverkauften Traunreuter Theaterfabrik",
    "teaser": "",
    "category": "Kultur aus der Region",
    "plus": true,
