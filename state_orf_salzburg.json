@@ -1,5 +1,38 @@
 {
  "items": {
+  "648721927": {
+   "sid": 648721927,
+   "url": "https://salzburg.orf.at/stories/3384219/",
+   "title": "Salzburgs Bürgermeister mehrheitlich für Windkraft",
+   "teaser": "Fast drei Viertel der befragten Salzburger Bürgermeisterinnen und Bürgermeister sprechen sich für die Nutzung von Windenergie aus. Bisher wurde im Bundesland allerdings noch kein Windkraftprojekt verwirklicht. Die Salzburg AG will bis 2030 zumindest eines umsetzen.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-18T07:15:00+00:00",
+   "first_seen": "2026-12-18T07:15:00+00:00"
+  },
+  "3119247806": {
+   "sid": 3119247806,
+   "url": "https://salzburg.orf.at/stories/3384207/",
+   "title": "Bund lehnt Vignettenbefreiung bis Salzburg-Süd ab",
+   "teaser": "Die Tauernautobahn (A10) zwischen dem Knoten Salzburg (A1) und der Anschlussstelle Salzburg-Süd bleibt vignettenpflichtig. Das Verkehrsministerium lehnte die von Salzburg geforderte Befreiung ab. Auf der Westautobahn (A1) gilt zwischen der Staatsgrenze Walserberg und Salzburg-Nord bereits seit 2019 ",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-18T05:30:00+00:00",
+   "first_seen": "2026-12-18T05:30:00+00:00"
+  },
+  "2832894526": {
+   "sid": 2832894526,
+   "url": "https://salzburg.orf.at/stories/3384127/",
+   "title": "Kehlsteinhaus: Zweites Verfahren gegen Verdächtigen",
+   "teaser": "Gegen den Verdächtigen im Fall des Kehlsteinhausbrands bei Berchtesgaden läuft ein weiteres Verfahren. Der 33-jährige Bayer soll 2013 bei einem Krampuslauf einen Besucher schwer am Auge verletzt haben. Er ist weiterhin in einem geschlossenen psychiatrischen Krankenhaus untergebracht.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-18T05:00:00+00:00",
+   "first_seen": "2026-12-18T05:00:00+00:00"
+  },
   "2346554172": {
    "sid": 2346554172,
    "url": "https://salzburg.orf.at/stories/3384205/",
@@ -14,7 +47,7 @@
   "588740880": {
    "sid": 588740880,
    "url": "https://salzburg.orf.at/stories/3384198/",
-   "title": "Große Suchaktion: Achtjähriges Mädchen unverletzt gefunden",
+   "title": "Suchaktion: Achtjähriges Mädchen unverletzt gefunden",
    "teaser": "Eine großangelegte Suchaktion hat am Nachmittag in Koppl (Flachgau)) für Aufsehen gesorgt. Ein achtjähriges Mädchen war nach der Schule nicht nach Hause gekommen. Nachdem auch Telefonate keine Klarheit über den Verbleib des Kindes gebracht hatten, wurde umgehend eine umfangreiche Suche eingeleitet.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-14T17:15:00+00:00",
    "first_seen": "2026-12-14T17:15:00+00:00"
-  },
-  "3829924687": {
-   "sid": 3829924687,
-   "url": "https://salzburg.orf.at/stories/3383663/",
-   "title": "Salzburg setzt Arbeitsmigration ein Denkmal",
-   "teaser": "Vor 65 Jahren legte das Raab-Olah-Abkommen den Grundstein für die gezielte Anwerbung ausländischer Arbeitskräfte nach Österreich. Nun erinnert Salzburg als erste österreichische Stadt mit einem eigenen Denkmal an die Geschichte und die Leistungen der Arbeitsmigration. Die Installation „Pod Lipom“ so",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-14T16:30:00+00:00",
-   "first_seen": "2026-12-14T16:30:00+00:00"
-  },
-  "3441684181": {
-   "sid": 3441684181,
-   "url": "https://salzburg.orf.at/stories/3383650/",
-   "title": "Salzburgs Polizei boomt, Wien kämpft um Nachwuchs",
-   "teaser": "Salzburg kann sich vor Polizei-Bewerbern kaum retten – sogar gute Kandidaten müssen abgewiesen werden. Wien hingegen sucht händeringend nach geeignetem Nachwuchs. Am Montag haben in Salzburg rund 50 junge Polizistinnen und Polizisten ihren Dienst angetreten.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-14T15:45:00+00:00",
-   "first_seen": "2026-12-14T15:45:00+00:00"
-  },
-  "2149893707": {
-   "sid": 2149893707,
-   "url": "https://salzburg.orf.at/stories/3383667/",
-   "title": "Neues Löwenpaar im Zoo gemeinsam zu sehen",
-   "teaser": "Dara und Kiano haben sich im Zoo Salzburg gut eingelebt: Die beiden jungen Löwen sind bereits seit Ende Oktober gemeinsam auf der Außenanlage zu sehen. Nach einer bewusst ruhigen Eingewöhnungsphase macht der Zoo das nun offiziell bekannt. Die Zusammenführung verlief ohne kritische Situationen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-14T14:45:00+00:00",
-   "first_seen": "2026-12-14T14:45:00+00:00"
   }
  }
 }
