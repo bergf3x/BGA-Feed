@@ -1,5 +1,15 @@
 {
  "items": {
+  "1032377": {
+   "sid": 1032377,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren-_arid,1032377.html",
+   "title": "Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-18T02:45:54+00:00"
+  },
   "1032376": {
    "sid": 1032376,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-blamage-nach-arroganter-ansage-dartswm-nun-ohne-price-_arid,1032376.html",
@@ -63,7 +73,7 @@
   "1032369": {
    "sid": 1032369,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zwei-polizisten-von-auto-angefahren-fahrer-auf-flucht-_arid,1032369.html",
-   "title": "Zwei Polizisten von Auto angefahren - Fahrer auf Flucht",
+   "title": "Zwei Polizisten von Auto angefahren - Fahrer flieht",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -154,8 +164,8 @@
    "sid": 1032359,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rapper-haftbefehl-meldet-sich-mit-neuen-alben-aus-auszeit-_arid,1032359.html",
    "title": "Rapper Haftbefehl meldet sich mit neuen Alben aus Auszeit",
-   "teaser": "",
-   "category": "",
+   "teaser": "Stuttgart/Berlin (dpa) - Wie aus dem Nichts veröffentlicht Haftbefehl nach einer längeren Auszeit zwei Alben mit insgesamt 28 Songs. Was sie bieten. Und was die neuen Werke mit einem ...",
+   "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-17T19:59:44+00:00"
@@ -274,7 +284,7 @@
    "sid": 1032325,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-israel-milliardenruestungsdeal-mit-deutschland-_arid,1032325.html",
    "title": "Israel: Milliarden-Rüstungsdeal mit Deutschland",
-   "teaser": "Tel Aviv/Koblenz (dpa) - Israel und Deutschland schließen einen neuen Rüstungsdeal über rund 4,3 Milliarden Euro. Die Bundeswehr soll Präzisionsraketen erhalten, zudem ist eine ...",
+   "teaser": "Tel Aviv/Koblenz (dpa) - Israel und Deutschland schließen einen neuen Rüstungsdeal über rund 4,6 Milliarden Euro. Die Bundeswehr soll Präzisionsraketen erhalten, zudem ist eine ...",
    "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
@@ -3038,16 +3048,6 @@
    "category": "Ski-Alpin",
    "plus": false,
    "topic": "Sport/Wintersport",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "1031569": {
-   "sid": 1031569,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-von-polizeiruf-110-bis-winnetou-roland-seidler-ist-tot-_arid,1031569.html",
-   "title": "Von »Polizeiruf 110« bis Winnetou: Roland Seidler ist tot",
-   "teaser": "",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-13T18:31:11+00:00"
   },
   "1031568": {
