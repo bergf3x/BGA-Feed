@@ -1,5 +1,38 @@
 {
  "items": {
+  "632028823": {
+   "sid": 632028823,
+   "url": "https://salzburg.orf.at/stories/3384394/",
+   "title": "Heuer nur halb so viel Regen und Schnee",
+   "teaser": "Das sehr trockene Jahr 2026 spiegelt sich zum Ende hin auch in der Niederschlagsstatistik für Salzburg. Daran haben auch Regen und Schneefälle am vergangenen Wochenende wenig geändert. Vielerorts hat es heuer nur etwa halb so viel geregnet oder geschneit wie im langjährigen Durchschnitt.",
+   "category": "Wetter",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-19T10:27:15+00:00",
+   "first_seen": "2026-12-19T10:27:15+00:00"
+  },
+  "2206243985": {
+   "sid": 2206243985,
+   "url": "https://salzburg.orf.at/stories/3384378/",
+   "title": "Mehrere Verletzte bei schwerem Auffahrunfall",
+   "teaser": "In Freilassing (Bayern) sind bei einem schweren Auffahrunfall am Samstag mehrere Personen verletzt worden – darunter auch zwei Salzburger.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-19T08:29:23+00:00",
+   "first_seen": "2026-12-19T08:29:23+00:00"
+  },
+  "3206558549": {
+   "sid": 3206558549,
+   "url": "https://salzburg.orf.at/stories/3384257/",
+   "title": "Wolfsabschüsse ohne Riss erlaubt: Streit um Jungtierschutz",
+   "teaser": "In Salzburg dürfen auch nächstes Jahr im festgelegten Maßnahmengebiet bis zu zwei Wölfe abgeschossen werden – auch ohne vorherigen Nutztierriss. Dagegen protestiert der Verein „Wölfe in Österreich\". Er kritisiert, dass Welpen und Jungtiere nicht ausdrücklich vom Abschuss ausgenommen sind. Das Land v",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-19T05:30:00+00:00",
+   "first_seen": "2026-12-19T05:30:00+00:00"
+  },
   "787986858": {
    "sid": 787986858,
    "url": "https://salzburg.orf.at/stories/3384364/",
@@ -26,7 +59,7 @@
    "sid": 127685680,
    "url": "https://salzburg.orf.at/stories/3384357/",
    "title": "Gabi Kerschbaumer als „Local Hero“ ausgezeichnet",
-   "teaser": "Gabi Kerschbaumer vom ORF ist Salzburgs „Local Hero“ 2026. Die Auszeichnung wird von „Österreichs Journalist:in“ bereits zum 17. Mal vergeben und würdigt herausragende Journalistinnen und Journalisten in den neun Bundesländern. Sie steht für journalistische Leistungen, die über die klassische Lokalb",
+   "teaser": "Gabi Kerschbaumer vom ORF ist Salzburgs „Local Hero“ 2026. Die Auszeichnung wird von „Österreichs Journalist:in“ bereits zum 17. Mal vergeben und würdigt herausragende Journalisten in den neun Bundesländern. Sie steht für Leistungen, die über die klassische Lokalberichterstattung hinausgehen.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -36,7 +69,7 @@
   "2066336322": {
    "sid": 2066336322,
    "url": "https://salzburg.orf.at/stories/3384342/",
-   "title": "Diesel in Salzburg deutlich teurer als Benzin",
+   "title": "Diesel weiter deutlich teurer als Benzin",
    "teaser": "Der Dieselpreis ist in Salzburg heuer fast doppelt so stark gestiegen wie der Benzinpreis. Ein Liter Diesel kostete im Jahresdurchschnitt 1,94 Euro und damit um 38 Cent mehr als im Vorjahr. Eurosuper war mit durchschnittlich 1,74 Euro pro Liter deutlich günstiger. Hier fiel der Preisanstieg mit 20 C",
    "category": "Wirtschaft",
    "topic": "Region/Salzburg",
@@ -58,7 +91,7 @@
   "704516470": {
    "sid": 704516470,
    "url": "https://salzburg.orf.at/stories/3384324/",
-   "title": "Grüner-Musil neuer Landesgeschäftsführer der Grünen",
+   "title": "Grüner-Musil neuer Geschäftsführer der Grünen",
    "teaser": "Markus Grüner-Musil wird neuer Landesgeschäftsführer der Grünen Salzburg, das hat der Landesausschuss am Abend entschieden. Er folgt damit ab März auf Simon Pötschko.",
    "category": "Politik Inland",
    "topic": "Region/Salzburg",
@@ -136,7 +169,7 @@
    "sid": 2832894526,
    "url": "https://salzburg.orf.at/stories/3384127/",
    "title": "Kehlsteinhaus: Zweites Verfahren gegen Verdächtigen",
-   "teaser": "Gegen den Verdächtigen im Fall des Kehlsteinhausbrands bei Berchtesgaden läuft ein weiteres Verfahren. Der 33-jährige Bayer soll 2013 bei einem Krampuslauf einen Besucher schwer am Auge verletzt haben. Er ist weiterhin in einem geschlossenen psychiatrischen Krankenhaus untergebracht.",
+   "teaser": "Gegen den Verdächtigen im Fall des Kehlsteinhausbrands bei Berchtesgaden läuft ein weiteres Verfahren. Der 33-Jährige soll 2013 bei einem Krampuslauf einen Besucher schwer verletzt haben. Der Verdächtige ist weiter in der geschlossenen Abteilung eines psychiatrischen Krankenhauses untergebracht.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-16T04:00:00+00:00",
    "first_seen": "2026-12-16T04:00:00+00:00"
-  },
-  "3005355884": {
-   "sid": 3005355884,
-   "url": "https://salzburg.orf.at/stories/3383584/",
-   "title": "MS Leogang hält Krippenbautradition hoch",
-   "teaser": "Unter kundiger Anleitung von Werklehrer Werner Herzog entstehen derzeit in der Mittelschule Leogang (Pinzgau) dutzende alpenländische Weihnachtskrippen im Stil von Xandi Schläffer. Die Schülerinnen und Schüler erwerben dabei nicht nur handwerkliche Fähigkeiten, auch die Pinzgauer Krippentradition wi",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-15T18:30:00+00:00",
-   "first_seen": "2026-12-15T18:30:00+00:00"
-  },
-  "2225715961": {
-   "sid": 2225715961,
-   "url": "https://salzburg.orf.at/stories/3383607/",
-   "title": "Musikstars als Masterclass-Lehrer gefragt",
-   "teaser": "Nach Stardirigent Christian Thielemann, und Friedensaktivistin Maria Kalesnikava unterrichtet nun auch Starpianist Igor Levit an der Universität Mozarteum in Salzburg. Die Kurse mit den prominenten Musikern sind bei den Studierenden besonders gefragt, heißt es aus dem Rektorat.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-15T17:00:00+00:00",
-   "first_seen": "2026-12-15T17:00:00+00:00"
-  },
-  "1447079752": {
-   "sid": 1447079752,
-   "url": "https://salzburg.orf.at/stories/3383805/",
-   "title": "A10-Baustelle geht in Winterpause",
-   "teaser": "Die Dauerbaustelle auf der Tauernautobahn (A10) im Pongau wird vom Autobahnbetreiber ASFINAG bis März 2027 in Winterpause geschickt. Nach Freigabe der Ausweichstrecke über die Salzachtal-Straße (B159) durch die Lawinenkommission wird ab 20.00 Uhr bereits in der Nacht auf Mittwoch die Baustelleneinri",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-15T13:40:00+00:00",
-   "first_seen": "2026-12-15T13:40:00+00:00"
   }
  }
 }
