@@ -1,5 +1,55 @@
 {
  "items": {
+  "1032574": {
+   "sid": 1032574,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-kampf-um-die-letzten-freien-plaetze-_arid,1032574.html",
+   "title": "Kampf um die letzten freien Plätze",
+   "teaser": "Bevor die Wieninger-Libella-Hallenturniere für Nachwuchsfußballer bis Anfang Januar in die Pause gehen, werden am Wochenende noch die letzten freien Plätze in den End- und ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-19T05:16:33+00:00"
+  },
+  "1032573": {
+   "sid": 1032573,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-die-mannschaft-ist-jetzt-gefordert-_arid,1032573.html",
+   "title": "»Die Mannschaft ist jetzt gefordert«",
+   "teaser": "Für den DEC Inzell geht es in der Eishockey-Bezirksliga am heutigen Samstag (16.30 Uhr) zum ESC Dorfen 1 b. Das Inzeller Team wird dabei ohne Martin Davidek antreten, der DEC hat sich ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-19T05:16:33+00:00"
+  },
+  "1032554": {
+   "sid": 1032554,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-geschaeftsfuehrer-der-chiemgauarena-gmbh-praesentierte-sachstand-zur-geplanten-biathlonwmbewerbung-im-g-_arid,1032554.html",
+   "title": "Geschäftsführer der Chiemgau-Arena GmbH präsentierte Sachstand zur geplanten Biathlon-WM-Bewerbung im Gemeinderat",
+   "teaser": "Ruhpolding – Wie könnte eine Biathlon-Weltmeisterschaft 2032 oder 2033 in Ruhpolding aussehen und welche Investitionen würden anfallen? Mit diesenFragen beschäftigen sich derzeit ...",
+   "category": "",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-19T05:16:33+00:00"
+  },
+  "1032544": {
+   "sid": 1032544,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-senioren-mit-schockanrufen-betrogen-sieben-jahre-gefaengnis-fuer-27jaehrigen-_arid,1032544.html",
+   "title": "Senioren mit Schockanrufen betrogen: Sieben Jahre Gefängnis für 27-Jährigen",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-19T05:16:33+00:00"
+  },
+  "1032536": {
+   "sid": 1032536,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-kuenftige-fassade-wurde-nach-kritik-umgestaltet-neue-plaene-zur-gestaltung-des-fossilgebaeudes-wurden-i-_arid,1032536.html",
+   "title": "Künftige Fassade wurde nach Kritik umgestaltet: Neue Pläne zur Gestaltung des Fossil-Gebäudes wurden im Grabenstätter Gemeinderat vorgestellt",
+   "teaser": "Grabenstätt – Nach Kritik der Regierung von Oberbayern und des Landratsamts Traunstein an der geplanten Fassaden- und Dachgestaltung des Fossil-Gebäudes stellte der Objektplaner Klaus ...",
+   "category": "Grabenstätt",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-19T05:16:33+00:00"
+  },
   "1032535": {
    "sid": 1032535,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/petting_artikel,-unverstaendnis-im-gemeinderat-sachbeschaedigung-in-oeffentlicher-toilette-in-petting-_arid,1032535.html",
@@ -9,6 +59,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-18T20:33:08+00:00"
+  },
+  "1032534": {
+   "sid": 1032534,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-offener-ganztag-loest-waginger-mittagsbetreuung-ab-gemeinderat-beschliesst-wechsel-bereits-zum-kommend-_arid,1032534.html",
+   "title": "Offener Ganztag löst Waginger Mittagsbetreuung ab: Gemeinderat beschließt Wechsel bereits zum kommenden Schuljahr 2027/2028",
+   "teaser": "Waging am See – Feste Hausaufgabenzeiten, individuelle Förderung und mehr Spielraum für Sport, Musik und Kreativität – mit der Einführung der offenen Ganztagsschule (OGTS) erweitert ...",
+   "category": "Waging am See",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-19T05:16:33+00:00"
   },
   "1032432": {
    "sid": 1032432,
@@ -215,7 +275,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-wohnberatung-des-roten-kreuzes-unterstuetzt-senioren-kreisausschuss-gewaehrt-30-000-euro-zuschuss-_arid,1032151.html",
    "title": "Wohnberatung des Roten Kreuzes unterstützt Senioren – Kreisausschuss gewährt 30 000 Euro Zuschuss",
    "teaser": "",
-   "category": "Traunstein",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T08:29:15+00:00"
@@ -324,7 +384,7 @@
    "sid": 1031941,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-ein-leben-am-seidenen-faden-marionettentheater-ruhpoldinger-fadenspiel-sucht-eine-feste-bleibe-_arid,1031941.html",
    "title": "Ein Leben am seidenen Faden: Marionetten-Theater »Ruhpoldinger Fadenspiel« sucht eine feste Bleibe",
-   "teaser": "Ruhpolding – Es hängt an 13 hauchdünnen Fäden, erweckt wird es durch geschickte Handbewegungen am Führungs- oder Spielkreuz: Das Leben der märchenhaft anmutenden Marionetten des ...",
+   "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
@@ -435,7 +495,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-handballderby-beim-tus-gaeste-setzen-sich-mit-3124-durch-grosses-rahmenprogramm-mit-wmbaellen-_arid,1031923.html",
    "title": "Handball-Derby beim TuS: Gäste setzen sich mit 31:24 durch - Großes Rahmenprogramm mit WM-Bällen",
    "teaser": "Der TuS Traunreut musste sich im Derby der Handball-Bezirksliga 2 zwar dem SB Chiemgau Traunstein mit 24:31 (6:12) geschlagen geben, dennoch war es ein gelungener Heimspieltag für die ...",
-   "category": "",
+   "category": "Regionalsport TS",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-16T12:53:59+00:00"
@@ -480,42 +540,12 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-15T05:42:49+00:00"
   },
-  "1031776": {
-   "sid": 1031776,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/surberg_artikel,-alpakas-bosna-und-geschenkideen-grosses-angebot-und-schoenes-rahmenprogramm-lockten-viele-besucher-zum-_arid,1031776.html",
-   "title": "Alpakas, Bosna und Geschenkideen: Großes Angebot lockte viele Besucher zum vierten »Surberger Advent«",
-   "teaser": "Surberg – Bereits zum vierten Mal verwandelte sich der Dorfplatz in Surberg für ein Wochenende beim »Surberger Advent« in einen kleinen, aber feinen Christkindlmarkt. Mit langen ...",
-   "category": "Surberg",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031775": {
-   "sid": 1031775,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-hoehere-zufuehrung-als-geplant-jahresrechnung-von-2025-festgestellt-mit-lob-an-den-kaemmerer-_arid,1031775.html",
-   "title": "Höhere Zuführung als geplant: Jahresrechnung von 2025 festgestellt mit Lob an den Kämmerer",
-   "teaser": "",
-   "category": "Bergen",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-16T01:36:18+00:00"
-  },
-  "1031772": {
-   "sid": 1031772,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-von-kulturpanther-bis-kulturmonolith-dr-birgit-loeffler-gab-rueckblick-und-praesentierte-vorhaben-fuer-2-_arid,1031772.html",
-   "title": "Von Kulturpanther bis Kulturmonolith: Dr. Birgit Löffler gab Rückblick und präsentierte Vorhaben für 2027",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
   "1031770": {
    "sid": 1031770,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-der-naechste-transfercoup-fussballbayernligist-sv-kirchanschoering-verpflichtet-quirin-rackl-_arid,1031770.html",
    "title": "Der nächste Transfercoup: Fußball-Bayernligist SV Kirchanschöring verpflichtet Quirin Rackl",
-   "teaser": "Nächster Transfercoup beim Fußball-Bayernligisten SV Kirchanschöring: Die Gelb-Schwarzen konnten Quirin Rackl verpflichten – einen Rupertiwinkler aus dem Nachbarort Petting.",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-15T05:42:49+00:00"
@@ -538,16 +568,6 @@
    "category": "Regionalsport TS",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031762": {
-   "sid": 1031762,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-brandeinsatz-in-nunhausen-nach-21-stunden-beendet-feuerwehr-verhinderte-wohl-millionenschaden-_arid,1031762.html",
-   "title": "Brandeinsatz in Nunhausen nach 21 Stunden beendet – Feuerwehr verhinderte wohl Millionenschaden",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-15T05:42:49+00:00"
   },
   "1031744": {
@@ -574,8 +594,8 @@
    "sid": 1031595,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-panthers-ueberrollen-herzogenaurach-tvtbasketballer-gewinnen-mit-10275-und-bleiben-tabellenfuehrer-_arid,1031595.html",
    "title": "Panthers überrollen Herzogenaurach: TVT-Basketballer gewinnen mit 102:75 und bleiben Tabellenführer",
-   "teaser": "Die Basketballer des TV Traunstein (TVT) haben ihren Fans zum Jahresabschluss ein echtes Basketballfest beschert. Vor rund 600 Zuschauern in der voll besetzten Sportarena am ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-14T08:18:55+00:00"
@@ -939,26 +959,6 @@
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-04T21:40:53+00:00"
-  },
-  "1029965": {
-   "sid": 1029965,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-877-teilnehmer-beim-dorfschiessen-der-sg-fortuna-siegsdorf-buergermeister-christian-scheck-ist-schuetze-_arid,1029965.html",
-   "title": "877 Teilnehmer beim Dorfschießen der SG Fortuna Siegsdorf –Bürgermeister Christian Scheck ist Schützenkönig",
-   "teaser": "Christian Scheck ist der neue Siegsdorfer Dorfschützenkönig. Der Bürgermeister schaffte es als erster Siegsdorfer Rathauschef in der 20. Auflage des Dorfschießens (Siegsdorf und ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-04T13:41:59+00:00"
-  },
-  "1029964": {
-   "sid": 1029964,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-inzeller-profitraillaeufer-hannes-namberger-zieht-bilanz-das-war-eine-sehr-fordernde-saison-aber-auc-_arid,1029964.html",
-   "title": "Inzeller Profi-Trailläufer Hannes Namberger zieht Bilanz: »Das war eine sehr fordernde Saison – aber auch meine beste«",
-   "teaser": "Es war sein letztes Rennen in dieser kräftezehrenden, aber überaus erfolgreichen Saison: Der Inzeller Profi-Trailläufer Hannes Namberger wurde beim Ultra-Trail Cape Town (UTCT) über ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-04T13:41:59+00:00"
   },
   "1029884": {
    "sid": 1029884,
