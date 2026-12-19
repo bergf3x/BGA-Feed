@@ -1,5 +1,27 @@
 {
  "items": {
+  "2963559805": {
+   "sid": 2963559805,
+   "url": "https://salzburg.orf.at/stories/3384444/",
+   "title": "Biathlon-Stars schulen Kinder und Jugendliche",
+   "teaser": "Beim Nordic Skills Day in Saalfelden (Pinzgau) haben die Biathlon-Stars Simon Eder und Lisa Hauser ihr Wissen am Samstag an den Nachwuchs weitergegeben – in der Loipe und beim Schießstand.",
+   "category": "Sport",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-19T17:14:02+00:00",
+   "first_seen": "2026-12-19T17:14:02+00:00"
+  },
+  "425594100": {
+   "sid": 425594100,
+   "url": "https://salzburg.orf.at/stories/3384438/",
+   "title": "Saalbach-Leogang feiern 50 Jahre Skischaukel",
+   "teaser": "Eines der größten Skigebiete Österreichs feiert an diesem Wochenende das 50-Jahr-Jubiläum seiner Skischaukel. Aus dem Zusammenschluss von Saalbach-Hinterglemm und Leogang entstand damals ein Skigebiet mit heute mehr als 70 Liften und 270 Pistenkilometern. Weitere Ausbaupläne gibt es bereits.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-19T16:23:18+00:00",
+   "first_seen": "2026-12-19T16:23:18+00:00"
+  },
   "3407373267": {
    "sid": 3407373267,
    "url": "https://salzburg.orf.at/stories/3384411/",
@@ -417,28 +439,6 @@
    "plus": false,
    "date": "2026-12-16T09:11:31+00:00",
    "first_seen": "2026-12-16T09:11:31+00:00"
-  },
-  "3840375257": {
-   "sid": 3840375257,
-   "url": "https://salzburg.orf.at/stories/3383848/",
-   "title": "Land will doch Heim für Übergangspflege",
-   "teaser": "Das Land Salzburg will Platz für jene Patienten schaffen, die aus Spitälern längst entlassen werden sollten, aber weder zuhause gepflegt werden können noch in regulären Pflegeheimen Platz finden. Soziallandesrat Wolfgang Fürweger (FPÖ) will dazu nun alte Pläne reaktivieren.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-16T08:55:04+00:00",
-   "first_seen": "2026-12-16T08:55:04+00:00"
-  },
-  "623119029": {
-   "sid": 623119029,
-   "url": "https://salzburg.orf.at/stories/3383880/",
-   "title": "Heikle Personalentscheidung bei Barmherzigen Brüdern",
-   "teaser": "Die Nachfolge von Friedrich Hoppichler an der Spitze des Krankenhauses der Barmherzigen Brüder in der Stadt Salzburg sorgt für Gesprächsstoff. Das Auswahlverfahren ist bereits weit fortgeschritten, eine endgültige Entscheidung fällt erst im Jänner. Bei der Besetzung des Spitzenpostens hat auch das L",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-16T07:15:36+00:00",
-   "first_seen": "2026-12-16T07:15:36+00:00"
   }
  }
 }

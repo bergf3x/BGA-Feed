@@ -1,5 +1,60 @@
 {
  "items": {
+  "5733666": {
+   "sid": 5733666,
+   "url": "https://www.br.de/nachrichten/sport/flutlicht-traumtor-platzverweis-ingolstadt-jubelt-in-meppen,VeEnNIM",
+   "title": "Flutlicht, Traumtor, Platzverweis - Ingolstadt jubelt in Meppen",
+   "teaser": "Der FC Ingolstadt hat beim SV Meppen einen erfolgreichen Jahresabschluss hingelegt. In einer spektakulären Partie konnte den FCI auch nicht der unberechtigte Platzverweis von Velupillay stoppen.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-19T18:44:52+00:00",
+   "first_seen": "2026-12-19T18:44:52+00:00"
+  },
+  "699853903": {
+   "sid": 699853903,
+   "url": "https://www.br.de/nachrichten/bayern/ufo-ueber-fuerth-pinkes-licht-am-himmel-sorgt-fuer-aufregung,VeGd6I8",
+   "title": "Ufo über Fürth? Pinkes Licht am Himmel sorgt für Aufregung",
+   "teaser": "Was leuchtet da am Nachthimmel über Fürth? In den sozialen Netzwerken witzeln Nutzer über eine mögliche Ufo-Landung. Doch hinter dem ungewöhnlichen Phänomen steckt eine irdische Erklärung.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-19T18:14:41+00:00",
+   "first_seen": "2026-12-19T18:14:41+00:00"
+  },
+  "3788057144": {
+   "sid": 3788057144,
+   "url": "https://www.br.de/nachrichten/bayern/neue-doppelspitze-der-freien-waehler-nach-aiwanger-tod-mehring-und-rahm-zu-vorsitzenden-gewaehlt,VeELRhA",
+   "title": "Doppelspitze: Mehring und Rahm führen Freie Wähler",
+   "teaser": "Die Freien Wähler stellen sich nach dem Tod von Hubert Aiwanger neu auf: Fabian Mehring und Sonja Rahm wurden vom Parteitag in München jeweils mit mehr als 91 Prozent gewählt. Sie setzen auf Basis, Koalitionstreue und Weihnachtslied statt Hymne.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-19T17:16:00+00:00",
+   "first_seen": "2026-12-19T17:16:00+00:00"
+  },
+  "4117087192": {
+   "sid": 4117087192,
+   "url": "https://www.br.de/nachrichten/wirtschaft/hugendubel-erneut-opfer-eines-cyberangriffs,VeGKreQ",
+   "title": "Hugendubel erneut Opfer eines Cyberangriffs",
+   "teaser": "Die Münchner Buchhandelskette ist zum zweiten Mal innerhalb von vier Wochen Ziel eines Cyberangriffs geworden. Der Onlineshop von Hugendubel ist nicht erreichbar. Auch der Download von E-Books ist derzeit unmöglich.",
+   "category": "Wirtschaft",
+   "topic": "Nachrichten/Wirtschaft",
+   "plus": false,
+   "date": "2026-12-19T17:01:24+00:00",
+   "first_seen": "2026-12-19T17:01:24+00:00"
+  },
+  "962493234": {
+   "sid": 962493234,
+   "url": "https://www.br.de/nachrichten/sport/fussball-bundesliga-14-spieltag-fc-augsburg-gegen-sc-paderborn-07,VeEmIgH",
+   "title": "Bei Gouweleeuw-Abschied: Augsburg dreht Partie gegen Paderborn",
+   "teaser": "Ein schönes Abschiedsgeschenk für Gouweleeuw: Der FC Augsburg hat am 14. Spieltag der Fußball-Bundesliga das Spiel gegen den SC Paderborn nach einem Rückstand gedreht und sich eine angenehme Tabellenposition für die Winterpause verschafft.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-19T16:33:31+00:00",
+   "first_seen": "2026-12-19T16:33:31+00:00"
+  },
   "986587215": {
    "sid": 986587215,
    "url": "https://www.br.de/nachrichten/sport/skispringen-agnes-reisch-springt-kurz-vor-der-vierschanzentournee-in-engelberg-aufs-podest,VeEjS3d",
@@ -14,8 +69,8 @@
   "2838657929": {
    "sid": 2838657929,
    "url": "https://www.br.de/nachrichten/deutschland-welt/usa-israel-iran-krieg-im-news-ticker-vom-14-bis-20-dezember,Vdlnrpl",
-   "title": "Nahost-Ticker: Eisenkot - Einsatz in Gaza wird noch lange dauern",
-   "teaser": "Nach Auffassung des neuen israelischen Regierungschefs Gadi Eisenkot dürfte der Einsatz in Gaza noch lange dauern. Für Samstag ist eine Großdemonstration gegen die neue Regierung geplant. Alle News im Ticker.",
+   "title": "Nahost-Ticker: Opposition protestiert gegen Israels Regierung",
+   "teaser": "Tausende Regierungsgegner haben in Tel Aviv gegen die neue israelische Regierung unter Ministerpräsident Eisenkot demonstriert. Die Anhänger des abgewählten Ministerpräsidenten Netanjahu wollen die neue Koalition zu Fall bringen. Alle News im Ticker.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -322,8 +377,8 @@
   "1131917672": {
    "sid": 1131917672,
    "url": "https://www.br.de/nachrichten/deutschland-welt/russland-ukraine-krieg-im-news-ticker-vom-14-bis-20-dezember,VdkkAEe",
-   "title": "Ukraine-Ticker: Selenskyj sieht Chance auf dauerhafte Waffenruhe",
-   "teaser": "Die über Weihnachten und Neujahr vereinbarten Feuerpausen könnten nach Ansicht des ukrainischen Präsidenten Selenskyj den Weg zu einer dauerhaften Waffenruhe ebnen. Voraussetzung sei allerdings, dass Russland dazu bereit sei. Alle News im Ticker.",
+   "title": "Ukraine-Ticker: Rumänien wirft Russland Drohnenangriffe vor",
+   "teaser": "Rumänien hat Russland für die Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer verantwortlich gemacht. Am Samstag drang nach Behördenangaben erneut eine Drohne über dem Schwarzen Meer in den rumänischen Luftraum ein. Alle News im Ticker.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -1078,17 +1133,6 @@
    "date": "2026-12-17T14:41:57+00:00",
    "first_seen": "2026-12-17T14:41:57+00:00"
   },
-  "1964739792": {
-   "sid": 1964739792,
-   "url": "https://www.br.de/nachrichten/bayern/fliegerhorst-penzing-gestern-bundeswehr-heute-hollywood,Vbo0lP4",
-   "title": "Fliegerhorst Penzing: Gestern Bundeswehr - heute Hollywood",
-   "teaser": "Am Fliegerhorst 61 bei Penzing starteten einst die Transall-Flugzeuge der Bundeswehr. Seit einigen Jahren wird das Gelände zur \"area61\" transformiert. Heute drehen Hollywood-Stars wie Nicole Kidman in den Hangars. Jetzt wird das Gelände verkauft.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-17T14:20:02+00:00",
-   "first_seen": "2026-12-17T14:20:02+00:00"
-  },
   "2543780647": {
    "sid": 2543780647,
    "url": "https://www.br.de/nachrichten/kultur/regisseur-villeneuve-pattinson-wird-bond-mit-humor-spielen,VdWMczo",
@@ -1132,17 +1176,6 @@
    "plus": false,
    "date": "2026-12-17T13:17:03+00:00",
    "first_seen": "2026-12-17T13:17:03+00:00"
-  },
-  "4237211642": {
-   "sid": 4237211642,
-   "url": "https://www.br.de/nachrichten/bayern/schleierfahndung-autos-im-wert-von-300-000-euro-gesichert,Ve3u8bt",
-   "title": "Schleierfahndung: Autos im Wert von 300.000 Euro gesichert",
-   "teaser": "Zwei Autotransporter sind Ende vergangener Woche ins Visier der Polizei geraten. Der erste wurde bereits in Deutschland gestoppt, der zweite erst in Österreich. Die Ladung: hochwertige Leasingfahrzeuge, die Deutschland nicht hätten verlassen dürfen.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-17T13:12:09+00:00",
-   "first_seen": "2026-12-17T13:12:09+00:00"
   },
   "189791063": {
    "sid": 189791063,
@@ -1862,8 +1895,8 @@
   "1489025476": {
    "sid": 1489025476,
    "url": "https://www.br.de/nachrichten/sport/wintersport-live-ticker-alle-news-vom-14-bis-20-dezember,VdlbgO9",
-   "title": "Wintersport-Ticker: Reisch springt in Engelberg aufs Podium",
-   "teaser": "Die Skispringerin Agnes Reisch ist zum zweiten Mal in dieser Saison aufs Podest gesprungen. Der Ski-Weltcup wird weiter vom Wetterpech verfolgt. In Innichen jubeln die Skicrosser über Podestplätze. Alle News aus dem Wintersport im Ticker.",
+   "title": "Wintersport-Ticker: Raimund springt in die Top 15",
+   "teaser": "Die Skispringerin Agnes Reisch ist zum zweiten Mal in dieser Saison aufs Podest gesprungen. Der Ski-Weltcup wird weiter vom Wetterpech verfolgt. Karl Geiger und Andreas Wellinger verpassen das Finale. Alle News aus dem Wintersport im Ticker.",
    "category": "Sport",
    "topic": "Sport",
    "plus": false,
@@ -2144,28 +2177,6 @@
    "plus": false,
    "date": "2026-12-13T10:15:09+00:00",
    "first_seen": "2026-12-13T10:15:09+00:00"
-  },
-  "1615654209": {
-   "sid": 1615654209,
-   "url": "https://www.br.de/nachrichten/sport/kampf-um-den-mls-titel-thomas-mueller-erreicht-finale-dahoam,VdfYuEV",
-   "title": "Kampf um den MLS-Titel: Thomas Müller erreicht \"Finale dahoam\"",
-   "teaser": "Thomas Müller steht mit seinen Vancouver Whitecaps im Finale der Major League Soccer (MLS). Da das Finale in Vancouver stattfindet, ist es für den ehemaligen FC-Bayern-Profi Müller das zweite \"Finale dahoam\" seiner Karriere.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-13T09:33:04+00:00",
-   "first_seen": "2026-12-13T09:33:04+00:00"
-  },
-  "2353945233": {
-   "sid": 2353945233,
-   "url": "https://www.br.de/nachrichten/sport/fussball-don-t-look-back-in-anger-baum-schafft-s-nach-der-augsburg-pleite-rieder-nicht,Vdc7iy2",
-   "title": "\"Don't Look Back in Anger\": Baum schafft's – Rieder nicht",
-   "teaser": "Der FC Augsburg bekommt in der ersten Halbzeit gegen Borussia Dortmund die Standards des BVB nicht in den Griff und liegt zur Pause mit 0:4 zurück. Manuel Baum will die Pleite nicht überbewerten. Kapitän Rieder ist der Frust dennoch anzumerken.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-13T05:17:36+00:00",
-   "first_seen": "2026-12-13T05:17:36+00:00"
   },
   "3820227153": {
    "sid": 3820227153,
@@ -2683,17 +2694,6 @@
    "plus": false,
    "date": "2026-12-07T05:04:57+00:00",
    "first_seen": "2026-12-07T05:04:57+00:00"
-  },
-  "663122446": {
-   "sid": 663122446,
-   "url": "https://www.br.de/nachrichten/wirtschaft/wie-schuetzen-wir-unser-stromnetz-vorbild-ukraine,Vd20KMc",
-   "title": "Wie schützen wir unser Stromnetz - Vorbild Ukraine?",
-   "teaser": "Sabotage, Drohnen und Hackerangriffe - Hybride Bedrohungen haben deutlich zugenommen. Im Fokus steht auch die Energieversorgung. Experten sehen die Ukraine als Vorbild, wenn es um den Schutz kritischer Infrastrukturen geht.",
-   "category": "Wirtschaft",
-   "topic": "Nachrichten/Wirtschaft",
-   "plus": false,
-   "date": "2026-12-07T04:16:47+00:00",
-   "first_seen": "2026-12-07T04:16:47+00:00"
   },
   "3980555653": {
    "sid": 3980555653,
