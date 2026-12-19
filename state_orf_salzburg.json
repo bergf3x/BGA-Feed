@@ -1,5 +1,16 @@
 {
  "items": {
+  "3879508172": {
+   "sid": 3879508172,
+   "url": "https://salzburg.orf.at/stories/3384452/",
+   "title": "Waldkauz hält Feuerwehrleute auf Trab",
+   "teaser": "Ein Waldkauz hat in der Nacht auf Samstag in Bergheim (Flachgau) einen Feuerwehreinsatz ausgelöst. Der Vogel hatte sich in die Lagerhalle einer Spedition im Ortsteil Siggerwiesen verirrt und die automatische Brandmeldeanlage ausgelöst.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-19T21:34:30+00:00",
+   "first_seen": "2026-12-19T21:34:30+00:00"
+  },
   "2963559805": {
    "sid": 2963559805,
    "url": "https://salzburg.orf.at/stories/3384444/",
@@ -428,17 +439,6 @@
    "plus": false,
    "date": "2026-12-16T09:40:35+00:00",
    "first_seen": "2026-12-16T09:40:35+00:00"
-  },
-  "1040011715": {
-   "sid": 1040011715,
-   "url": "https://salzburg.orf.at/stories/3383891/",
-   "title": "Christkindlmarkt verzichtet auf „Lumumba“",
-   "teaser": "Der Salzburger Christkindlmarkt wird die Getränkebezeichnung „Lumumba“ nicht mehr verwenden. Das teilte der veranstaltende Verein am Mittwochabend nach einem Austausch mit der Antidiskriminierungsstelle der Stadt Salzburg mit. Zuvor hatte die Bezeichnung für heißen Kakao mit Rum eine Rassismus-Debat",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-16T09:11:31+00:00",
-   "first_seen": "2026-12-16T09:11:31+00:00"
   }
  }
 }

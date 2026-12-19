@@ -1,5 +1,55 @@
 {
  "items": {
+  "1032682": {
+   "sid": 1032682,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein-_arid,1032682.html",
+   "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-19T23:04:23+00:00"
+  },
+  "1032681": {
+   "sid": 1032681,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-magdeburg-kroent-jahresabschluss-mit-sieg-in-bochum-_arid,1032681.html",
+   "title": "Magdeburg krönt Jahresabschluss mit Sieg in Bochum",
+   "teaser": "Bochum (dpa) - Magdeburg geht mit viel Rückenwind in die Winterpause. Im Topspiel beim VfL Bochum beweist der Aufstiegsaspirant nach zweimaliger verspielter Führung Moral und stellt ...",
+   "category": "2. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-19T23:04:23+00:00"
+  },
+  "1032680": {
+   "sid": 1032680,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-dartswm-pietreczko-als-sechster-deutscher-in-runde-zwei-_arid,1032680.html",
+   "title": "Darts-WM: Pietreczko als sechster Deutscher in Runde zwei",
+   "teaser": "London (dpa) - Ricardo »Pikachu« Pietreczko siegt im deutschen Duell mit Daniel Klose deutlich. Ab Sonntag geht es für Martin Schindler und Co. um den Einzug in die dritte ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-19T23:04:23+00:00"
+  },
+  "1032679": {
+   "sid": 1032679,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-magdeburgfans-protestieren-mit-banner-gegen-afdsparkurs-_arid,1032679.html",
+   "title": "Magdeburg-Fans protestieren mit Banner gegen AfD-Sparkurs",
+   "teaser": "Bochum (dpa) - Beim Spiel in Bochum senden Fans des 1. FC Magdeburg eine klare Botschaft an den AfD-Ministerpräsidenten Ulrich Siegmund. Die Anhänger machen ihrem Ärger über den ...",
+   "category": "2. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-19T23:04:23+00:00"
+  },
+  "1032678": {
+   "sid": 1032678,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rechte-opposition-protestiert-gegen-israelische-regierung-_arid,1032678.html",
+   "title": "Rechte Opposition protestiert gegen israelische Regierung",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-19T23:04:23+00:00"
+  },
   "1032677": {
    "sid": 1032677,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-starker-wirtz-erkaempft-mit-liverpool-21-gegen-tottenham-_arid,1032677.html",
@@ -37,8 +87,18 @@
    "teaser": "Melsungen (dpa) - Erst der Wechselstreit, jetzt eine Verletzung: Keine vier Wochen vor dem WM-Auftakt muss Handball-Nationalmannschaftskapitän Johannes Golla pausieren. Die Dauer des ...",
    "category": "Sport",
    "plus": false,
-   "topic": "Sport",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-19T19:50:54+00:00"
+  },
+  "1032673": {
+   "sid": 1032673,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rbgeschaeftsfuehrer-mintzlaff-schliesst-trainerwechsel-aus-_arid,1032673.html",
+   "title": "RB-Geschäftsführer Mintzlaff schließt Trainerwechsel aus",
+   "teaser": "Leipzig (dpa) - Die Leipziger bekommen keine Konstanz in ihren Leistungen. Entsprechend steht Trainer Martin Demichelis in der Kritik. Um seinen Job muss der Argentinier aber vorerst ...",
+   "category": "1. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-19T23:04:23+00:00"
   },
   "1032672": {
    "sid": 1032672,
@@ -144,20 +204,20 @@
    "sid": 1032657,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-neun-verletzte-nach-brand-in-moskauer-restaurant-_arid,1032657.html",
    "title": "Neun Verletzte nach Brand in Moskauer Restaurant",
-   "teaser": "",
-   "category": "",
+   "teaser": "Moskau (dpa) - Im Rahmen einer Betriebsfeier in Moskau gerät plötzlich die Neujahrs-Dekoration in Brand. Mehrere Menschen werden verletzt.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-19T15:55:10+00:00"
   },
   "1032656": {
    "sid": 1032656,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ukraine-greift-oelraffinerie-in-suedrussland-an-_arid,1032656.html",
    "title": "Ukraine greift Ölraffinerie in Südrussland an",
-   "teaser": "",
-   "category": "",
+   "teaser": "Krasnodar (dpa) - Als Teil ihres Abwehrkampfes greift die Ukraine auch Ziele im russischen Hinterland an. Erneut nahm sie dabei eine Raffinerie im Süden Russlands ins Visier.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-19T15:55:10+00:00"
   },
   "1032654": {
@@ -174,10 +234,10 @@
    "sid": 1032653,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sachsenanhalt-aendert-belehrung-zur-verfassungstreue-_arid,1032653.html",
    "title": "Sachsen-Anhalt ändert Belehrung zur Verfassungstreue",
-   "teaser": "Magdeburg (dpa) - Die neue AfD-Landesregierung hat eine im November von der alten Koalition geänderte Belehrung zur Verfassungstreue rückgängig gemacht. Welche Vorgaben sich dadurch ...",
-   "category": "Brennpunkt",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-19T15:55:10+00:00"
   },
   "1032651": {
@@ -223,8 +283,8 @@
   "1032645": {
    "sid": 1032645,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-terroranschlag-vor-zehn-jahren-gefaehrder-festgenommen-_arid,1032645.html",
-   "title": "Terroranschlag vor zehn Jahren - Gefährder festgenommen",
-   "teaser": "Berlin (dpa) - Zehn Jahre nach dem Anschlag an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und ...",
+   "title": "Zehn Jahre nach Terroranschlag: Berlin gedenkt der Opfer",
+   "teaser": "Berlin (dpa) - »Mein Glück entglitt«, sagt eine Hinterbliebene bei einer Andacht. Zehn Jahre nach dem Weihnachtsmarkt-Anschlag herrscht in Berlin wieder erhöhte ...",
    "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
@@ -294,10 +354,10 @@
    "sid": 1032632,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-in-koeln-gefluechteter-forensikhaeftling-bisher-nicht-gefasst-_arid,1032632.html",
    "title": "Geflüchteter Forensik-Häftling in Bonn gefasst",
-   "teaser": "Köln (dpa) - Bei einem begleiteten Freigang in der Kölner Innenstadt flüchtet ein verurteilter Sexualstraftäter. Nach intensiver Suche wird der Mann schließlich in Bonn gefasst.",
-   "category": "Brennpunkt",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-19T10:52:41+00:00"
   },
   "1032631": {
@@ -524,8 +584,8 @@
    "sid": 1032584,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/freilassing_artikel,-drei-leichtverletzte-bei-auffahrunfall-auf-der-b20-bei-freilassing-_arid,1032584.html",
    "title": "Drei Leichtverletzte bei Auffahrunfall auf der B20 bei Freilassing",
-   "teaser": "",
-   "category": "",
+   "teaser": "Freilassing – Bei einem Auffahrunfall auf der B20 auf Höhe der Anschlussstelle Freilassing-Mitte sind am Freitag, 18. Dezember, drei Personen leicht verletzt worden.",
+   "category": "Freilassing",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-18T20:33:08+00:00"
@@ -754,8 +814,8 @@
    "sid": 1032525,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-oeffentlichkeitsfahndung-nach-schwerem-raub-in-salzburgmaxglan-_arid,1032525.html",
    "title": "Öffentlichkeitsfahndung nach schwerem Raub in Salzburg-Maxglan",
-   "teaser": "",
-   "category": "",
+   "teaser": "Unbekannter Täter bedrohte Angestellte eines Wettbüros mit einem Messer und erbeutete Wechselgeld. Die Polizei bittet um Hinweise aus der Bevölkerung.",
+   "category": "Salzburg",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-18T20:33:08+00:00"
@@ -915,7 +975,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-gutes-zeichen-wenn-im-gemeinderat-viel-gelacht-wird-_arid,1032496.html",
    "title": "Gutes Zeichen, wenn im Gemeinderat viel gelacht wird",
    "teaser": "",
-   "category": "",
+   "category": "Bischofswiesen",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-19T05:16:33+00:00"
@@ -944,8 +1004,8 @@
    "sid": 1032489,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-absage-vom-verkehrsministerium-in-wien-keine-mautbefreiung-bis-salzburgsued-_arid,1032489.html",
    "title": "Absage vom Verkehrsministerium in Wien: Keine Mautbefreiung bis Salzburg-Süd",
-   "teaser": "",
-   "category": "",
+   "teaser": "Salzburg/BGL – Die seit Jahren von verschiedenen Stellen immer wieder geforderte Mautbefreiung der Tauernautobahn bis Salzburg-Süd, Ausfahrt Richtung Berchtesgaden, kommt definitiv ...",
+   "category": "Berchtesgadener Land",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-19T10:52:41+00:00"
@@ -1167,7 +1227,7 @@
    "teaser": "",
    "category": "Ski-Alpin",
    "plus": false,
-   "topic": "Sport/Wintersport",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
   "1032447": {
@@ -2700,16 +2760,6 @@
    "topic": "Sport/Fußball",
    "first_seen": "2026-12-16T12:53:59+00:00"
   },
-  "1032078": {
-   "sid": 1032078,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wieder-finale-dahoam-mueller-will-kanadaabenteuer-kroenen-_arid,1032078.html",
-   "title": "Wieder »Finale dahoam«: Müller will Kanada-Abenteuer krönen",
-   "teaser": "Vancouver (dpa) - 35 Titel hat der Rio-Weltmeister in seiner Karriere schon gesammelt. Mit Vancouver steht Müller nun auch vor der Meisterschaft in der MLS. Ein Sieg fehlt noch.",
-   "category": "Fußball",
-   "plus": false,
-   "topic": "Sport/Fußball",
-   "first_seen": "2026-12-16T12:53:59+00:00"
-  },
   "1032075": {
    "sid": 1032075,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-beschwerde-im-samplingstreit-um-kraftwerkbeat-unzulaessig-_arid,1032075.html",
@@ -2730,16 +2780,6 @@
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-16T21:46:18+00:00"
   },
-  "1032057": {
-   "sid": 1032057,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-extrainer-kwasniok-und-1-fc-koeln-legen-rechtsstreit-bei-_arid,1032057.html",
-   "title": "Ex-Trainer Kwasniok und 1. FC Köln legen Rechtsstreit bei",
-   "teaser": "Köln (dpa) - Lukas Kwasniok und der 1. FC Köln haben ihren Gerichtsstreit über Gehaltsfortzahlungen beendet. Kwasniok könnte bald wieder an der Seitenlinie zu sehen sein.",
-   "category": "1. Fußball Bundesliga",
-   "plus": false,
-   "topic": "Sport/Fußball",
-   "first_seen": "2026-12-16T21:46:18+00:00"
-  },
   "1032056": {
    "sid": 1032056,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-neue-epaperapp-des-traunsteiner-tagblatts-kostenloser-zugang-fuer-alle-printabonnenten-und-viele-neue-_arid,1032056.html",
@@ -2749,16 +2789,6 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-16T21:46:18+00:00"
-  },
-  "1032054": {
-   "sid": 1032054,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-14-jahren-streit-regionalligaproblem-vor-loesung-_arid,1032054.html",
-   "title": "Nach 14 Jahren Streit: Regionalliga-Problem vor Lösung",
-   "teaser": "Frankfurt/Main (dpa) - Jeder Regionalliga-Meister soll endlich in die 3. Liga aufsteigen können. Diese Reform will ein DFB-Bundestag am Freitag nach jahrelangem Streit beschließen. ...",
-   "category": "Fußball",
-   "plus": false,
-   "topic": "Sport/Fußball",
-   "first_seen": "2026-12-16T12:53:59+00:00"
   },
   "1032048": {
    "sid": 1032048,
@@ -3068,36 +3098,6 @@
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-16T12:53:59+00:00"
-  },
-  "1031890": {
-   "sid": 1031890,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-excitysaenger-toni-krahl-hat-krebs-tour-abgesagt-_arid,1031890.html",
-   "title": "Ex-City-Sänger Toni Krahl hat Krebs - Tour abgesagt",
-   "teaser": "Berlin (dpa) - Seine Tour 2027 mit den KINX vom Prenzlauer Berg fällt aus. Toni Krahl muss sich mehreren Therapien unterziehen - und hat zugleich einen dringenden Appell an seine Fans.",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-16T01:36:18+00:00"
-  },
-  "1031866": {
-   "sid": 1031866,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-cro-kuendigt-neues-album-an-und-hier-tritt-er-auf-_arid,1031866.html",
-   "title": "Cro kündigt neues Album an - und hier tritt er auf",
-   "teaser": "Stuttgart (dpa) - Fünf Soloalben, fünfmal Platz eins – und bald kommt das nächste. Cro hält noch Details zurück, doch zwei Konzerttermine stehen schon fest.",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-16T01:36:18+00:00"
-  },
-  "1031860": {
-   "sid": 1031860,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-abbastar-streitet-um-pacht-auf-koenigsinsel-_arid,1031860.html",
-   "title": "Abba-Star streitet um Pacht auf Königs-Insel",
-   "teaser": "Stockholm (dpa) - Abba-Legende Benny Andersson zerrt - quasi - den schwedischen König vor Gericht. Der Grund für den Streit: eine saftige Erhöhung seiner Grundstückspacht.",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-16T12:53:59+00:00"
   },
   "1031849": {
@@ -3477,7 +3477,7 @@
    "teaser": "",
    "category": "",
    "plus": false,
-   "topic": "Nachrichten/Digital",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-19T10:52:41+00:00"
   },
   "1031571": {

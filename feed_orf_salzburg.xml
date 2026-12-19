@@ -5,7 +5,16 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:50:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:04:23 +0000</lastBuildDate>
+    <item>
+      <title>Waldkauz hält Feuerwehrleute auf Trab</title>
+      <link>https://salzburg.orf.at/stories/3384452/</link>
+      <guid isPermaLink="false">orf_salzburg-3879508172</guid>
+      <pubDate>Sat, 19 Dec 2026 21:34:30 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Ein Waldkauz hat in der Nacht auf Samstag in Bergheim (Flachgau) einen Feuerwehreinsatz ausgelöst. Der Vogel hatte sich in die Lagerhalle einer Spedition im Ortsteil Siggerwiesen verirrt und die automatische Brandmeldeanlage ausgelöst.</description>
+    </item>
     <item>
       <title>Biathlon-Stars schulen Kinder und Jugendliche</title>
       <link>https://salzburg.orf.at/stories/3384444/</link>
@@ -356,15 +365,6 @@
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
       <description>Zweimal musste die Feuerwehr Elsbethen (Flachgau) innerhalb von drei Tagen wegen brennenden Papiers ausrücken. Zuletzt stand am Dienstagfrüh ein Papiercontainer bei der Klausbachbrücke in Flammen. Bereits am Montag hatte wenige hundert Meter entfernt ein Papierhaufen gebrannt.</description>
-    </item>
-    <item>
-      <title>Christkindlmarkt verzichtet auf „Lumumba“</title>
-      <link>https://salzburg.orf.at/stories/3383891/</link>
-      <guid isPermaLink="false">orf_salzburg-1040011715</guid>
-      <pubDate>Wed, 16 Dec 2026 09:11:31 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Der Salzburger Christkindlmarkt wird die Getränkebezeichnung „Lumumba“ nicht mehr verwenden. Das teilte der veranstaltende Verein am Mittwochabend nach einem Austausch mit der Antidiskriminierungsstelle der Stadt Salzburg mit. Zuvor hatte die Bezeichnung für heißen Kakao mit Rum eine Rassismus-Debat</description>
     </item>
   </channel>
 </rss>
