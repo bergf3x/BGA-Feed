@@ -1,5 +1,50 @@
 {
  "items": {
+  "4011520766": {
+   "sid": 4011520766,
+   "url": "https://www.bgland24.de/wintersport/ski-alpin/vom-wunderkind-zur-weltcup-siegerin-wie-emma-aicher-zum-ski-star-wurde-zr-94119835.html",
+   "title": "Vom Wunderkind zur Weltcup-Siegerin: Wie Emma Aicher zum nächsten deutschen Ski-Star wurde",
+   "teaser": "",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
+  "136640451": {
+   "sid": 136640451,
+   "url": "https://www.bgland24.de/welt/wissen/ein-hormon-als-suendenbock-was-hinter-dem-cortisol-hype-steckt-zr-94648185.html",
+   "title": "Ein Hormon als Sündenbock: Was hinter dem Cortisol-Hype steckt",
+   "teaser": "",
+   "category": "",
+   "topic": "Nachrichten/Welt",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
+  "2691477107": {
+   "sid": 2691477107,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/fotos-auto-brand-in-kolbermoor-am-sonntag-20-dezember-94648163.html",
+   "title": "Auto-Brand in Kolbermoor am Sonntag (20. Dezember)",
+   "teaser": "",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
+  "910090218": {
+   "sid": 910090218,
+   "url": "https://www.bgland24.de/wintersport/ski-alpin/emma-aicher-ist-sportlerin-des-jahres-zr-94648152.html",
+   "title": "Emma Aicher ist Sportlerin des Jahres",
+   "teaser": "Emma Aicher ist Deutschlands Sportlerin des Jahres. Die Skifahrerin setzte sich knapp vor der Gymnastin Darja Varfolomeev und Rodel-Olympiasiegerin Julia Taubitz durch.",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "2026-12-20T19:55:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-20T19:55:00+00:00"
+  },
   "1569493084": {
    "sid": 1569493084,
    "url": "https://www.bgland24.de/sport/schroeder-wagner-und-teamgeist-der-weg-von-deutschland-zum-basketball-em-titel-zr-93936402.html",
@@ -366,8 +411,8 @@
   "1583938086": {
    "sid": 1583938086,
    "url": "https://www.bgland24.de/bayern/neufahrn-bei-freising-bundespolizei-fahndet-nach-tatverdaechtigen-94647483.html",
-   "title": "Gewaltsame Attacke an Bahnhof in Oberbayern – Bundespolizei bittet Bevölkerung um Mithilfe",
-   "teaser": "Zwei unbekannte Männer sollen einen 29-Jährigen am Bahnhof in Neufahrn bei Freising unvermittelt mit Faustschlägen und Tritten attackiert haben. Nun fahndet die Bundespolizei mit Bildern nach den beiden Tatverdächtigen.",
+   "title": "Gewaltsame Attacke an Bahnhof in Oberbayern – Täter stellen sich der Bundespolizei",
+   "teaser": "Neufahrn bei Freising – Zwei Männer sollen einen 29-Jährigen am Bahnhof in Neufahrn bei Freising unvermittelt mit Faustschlägen und Tritten attackiert haben. Die Bundespolizei fahndete mit Bildern nach den beiden Tatverdächtigen.",
    "category": "",
    "topic": "Bayern",
    "plus": false,
@@ -751,7 +796,7 @@
    "sid": 1460841611,
    "url": "https://www.bgland24.de/welt/news/italien-raetselhafte-anlage-unter-wasser-entdeckt-94647117.html",
    "title": "Rätselhafter Fund vor Italiens Küste: Forscher entdecken geheimnisvolle Anlage unter Wasser",
-   "teaser": "Nur rund anderthalb Meter unter der Wasseroberfläche stoßen Archäologen vor der italienischen Küste auf mächtige Steinblöcke. Die Strukturen könnten zu einer mehr als 2300 Jahre alten Hafenanlage der Etrusker gehören.",
+   "teaser": "",
    "category": "",
    "topic": "Nachrichten/Welt",
    "plus": false,
@@ -3825,18 +3870,6 @@
    "sec": "/",
    "first_seen": "2026-12-15T14:31:51+00:00"
   },
-  "3178811201": {
-   "sid": 3178811201,
-   "url": "https://www.bgland24.de/welt/news/regensburg-frankfurt-am-main-ezb-stellt-design-fuer-neue-geldscheine-vor-94640218.html",
-   "title": "„Europas Geld bekommt ein bayerisches Gesicht“ – Neue Banknoten vorgestellt",
-   "teaser": "Nach monatelangem Warten ist es so weit: Am Montagabend (14. Dezember) hat die EZB das neue Design der Euro-Scheine vorgestellt. Das Sieger-Design kommt aus Bayern.",
-   "category": "",
-   "topic": "Nachrichten/Welt",
-   "plus": false,
-   "date": "2026-12-15T14:00:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-15T14:00:00+00:00"
-  },
   "185432461": {
    "sid": 185432461,
    "url": "https://www.bgland24.de/tv-kino/bittere-absage-kuriose-fehler-10-ueberraschende-fakten-ueber-die-rosenheim-cops-94640221.html",
@@ -4652,39 +4685,6 @@
    "teaser": "",
    "category": "",
    "topic": "Bayern/Traunstein",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "301003414": {
-   "sid": 301003414,
-   "url": "https://www.bgland24.de/service/verbraucher/abnehmspritzen-us-fast-food-setzt-auf-kleinere-portionen-zr-94636608.html",
-   "title": "Burger im Salatblatt: Fast-Food-Ketten stellen Menü um",
-   "teaser": "",
-   "category": "",
-   "topic": "Service",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "2892935029": {
-   "sid": 2892935029,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/wasserburg-am-inn-perchtenlauf-auf-dem-christkindlmarkt-2026-94636201.html",
-   "title": "Laufener Grenzlandperchten auf dem Wasserburger Christkindlmarkt 2026",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "3459609109": {
-   "sid": 3459609109,
-   "url": "https://www.bgland24.de/wintersport/ski-ass-cornelia-huetter-gewinnt-in-beaver-creek-aicher-verpasst-podest-zr-94635434.html",
-   "title": "Ski alpin: Hütter in Beaver Creek erneut ungeschlagen – Aicher mit leichter Steigerung",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport/Wintersport",
    "plus": false,
    "date": "",
    "first_seen": "2026-12-13T18:31:11+00:00"

@@ -1,5 +1,65 @@
 {
  "items": {
+  "1032812": {
+   "sid": 1032812,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-starshiptestflug-abgesagt-problem-am-boden-_arid,1032812.html",
+   "title": "Starship-Testflug abgesagt – Problem am Boden",
+   "teaser": "Starbase (dpa) - Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt.",
+   "category": "Wissenschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
+  "1032811": {
+   "sid": 1032811,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-clemens-scheitert-bei-dartswm-an-greaves-littler-weiter-_arid,1032811.html",
+   "title": "Clemens scheitert bei Darts-WM an Greaves - Littler weiter",
+   "teaser": "London (dpa) - Gabriel Clemens verpasst bei der Darts-WM den Einzug in die dritte Runde. Gegnerin Beau Greaves schreibt dagegen weiter Geschichte. Keine allzu große Mühe hat Luke ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
+  "1032809": {
+   "sid": 1032809,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ho-ho-ho-und-schalala-so-besinnlich-feiert-der-ballermann-_arid,1032809.html",
+   "title": "Ho Ho Ho und Schalala: So besinnlich feiert der Ballermann",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
+  "1032807": {
+   "sid": 1032807,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-_arid,1032807.html",
+   "title": "Schalke jubelt im Abstiegskracher gegen Gladbach spät",
+   "teaser": "Gelsenkirchen (dpa) - Der FC Schalke 04 bejubelt sein erstes Heim-Tor in dieser Saison, doch Borussia Mönchengladbach wehrt sich. Mit der letzten Aktion des Spiels schlägt Mertcan ...",
+   "category": "1. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
+  "1032806": {
+   "sid": 1032806,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-angriff-auf-israelladen-katastrophe-entgangen-_arid,1032806.html",
+   "title": "Angriff auf Israelladen - »Katastrophe entgangen«",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
+  "1032804": {
+   "sid": 1032804,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-16jaehriger-berliner-kroent-sich-zum-juniorenweltmeister-_arid,1032804.html",
+   "title": "16-jähriger Berliner krönt sich zum Junioren-Weltmeister",
+   "teaser": "Halle (Saale) (dpa) - Box-Talent Arminius Rolle ist gerade einmal 16 Jahre alt und jetzt auch der jüngste Titelträger in der WBA-Geschichte. Dabei drückt der Berliner noch die ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
   "1032803": {
    "sid": 1032803,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-halbzeitdebakel-dhbfrauen-verpassen-historisches-emgold-_arid,1032803.html",
@@ -90,6 +150,16 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-20T18:53:05+00:00"
   },
+  "1032780": {
+   "sid": 1032780,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-heimstarke-heidenheimer-drehen-spiel-gegen-braunschweig-_arid,1032780.html",
+   "title": "Heimstarke Heidenheimer drehen Spiel gegen Braunschweig",
+   "teaser": "Heidenheim (dpa) - Bundesliga-Absteiger Heidenheim schlägt Braunschweig und darf etwas optimistischer in die Weihnachtspause gehen. Ein Debütanten-Tor für die Eintracht kommt zu spät.",
+   "category": "2. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
   "1032778": {
    "sid": 1032778,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-duell-kabayel-vs-joshua-promoter-heizt-geruechte-an-_arid,1032778.html",
@@ -174,10 +244,10 @@
    "sid": 1032757,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zwei-bewohner-bei-hauseinsturz-in-mittelhessen-verletzt-_arid,1032757.html",
    "title": "Zwei Bewohner bei Hauseinsturz in Mittelhessen verletzt",
-   "teaser": "",
-   "category": "",
+   "teaser": "Homberg/Ohm (dpa) - Schock in Homberg/Ohm: Unvermittelt stürzt dort ein Wohnhaus ein. Laut Polizei könnte Gas bei dem Unglück eine Rolle gespielt haben - zur genauen Ursache ermittelt ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032753": {
@@ -214,10 +284,10 @@
    "sid": 1032750,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-festnahmen-nach-schweinefleischskandal-in-china-_arid,1032750.html",
    "title": "Festnahmen nach Schweinefleisch-Skandal in China",
-   "teaser": "",
-   "category": "",
+   "teaser": "Harbin (dpa) - Ein Medienbericht in China deckt einen Skandal um Schweinfleisch von kranken und sterbenden Tieren auf. Betroffen ist ein Betrieb im Nordosten. Die Regierung ist ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032746": {
@@ -434,8 +504,8 @@
    "sid": 1032708,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-buffalo-bills-machen-erneuten-playoffeinzug-perfekt-_arid,1032708.html",
    "title": "Buffalo Bills machen erneuten Playoff-Einzug perfekt",
-   "teaser": "New York (dpa) - Die Buffalo Bills spielen ihre beste Saison seit 35 Jahren und erreichen zum achten Mal in Serie die NFL-Playoffs. Quarterback Josh Allen glänzt erneut mit vier ...",
-   "category": "Sport",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-20T08:13:50+00:00"
@@ -579,6 +649,16 @@
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-20T08:13:50+00:00"
+  },
+  "1032691": {
+   "sid": 1032691,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wenn-maschinen-buecher-schreiben-_arid,1032691.html",
+   "title": "Wenn Maschinen Bücher schreiben",
+   "teaser": "Frankfurt/Main (dpa) - KI-Literatur überschwemmt den Buchmarkt. Woran erkennt man menschengemachte Titel? Besuch bei Buchhändler Timo Wiegand. Er ist jung genug, die Entwicklung als ...",
+   "category": "Boulevard",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-20T22:26:25+00:00"
   },
   "1032689": {
    "sid": 1032689,
@@ -724,8 +804,8 @@
    "sid": 1032674,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-verletzungssorgen-um-dhbkapitaen-golla-kurz-vor-heimwm-_arid,1032674.html",
    "title": "Verletzungssorgen um DHB-Kapitän Golla kurz vor Heim-WM",
-   "teaser": "",
-   "category": "",
+   "teaser": "Melsungen (dpa) - Erst der Wechselstreit, jetzt eine Verletzung: Keine vier Wochen vor dem WM-Auftakt muss Handball-Nationalmannschaftskapitän Johannes Golla pausieren. Die Dauer des ...",
+   "category": "Sport",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-19T19:50:54+00:00"
@@ -1014,7 +1094,7 @@
    "sid": 1032626,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-250-jahre-alte-zahnbuerste-gehoerte-sie-friedrich-dem-grossen-_arid,1032626.html",
    "title": "250 Jahre alte Zahnbürste: Gehörte sie Friedrich dem Großen?",
-   "teaser": "Wünsdorf/Zossen (dpa) - Der preußische König Friedrich II. liebte Süßes, das Flötenspiel und ernannte einen Hofzahnarzt. Unter seinem Schloss entdeckten Archäologen eine alte ...",
+   "teaser": "",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -1067,7 +1147,7 @@
    "teaser": "Vancouver (dpa) - Thomas Müller erweitert seine Trophäen-Sammlung. Der langjährige Münchner und Weltmeister von 2014 gewinnt mit den Vancouver Whitecaps die Meisterschaft in ...",
    "category": "Fußball",
    "plus": false,
-   "topic": "Sport/Fußball",
+   "topic": "Sport",
    "first_seen": "2026-12-19T05:16:33+00:00"
   },
   "1032613": {
@@ -1540,16 +1620,6 @@
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
-  "1032515": {
-   "sid": 1032515,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schweres-erdbeben-vor-japans-kueste-_arid,1032515.html",
-   "title": "Schweres Erdbeben vor Japans Küste",
-   "teaser": "Tokio (dpa) - Vor Japan kommt es immer wieder zu Beben. Das jüngste vor der zweitgrößten Insel Hokkaido ist mit einer vorläufig geschätzten Stärke von 7,2 besonders stark. Die Folgen ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-18T20:33:08+00:00"
-  },
   "1032514": {
    "sid": 1032514,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-frankreichs-schulden-erreichen-naechsten-rekordwert-_arid,1032514.html",
@@ -1730,16 +1800,6 @@
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-19T10:52:41+00:00"
   },
-  "1032486": {
-   "sid": 1032486,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-eu-verhandelt-mit-ukraine-jetzt-auch-ueber-landwirtschaft-_arid,1032486.html",
-   "title": "EU verhandelt mit Ukraine jetzt auch über Landwirtschaft",
-   "teaser": "Brüssel (dpa) - Die Ukraine hat auf dem Weg in die EU eine weitere wichtige Hürde genommen. Nun warten aber schwierige Gespräche vor allem über ein Thema. Moldau ist da ein einfacherer ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-18T20:33:08+00:00"
-  },
   "1032482": {
    "sid": 1032482,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-eustaaten-treffen-noch-keinen-beschluss-zu-verbrenneraus-_arid,1032482.html",
@@ -1768,16 +1828,6 @@
    "category": "1. Fußball Bundesliga",
    "plus": false,
    "topic": "Sport/Fußball",
-   "first_seen": "2026-12-18T20:33:08+00:00"
-  },
-  "1032479": {
-   "sid": 1032479,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-torfmosaikjungfer-ist-libelle-des-jahres-2027-_arid,1032479.html",
-   "title": "Torf-Mosaikjungfer ist Libelle des Jahres 2027",
-   "teaser": "Berlin (dpa) - Torf-Mosaikjungfern leben in Mooren. Doch der Zustand dieser Feuchtgebiete verschlechtert sich. Das hat unmittelbare Konsequenzen auf die Libellenart.",
-   "category": "Wissenschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
   "1032476": {
@@ -1954,7 +2004,7 @@
    "sid": 1032434,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-justin-timberlake-ich-wurde-missbraucht-_arid,1032434.html",
    "title": "Justin Timberlake: »Ich wurde missbraucht«",
-   "teaser": "",
+   "teaser": "New York (dpa) - Musikstar Justin Timberlake gibt in der Doku »Timberlake« Einblicke in schwierige Kapitel seines Lebens. In der dritten Folge geht es um seine Probleme mit ...",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -2140,6 +2190,16 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-18T08:53:47+00:00"
   },
+  "1032385": {
+   "sid": 1032385,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-die-tage-werden-wieder-laenger-zumindest-minimal-_arid,1032385.html",
+   "title": "Die Tage werden wieder länger – zumindest minimal",
+   "teaser": "",
+   "category": "Wissenschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-20T22:26:25+00:00"
+  },
   "1032383": {
    "sid": 1032383,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-weihnachten-bringt-den-groessten-supermond-des-jahres-_arid,1032383.html",
@@ -2149,16 +2209,6 @@
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-20T14:36:47+00:00"
-  },
-  "1032376": {
-   "sid": 1032376,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-blamage-nach-arroganter-ansage-dartswm-nun-ohne-price-_arid,1032376.html",
-   "title": "Blamage nach arroganter Ansage: Darts-WM nun ohne Price",
-   "teaser": "London (dpa) - Gerwyn Price klopft vor seinem ersten Spiel bei der Darts-WM große Sprüche - und kann nach einer sensationellen Pleite direkt die Heimreise antreten.",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-17T23:39:17+00:00"
   },
   "1032373": {
    "sid": 1032373,
@@ -2209,26 +2259,6 @@
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-17T23:39:17+00:00"
-  },
-  "1032365": {
-   "sid": 1032365,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-erstmal-zum-pinkeln-deutscher-neuling-bei-dartswm-raus-_arid,1032365.html",
-   "title": "»Erstmal zum Pinkeln«: Deutscher Neuling bei Darts-WM raus",
-   "teaser": "London (dpa) - Die deutsche Siegesserie in London ist beendet: Paul Krohne aus Münster verliert bei seinem Debüt bei der Darts-WM. Dabei hatte der Neuling stark begonnen.",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-17T23:39:17+00:00"
-  },
-  "1032364": {
-   "sid": 1032364,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-flensburgs-handballer-ziehen-souveraen-ins-final-four-ein-_arid,1032364.html",
-   "title": "Flensburgs Handballer ziehen souverän ins Final Four ein",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-17T19:59:44+00:00"
   },
   "1032362": {
    "sid": 1032362,
@@ -2530,16 +2560,6 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-17T15:24:15+00:00"
   },
-  "1032282": {
-   "sid": 1032282,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-fall-balogun-belgiens-verband-prueft-schritte-gegen-fifa-_arid,1032282.html",
-   "title": "Fall Balogun: Belgiens Verband prüft Schritte gegen FIFA",
-   "teaser": "Doha (dpa) - Folarin Balogun durfte trotz Rot im WM-Achtelfinale spielen. Der Fall um eine Einmischung von Donald Trump sorgt weiter für Aufsehen, die Folgen sind aber offen. Das ...",
-   "category": "Fußball",
-   "plus": false,
-   "topic": "Sport/Fußball",
-   "first_seen": "2026-12-17T19:59:44+00:00"
-  },
   "1032278": {
    "sid": 1032278,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-eu-verlangt-umbau-von-tiktok-19-milliarden-euro-strafe-_arid,1032278.html",
@@ -2754,7 +2774,7 @@
    "sid": 1032193,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-studie-frauen-und-maennerfussball-aehnlicher-als-gedacht-_arid,1032193.html",
    "title": "Studie: Frauen- und Männerfußball ähnlicher als gedacht",
-   "teaser": "",
+   "teaser": "Köln (dpa) - Tempo, Passspiel, Zusammenspiel: Viele vermuten klare taktische Unterschiede zwischen Frauen- und Männerfußball. Eine Untersuchung der Sporthochschule Köln kommt zu einem ...",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -2945,16 +2965,6 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-fitzeks-der-nachtzug-meistverkaufte-belletristik-_arid,1032093.html",
    "title": "Fitzeks »Der Nachtzug« meistverkaufte Belletristik",
    "teaser": "Frankfurt (dpa) - Sebastian Fitzek bringt seinen Psychothriller »Der Nachtzug« erst im Oktober heraus – und landet damit an der Spitze der Belletristik-Charts. Wie weit hat ...",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-16T12:53:59+00:00"
-  },
-  "1032075": {
-   "sid": 1032075,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-beschwerde-im-samplingstreit-um-kraftwerkbeat-unzulaessig-_arid,1032075.html",
-   "title": "Beschwerde im Sampling-Streit um Kraftwerk-Beat unzulässig",
-   "teaser": "Karlsruhe (dpa) - Seit fast 30 Jahren wandert der Streit um eine zwei Sekunden lange Tonfolge aus »Metall auf Metall« durch die Instanzen. Ist er nun beendet? Das höchste ...",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -3974,7 +3984,7 @@
    "sid": 1031210,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sternschnuppenstrom-der-geminiden-was-ist-zu-sehen-_arid,1031210.html",
    "title": "Sternschnuppenstrom der Geminiden - Was ist zu sehen?",
-   "teaser": "Bensheim (dpa) - Spektakel am Nachthimmel: Die Geminiden bringen bei klarer Sicht lange, helle Spuren am Nachthimmel. Doch wie wird das Wetter?",
+   "teaser": "",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -3988,16 +3998,6 @@
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
-   "first_seen": "2026-12-11T04:26:29+00:00"
-  },
-  "1031173": {
-   "sid": 1031173,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nobelpreise-in-stockholm-und-oslo-verliehen-_arid,1031173.html",
-   "title": "Nobelpreise in Stockholm und Oslo verliehen",
-   "teaser": "",
-   "category": "Wissenschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-11T04:26:29+00:00"
   }
  }
