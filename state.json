@@ -1,5 +1,45 @@
 {
  "items": {
+  "1032687": {
+   "sid": 1032687,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-tvexperte-traegt-aus-versehen-mantel-seiner-schwiegermutter-_arid,1032687.html",
+   "title": "TV-Experte trägt aus Versehen Mantel seiner Schwiegermutter",
+   "teaser": "Leverkusen (dpa) - »Das Ding ist aber ein bisschen eng«, dachte sich Patrick Helmes, als er vor seinem TV-Einsatz in sein Outfit schlüpfte. Erst später erfuhr der ...",
+   "category": "1. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-20T01:56:50+00:00"
+  },
+  "1032686": {
+   "sid": 1032686,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-weiter-verzoegerungen-im-zugverkehr-nach-toedlichem-iceunfall-_arid,1032686.html",
+   "title": "Weiter Verzögerungen im Zugverkehr nach tödlichem ICE-Unfall",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-20T01:56:50+00:00"
+  },
+  "1032685": {
+   "sid": 1032685,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht-_arid,1032685.html",
+   "title": "JD Vance auf konservativer Jugendkonferenz ausgebuht",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-20T01:56:50+00:00"
+  },
+  "1032684": {
+   "sid": 1032684,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-dieb-stiehlt-reporterin-waehrend-livesendung-das-handy-_arid,1032684.html",
+   "title": "Dieb stiehlt Reporterin während Live-Sendung das Handy",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-20T01:56:50+00:00"
+  },
   "1032682": {
    "sid": 1032682,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein-_arid,1032682.html",
@@ -114,10 +154,10 @@
    "sid": 1032669,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-spdpersonalpaket-geschnuert-bovenschulte-soll-vize-werden-_arid,1032669.html",
    "title": "SPD-Personalpaket geschnürt: Bovenschulte soll Vize werden",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berlin (dpa) - Nach der Entscheidung für Manuela Schwesig und Hubertus Heil als Doppelspitze sind nun auch sechs Stellvertreterinnen und Stellvertreter nominiert. Eine Position im ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-19T19:50:54+00:00"
   },
   "1032668": {
@@ -164,10 +204,10 @@
    "sid": 1032663,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schwelbrand-in-icebordbistro-sechs-verletzte-_arid,1032663.html",
    "title": "Schwelbrand in ICE-Bordbistro - sechs Verletzte",
-   "teaser": "",
-   "category": "",
+   "teaser": "Bielefeld (dpa) - Ein Kabelbrand im Bistro-Bereich lässt einen ICE mit 380 Fahrgästen auf freier Strecke stoppen. Sechs Menschen erleiden leichte Rauchgasvergiftungen.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-19T19:50:54+00:00"
   },
   "1032661": {
@@ -184,10 +224,10 @@
    "sid": 1032659,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-riesenpolizeiaufgebot-in-frankreich-wenige-demonstranten-_arid,1032659.html",
    "title": "Riesen-Polizeiaufgebot in Frankreich – Proteste kleiner",
-   "teaser": "",
-   "category": "",
+   "teaser": "Paris (dpa) - Mit 70.000 Polizisten sichert Frankreich angekündigte Proteste ab. Die Beteiligung blieb unter früheren Hochständen. Innenminister Nuñez spricht am Abend von 662 ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-19T15:55:10+00:00"
   },
   "1032658": {
@@ -234,10 +274,10 @@
    "sid": 1032653,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sachsenanhalt-aendert-belehrung-zur-verfassungstreue-_arid,1032653.html",
    "title": "Sachsen-Anhalt ändert Belehrung zur Verfassungstreue",
-   "teaser": "",
-   "category": "",
+   "teaser": "Magdeburg (dpa) - Die neue AfD-Landesregierung hat eine im November von der alten Koalition geänderte Belehrung zur Verfassungstreue rückgängig gemacht. Welche Vorgaben sich dadurch ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-19T15:55:10+00:00"
   },
   "1032651": {
@@ -354,10 +394,10 @@
    "sid": 1032632,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-in-koeln-gefluechteter-forensikhaeftling-bisher-nicht-gefasst-_arid,1032632.html",
    "title": "Geflüchteter Forensik-Häftling in Bonn gefasst",
-   "teaser": "",
-   "category": "",
+   "teaser": "Köln (dpa) - Bei einem begleiteten Freigang in der Kölner Innenstadt flüchtet ein verurteilter Sexualstraftäter. Nach intensiver Suche wird der Mann schließlich in Bonn gefasst.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-19T10:52:41+00:00"
   },
   "1032631": {
@@ -985,7 +1025,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/schoenau-am-koenigssee_artikel,-minus-459-grad-wurden-vor-genau-25-jahren-am-funtensee-registriert-dwd-erkennt-seine-eigenen-spitze-_arid,1032495.html",
    "title": "Minus 45,9 Grad wurden vor genau 25 Jahren am Funtensee registriert - DWD erkennt seine eigenen Spitzenwerte bis heute nicht an",
    "teaser": "",
-   "category": "",
+   "category": "Schönau am Königssee",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-19T05:16:33+00:00"
@@ -1227,7 +1267,7 @@
    "teaser": "",
    "category": "Ski-Alpin",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Sport/Wintersport",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
   "1032447": {
@@ -1600,26 +1640,6 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-18T08:53:47+00:00"
   },
-  "1032381": {
-   "sid": 1032381,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-toedlichen-schuessen-strafe-fuer-mangione-wird-verkuendet-_arid,1032381.html",
-   "title": "US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
-   "teaser": "New York (dpa) - Die Tötung eines Top-Managers erschütterte 2024 die USA. Viele feierten den Täter dennoch als Helden. Luigi Mangione zeigt Reue - verweist aber auch auf die Übermacht ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-18T08:53:47+00:00"
-  },
-  "1032377": {
-   "sid": 1032377,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren-_arid,1032377.html",
-   "title": "Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
-   "teaser": "Berlin (dpa) - Wenn Manuela Schwesig als SPD-Chefin auf Friedrich Merz treffen wird, dürfte es bald auch um die Rente gehen. Die designierte Parteivorsitzende schlägt schon jetzt ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-18T02:45:54+00:00"
-  },
   "1032376": {
    "sid": 1032376,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-blamage-nach-arroganter-ansage-dartswm-nun-ohne-price-_arid,1032376.html",
@@ -1628,16 +1648,6 @@
    "category": "Sport",
    "plus": false,
    "topic": "Sport",
-   "first_seen": "2026-12-17T23:39:17+00:00"
-  },
-  "1032374": {
-   "sid": 1032374,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-neue-massnahmen-gegen-menschenhandel-und-ausbeutung-_arid,1032374.html",
-   "title": "Neue Maßnahmen gegen Menschenhandel und Ausbeutung",
-   "teaser": "Berlin (dpa) - Opfer von Menschenhandel arbeiten nicht nur im Rotlichtmilieu, sondern auch in Nagelstudios und auf dem Bau. Darauf reagiert nun auch der Gesetzgeber.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-17T23:39:17+00:00"
   },
   "1032373": {
@@ -1678,26 +1688,6 @@
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-17T23:39:17+00:00"
-  },
-  "1032369": {
-   "sid": 1032369,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zwei-polizisten-von-auto-angefahren-fahrer-auf-flucht-_arid,1032369.html",
-   "title": "Polizisten von Auto angefahren - Suche nach Fahrer läuft",
-   "teaser": "Katzenelnbogen/Koblenz (dpa) - Als die zwei Polizisten an einer Tankstelle an den Wagen herantreten, gibt der Fahrer Gas und flüchtet. Die Beamten werden erfasst und schwer verletzt. ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-17T23:39:17+00:00"
-  },
-  "1032368": {
-   "sid": 1032368,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt-_arid,1032368.html",
-   "title": "Rumäniens Geheimdienst: Russische Sabotageversuche vereitelt",
-   "teaser": "Bukarest (dpa) - Rumäniens Geheimdienst meldet vereitelte russische Sabotageversuche an Militärstützpunkten, Waffenschmieden und Energieanlagen. Und er beschreibt Muster bei der ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-17T23:39:17+00:00"
   },
   "1032366": {
@@ -1877,7 +1867,7 @@
    "teaser": "Leipzig (dpa) - Zwei Reformanträge sind zurückgezogen, übrig bleibt der Kompromiss des DFB-Präsidiums. Was sieht das favorisierte Kompassmodell für die Regionalligen vor?",
    "category": "Fußball",
    "plus": false,
-   "topic": "Sport/Fußball",
+   "topic": "Sport",
    "first_seen": "2026-12-17T15:24:15+00:00"
   },
   "1032328": {
@@ -2700,16 +2690,6 @@
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-16T21:46:18+00:00"
   },
-  "1032109": {
-   "sid": 1032109,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gutekunst-geht-turnerbund-sucht-neuen-sportdirektor-_arid,1032109.html",
-   "title": "Gutekunst geht: Turner-Bund sucht neuen Sportdirektor",
-   "teaser": "Frankfurt/Main (dpa) - Mehr als fünf Jahre ist Thomas Gutekunst im Deutschen Turner-Bund für den Leistungssport verantwortlich. Nun verlässt der 44-Jährige den Verband.",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-16T21:46:18+00:00"
-  },
   "1032106": {
    "sid": 1032106,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-uszulassung-fuer-krebsbluttest-trotz-luecken-bei-erkennung-_arid,1032106.html",
@@ -2997,7 +2977,7 @@
    "teaser": "Ziemlich genau fünfeinhalb Jahre nach dem verheerenden Unwetter im Juli 2021 wird von 15. bis 17. Januar 2027 wieder ein Weltcup in der Lotto Bayern Eisarena stattfinden. Dafür sind ...",
    "category": "Regionalsport BGD",
    "plus": false,
-   "topic": "Sport/Sport aus der Region",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-16T12:53:59+00:00"
   },
   "1031939": {
@@ -3099,6 +3079,26 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-16T12:53:59+00:00"
+  },
+  "1031890": {
+   "sid": 1031890,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-excitysaenger-toni-krahl-hat-krebs-tour-abgesagt-_arid,1031890.html",
+   "title": "Ex-City-Sänger Toni Krahl hat Krebs - Tour abgesagt",
+   "teaser": "Berlin (dpa) - Seine Tour 2027 mit den KINX vom Prenzlauer Berg fällt aus. Toni Krahl muss sich mehreren Therapien unterziehen - und hat zugleich einen dringenden Appell an seine Fans.",
+   "category": "Boulevard",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-20T01:56:50+00:00"
+  },
+  "1031860": {
+   "sid": 1031860,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-abbastar-streitet-um-pacht-auf-koenigsinsel-_arid,1031860.html",
+   "title": "Abba-Star streitet um Pacht auf Königs-Insel",
+   "teaser": "Stockholm (dpa) - Abba-Legende Benny Andersson zerrt - quasi - den schwedischen König vor Gericht. Der Grund für den Streit: eine saftige Erhöhung seiner Grundstückspacht.",
+   "category": "Boulevard",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-20T01:56:50+00:00"
   },
   "1031849": {
    "sid": 1031849,
