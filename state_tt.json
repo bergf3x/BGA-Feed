@@ -1,5 +1,15 @@
 {
  "items": {
+  "1032736": {
+   "sid": 1032736,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-mit-ueber-zwei-promille-unterwegs-autofahrer-prallt-an-verkehrsschild-_arid,1032736.html",
+   "title": "Mit über zwei Promille unterwegs – Autofahrer prallt an Verkehrsschild",
+   "teaser": "Traunreut – Ein alkoholisierter Autofahrer ist in der Nacht zum Sonntag auf der Staatsstraße 2093 bei Stein an der Traun mit seinem Wagen an ein Verkehrsschild geprallt. Ein ...",
+   "category": "Traunreut",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-20T14:36:47+00:00"
+  },
   "1032711": {
    "sid": 1032711,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-messerbedrohungen-und-schlaegereien-grosseinsatz-der-polizei-am-traunsteiner-bahnhof-_arid,1032711.html",
@@ -120,6 +130,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-19T19:50:54+00:00"
   },
+  "1032545": {
+   "sid": 1032545,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-erste-hilfe-bei-braenden-und-verkehrsunfaellen-neuer-lehrgang-der-feuerwehren-_arid,1032545.html",
+   "title": "Erste Hilfe bei Bränden und Verkehrsunfällen: Neuer Lehrgang der Feuerwehren",
+   "teaser": "52 Feuerwehrleute haben in den vergangenen Wochen einen neuen Erste-Hilfe-Lehrgang des Kreisfeuerwehrverbands besucht, der speziell auf die Floriansjünger zugeschnitten ist. Der ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-20T14:36:47+00:00"
+  },
   "1032544": {
    "sid": 1032544,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-senioren-mit-schockanrufen-betrogen-sieben-jahre-gefaengnis-fuer-27jaehrigen-_arid,1032544.html",
@@ -140,6 +160,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-20T08:13:50+00:00"
   },
+  "1032542": {
+   "sid": 1032542,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-stall-fuer-120-kalbinnen-und-mehrere-pferde-gemeinderat-seeonseebruck-stimmt-privilegiertem-vorhaben-_arid,1032542.html",
+   "title": "Stall für 120 Kalbinnen und mehrere Pferde: Gemeinderat Seeon-Seebruck stimmt privilegiertem Vorhaben zu - Städtebauförderung war Thema",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-20T14:36:47+00:00"
+  },
   "1032541": {
    "sid": 1032541,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-bauantrag-unter-vorbehalt-zugestimmt-gemeinderat-chieming-macht-weg-frei-fuer-projekt-an-der-isinger-_arid,1032541.html",
@@ -149,6 +179,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-19T15:55:10+00:00"
+  },
+  "1032538": {
+   "sid": 1032538,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nachrichten-altenmarkt-an-der-alz_artikel,-auf-herbergssuche-beim-gauliedersingen-adventssingen-des-gauverbands-i-fuellt-die-klosterkirche-baumb-_arid,1032538.html",
+   "title": "Auf Herbergssuche beim Gauliedersingen: Adventssingen des Gauverbands I füllt die Klosterkirche Baumburg mit Zuhörern",
+   "teaser": "Die große Stifts- und Pfarrkirche St. Margareta Baumburg war genau der richtige Ort, um beim Gauliedersingen des Gauverbands I, in Form eines Adventssingens, die Mitwirkenden und ...",
+   "category": "Altenmarkt an der Alz",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032536": {
    "sid": 1032536,
@@ -304,8 +344,8 @@
    "sid": 1032338,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-kommunalwahl-als-besonderer-einschnitt-traunreuts-buergermeister-erinnert-in-jahresabschlussrede-an-v-_arid,1032338.html",
    "title": "Kommunalwahl als besonderer Einschnitt: Traunreuts Bürgermeister erinnert in Jahresabschlussrede an verschiedene Projekte",
-   "teaser": "Traunreut – Die Weihnachtssitzung des Traunreuter Stadtrats nutzte Bürgermeister Hans-Peter Dangschat, um zurückzublicken auf das, was gemeinsam bewegt wurde. Das Zitat von Erich ...",
-   "category": "\"Traunreuts Bürgermeister Hans-Peter Dangschat erinnert in seiner Jahresabschlussrede an verschiedene Projekte\"",
+   "teaser": "",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-18T08:53:47+00:00"
@@ -479,46 +519,6 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T15:24:15+00:00"
-  },
-  "1032126": {
-   "sid": 1032126,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/surberg_artikel,-surberger-gemeinderat-befuerwortete-bauvorhaben-30erzone-zum-kindergarten-in-lauter-_arid,1032126.html",
-   "title": "Surberger Gemeinderat befürwortete Bauvorhaben – 30er-Zone zum Kindergarten in Lauter",
-   "teaser": "",
-   "category": "Surberg",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-17T19:59:44+00:00"
-  },
-  "1032089": {
-   "sid": 1032089,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-tiefstehende-sonne-fuehrt-zu-verkehrsunfall-auf-der-b306-drei-leichtverletzte-in-inzell-_arid,1032089.html",
-   "title": "Tiefstehende Sonne führt zu zwei Unfällen – Drei Leichtverletzte in Inzell",
-   "teaser": "Inzell – Gleich zwei Verkehrsunfälle haben sich am 16. Dezember in Inzell ereignet. In beiden Fällen könnte die tiefstehende Sonne eine Rolle gespielt haben. Während beim ersten ...",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-16T12:53:59+00:00"
-  },
-  "1031948": {
-   "sid": 1031948,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-so-soll-das-gruen-in-der-stadt-dem-klimawandel-trotzen-stadtgaertnerei-setzt-auf-neue-baumarten-und-p-_arid,1031948.html",
-   "title": "So soll das Grün in der Stadt dem Klimawandel trotzen – Stadtgärtnerei setzt auf neue Baumarten und Pflanzmethoden",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-16T12:53:59+00:00"
-  },
-  "1031941": {
-   "sid": 1031941,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-ein-leben-am-seidenen-faden-marionettentheater-ruhpoldinger-fadenspiel-sucht-eine-feste-bleibe-_arid,1031941.html",
-   "title": "Ein Leben am seidenen Faden: Marionetten-Theater »Ruhpoldinger Fadenspiel« sucht eine feste Bleibe",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-16T21:46:18+00:00"
   },
   "1031924": {
    "sid": 1031924,

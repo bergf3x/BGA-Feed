@@ -1,5 +1,27 @@
 {
  "items": {
+  "4143921886": {
+   "sid": 4143921886,
+   "url": "https://salzburg.orf.at/stories/3384483/",
+   "title": "Navi lotste Autofahrer auf Langlaufloipe",
+   "teaser": "Ein Navigationsgerät dürfte einem Autofahrer in der Nacht auf Sonntag in Dienten (Pinzgau) zum Verhängnis geworden sein. Der Mann landete mit seinem Wagen auf einer Langlaufloipe beim Dientner Sattel.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-20T11:25:30+00:00",
+   "first_seen": "2026-12-20T11:25:30+00:00"
+  },
+  "122459497": {
+   "sid": 122459497,
+   "url": "https://salzburg.orf.at/stories/3384479/",
+   "title": "Neuer „EnergieKompass“ für gemeinsame Stromnutzung",
+   "teaser": "Wer in Salzburg den Strom mit anderen erzeugen oder nutzen will, kann ab sofort viel einfacher eine passende Energiegemeinschaft finden. Das Land hat seinen digitalen „EnergieKompass“ um eine neue Suchfunktion erweitert. Die Eingabe der eigenen Wohnadresse genügt.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-20T10:12:54+00:00",
+   "first_seen": "2026-12-20T10:12:54+00:00"
+  },
   "3461838166": {
    "sid": 3461838166,
    "url": "https://salzburg.orf.at/stories/3384461/",
@@ -14,7 +36,7 @@
   "2609448638": {
    "sid": 2609448638,
    "url": "https://salzburg.orf.at/stories/3384447/",
-   "title": "Gotik-Museum zeigt orientalische Krippenkunst",
+   "title": "Gotikmuseum zeigt orientalische Krippenkunst",
    "teaser": "Ein Stück Kulturgeschichte zwischen Abend- und Morgenland ist nun im Bergbau- und Gotikmuseum in Leogang (Pinzgau) zu erleben. Aus Holz, Keramik, Papier, Glas und Filz: Krippenfiguren gibt es in den unterschiedlichsten Formen und Materialien.",
    "category": "Kultur",
    "topic": "Region/Salzburg",
@@ -26,7 +48,7 @@
    "sid": 3879508172,
    "url": "https://salzburg.orf.at/stories/3384452/",
    "title": "Waldkauz hält Feuerwehrleute auf Trab",
-   "teaser": "Ein Waldkauz hat in der Nacht auf Samstag in Bergheim (Flachgau) einen Feuerwehreinsatz ausgelöst. Der Vogel hatte sich in die Lagerhalle einer Spedition im Ortsteil Siggerwiesen verirrt und die automatische Brandmeldeanlage ausgelöst.",
+   "teaser": "Ein Waldkauz hat in der Nacht auf Samstag in Bergheim (Flachgau) einen Feuerwehreinsatz ausgelöst. Der Vogel hatte sich in die Lagerhalle einer Spedition im Ortsteil Siggerwiesen verirrt und die automatische Brandmeldeanlage aktiviert.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -417,28 +439,6 @@
    "plus": false,
    "date": "2026-12-16T12:04:55+00:00",
    "first_seen": "2026-12-16T12:04:55+00:00"
-  },
-  "1133243670": {
-   "sid": 1133243670,
-   "url": "https://salzburg.orf.at/stories/3383919/",
-   "title": "60.000 Euro Schmuck weg: Haushaltshilfe freigesprochen",
-   "teaser": "Goldschmuck im Wert von mehr als 60.000 Euro ist verschwunden. Zwei Pensionistinnen beschuldigten ihre ehemalige Haushaltshilfe, die Familienersparnisse dreier Generationen gestohlen zu haben. Die Staatsanwaltschaft erhob Anklage gegen die 25-Jährige.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-16T11:11:07+00:00",
-   "first_seen": "2026-12-16T11:11:07+00:00"
-  },
-  "3327479680": {
-   "sid": 3327479680,
-   "url": "https://salzburg.orf.at/stories/3383926/",
-   "title": "Firmenpleiten deutlich zurückgegangen",
-   "teaser": "Weniger Firmenpleiten, dafür mehr Privatkonkurse- das sind die Eckpunkte der aktuellen Insolvenz-Statistik für das bisherige Jahr 2026. Die Zahlen hat der Kreditschutzverband von 1870 veröffentlicht. Die guten Nachrichten kommen dabei aus dem Unternehmensbereich. Salzburg schneidet da auch im Bundes",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-16T10:58:00+00:00",
-   "first_seen": "2026-12-16T10:58:00+00:00"
   }
  }
 }
