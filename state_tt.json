@@ -1,5 +1,15 @@
 {
  "items": {
+  "1032775": {
+   "sid": 1032775,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-rund-2000-zuschauer-erleben-krampusspektakel-im-waginger-kurpark-_arid,1032775.html",
+   "title": "Rund 2000 Zuschauer erleben Krampusspektakel im Waginger Kurpark",
+   "teaser": "Waging am See – Für einen Abend gehörte der Kurpark den Krampussen und anderen finsteren Gestalten. Mit furchteinflößenden Masken, schweren Glocken und zotteligen Fellgewändern zogen ...",
+   "category": "Waging am See",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-20T18:53:05+00:00"
+  },
   "1032736": {
    "sid": 1032736,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-mit-ueber-zwei-promille-unterwegs-autofahrer-prallt-an-verkehrsschild-_arid,1032736.html",
@@ -69,6 +79,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-19T10:52:41+00:00"
+  },
+  "1032557": {
+   "sid": 1032557,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-ein-abend-der-anerkennung-_arid,1032557.html",
+   "title": "Ein Abend der Anerkennung",
+   "teaser": "",
+   "category": "Übersee",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-20T18:53:05+00:00"
   },
   "1032554": {
    "sid": 1032554,
@@ -190,6 +210,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
+  "1032537": {
+   "sid": 1032537,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-kinder-sorgten-fuer-einen-klangvollen-abschluss-letzte-ausgabe-von-advent-auf-dem-marktplatz-in-grabe-_arid,1032537.html",
+   "title": "Kinder sorgten für einen klangvollen Abschluss: Letzte Ausgabe von »Advent auf dem Marktplatz« in Grabenstätt - Spenden für einen guten Zweck",
+   "teaser": "Grabenstätt – Zum vierten und letzten Mal in diesem Jahr lockte der »Advent auf dem Marktplatz« zahlreiche Besucher ins Ortszentrum und bescherte ihnen einen stimmungsvollen Ausklang ...",
+   "category": "Grabenstätt",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-20T18:53:05+00:00"
+  },
   "1032536": {
    "sid": 1032536,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-kuenftige-fassade-wurde-nach-kritik-umgestaltet-neue-plaene-zur-gestaltung-des-fossilgebaeudes-wurden-i-_arid,1032536.html",
@@ -230,6 +260,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-19T10:52:41+00:00"
   },
+  "1032520": {
+   "sid": 1032520,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-rund-130-perchten-bei-rauhnachtslauf-auf-dem-traunsteiner-christkindlmarkt-_arid,1032520.html",
+   "title": "Rund 130 Perchten bei Rauhnachtslauf auf dem Traunsteiner Christkindlmarkt",
+   "teaser": "Zwischen Weihnachten und dem Dreikönigstag liegen die Rauhnächte – die Zeit der Perchten. Bereits im Vorfeld versammelten sich die finsteren Gestalten zum vierten Traunsteiner ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-20T18:53:05+00:00"
+  },
   "1032432": {
    "sid": 1032432,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-rekordetat-mit-einem-volumen-von-108-millionen-euro-stadtrat-verabschiedete-haushalt-schulden-steig-_arid,1032432.html",
@@ -249,6 +289,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-17T19:59:44+00:00"
+  },
+  "1032356": {
+   "sid": 1032356,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-weihnachten-auf-spanisch-feliz-navidad-mit-ricardo-volkert-ensemble-in-der-klosterkirche-_arid,1032356.html",
+   "title": "Weihnachten auf Spanisch: »Feliz Navidad« mit Ricardo Volkert & Ensemble in der Klosterkirche",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-20T18:53:05+00:00"
   },
   "1032354": {
    "sid": 1032354,
@@ -479,46 +529,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-17T08:29:15+00:00"
-  },
-  "1032143": {
-   "sid": 1032143,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-mitgestalten-ist-ausdruecklich-erwuenscht-waginger-kinder-und-jugendhaus-beruecksichtigt-die-wuensche-d-_arid,1032143.html",
-   "title": "Mitgestalten ist ausdrücklich erwünscht – Waginger Kinder- und Jugendhaus berücksichtigt die Wünsche der Jugendlichen",
-   "teaser": "",
-   "category": "Waging am See",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-17T08:29:15+00:00"
-  },
-  "1032137": {
-   "sid": 1032137,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-neue-gebuehren-fuer-kita-in-erlstaett-_arid,1032137.html",
-   "title": "Neue Gebühren für Kita in Erlstätt",
-   "teaser": "",
-   "category": "Grabenstätt",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-17T08:29:15+00:00"
-  },
-  "1032135": {
-   "sid": 1032135,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-60-beleuchtete-krippen-saeumen-den-kripperlweg-in-uebersee-_arid,1032135.html",
-   "title": "60 beleuchtete Krippen säumen den Kripperlweg in Übersee",
-   "teaser": "Übersee – Der vierte Kripperlweg am Oberen Buchwald ist eröffnet. Gut 60 Krippen sind entlang des Wegs aufgestellt.",
-   "category": "Übersee",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-17T15:24:15+00:00"
-  },
-  "1032131": {
-   "sid": 1032131,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/bergen_artikel,-ein-jahr-voller-herausforderungen-buergermeister-blickte-im-gemeinderat-zurueck-_arid,1032131.html",
-   "title": "Ein Jahr voller Herausforderungen: Bürgermeister blickte im Gemeinderat zurück",
-   "teaser": "",
-   "category": "Bergen",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-17T15:24:15+00:00"
   },
   "1031924": {
    "sid": 1031924,
@@ -1377,16 +1387,6 @@
    "teaser": "",
    "category": "Kultur aus der Region",
    "plus": true,
-   "topic": "Kultur",
-   "first_seen": "2026-11-21T17:12:25+00:00"
-  },
-  "1023320": {
-   "sid": 1023320,
-   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-kurt-weill-ein-weltbuerger-der-musik-katharina-und-michael-gruber-brachten-seine-songs-in-die-villa-s-_arid,1023320.html",
-   "title": "Kurt Weill, ein Weltbürger der Musik: Katharina und Michael Gruber brachten seine Songs in die Villa Sawallisch",
-   "teaser": "Publikums-Begrüßungen können weit mehr sein als Pflichtübungen. Andreas Baumgartner, Hausherr in der Villa Sawallisch, formt die drei bis vier Minuten vor Beginn des Konzerts oft zu ...",
-   "category": "Kultur aus der Region",
-   "plus": false,
    "topic": "Kultur",
    "first_seen": "2026-11-21T17:12:25+00:00"
   }
