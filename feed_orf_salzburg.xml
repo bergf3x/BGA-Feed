@@ -5,7 +5,25 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:56:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:13:50 +0000</lastBuildDate>
+    <item>
+      <title>„Leerstandsabgabe“ steigt um zehn Prozent</title>
+      <link>https://salzburg.orf.at/stories/3384461/</link>
+      <guid isPermaLink="false">orf_salzburg-3461838166</guid>
+      <pubDate>Sun, 20 Dec 2026 07:37:56 +0000</pubDate>
+      <category>Politik Inland</category>
+      <topic>Region/Salzburg</topic>
+      <description>Mit dem Jahreswechsel passt Salzburgs Landespolitik die „Leerstands- und Zweitwohnsitzabgaben“ an – um rund zehn Prozent. Sie bleibt damit allerdings deutlich unter den Forderungen der Kommunisten im Landtag. Probleme bereitet Gemeinden nach wie vor die Ermittlung leerstehender Wohnungen.</description>
+    </item>
+    <item>
+      <title>Gotik-Museum zeigt orientalische Krippenkunst</title>
+      <link>https://salzburg.orf.at/stories/3384447/</link>
+      <guid isPermaLink="false">orf_salzburg-2609448638</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+      <category>Kultur</category>
+      <topic>Region/Salzburg</topic>
+      <description>Ein Stück Kulturgeschichte zwischen Abend- und Morgenland ist nun im Bergbau- und Gotikmuseum in Leogang (Pinzgau) zu erleben. Aus Holz, Keramik, Papier, Glas und Filz: Krippenfiguren gibt es in den unterschiedlichsten Formen und Materialien.</description>
+    </item>
     <item>
       <title>Waldkauz hält Feuerwehrleute auf Trab</title>
       <link>https://salzburg.orf.at/stories/3384452/</link>
@@ -347,24 +365,6 @@
       <category>Wirtschaft</category>
       <topic>Region/Salzburg</topic>
       <description>Weniger Firmenpleiten, dafür mehr Privatkonkurse- das sind die Eckpunkte der aktuellen Insolvenz-Statistik für das bisherige Jahr 2026. Die Zahlen hat der Kreditschutzverband von 1870 veröffentlicht. Die guten Nachrichten kommen dabei aus dem Unternehmensbereich. Salzburg schneidet da auch im Bundes</description>
-    </item>
-    <item>
-      <title>Seltene Wildbiene: Fotopreis geht nach Salzburg</title>
-      <link>https://salzburg.orf.at/stories/3383928/</link>
-      <guid isPermaLink="false">orf_salzburg-1490444814</guid>
-      <pubDate>Wed, 16 Dec 2026 10:51:11 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Der Salzburger Walter Wallner hat mit seinem Foto einer seltenen Pracht-Trauerbiene das „Wildbienenfoto des Jahres 2026“ gewonnen. Gleichzeitig gelang ihm damit der erste sichere Nachweis dieser Bienenart für das Bundesland Salzburg.</description>
-    </item>
-    <item>
-      <title>Papierbrände halten Feuerwehr auf Trab</title>
-      <link>https://salzburg.orf.at/stories/3383912/</link>
-      <guid isPermaLink="false">orf_salzburg-2692691165</guid>
-      <pubDate>Wed, 16 Dec 2026 09:40:35 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Zweimal musste die Feuerwehr Elsbethen (Flachgau) innerhalb von drei Tagen wegen brennenden Papiers ausrücken. Zuletzt stand am Dienstagfrüh ein Papiercontainer bei der Klausbachbrücke in Flammen. Bereits am Montag hatte wenige hundert Meter entfernt ein Papierhaufen gebrannt.</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,27 @@
 {
  "items": {
+  "3461838166": {
+   "sid": 3461838166,
+   "url": "https://salzburg.orf.at/stories/3384461/",
+   "title": "„Leerstandsabgabe“ steigt um zehn Prozent",
+   "teaser": "Mit dem Jahreswechsel passt Salzburgs Landespolitik die „Leerstands- und Zweitwohnsitzabgaben“ an – um rund zehn Prozent. Sie bleibt damit allerdings deutlich unter den Forderungen der Kommunisten im Landtag. Probleme bereitet Gemeinden nach wie vor die Ermittlung leerstehender Wohnungen.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-20T07:37:56+00:00",
+   "first_seen": "2026-12-20T07:37:56+00:00"
+  },
+  "2609448638": {
+   "sid": 2609448638,
+   "url": "https://salzburg.orf.at/stories/3384447/",
+   "title": "Gotik-Museum zeigt orientalische Krippenkunst",
+   "teaser": "Ein Stück Kulturgeschichte zwischen Abend- und Morgenland ist nun im Bergbau- und Gotikmuseum in Leogang (Pinzgau) zu erleben. Aus Holz, Keramik, Papier, Glas und Filz: Krippenfiguren gibt es in den unterschiedlichsten Formen und Materialien.",
+   "category": "Kultur",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-20T06:00:00+00:00",
+   "first_seen": "2026-12-20T06:00:00+00:00"
+  },
   "3879508172": {
    "sid": 3879508172,
    "url": "https://salzburg.orf.at/stories/3384452/",
@@ -417,28 +439,6 @@
    "plus": false,
    "date": "2026-12-16T10:58:00+00:00",
    "first_seen": "2026-12-16T10:58:00+00:00"
-  },
-  "1490444814": {
-   "sid": 1490444814,
-   "url": "https://salzburg.orf.at/stories/3383928/",
-   "title": "Seltene Wildbiene: Fotopreis geht nach Salzburg",
-   "teaser": "Der Salzburger Walter Wallner hat mit seinem Foto einer seltenen Pracht-Trauerbiene das „Wildbienenfoto des Jahres 2026“ gewonnen. Gleichzeitig gelang ihm damit der erste sichere Nachweis dieser Bienenart für das Bundesland Salzburg.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-16T10:51:11+00:00",
-   "first_seen": "2026-12-16T10:51:11+00:00"
-  },
-  "2692691165": {
-   "sid": 2692691165,
-   "url": "https://salzburg.orf.at/stories/3383912/",
-   "title": "Papierbrände halten Feuerwehr auf Trab",
-   "teaser": "Zweimal musste die Feuerwehr Elsbethen (Flachgau) innerhalb von drei Tagen wegen brennenden Papiers ausrücken. Zuletzt stand am Dienstagfrüh ein Papiercontainer bei der Klausbachbrücke in Flammen. Bereits am Montag hatte wenige hundert Meter entfernt ein Papierhaufen gebrannt.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-16T09:40:35+00:00",
-   "first_seen": "2026-12-16T09:40:35+00:00"
   }
  }
 }
