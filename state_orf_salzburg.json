@@ -1,5 +1,82 @@
 {
  "items": {
+  "62303415": {
+   "sid": 62303415,
+   "url": "https://salzburg.orf.at/stories/3384645/",
+   "title": "Preisabsprache bei Schulumbau: WKStA ermittelt",
+   "teaser": "Bei Handwerkerarbeiten an einer Schule in der Stadt Salzburg soll es mutmaßlich zu rechtswidrigen Preisabsprachen gekommen sein. Der Schaden soll 300.000 Euro betragen. Die Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) hat Ermittlungen in dem Fall eingeleitet.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-21T14:31:55+00:00",
+   "first_seen": "2026-12-21T14:31:55+00:00"
+  },
+  "1624490351": {
+   "sid": 1624490351,
+   "url": "https://salzburg.orf.at/stories/3384601/",
+   "title": "Nach Kritik: Stadt reduziert Metallpfosten für bessere Zufahrt",
+   "teaser": "Hunderte neue Metallpfosten an der Sinnhubstraße im Salzburger Stadtteil Leopoldskron sorgen für heftige Diskussionen. Die Stadt reagierte am Montag und entfernte jedes zweite der privsorischen Trennelemente.",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-21T13:07:20+00:00",
+   "first_seen": "2026-12-21T13:07:20+00:00"
+  },
+  "2848465232": {
+   "sid": 2848465232,
+   "url": "https://salzburg.orf.at/stories/3384619/",
+   "title": "Austria Salzburg hat neuen Trainer gefunden",
+   "teaser": "Gut eine Woche nach dem Rücktritt von Langzeit-Trainer Christian Schaider wird Austria Salzburg am Dienstag einen neuen Chefcoach präsentieren: Er heißt Atdhe Nuhiu, ist 37 Jahre alt und ehemaliger kosovarischer Teamspieler.",
+   "category": "Sport",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-21T12:25:46+00:00",
+   "first_seen": "2026-12-21T12:25:46+00:00"
+  },
+  "859089406": {
+   "sid": 859089406,
+   "url": "https://salzburg.orf.at/stories/3384586/",
+   "title": "Mehr Regionalzüge, Fernverkehr beeinträchtigt",
+   "teaser": "Der neue ÖBB-Fahrplan bringt ab Neujahr mehr Regionalverbindungen, aber auch monatelange Einschränkungen im Fernverkehr. Grund sind Bauarbeiten im Großen Deutschen Eck über Rosenheim und auf der Tauernbahn zwischen Schwarzach und Spittal an der Drau.",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-21T11:40:00+00:00",
+   "first_seen": "2026-12-21T11:40:00+00:00"
+  },
+  "1701711480": {
+   "sid": 1701711480,
+   "url": "https://salzburg.orf.at/stories/3384580/",
+   "title": "Tourismusförderungsfonds: KPÖ fordert Prüfung",
+   "teaser": "Nach den Tourismusverbänden nimmt die Salzburger KPÖ nun den Tourismusförderungsfonds des Landes ins Visier. Der Landesrechnungshof solle prüfen, wie der Fonds finanziert wird, wohin Millionenbeträge fließen, und wer über Vergaben entscheidet.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-21T11:30:00+00:00",
+   "first_seen": "2026-12-21T11:30:00+00:00"
+  },
+  "737014408": {
+   "sid": 737014408,
+   "url": "https://salzburg.orf.at/stories/3384597/",
+   "title": "Rauriser Literaturpreis an Janica Irina Madjar",
+   "teaser": "Die Schweizerin Janica Irina Madjar bekommt für ihren Debütroman „Den Berg auf der Zunge“ den mit 10.000 Euro dotierten Rauriser Literaturpreis 2027. Das gab Kulturlandesrätin Daniela Gutschi (ÖVP) am Montag bekannt. Das prämierte Buch beschäftigt sich auch mit dem alpinen Massentourismus.",
+   "category": "Kultur",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-21T10:42:18+00:00",
+   "first_seen": "2026-12-21T10:42:18+00:00"
+  },
+  "1155362993": {
+   "sid": 1155362993,
+   "url": "https://salzburg.orf.at/stories/3384563/",
+   "title": "Autos kollidieren auf schneeglatter Autobahn",
+   "teaser": "Auf der Tauernautobahn (A10) sind Sonntagabend im Lungau drei Autos auf schneeglatter Fahrbahn kollidiert. Eines begann zu rauchen. Die Feuerwehr Zederhaus rückte mit drei Einsatzfahrzeugen aus.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-21T08:47:31+00:00",
+   "first_seen": "2026-12-21T08:47:31+00:00"
+  },
   "3182840917": {
    "sid": 3182840917,
    "url": "https://salzburg.orf.at/stories/3384549/",
@@ -14,7 +91,7 @@
   "645560158": {
    "sid": 645560158,
    "url": "https://salzburg.orf.at/stories/3384537/",
-   "title": "Ferienwohnungen: Eigennutzung sorgt für Rechtsstreit",
+   "title": "Ferienwohnungen: Rechtsstreit über Eigennutzung",
    "teaser": "Der Kauf touristisch gewidmeter Ferienwohnungen hat für manche Eigentümer in Salzburg rechtliche Konsequenzen. In Kaprun (Pinzgau) muss ein Immobilienunternehmen eine verkaufte Wohnung zurücknehmen, weil die Käufer diese nicht selbst als Feriendomizil nutzen dürfen.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
@@ -362,83 +439,6 @@
    "plus": false,
    "date": "2026-12-18T07:15:00+00:00",
    "first_seen": "2026-12-18T07:15:00+00:00"
-  },
-  "3119247806": {
-   "sid": 3119247806,
-   "url": "https://salzburg.orf.at/stories/3384207/",
-   "title": "Bund lehnt Vignettenbefreiung bis Salzburg-Süd ab",
-   "teaser": "Die Tauernautobahn (A10) zwischen dem Knoten Salzburg (A1) und der Anschlussstelle Salzburg-Süd bleibt vignettenpflichtig. Das Verkehrsministerium lehnte die von Salzburg geforderte Befreiung ab. Auf der Westautobahn (A1) gilt zwischen der Staatsgrenze Walserberg und Salzburg-Nord bereits seit 2019 ",
-   "category": "Verkehr",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T05:30:00+00:00",
-   "first_seen": "2026-12-18T05:30:00+00:00"
-  },
-  "2832894526": {
-   "sid": 2832894526,
-   "url": "https://salzburg.orf.at/stories/3384127/",
-   "title": "Kehlsteinhaus: Zweites Verfahren gegen Verdächtigen",
-   "teaser": "Gegen den Verdächtigen im Fall des Kehlsteinhausbrands bei Berchtesgaden läuft ein weiteres Verfahren. Der 33-Jährige soll 2013 bei einem Krampuslauf einen Besucher schwer verletzt haben. Der Verdächtige ist weiter in der geschlossenen Abteilung eines psychiatrischen Krankenhauses untergebracht.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T05:00:00+00:00",
-   "first_seen": "2026-12-18T05:00:00+00:00"
-  },
-  "2346554172": {
-   "sid": 2346554172,
-   "url": "https://salzburg.orf.at/stories/3384205/",
-   "title": "Salzburgs Gemeinden geht das Geld aus",
-   "teaser": "Salzburgs Gemeinden gelten im Österreich-Vergleich als verhältnismäßig wohlhabend. Aber auch ihnen geht langsam das Geld aus. Sparen allein hilft nicht mehr, um die Gemeinde-Budgets langfristig in Ordnung zu halten. Und die leeren Kassen haben auch schon ganz konkrete Auswirkungen, nämlich bei den I",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-17T18:37:49+00:00",
-   "first_seen": "2026-12-17T18:37:49+00:00"
-  },
-  "588740880": {
-   "sid": 588740880,
-   "url": "https://salzburg.orf.at/stories/3384198/",
-   "title": "Suchaktion: Achtjähriges Mädchen unverletzt gefunden",
-   "teaser": "Eine großangelegte Suchaktion hat am Nachmittag in Koppl (Flachgau) für Aufsehen gesorgt. Ein achtjähriges Mädchen war nach der Schule nicht nach Hause gekommen. Nachdem auch Telefonate keine Klarheit über den Verbleib des Kindes gebracht hatten, wurde umgehend eine umfangreiche Suche eingeleitet.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-17T17:36:54+00:00",
-   "first_seen": "2026-12-17T17:36:54+00:00"
-  },
-  "2019542974": {
-   "sid": 2019542974,
-   "url": "https://salzburg.orf.at/stories/3384093/",
-   "title": "Salzburger Wirtschaft zeigt Zuversicht",
-   "teaser": "Salzburgs Unternehmen blicken laut einer Herbstumfrage der Wirtschaftskammer wieder etwas zuversichtlicher auf ihre Auftragslage. Trotzdem halten sich viele Betriebe bei Investitionen zurück, weil der Aufschwung fragil bleibt.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-17T16:15:00+00:00",
-   "first_seen": "2026-12-17T16:15:00+00:00"
-  },
-  "2603516555": {
-   "sid": 2603516555,
-   "url": "https://salzburg.orf.at/stories/3384135/",
-   "title": "Neuer Belvedere-Standort im Kostenrahmen",
-   "teaser": "Gut ein Jahr vor der geplanten Eröffnung einer Dependance des Belvederes in der Neuen Residenz in Salzburg haben die Verantwortlichen am Donnerstag Einblicke in den aktuellen Projektstand gegeben. Wie der Direktor des Salzburg Museums, Martin Hochleitner, sagte, sei der Rohbau nun fertiggestellt.",
-   "category": "Kultur",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-17T14:47:41+00:00",
-   "first_seen": "2026-12-17T14:47:41+00:00"
-  },
-  "2436182911": {
-   "sid": 2436182911,
-   "url": "https://salzburg.orf.at/stories/3384078/",
-   "title": "Corona-Infektionen im Pongau stark gestiegen",
-   "teaser": "Nirgendwo in Österreich sind die Coronawerte im Abwasser so stark binnen einer Woche angestiegen, wie im Bezirk St. Johann. Das meldet die Agentur für Gesundheit und Ernährungssicherheit (AGES). Sie lässt laufend Abwasserproben testen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-17T12:59:07+00:00",
-   "first_seen": "2026-12-17T12:59:07+00:00"
   }
  }
 }
