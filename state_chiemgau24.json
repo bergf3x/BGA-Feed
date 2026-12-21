@@ -1,9 +1,48 @@
 {
  "items": {
+  "3658394301": {
+   "sid": 3658394301,
+   "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/autofahrerin-ueberquert-bahnuebergang-in-traunstein-vor-den-augen-der-polizei-bei-rotlicht-94648244.html",
+   "title": "Autofahrerin überquert Bahnübergang in Traunstein bei Rotlicht – vor den Augen der Polizei",
+   "teaser": "Direkt vor der Polizei ist in Traunstein ein Auto bei Rot über einen Bahnübergang gefahren. Für die Fahrerin blieb das nicht ohne Folgen.",
+   "category": "",
+   "topic": "Region/Polizeimeldungen",
+   "plus": false,
+   "date": "2026-12-21T05:27:04+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-21T05:27:04+00:00"
+  },
+  "1817819672": {
+   "sid": 1817819672,
+   "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/teisendorf-ort45305/teisendorf-zustimmung-zu-fuenf-bauvorhaben-im-ausschuss-94645231.html",
+   "title": "Bauturbo macht es möglich: Teisendorf lässt Ausnahmen zu – Neue Brücke über die Ache geplant",
+   "teaser": "Der Bau- und Umweltausschuss in Teisendorf hat fünf Bauvorhaben auf den Weg gebracht. Neben einer neuen Zufahrtsbrücke im Achthal machte das Gremium bei zwei Projekten durch den Bauturbo Ausnahmen vom Planungsrecht möglich.",
+   "category": "",
+   "topic": "Region/Rupertiwinkel",
+   "plus": true,
+   "date": "2026-12-21T04:30:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-21T04:30:00+00:00"
+  },
+  "4111235676": {
+   "sid": 4111235676,
+   "url": "https://www.chiemgau24.de/chiemgau/traunstein/siegsdorf-ort45020/athletes-for-ukraine-siegsdorf-500-weihnachtspaeckchen-fuer-die-ukraine-94640357.html",
+   "title": "„Wir lassen Kiew nicht im Stich“: 5.500 Päckchen für Kinder – und Bombenalarm beim Ausladen",
+   "teaser": "Tausende Kinder in der Ukraine haben durch „Athletes for Ukraine“ Geschenke bekommen. Auf der Fahrt für den Verein des Siegsdorfers Jens Steinigen erlebten die Helfer aber nicht nur große Dankbarkeit, sondern auch etliche Hürden und gefährliche Momente.",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": true,
+   "date": "2026-12-21T04:20:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-21T04:20:00+00:00"
+  },
   "498175397": {
    "sid": 498175397,
    "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/anger-ort478588/anger-baeko-nach-betrugsfall-wieder-in-der-gewinnzone-94645441.html",
-   "title": "„Jahr des Schreckens“: Reichenhaller BÄKO arbeitet Millionenbetrug und Wirtschaftskrimi auf",
+   "title": "„Jahr des Schreckens“: Reichenhaller Bäcker arbeiten Millionenbetrug und Wirtschaftskrimi auf",
    "teaser": "Die Bäcker-Genossenschaft BÄKO hat bei ihrer Generalversammlung in Anger eine positive Bilanz für 2025 vorgelegt. Nach dem schweren Betrugsfall kehrt langsam wieder Ruhe ein, doch die Aufarbeitung läuft weiter. Der entstandene Vermögensschaden inklusive Rechtskosten beläuft sich indes auf über eine ",
    "category": "",
    "topic": "Region/Rupertiwinkel",
@@ -2054,19 +2093,6 @@
    "pc": 2,
    "first_seen": "2026-12-04T10:11:00+00:00"
   },
-  "1997917065": {
-   "sid": 1997917065,
-   "url": "https://www.chiemgau24.de/chiemgau/traunstein/nussdorf-im-chiemgau-ort478541/nussdorf-im-chiemgau-fuenf-feuerwehren-bei-kamin-einsatz-alarmiert-94622502.html",
-   "title": "Dichter Rauch im Dachboden ruft fünf Feuerwehren in Nußdorf im Chiemgau auf den Plan",
-   "teaser": "Funken aus einem Kamin und dichter Rauch im Dachboden eines ehemaligen Bauernhofs haben am Donnerstagnachmittag einen Großeinsatz ausgelöst. Rund 40 Einsatzkräfte aus fünf Feuerwehren rückten in die Waldhofstraße aus.",
-   "category": "",
-   "topic": "Region/Traunstein",
-   "plus": false,
-   "date": "2026-12-04T10:05:23+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-04T10:05:23+00:00"
-  },
   "1698615568": {
    "sid": 1698615568,
    "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/fahrgast-beleidigt-busfahrer-auf-dem-weg-nach-traunstein-und-sein-zertruemmert-handy-94621133.html",
@@ -2457,19 +2483,6 @@
    "pc": 2,
    "first_seen": "2026-11-25T16:47:27+00:00"
   },
-  "4200123584": {
-   "sid": 4200123584,
-   "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/ainring-ort46431/ainring-neue-details-zur-gewalttat-um-toten-mann-65-mitterfelden-94605924.html",
-   "title": "War es Heimtücke? Gewalttat um toten Mann (†65) in Ainring sorgt für „große Bestürzung“",
-   "teaser": "Ein mutmaßliches Gewaltverbrechen in Ainring beschäftigt die Behörden: Ein 65-jähriger Mann wurde am Sonntagmittag (22. November) mit tödlichen Verletzungen aufgefunden. Seine Ehefrau steht jetzt unter Mordverdacht. Auf Nachfrage gibt die Polizei neue Details bekannt.",
-   "category": "",
-   "topic": "Region/Rupertiwinkel",
-   "plus": true,
-   "date": "2026-11-24T16:09:00+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-11-24T16:09:00+00:00"
-  },
   "1487553942": {
    "sid": 1487553942,
    "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/traunstein-fahrer-25-verfolgt-seniorin-80-nach-unfall-94606013.html",
@@ -2521,19 +2534,6 @@
    "sec": "/chiemgau/",
    "pc": 2,
    "first_seen": "2026-11-24T04:23:00+00:00"
-  },
-  "1161333298": {
-   "sid": 1161333298,
-   "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/vandalismus-in-traunstein-unbekannte-zerstoeren-schranken-94604014.html",
-   "title": "Zerstörungswut am Wochenende: Täter demolieren Schranken und Zaun in Traunstein",
-   "teaser": "Ärgerlicher Fall von Vandalismus im Stadtgebiet: Unbekannte Täter haben in der Scheibenstraße in Traunstein zwei Durchfahrtsschranken massiv umgebogen und zerstört.",
-   "category": "",
-   "topic": "Region/Polizeimeldungen",
-   "plus": false,
-   "date": "2026-11-23T14:45:00+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-11-23T14:45:00+00:00"
   },
   "2066002859": {
    "sid": 2066002859,
