@@ -5,7 +5,7 @@
     <link>https://www.br.de/nachrichten/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:26:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:34:41 +0000</lastBuildDate>
     <item>
       <title>Hockey-Weltmeister zur Mannschaft des Jahres gewählt</title>
       <link>https://www.br.de/nachrichten/sport/hockey-weltmeister-zur-mannschaft-des-jahres-gewaehlt,VeLxK01</link>
@@ -50,6 +50,15 @@
       <category>Deutschland &amp; Welt</category>
       <topic>Nachrichten/Deutschland &amp; Welt</topic>
       <description>Privatadressen, Geburtsdaten und Tausende E-Mail-Adressen: Hacker haben im Schweizer Kanton Wallis sensible Daten von Staatsbediensteten erbeutet und Berichten zufolge im Internet veröffentlicht. Betroffen sind unter anderem Polizei und Justiz.</description>
+    </item>
+    <item>
+      <title>Wintersport-Ticker: DSV-Adler bei Tournee-Test abgeschlagen</title>
+      <link>https://www.br.de/nachrichten/sport/wintersport-live-ticker-alle-news-vom-14-bis-20-dezember,VdlbgO9</link>
+      <guid isPermaLink="false">br24-1489025476</guid>
+      <pubDate>Sun, 20 Dec 2026 16:48:01 +0000</pubDate>
+      <category>Sport</category>
+      <topic>Sport</topic>
+      <description>Die deutschen Skispringer um Philipp Raimund (SC Oberstdorf) suchen weiter ihre Form. Die deutschen Riesenslalom-Männer bleiben zwar in Hochform, müssen aber im zweiten Durchgang einen Rückschlag verdauen. Alle News aus dem Wintersport im Ticker.</description>
     </item>
     <item>
       <title>Cold Case Kaspar Hauser: Neue Erkenntnisse in einer Doku</title>
@@ -1697,15 +1706,6 @@
       <category>Wissen</category>
       <topic>Nachrichten/Wissenschaft</topic>
       <description>Derzeit schnieft und hustet gefühlt jeder. Doch wie hoch ist die Virusaktivität von SARS-CoV-2, RSV und Influenza derzeit in Bayern? Was das Abwassermonitoring dazu zeigt, wer sich besonders häufig infiziert und ob eine Impfung noch sinnvoll ist.</description>
-    </item>
-    <item>
-      <title>IIHF-Boss Reindl über Russland-Streit: "Wir versuchen alles"</title>
-      <link>https://www.br.de/nachrichten/sport/russland-streit-bei-der-eishockey-wm-iihf-praesident-franz-reindl-erklaert-die-verzwickte-lage,VdlEvdS</link>
-      <guid isPermaLink="false">br24-3811728135</guid>
-      <pubDate>Mon, 14 Dec 2026 15:15:58 +0000</pubDate>
-      <category>Sport</category>
-      <topic>Sport</topic>
-      <description>Darf Russland bei der Eishockey-WM 2027 in Deutschland antreten? Boykottdrohungen, ein CAS-Urteil und mögliche EU-Sanktionen setzen den Weltverband unter Druck. Präsident Franz Reindl erklärt im BR das Dilemma und die komplexe Situation.</description>
     </item>
     <item>
       <title>Auch nach Bentele-Streit: VdK Bayern bleibt im Aufwind</title>

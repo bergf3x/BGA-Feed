@@ -1,5 +1,15 @@
 {
  "items": {
+  "1032814": {
+   "sid": 1032814,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-wuenscht-parteikollegen-auf-den-trump-friedhof-_arid,1032814.html",
+   "title": "Trump wünscht Parteikollegen auf den »TRUMP FRIEDHOF«",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-21T01:34:41+00:00"
+  },
   "1032812": {
    "sid": 1032812,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-starshiptestflug-abgesagt-problem-am-boden-_arid,1032812.html",
@@ -57,7 +67,7 @@
    "teaser": "Halle (Saale) (dpa) - Box-Talent Arminius Rolle ist gerade einmal 16 Jahre alt und jetzt auch der jüngste Titelträger in der WBA-Geschichte. Dabei drückt der Berliner noch die ...",
    "category": "Sport",
    "plus": false,
-   "topic": "Sport",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-20T22:26:25+00:00"
   },
   "1032803": {
@@ -67,7 +77,7 @@
    "teaser": "Kattowitz (dpa) - Desaströse 30 Minuten kosten Deutschlands Handballerinnen gegen Frankreich den historischen Gold-Coup – und drei Direkttickets. Silber ist dennoch ihr größter ...",
    "category": "Sport",
    "plus": false,
-   "topic": "Sport",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-20T18:53:05+00:00"
   },
   "1032802": {
@@ -107,7 +117,7 @@
    "teaser": "Hannover (dpa) - Der SC Magdeburg wird beim Sieg in Hannover enorm gefordert. Auch wenn der Meister sich zwischenzeitlich einen Vier-Tore-Vorsprung erspielt, bleibt es bis in die ...",
    "category": "Sport",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Sport",
    "first_seen": "2026-12-20T18:53:05+00:00"
   },
   "1032797": {
@@ -167,7 +177,7 @@
    "teaser": "Bochum (dpa) - Der jüngste Kampf des deutschen Box-Stars Agit Kabayel vor einer Riesenkulisse scheint international das Interesse an ihm gesteigert zu haben. Auch beim Promoter des ...",
    "category": "Sport",
    "plus": false,
-   "topic": "Sport",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032777": {
@@ -214,10 +224,10 @@
    "sid": 1032761,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen-_arid,1032761.html",
    "title": "Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-   "teaser": "Berlin (dpa) - In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der ...",
-   "category": "Wirtschaft",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032759": {
@@ -234,10 +244,10 @@
    "sid": 1032758,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trauer-und-gedenken-nach-toedlichem-iceunfall-bei-potsdam-_arid,1032758.html",
    "title": "Trauer und Gedenken nach tödlichem ICE-Unfall",
-   "teaser": "",
-   "category": "",
+   "teaser": "Potsdam (dpa) - In der Nacht zu Samstag kommt es bei Potsdam zu einem schweren ICE-Unfall mit einem Auto. Zwei Menschen sterben. Der Vorfall sorgt für tiefe Betroffenheit.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032757": {
@@ -457,7 +467,7 @@
    "teaser": "Milwaukee (dpa) - Die Milwaukee Bucks befinden sich im Umbruch und sind aktuell Schlusslicht im Osten der NBA. Nun kassieren sie eine empfindliche Strafe. Mit einem Spieler umgingen ...",
    "category": "Sport",
    "plus": false,
-   "topic": "Sport",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-20T08:13:50+00:00"
   },
   "1032713": {
@@ -564,10 +574,10 @@
    "sid": 1032701,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-_arid,1032701.html",
    "title": "Tesla plant Tausende neue Mitarbeiter für Werksausbau",
-   "teaser": "Grünheide (dpa) - 20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der »Gigafactory« mit Vorbereitungen zum Ausbau der Cybercab-Produktion ...",
-   "category": "Wirtschaft",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-20T08:13:50+00:00"
   },
   "1032700": {
@@ -605,9 +615,9 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-teure-tickets-weniger-ziele-fliegen-wird-2027-schwieriger-_arid,1032696.html",
    "title": "Teure Tickets, weniger Ziele: Fliegen wird 2027 schwieriger",
    "teaser": "",
-   "category": "Wirtschaft",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-20T08:13:50+00:00"
   },
   "1032695": {
@@ -1580,16 +1590,6 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
-  "1032521": {
-   "sid": 1032521,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bundesrat-erstmals-mit-der-afd-gesetzgebung-am-fliessband-_arid,1032521.html",
-   "title": "Bundesrat erstmals mit der AfD - Gesetzgebung am Fließband",
-   "teaser": "Berlin (dpa) - Erstmals sitzt eine AfD-Landesregierung im Bundesrat. Das sorgt für viel Aufsehen. Auch weil über ein mögliches AfD-Verbotsverfahren debattiert wird. Daneben segnen die ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-18T20:33:08+00:00"
-  },
   "1032520": {
    "sid": 1032520,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rund-130-perchten-bei-rauhnachtslauf-auf-dem-traunsteiner-christkindlmarkt-_arid,1032520.html",
@@ -1674,8 +1674,8 @@
    "sid": 1032505,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/schoenau-am-koenigssee_artikel,-anton-lenz-neuer-vorstand-bei-den-weihnachtsschuetzen-koenigssee-_arid,1032505.html",
    "title": "Anton Lenz neuer Vorstand bei den Weihnachtsschützen Königssee",
-   "teaser": "",
-   "category": "",
+   "teaser": "Schönau am Königssee – Anton Lenz wurde auf der Generalversammlung des Weihnachtsschützenvereins Königssee zum neuen 1. Vorstand gewählt. Michael Brandner übernimmt künftig das Amt des ...",
+   "category": "Schönau am Königssee",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-20T08:13:50+00:00"
@@ -1683,9 +1683,9 @@
   "1032504": {
    "sid": 1032504,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-ersetzt-egoismus-die-soziale-kompetenz-klare-worte-auf-der-weihnachtsfeier-beim-vdkortsverband-berc-_arid,1032504.html",
-   "title": "Ersetzt Egoismus die soziale Kompetenz? – Klare Worte auf der Weihnachtsfeier beim VdK-Ortsverband Berchtesgaden",
+   "title": "Ersetzt Egoismus die soziale Kompetenz? – Klare Worte auf der Weihnachtsfeier beim VdK-Ortsverband Berchtesgaden",
    "teaser": "",
-   "category": "",
+   "category": "Bischofswiesen",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-20T18:53:05+00:00"
@@ -1693,9 +1693,9 @@
   "1032503": {
    "sid": 1032503,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-hart-in-der-sache-fair-im-umgang-weihnachtsansprache-von-buergermeister-alexander-resch-im-marktgemei-_arid,1032503.html",
-   "title": "Hart in der Sache, fair im Umgang: Weihnachtsansprache von Bürgermeister Alexander Resch im Marktgemeinderat Berchtesgaden",
+   "title": "Hart in der Sache, fair im Umgang: Weihnachtsansprache von Bürgermeister Alexander Resch im Marktgemeinderat Berchtesgaden",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgadener Land",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-19T19:50:54+00:00"
@@ -1714,8 +1714,8 @@
    "sid": 1032501,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-advent-zeit-der-besinnung-des-dankes-und-der-vorfreude-_arid,1032501.html",
    "title": "Advent: Zeit der Besinnung, des Dankes und der Vorfreude",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berchtesgadener Land – Schon zur Tradition geworden ist die vorweihnachtliche Feier des Kneipp-Vereins Berchtesgadener Land im festlich geschmückten Europasaal des Brauereigasthofes ...",
+   "category": "\"Adventsfeier des Kneipp-Vereins Berchtesgadener Land mit berührender Ansprache von Vorsitzendem Heinz Becker\"",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-19T15:55:10+00:00"
@@ -1724,8 +1724,8 @@
    "sid": 1032499,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-traditionelle-weihnachtsvisite-schenkt-patienten-freude-zuversicht-und-persoenliche-begegnungen-_arid,1032499.html",
    "title": "Traditionelle Weihnachtsvisite schenkt Patienten Freude, Zuversicht und persönliche Begegnungen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berchtesgaden – Weihnachten ist eine Zeit der Besinnung, der Begegnung und des Miteinanders. Für Menschen, die diese besonderen Tage im Krankenhaus verbringen müssen, ist die ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-20T18:53:05+00:00"
@@ -1765,7 +1765,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/schoenau-am-koenigssee_artikel,-minus-459-grad-wurden-vor-genau-25-jahren-am-funtensee-registriert-dwd-erkennt-seine-eigenen-spitze-_arid,1032495.html",
    "title": "Minus 45,9 Grad wurden vor genau 25 Jahren am Funtensee registriert - DWD erkennt seine eigenen Spitzenwerte bis heute nicht an",
    "teaser": "",
-   "category": "",
+   "category": "Schönau am Königssee",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-19T05:16:33+00:00"
@@ -2260,6 +2260,16 @@
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-17T23:39:17+00:00"
   },
+  "1032364": {
+   "sid": 1032364,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-flensburgs-handballer-ziehen-souveraen-ins-final-four-ein-_arid,1032364.html",
+   "title": "Flensburgs Handballer ziehen souverän ins Final Four ein",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-21T01:34:41+00:00"
+  },
   "1032362": {
    "sid": 1032362,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-fachmagazin-ki-in-der-mathematik-ist-durchbruch-des-jahres-_arid,1032362.html",
@@ -2587,7 +2597,7 @@
    "teaser": "",
    "category": "Kultur aus der Region",
    "plus": true,
-   "topic": "Kultur",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-19T19:50:54+00:00"
   },
   "1032261": {
@@ -2800,16 +2810,6 @@
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-16T21:46:18+00:00"
   },
-  "1032162": {
-   "sid": 1032162,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-berichte-sex-pistols-unterbrechen-tour-wegen-krankheit-_arid,1032162.html",
-   "title": "Berichte: Sex Pistols unterbrechen Tour wegen Krankheit",
-   "teaser": "Portsmouth (dpa) - Schock für die Fans der Sex Pistols: Kurz vor einem geplanten Konzert sagt die Band die Show laut Medienberichten ab. Der Grund: Ein Bandmitglied muss eilig ins ...",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-16T21:46:18+00:00"
-  },
   "1032156": {
    "sid": 1032156,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-handelsminister-lutnick-wird-im-ussenat-zu-nvidia-befragt-_arid,1032156.html",
@@ -2958,16 +2958,6 @@
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
-   "first_seen": "2026-12-16T12:53:59+00:00"
-  },
-  "1032093": {
-   "sid": 1032093,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-fitzeks-der-nachtzug-meistverkaufte-belletristik-_arid,1032093.html",
-   "title": "Fitzeks »Der Nachtzug« meistverkaufte Belletristik",
-   "teaser": "Frankfurt (dpa) - Sebastian Fitzek bringt seinen Psychothriller »Der Nachtzug« erst im Oktober heraus – und landet damit an der Spitze der Belletristik-Charts. Wie weit hat ...",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-16T12:53:59+00:00"
   },
   "1032058": {
@@ -3999,6 +3989,16 @@
    "plus": false,
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-11T04:26:29+00:00"
+  },
+  "1031065": {
+   "sid": 1031065,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-das-leben-auf-der-schokoladenseitn-_arid,1031065.html",
+   "title": "Das Leben auf der »Schokoladenseit'n«",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-21T01:34:41+00:00"
   }
  }
 }
