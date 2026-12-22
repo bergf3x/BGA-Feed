@@ -1,10 +1,65 @@
 {
  "items": {
+  "2987406006": {
+   "sid": 2987406006,
+   "url": "https://salzburg.orf.at/stories/3384785/",
+   "title": "SVV: Gfrerer bleibt Geschäftsführer",
+   "teaser": "Johannes Gfrerer bleibt auch ab Februar 2027 Geschäftsführer des Salzburger Verkehrsverbunds (SVV). Wie das Land Salzburg am Dienstag mitteilte, hat sich eine Kommission einstimmig für die Wiederbestellung des 55-Jährigen entschieden. Vier von insgesamt 18 BewerberInnen wurden zum Hearing geladen.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-22T14:45:00+00:00",
+   "first_seen": "2026-12-22T14:45:00+00:00"
+  },
+  "2298397543": {
+   "sid": 2298397543,
+   "url": "https://salzburg.orf.at/stories/3384757/",
+   "title": "Kehlsteinhaus: Wiederaufbau beschlossen",
+   "teaser": "Knapp zwei Monate nach dem gelegten Großbrand des Kehlsteinhauses im benachbarten Berchtesgaden (Bayern) hat die Bayerische Staatsregierung den Wiederaufbau des ehemaligen Nazi-Repräsentationsgebäudes am Obersalzberg beschlossen. Bauträger ist der Zweckverband Bergerlebnis Berchtesgaden, die Arbeite",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-22T13:30:00+00:00",
+   "first_seen": "2026-12-22T13:30:00+00:00"
+  },
+  "3923579110": {
+   "sid": 3923579110,
+   "url": "https://salzburg.orf.at/stories/3384723/",
+   "title": "Section Control gegen Staus auf A10",
+   "teaser": "Auf der Tauernautobahn (A10) zwischen Salzburg Süd und Golling (Tennengau) wird eine Section Control installiert. Dazu kommen zusätzliche Radarblitzer. Sie sind Teil des neuen „Transitmanagements“, mit dem Autobahnbetreiber ASFINAG den Urlaubsverkehr besser steuern will.",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-22T12:30:00+00:00",
+   "first_seen": "2026-12-22T12:30:00+00:00"
+  },
+  "3735315681": {
+   "sid": 3735315681,
+   "url": "https://salzburg.orf.at/stories/3384751/",
+   "title": "Streit am Badeplatz eskaliert: Freispruch",
+   "teaser": "Monate nach Ende der Badesaison musste sich vor dem Landesgericht Salzburg am Dienstag ein Niederösterreicher verantworten. Der Erwachsene soll laut Anklage zwei badende Kinder am Wolfgangsee attackiert haben, die ihn und seine Gattin durch Sprünge ins Wasser behindert haben sollen. Das Gericht sah ",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-22T12:00:00+00:00",
+   "first_seen": "2026-12-22T12:00:00+00:00"
+  },
+  "3138046930": {
+   "sid": 3138046930,
+   "url": "https://salzburg.orf.at/stories/3384745/",
+   "title": "Betrug mit Prominenten und Anzahlung",
+   "teaser": "Aus den Medien bekannte Österreicher, die angeblich für besonders lukrative Online-Anlageformen werben und 250 Euro Anzahlung, die zu leisten sind. – Bei dieser Kombination sollten unbedingt Alarmglocken schrillen, betont die Salzburger Polizei am Dienstag. Ein 77-Jähriger aus Neumarkt (Flachgau) ha",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-22T11:35:09+00:00",
+   "first_seen": "2026-12-22T11:35:09+00:00"
+  },
   "1981402017": {
    "sid": 1981402017,
    "url": "https://salzburg.orf.at/stories/3384690/",
    "title": "Lienbacher-Prozess mit Diversion beendet",
-   "teaser": "Das Landesgericht hat das Strafverfahren gegen Ex-Landwirtschaftskammerdirektor Nikolaus Lienbacher mit einer Diversion vorläufig beendet. Es ging um Untreue. Er soll einer Mitarbeiterin eigenmächtig das Gehalt erhöht haben. Die Staatsanwaltschaft legte Beschwerde gegen die Diversion ein.",
+   "teaser": "Das Landesgericht Salzburg hat das Strafverfahren gegen Ex-Landwirtschaftskammerdirektor Nikolaus Lienbacher mit einer Diversion vorläufig beendet. Es ging um Untreue. Er soll einer Mitarbeiterin eigenmächtig das Gehalt erhöht haben. Die Staatsanwaltschaft legte Beschwerde gegen die Diversion ein.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -15,7 +70,7 @@
    "sid": 1666651393,
    "url": "https://salzburg.orf.at/stories/3384621/",
    "title": "Festspiele: Hearing für neue kaufmännische Leitung",
-   "teaser": "Am Dienstag findet das Hearing für die kaufmännische Direktion der Salzburger Festspiele für die kommenden fünf Jahre statt. Offenbar wurden fünf Frauen und Männer zum Hearing eingeladen, darunter auch der amtierende kaufmännische Leiter, Lukas Crepaz. Ihm werden auch die besten Chancen zugeschriebe",
+   "teaser": "Am Dienstag findet das Hearing für die kaufmännische Direktion der Salzburger Festspiele für die kommenden fünf Jahre statt. Vier Frauen und Männer wurden dazu eingeladen, darunter auch der amtierende kaufmännische Leiter Lukas Crepaz. Ihm werden auch die besten Chancen zugeschrieben.",
    "category": "Kultur",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -384,61 +439,6 @@
    "plus": false,
    "date": "2026-12-18T17:26:01+00:00",
    "first_seen": "2026-12-18T17:26:01+00:00"
-  },
-  "127685680": {
-   "sid": 127685680,
-   "url": "https://salzburg.orf.at/stories/3384357/",
-   "title": "Gabi Kerschbaumer als „Local Hero“ ausgezeichnet",
-   "teaser": "Gabi Kerschbaumer vom ORF ist Salzburgs „Local Hero“ 2026. Die Auszeichnung wird von „Österreichs Journalist:in“ bereits zum 17. Mal vergeben und würdigt herausragende Journalisten in den neun Bundesländern. Sie steht für Leistungen, die über die klassische Lokalberichterstattung hinausgehen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T17:15:05+00:00",
-   "first_seen": "2026-12-18T17:15:05+00:00"
-  },
-  "2066336322": {
-   "sid": 2066336322,
-   "url": "https://salzburg.orf.at/stories/3384342/",
-   "title": "Diesel weiter deutlich teurer als Benzin",
-   "teaser": "Der Dieselpreis ist in Salzburg heuer fast doppelt so stark gestiegen wie der Benzinpreis. Ein Liter Diesel kostete im Jahresdurchschnitt 1,94 Euro und damit um 38 Cent mehr als im Vorjahr. Eurosuper war mit durchschnittlich 1,74 Euro pro Liter deutlich günstiger. Hier fiel der Preisanstieg mit 20 C",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T16:03:42+00:00",
-   "first_seen": "2026-12-18T16:03:42+00:00"
-  },
-  "436869571": {
-   "sid": 436869571,
-   "url": "https://salzburg.orf.at/stories/3384336/",
-   "title": "Fahndung: Überfall auf Wettbüro",
-   "teaser": "Ein Unbekannter hat Donnerstagabend im Salzburger Stadtteil Maxglan ein Wettbüro überfallen und den Angestellten mit einem Messer bedroht. Die Polizei fahndet nach dem Täter.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T15:18:40+00:00",
-   "first_seen": "2026-12-18T15:18:40+00:00"
-  },
-  "704516470": {
-   "sid": 704516470,
-   "url": "https://salzburg.orf.at/stories/3384324/",
-   "title": "Grüner-Musil neuer Geschäftsführer der Grünen",
-   "teaser": "Markus Grüner-Musil wird neuer Landesgeschäftsführer der Grünen Salzburg, das hat der Landesausschuss am Abend entschieden. Er folgt damit ab März auf Simon Pötschko.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T14:12:47+00:00",
-   "first_seen": "2026-12-18T14:12:47+00:00"
-  },
-  "2215422131": {
-   "sid": 2215422131,
-   "url": "https://salzburg.orf.at/stories/3384295/",
-   "title": "Lenker und Beifahrer ließen Unfallauto zurück",
-   "teaser": "Ein Pkw ist in der Nacht auf Freitag auf der L101 bei Maria Sorg in Bergheim (Flachgau) gegen eine Leitschiene geprallt. Der Lenker und sein Beifahrer flüchteten anschließend zu Fuß.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T12:30:00+00:00",
-   "first_seen": "2026-12-18T12:30:00+00:00"
   }
  }
 }
