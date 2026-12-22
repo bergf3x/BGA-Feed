@@ -1,10 +1,21 @@
 {
  "items": {
+  "1559687765": {
+   "sid": 1559687765,
+   "url": "https://salzburg.orf.at/stories/3384683/",
+   "title": "Skimuseum siedelt von Werfenweng nach Bischofshofen",
+   "teaser": "Das Salzburger Landesskimuseum wird von Werfenweng nach Bischofshofen (beide Pongau) übersiedeln, das teilte der Museumsverein am Montagabend mit. Bei der Paul-Außerleitner-Schanze soll ein neues Wintersportmuseum entstehen.",
+   "category": "Sport",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-21T18:50:04+00:00",
+   "first_seen": "2026-12-21T18:50:04+00:00"
+  },
   "62303415": {
    "sid": 62303415,
    "url": "https://salzburg.orf.at/stories/3384645/",
-   "title": "Preisabsprache bei Schulumbau: WKStA ermittelt",
-   "teaser": "Bei Handwerkerarbeiten an einer Schule in der Stadt Salzburg soll es mutmaßlich zu rechtswidrigen Preisabsprachen gekommen sein. Der Schaden soll 300.000 Euro betragen. Die Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) hat Ermittlungen in dem Fall eingeleitet.",
+   "title": "Preisabsprache bei Schulumbau: WKStA eingeschaltet",
+   "teaser": "Bei Handwerkerarbeiten an einer Schule in der Stadt Salzburg soll es mutmaßlich zu rechtswidrigen Preisabsprachen gekommen sein. Der Schaden soll 300.000 Euro betragen. Nun wurde die Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) eingeschaltet.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -14,8 +25,8 @@
   "1624490351": {
    "sid": 1624490351,
    "url": "https://salzburg.orf.at/stories/3384601/",
-   "title": "Nach Kritik: Stadt reduziert Metallpfosten für bessere Zufahrt",
-   "teaser": "Hunderte neue Metallpfosten an der Sinnhubstraße im Salzburger Stadtteil Leopoldskron sorgen für heftige Diskussionen. Die Stadt reagierte am Montag und entfernte jedes zweite der privsorischen Trennelemente.",
+   "title": "Nach Kritik: Stadt reduziert Pfosten für bessere Zufahrt",
+   "teaser": "Hunderte neue Metallpfosten entlang der Sinnhubstraße im Salzburger Stadtteil Leopoldskron sorgen für heftige Diskussionen. Die Stadt reagierte am Montag und entfernte jedes zweite der provisorischen Trennelemente.",
    "category": "Verkehr",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -428,17 +439,6 @@
    "plus": false,
    "date": "2026-12-18T10:15:00+00:00",
    "first_seen": "2026-12-18T10:15:00+00:00"
-  },
-  "648721927": {
-   "sid": 648721927,
-   "url": "https://salzburg.orf.at/stories/3384219/",
-   "title": "Salzburgs Bürgermeister mehrheitlich für Windkraft",
-   "teaser": "Fast drei Viertel der befragten Salzburger Bürgermeisterinnen und Bürgermeister sprechen sich für die Nutzung von Windenergie aus. Bisher wurde im Bundesland allerdings noch kein Windkraftprojekt verwirklicht. Die Salzburg AG will bis 2030 zumindest eines umsetzen.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T07:15:00+00:00",
-   "first_seen": "2026-12-18T07:15:00+00:00"
   }
  }
 }

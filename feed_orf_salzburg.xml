@@ -5,24 +5,33 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:56:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:39:20 +0000</lastBuildDate>
     <item>
-      <title>Preisabsprache bei Schulumbau: WKStA ermittelt</title>
+      <title>Skimuseum siedelt von Werfenweng nach Bischofshofen</title>
+      <link>https://salzburg.orf.at/stories/3384683/</link>
+      <guid isPermaLink="false">orf_salzburg-1559687765</guid>
+      <pubDate>Mon, 21 Dec 2026 18:50:04 +0000</pubDate>
+      <category>Sport</category>
+      <topic>Region/Salzburg</topic>
+      <description>Das Salzburger Landesskimuseum wird von Werfenweng nach Bischofshofen (beide Pongau) übersiedeln, das teilte der Museumsverein am Montagabend mit. Bei der Paul-Außerleitner-Schanze soll ein neues Wintersportmuseum entstehen.</description>
+    </item>
+    <item>
+      <title>Preisabsprache bei Schulumbau: WKStA eingeschaltet</title>
       <link>https://salzburg.orf.at/stories/3384645/</link>
       <guid isPermaLink="false">orf_salzburg-62303415</guid>
       <pubDate>Mon, 21 Dec 2026 14:31:55 +0000</pubDate>
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
-      <description>Bei Handwerkerarbeiten an einer Schule in der Stadt Salzburg soll es mutmaßlich zu rechtswidrigen Preisabsprachen gekommen sein. Der Schaden soll 300.000 Euro betragen. Die Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) hat Ermittlungen in dem Fall eingeleitet.</description>
+      <description>Bei Handwerkerarbeiten an einer Schule in der Stadt Salzburg soll es mutmaßlich zu rechtswidrigen Preisabsprachen gekommen sein. Der Schaden soll 300.000 Euro betragen. Nun wurde die Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) eingeschaltet.</description>
     </item>
     <item>
-      <title>Nach Kritik: Stadt reduziert Metallpfosten für bessere Zufahrt</title>
+      <title>Nach Kritik: Stadt reduziert Pfosten für bessere Zufahrt</title>
       <link>https://salzburg.orf.at/stories/3384601/</link>
       <guid isPermaLink="false">orf_salzburg-1624490351</guid>
       <pubDate>Mon, 21 Dec 2026 13:07:20 +0000</pubDate>
       <category>Verkehr</category>
       <topic>Region/Salzburg</topic>
-      <description>Hunderte neue Metallpfosten an der Sinnhubstraße im Salzburger Stadtteil Leopoldskron sorgen für heftige Diskussionen. Die Stadt reagierte am Montag und entfernte jedes zweite der privsorischen Trennelemente.</description>
+      <description>Hunderte neue Metallpfosten entlang der Sinnhubstraße im Salzburger Stadtteil Leopoldskron sorgen für heftige Diskussionen. Die Stadt reagierte am Montag und entfernte jedes zweite der provisorischen Trennelemente.</description>
     </item>
     <item>
       <title>Austria Salzburg hat neuen Trainer gefunden</title>
@@ -356,15 +365,6 @@
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
       <description>Ein wegen Vergewaltigung seiner Frau verurteilter Pinzgauer muss wegen der Vergewaltigung seiner Stieftochter zwei weitere Jahre ins Gefängnis. Dass die Zusatzstrafe nicht höher ausfällt, hat einen rechtlichen Grund.</description>
-    </item>
-    <item>
-      <title>Salzburgs Bürgermeister mehrheitlich für Windkraft</title>
-      <link>https://salzburg.orf.at/stories/3384219/</link>
-      <guid isPermaLink="false">orf_salzburg-648721927</guid>
-      <pubDate>Fri, 18 Dec 2026 07:15:00 +0000</pubDate>
-      <category>Wirtschaft</category>
-      <topic>Region/Salzburg</topic>
-      <description>Fast drei Viertel der befragten Salzburger Bürgermeisterinnen und Bürgermeister sprechen sich für die Nutzung von Windenergie aus. Bisher wurde im Bundesland allerdings noch kein Windkraftprojekt verwirklicht. Die Salzburg AG will bis 2030 zumindest eines umsetzen.</description>
     </item>
   </channel>
 </rss>
