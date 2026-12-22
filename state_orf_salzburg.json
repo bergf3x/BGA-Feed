@@ -1,5 +1,38 @@
 {
  "items": {
+  "3245643595": {
+   "sid": 3245643595,
+   "url": "https://salzburg.orf.at/stories/3384700/",
+   "title": "Schulcampus: Dankl fordert Aufklärung",
+   "teaser": "Der Fall möglicher Preisabsprachen beim Umbau des Campus Mirabell in der Stadt Salzburg zieht jetzt Konsequenzen nach sich: Neben strafrechtlichen Ermittlungen droht eine gerichtliche Auseinandersetzung mit dem zuständigen Sachbearbeiter, eine Elektrofirma hat Klage eingereicht und der zuständige Vi",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-22T18:00:00+00:00",
+   "first_seen": "2026-12-22T18:00:00+00:00"
+  },
+  "3465497260": {
+   "sid": 3465497260,
+   "url": "https://salzburg.orf.at/stories/3384816/",
+   "title": "Flughafen Salzburg meldet Passagierrekord",
+   "teaser": "Mit 493.000 Passagieren im heurigen Sommer verzeichnet Österreichs größter Bundesländerflughafen einen neuen Rekord. Das deutliche Plus an beförderten Personen sei sogar mit insgesamt weniger Flugbewegungen gelungen, zog das Flughafenmanagement zum 100-Jahr-Jubiläum erfreut Bilanz.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-22T17:00:00+00:00",
+   "first_seen": "2026-12-22T17:00:00+00:00"
+  },
+  "2690073802": {
+   "sid": 2690073802,
+   "url": "https://salzburg.orf.at/stories/3384774/",
+   "title": "Tischler bietet Obdachlosen „Sprungbredl“",
+   "teaser": "Hilfe zur Selbsthilfe für Obdachlose will bietet der Verein „Sprungbredl“ ab sofort in Salzburg-Schallmoos. Das rein spendenfinanzierte Angebot des gelernten Tischlers und Vereinsobmanns Christian Malarski will das bestehende Angebot von Notschlafstellen und Sozialeinrichtungen ergänzen. Der Name „S",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-22T16:00:00+00:00",
+   "first_seen": "2026-12-22T16:00:00+00:00"
+  },
   "2987406006": {
    "sid": 2987406006,
    "url": "https://salzburg.orf.at/stories/3384785/",
@@ -69,8 +102,8 @@
   "1666651393": {
    "sid": 1666651393,
    "url": "https://salzburg.orf.at/stories/3384621/",
-   "title": "Festspiele: Hearing für neue kaufmännische Leitung",
-   "teaser": "Am Dienstag findet das Hearing für die kaufmännische Direktion der Salzburger Festspiele für die kommenden fünf Jahre statt. Vier Frauen und Männer wurden dazu eingeladen, darunter auch der amtierende kaufmännische Leiter Lukas Crepaz. Ihm werden auch die besten Chancen zugeschrieben.",
+   "title": "Festspiel-Hearing: Verhandlungen mit Besten",
+   "teaser": "Nach dem Hearing für die kaufmännische Direktion der Salzburger Festspiele für die kommenden fünf Jahre sollen nun Verhandlungen mit den beiden Bestgereihten, darunter auch der derzeitige Kaufmännische Direktor Lukas Crepaz, aufgenommen werden. Das teilte das Festspielkuratorium Dienstagabend in ein",
    "category": "Kultur",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-19T08:29:23+00:00",
    "first_seen": "2026-12-19T08:29:23+00:00"
-  },
-  "3206558549": {
-   "sid": 3206558549,
-   "url": "https://salzburg.orf.at/stories/3384257/",
-   "title": "Wolfsabschüsse ohne Riss erlaubt: Streit um Jungtiere",
-   "teaser": "In Salzburg dürfen auch 2027 bis zu zwei Wölfe abgeschossen werden – auch wenn sie keine Nutztiere gerissen haben. Dagegen protestiert der Verein „Wölfe in Österreich\". Welpen und Jungtiere würden nicht vom Abschuss ausgenommen, heißt es. Die Landesregierung verteidigt die Regelung.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-19T05:30:00+00:00",
-   "first_seen": "2026-12-19T05:30:00+00:00"
-  },
-  "787986858": {
-   "sid": 787986858,
-   "url": "https://salzburg.orf.at/stories/3384364/",
-   "title": "Vorzeigeprojekt für leistbares Wohnen in Grödig",
-   "teaser": "Leistbares Wohnen ist eines der großen Schlagworte, das gerne bei politischen Diskussionen oder Wahlkämpfen in den Ring geworfen wird. Wie kann das in der Realität umgesetzt werden? In Grödig (Flachgau) möchte man das vorzeigen und bedient sich dabei eines altbewährten Marktmittels – dem Wettbewerb.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T19:07:34+00:00",
-   "first_seen": "2026-12-18T19:07:34+00:00"
-  },
-  "1280360005": {
-   "sid": 1280360005,
-   "url": "https://salzburg.orf.at/stories/3384330/",
-   "title": "Weniger deutsche Gäste, aber gute Buchungslage",
-   "teaser": "In den heurigen Weihnachtsferien sei ein Rückgang bei deutschen Gästen zu spüren. Ein großer Teil davon könne aber ausgeglichen werden, mit Gästen aus anderen europäischen Ländern. Diesen Ausblick auf die heurige Buchungslage geben Branchenvertreter.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-18T17:26:01+00:00",
-   "first_seen": "2026-12-18T17:26:01+00:00"
   }
  }
 }
