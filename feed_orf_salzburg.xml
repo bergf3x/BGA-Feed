@@ -5,7 +5,34 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:49:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:21:22 +0000</lastBuildDate>
+    <item>
+      <title>Orgelschnäppchen nach Kirchenauflösung</title>
+      <link>https://salzburg.orf.at/stories/3384957/</link>
+      <guid isPermaLink="false">orf_salzburg-1747039316</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Salzburgs Pfarren profitieren derzeit in besonderer Weise von der Auflassung von Kirchen in Deutschland und den Niederlanden. Über den Gebrauchtinsturmentenhandel werden deren Kirchenorgeln um den Bruchteil des Preises neuer Instrumente auch für Salzburger Gotteshäuser erschwinglich.</description>
+    </item>
+    <item>
+      <title>BUWOG: Bis zu 70 Prozent Mieterhöhung</title>
+      <link>https://salzburg.orf.at/stories/3384648/</link>
+      <guid isPermaLink="false">orf_salzburg-3055080186</guid>
+      <pubDate>Wed, 23 Dec 2026 17:07:52 +0000</pubDate>
+      <category>Politik Inland</category>
+      <topic>Region/Salzburg</topic>
+      <description>Mieterinnen und Mieter einer BUWOG-Wohnanlage in Hallein-Rif (Tennengau) sind entsetzt: Ihre Mieten sind überraschend um rund 40 bis 70 Prozent gestiegen. Das sei für manche existenzbedrohend. Von der Wohnbaugesellschaft BUWOG aber heißt es, man habe aus Kulanz jahrelang auf gewisse Erhöhungen verzi</description>
+    </item>
+    <item>
+      <title>Zinkenlifte weiter ohne Zukunftsperspektive</title>
+      <link>https://salzburg.orf.at/stories/3384940/</link>
+      <guid isPermaLink="false">orf_salzburg-648169636</guid>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Für die Verlängerung der Konzession der Zinkenlifte auf dem Dürrnberg bei Hallein (Tennengau) sind hohe Investitionen notwendig, die sich die Stadt allein nicht leisten kann. Bevor es eine Finanzspritze gebe, sollen aber alle Fördermittel des Bundes und der EU ausgeschöpft werden, heißt es dazu vom </description>
+    </item>
     <item>
       <title>Bischofshofen: Eisunfall endet glimpflich</title>
       <link>https://salzburg.orf.at/stories/3384937/</link>
@@ -338,33 +365,6 @@
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
       <description>Ein Navigationsgerät dürfte einem Autofahrer in der Nacht auf Sonntag in Dienten (Pinzgau) zum Verhängnis geworden sein. Der Mann landete mit seinem Wagen auf einer Langlaufloipe beim Dientner Sattel.</description>
-    </item>
-    <item>
-      <title>Neuer „EnergieKompass“ für gemeinsame Stromnutzung</title>
-      <link>https://salzburg.orf.at/stories/3384479/</link>
-      <guid isPermaLink="false">orf_salzburg-122459497</guid>
-      <pubDate>Sun, 20 Dec 2026 10:12:54 +0000</pubDate>
-      <category>Wirtschaft</category>
-      <topic>Region/Salzburg</topic>
-      <description>Wer in Salzburg den Strom mit anderen erzeugen oder nutzen will, kann ab sofort viel einfacher eine passende Energiegemeinschaft finden. Das Land hat seinen digitalen „EnergieKompass“ um eine neue Suchfunktion erweitert. Die Eingabe der eigenen Wohnadresse genügt.</description>
-    </item>
-    <item>
-      <title>„Leerstandsabgabe“ steigt um zehn Prozent</title>
-      <link>https://salzburg.orf.at/stories/3384461/</link>
-      <guid isPermaLink="false">orf_salzburg-3461838166</guid>
-      <pubDate>Sun, 20 Dec 2026 07:37:56 +0000</pubDate>
-      <category>Politik Inland</category>
-      <topic>Region/Salzburg</topic>
-      <description>Mit dem Jahreswechsel passt Salzburgs Landespolitik die „Leerstands- und Zweitwohnsitzabgaben“ an – um rund zehn Prozent. Sie bleibt damit allerdings deutlich unter den Forderungen der Kommunisten im Landtag. Probleme bereitet Gemeinden nach wie vor die Ermittlung leerstehender Wohnungen.</description>
-    </item>
-    <item>
-      <title>Gotikmuseum zeigt orientalische Krippenkunst</title>
-      <link>https://salzburg.orf.at/stories/3384447/</link>
-      <guid isPermaLink="false">orf_salzburg-2609448638</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <category>Kultur</category>
-      <topic>Region/Salzburg</topic>
-      <description>Ein Stück Kulturgeschichte zwischen Abend- und Morgenland ist nun im Bergbau- und Gotikmuseum in Leogang (Pinzgau) zu erleben. Aus Holz, Keramik, Papier, Glas und Filz: Krippenfiguren gibt es in den unterschiedlichsten Formen und Materialien.</description>
     </item>
   </channel>
 </rss>

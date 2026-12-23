@@ -1,5 +1,35 @@
 {
  "items": {
+  "1033349": {
+   "sid": 1033349,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-zeichen-fuer-voelkerverstaendigung-in-der-stadt-friedenslicht-in-traunstein-brennt-wieder-_arid,1033349.html",
+   "title": "Zeichen für Völkerverständigung in der Stadt: Friedenslicht in Traunstein brennt wieder",
+   "teaser": "Traunstein – Das Friedenslicht aus Bethlehem brennt wieder in Traunstein. Gemeindereferent Ulrich Englmaier von der Stadtkirche Traunstein und Domenic Hainz von der Pfadfinderschaft ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T21:21:22+00:00"
+  },
+  "1033346": {
+   "sid": 1033346,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/trostberg_artikel,-missachtete-vorfahrt-fuehrt-zu-verkehrsunfall-bei-trostberg-_arid,1033346.html",
+   "title": "Missachtete Vorfahrt führt zu Verkehrsunfall bei Trostberg",
+   "teaser": "Trostberg – Zu einem Unfall kam es am Mittwoch im Bereich der Sonnenleite auf der Bundesstraße B299. Dabei wurden zwei Personen leicht verletzt. Zudem kam es vorübergehend zu ...",
+   "category": "Trostberg",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T21:21:22+00:00"
+  },
+  "1033343": {
+   "sid": 1033343,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-defekter-schneepflug-verursacht-laengere-oelspur-verkehrsbehinderungen-_arid,1033343.html",
+   "title": "Defekter Schneepflug verursacht längere Ölspur – Verkehrsbehinderungen",
+   "teaser": "Traunstein – Ein defekter Schneepflug hat am Dienstag im Stadtgebiet Traunstein für Verkehrsbehinderungen gesorgt. Gegen 11 Uhr verlor das Fahrzeug Hydrauliköl und hinterließ eine ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T21:21:22+00:00"
+  },
   "1033255": {
    "sid": 1033255,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/trostberg_artikel,-bundesverdienstkreuz-fuer-marlene-seeholzer-aus-trostberg-_arid,1033255.html",
@@ -10,6 +40,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T15:49:07+00:00"
   },
+  "1033155": {
+   "sid": 1033155,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zirkus-king-sorgt-noch-bis-januar-fuer-zauberhafte-momente-_arid,1033155.html",
+   "title": "Zirkus King sorgt noch bis Januar für Zauberhafte Momente",
+   "teaser": "Traunreut – Staunende Augen und der Mund ist weit geöffnet: Die Kinder waren von der geheimnisvollen Atmosphäre des Zirkus' begeistert – und die Erwachsenen waren es auch. Der King ...",
+   "category": "Traunreut",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T21:21:22+00:00"
+  },
   "1033149": {
    "sid": 1033149,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/schleching_artikel,-minister-blume-beim-streichenzauber-weihnachten-im-chiemgau-_arid,1033149.html",
@@ -19,6 +59,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T15:49:07+00:00"
+  },
+  "1033148": {
+   "sid": 1033148,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/schleching_artikel,-gruenes-licht-fuer-trinkwasserhochbehaelter-am-berggasthof-streichen-_arid,1033148.html",
+   "title": "Grünes Licht für Trinkwasserhochbehälter am Berggasthof Streichen",
+   "teaser": "",
+   "category": "Schleching",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T21:21:22+00:00"
   },
   "1033146": {
    "sid": 1033146,
@@ -44,8 +94,8 @@
    "sid": 1033140,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-kliniken-suedostbayern-klagen-gegen-den-bund-_arid,1033140.html",
    "title": "Kliniken Südostbayern klagen gegen den Bund",
-   "teaser": "Traunstein – Die Kliniken Südostbayern AG (KSOB) hat eine Klageschrift gegen die Bundesrepublik Deutschland eingereicht. Die Einreichung erfolgt im Rahmen einer zeitlich abgestimmten ...",
-   "category": "\"Grundsatzfragen der Finanzierung sind zu klären - KSOB macht Mindestschaden von 2,9 Millionen Euro geltend\"",
+   "teaser": "",
+   "category": "Traunstein",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T07:53:12+00:00"
@@ -284,7 +334,7 @@
    "sid": 1032851,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-autofahrerin-ueberquert-bahnuebergang-in-matzing-bei-rot-_arid,1032851.html",
    "title": "Autofahrerin überquert Bahnübergang in Matzing bei Rot",
-   "teaser": "Traunreut – Trotz roter Ampel und eines herannahenden Zugs hat eine 46-jährige Autofahrerin am Sonntagabend den Bahnübergang in Matzing überquert. Eine Polizeistreife, der die Frau ...",
+   "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
@@ -403,9 +453,9 @@
   "1032623": {
    "sid": 1032623,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-autofahrer-findet-seinen-wagen-nicht-mehr-polizei-bittet-um-hinweise-_arid,1032623.html",
-   "title": "Autofahrer findet seinen Wagen nicht mehr – Polizei bittet um Hinweise",
-   "teaser": "",
-   "category": "",
+   "title": "Gute Nachricht: Verschwundenes Auto ist wieder da",
+   "teaser": "Traunstein – Die Suche nach dem blauen VW Golf in Traunstein ist beendet. Das als vermisst gemeldete Fahrzeug wurde inzwischen gefunden.",
+   "category": "Traunstein",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-19T10:52:41+00:00"
@@ -469,56 +519,6 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-19T05:16:33+00:00"
-  },
-  "1032553": {
-   "sid": 1032553,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/reit-im-winkl_artikel,-elternbeitraege-bleiben-vorerst-stabil-_arid,1032553.html",
-   "title": "Elternbeiträge bleiben vorerst stabil",
-   "teaser": "Reit im Winkl – Mit dem Inkrafttreten der Reform des Bayerischen Kinderbildungs- und Betreuungsgesetzes (BayKiBiG) zum 1. Januar fällt der bisherige monatliche Zuschuss von 100 Euro ...",
-   "category": "Reit im Winkl",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-20T08:13:50+00:00"
-  },
-  "1032551": {
-   "sid": 1032551,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-siegsdorf-ernennt-thomas-kamm-zum-altbuergermeister-_arid,1032551.html",
-   "title": "Siegsdorf ernennt Thomas Kamm zum Altbürgermeister",
-   "teaser": "",
-   "category": "Siegsdorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-20T08:13:50+00:00"
-  },
-  "1032550": {
-   "sid": 1032550,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-5500mal-freude-schenken-die-weihnachtsaktion-von-athletes-for-ukraine-_arid,1032550.html",
-   "title": "5500-mal Freude schenken: Die Weihnachtsaktion von Athletes for Ukraine",
-   "teaser": "Der Verein Athletes for Ukraine, vor fünf Jahren gegründet von Biathlon-Olympiasieger Jens Steinigen aus Siegsdorf, schickte wieder Weihnachtspäckchen an ukrainische Kinder. Heuer ist ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-19T19:50:54+00:00"
-  },
-  "1032549": {
-   "sid": 1032549,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-wechsel-im-stadtrat-andreas-haitzer-folgt-auf-tobias-steinberger-_arid,1032549.html",
-   "title": "Wechsel im Stadtrat: Andreas Haitzer folgt auf Tobias Steinberger",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-19T19:50:54+00:00"
-  },
-  "1032548": {
-   "sid": 1032548,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-gewaltige-investitionen-im-naechsten-jahr-_arid,1032548.html",
-   "title": "»Gewaltige Investitionen« im nächsten Jahr",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-19T19:50:54+00:00"
   },
   "1032356": {
    "sid": 1032356,

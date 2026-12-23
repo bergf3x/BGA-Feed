@@ -1,5 +1,38 @@
 {
  "items": {
+  "1747039316": {
+   "sid": 1747039316,
+   "url": "https://salzburg.orf.at/stories/3384957/",
+   "title": "Orgelschnäppchen nach Kirchenauflösung",
+   "teaser": "Salzburgs Pfarren profitieren derzeit in besonderer Weise von der Auflassung von Kirchen in Deutschland und den Niederlanden. Über den Gebrauchtinsturmentenhandel werden deren Kirchenorgeln um den Bruchteil des Preises neuer Instrumente auch für Salzburger Gotteshäuser erschwinglich.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-23T18:00:00+00:00",
+   "first_seen": "2026-12-23T18:00:00+00:00"
+  },
+  "3055080186": {
+   "sid": 3055080186,
+   "url": "https://salzburg.orf.at/stories/3384648/",
+   "title": "BUWOG: Bis zu 70 Prozent Mieterhöhung",
+   "teaser": "Mieterinnen und Mieter einer BUWOG-Wohnanlage in Hallein-Rif (Tennengau) sind entsetzt: Ihre Mieten sind überraschend um rund 40 bis 70 Prozent gestiegen. Das sei für manche existenzbedrohend. Von der Wohnbaugesellschaft BUWOG aber heißt es, man habe aus Kulanz jahrelang auf gewisse Erhöhungen verzi",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-23T17:07:52+00:00",
+   "first_seen": "2026-12-23T17:07:52+00:00"
+  },
+  "648169636": {
+   "sid": 648169636,
+   "url": "https://salzburg.orf.at/stories/3384940/",
+   "title": "Zinkenlifte weiter ohne Zukunftsperspektive",
+   "teaser": "Für die Verlängerung der Konzession der Zinkenlifte auf dem Dürrnberg bei Hallein (Tennengau) sind hohe Investitionen notwendig, die sich die Stadt allein nicht leisten kann. Bevor es eine Finanzspritze gebe, sollen aber alle Fördermittel des Bundes und der EU ausgeschöpft werden, heißt es dazu vom ",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-23T17:00:00+00:00",
+   "first_seen": "2026-12-23T17:00:00+00:00"
+  },
   "1823262950": {
    "sid": 1823262950,
    "url": "https://salzburg.orf.at/stories/3384937/",
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-20T11:25:30+00:00",
    "first_seen": "2026-12-20T11:25:30+00:00"
-  },
-  "122459497": {
-   "sid": 122459497,
-   "url": "https://salzburg.orf.at/stories/3384479/",
-   "title": "Neuer „EnergieKompass“ für gemeinsame Stromnutzung",
-   "teaser": "Wer in Salzburg den Strom mit anderen erzeugen oder nutzen will, kann ab sofort viel einfacher eine passende Energiegemeinschaft finden. Das Land hat seinen digitalen „EnergieKompass“ um eine neue Suchfunktion erweitert. Die Eingabe der eigenen Wohnadresse genügt.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-20T10:12:54+00:00",
-   "first_seen": "2026-12-20T10:12:54+00:00"
-  },
-  "3461838166": {
-   "sid": 3461838166,
-   "url": "https://salzburg.orf.at/stories/3384461/",
-   "title": "„Leerstandsabgabe“ steigt um zehn Prozent",
-   "teaser": "Mit dem Jahreswechsel passt Salzburgs Landespolitik die „Leerstands- und Zweitwohnsitzabgaben“ an – um rund zehn Prozent. Sie bleibt damit allerdings deutlich unter den Forderungen der Kommunisten im Landtag. Probleme bereitet Gemeinden nach wie vor die Ermittlung leerstehender Wohnungen.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-20T07:37:56+00:00",
-   "first_seen": "2026-12-20T07:37:56+00:00"
-  },
-  "2609448638": {
-   "sid": 2609448638,
-   "url": "https://salzburg.orf.at/stories/3384447/",
-   "title": "Gotikmuseum zeigt orientalische Krippenkunst",
-   "teaser": "Ein Stück Kulturgeschichte zwischen Abend- und Morgenland ist nun im Bergbau- und Gotikmuseum in Leogang (Pinzgau) zu erleben. Aus Holz, Keramik, Papier, Glas und Filz: Krippenfiguren gibt es in den unterschiedlichsten Formen und Materialien.",
-   "category": "Kultur",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-20T06:00:00+00:00",
-   "first_seen": "2026-12-20T06:00:00+00:00"
   }
  }
 }
