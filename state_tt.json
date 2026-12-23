@@ -1,5 +1,25 @@
 {
  "items": {
+  "1033255": {
+   "sid": 1033255,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/trostberg_artikel,-bundesverdienstkreuz-fuer-marlene-seeholzer-aus-trostberg-_arid,1033255.html",
+   "title": "Bundesverdienstkreuz für Marlene Seeholzer aus Trostberg",
+   "teaser": "Trostberg – Für ihr jahrzehntelanges Engagement für ihre Mitmenschen und das Gemeinwohl ist Maria Magdalena »Marlene« Seeholzer aus Trostberg mit dem Verdienstkreuz am Bande des ...",
+   "category": "Trostberg",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T15:49:07+00:00"
+  },
+  "1033149": {
+   "sid": 1033149,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/schleching_artikel,-minister-blume-beim-streichenzauber-weihnachten-im-chiemgau-_arid,1033149.html",
+   "title": "Minister Blume beim »Streichenzauber« - Weihnachten im Chiemgau",
+   "teaser": "Schleching – Auch Politiker dürfen einmal ganz privat unterwegs sein. So wie der Bayerische Staatsminister für Wissenschaft und Kunst, Markus Blume, der gemeinsam mit seiner Familie ...",
+   "category": "Schleching",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T15:49:07+00:00"
+  },
   "1033146": {
    "sid": 1033146,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-arbeitskreis-uebergibt-889-unterschriften-an-buergermeister-buergerbegehren-zur-ueberplanung-des-deutza-_arid,1033146.html",
@@ -29,6 +49,46 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T07:53:12+00:00"
+  },
+  "1033139": {
+   "sid": 1033139,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-inzeller-spenden-7000-euro-geld-geht-ans-chiemseehospiz-bernau-und-die-kinderkrebshilfe-_arid,1033139.html",
+   "title": "Inzeller spenden 7000 Euro – Geld geht ans Chiemseehospiz Bernau und die Kinderkrebshilfe",
+   "teaser": "Das Livekonzert von »Bier und Legenden« im Inzeller Festsaal mit vier Bands war ein voller Erfolg. Der Gewinn daraus wurde nun an die Kinderkrebshilfe und das Chiemseehospiz in Bernau ...",
+   "category": "Inzell",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T15:49:07+00:00"
+  },
+  "1033137": {
+   "sid": 1033137,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-ein-adventsabend-auf-der-alm-lesung-und-volksmusik-beim-bsonderen-weg-in-ruhpolding-_arid,1033137.html",
+   "title": "Ein Adventsabend auf der Alm: Lesung und Volksmusik beim »b'sonderen Weg« in Ruhpolding",
+   "teaser": "Ruhpolding – Eine adventliche Lesung mit Volksmusik erwartete die Teilnehmer des »b'sonderen Wegs« auf der Schwarzachenalm. Im liebevoll dekorierten Stall des Zellerbauernkasers ...",
+   "category": "Ruhpolding",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T15:49:07+00:00"
+  },
+  "1033135": {
+   "sid": 1033135,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-rund-zwei-hektar-stehen-im-brennpunkt-stadtrat-beschliesst-eroeffnung-von-bauleitverfahren-diskussion-_arid,1033135.html",
+   "title": "Rund zwei Hektar stehen im Brennpunkt: Stadtrat beschließt Eröffnung von Bauleitverfahren - Diskussion im Gremium Stadt",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T15:49:07+00:00"
+  },
+  "1033134": {
+   "sid": 1033134,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-weihnachtsansprache-von-rathauschef-huemmer-im-stadtrat-zweite-buergermeisterin-moertlkoerner-wir-haben-_arid,1033134.html",
+   "title": "Weihnachtsansprache von Rathauschef Hümmer im Stadtrat - Zweite Bürgermeisterin Mörtl-Körner: »Wir haben viel auf den Weg gebracht«",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-23T15:49:07+00:00"
   },
   "1033133": {
    "sid": 1033133,
@@ -210,12 +270,22 @@
    "topic": "Kultur",
    "first_seen": "2026-12-22T15:01:20+00:00"
   },
+  "1032867": {
+   "sid": 1032867,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-christmas-crackers-aus-aller-welt-silke-aichhorn-und-dr-martin-fogt-versuessten-im-nuts-fuer-ein-paar-s-_arid,1032867.html",
+   "title": "Christmas Crackers aus aller Welt: Silke Aichhorn und Dr. Martin Fogt versüßten im NUTS für ein paar Stunden die Vorweihnachtszeit",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-23T15:49:07+00:00"
+  },
   "1032851": {
    "sid": 1032851,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-autofahrerin-ueberquert-bahnuebergang-in-matzing-bei-rot-_arid,1032851.html",
    "title": "Autofahrerin überquert Bahnübergang in Matzing bei Rot",
    "teaser": "Traunreut – Trotz roter Ampel und eines herannahenden Zugs hat eine 46-jährige Autofahrerin am Sonntagabend den Bahnübergang in Matzing überquert. Eine Polizeistreife, der die Frau ...",
-   "category": "Traunreut",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-21T07:56:00+00:00"
@@ -274,8 +344,8 @@
    "sid": 1032788,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-gemeinde-inzell-uebernimmt-die-haelfte-der-zusaetzlichen-kosten-neuregelung-der-kindergartenbeitraege-b-_arid,1032788.html",
    "title": "Gemeinde Inzell übernimmt die Hälfte der zusätzlichen Kosten – Neuregelung der Kindergartenbeiträge beschlossen",
-   "teaser": "Inzell – Die Gemeinde Inzell nimmt viel Geld in die Hand für die Kinder und zahlt die Hälfte der Mehrkosten für die Kindergartenbeiträge. Das entschied der Gemeinderat in seiner ...",
-   "category": "\"Neuregelung der Kindergartenbeiträge bis Ende August beschlossen - Freude über Resonanz auf den Wunschbaum\"",
+   "teaser": "",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-21T17:56:21+00:00"
@@ -449,66 +519,6 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-19T19:50:54+00:00"
-  },
-  "1032545": {
-   "sid": 1032545,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-erste-hilfe-bei-braenden-und-verkehrsunfaellen-neuer-lehrgang-der-feuerwehren-_arid,1032545.html",
-   "title": "Erste Hilfe bei Bränden und Verkehrsunfällen: Neuer Lehrgang der Feuerwehren",
-   "teaser": "52 Feuerwehrleute haben in den vergangenen Wochen einen neuen Erste-Hilfe-Lehrgang des Kreisfeuerwehrverbands besucht, der speziell auf die Floriansjünger zugeschnitten ist. Der ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-20T14:36:47+00:00"
-  },
-  "1032544": {
-   "sid": 1032544,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-senioren-mit-schockanrufen-betrogen-sieben-jahre-gefaengnis-fuer-27jaehrigen-_arid,1032544.html",
-   "title": "Senioren mit Schockanrufen betrogen: Sieben Jahre Gefängnis für 27-Jährigen",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-19T05:16:33+00:00"
-  },
-  "1032543": {
-   "sid": 1032543,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nussdorf_artikel,-anlage-mit-zwoelf-wohneinheiten-genehmigt-geaenderte-planung-fuer-wohngebaeude-auf-ehemaligem-gasthausg-_arid,1032543.html",
-   "title": "Anlage mit zwölf Wohneinheiten genehmigt – Geänderte Planung für Wohngebäude auf ehemaligem Gasthaus-Grundstück fand Zustimmung des Gemeinderats",
-   "teaser": "",
-   "category": "Nußdorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-20T08:13:50+00:00"
-  },
-  "1032542": {
-   "sid": 1032542,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-stall-fuer-120-kalbinnen-und-mehrere-pferde-gemeinderat-seeonseebruck-stimmt-privilegiertem-vorhaben-_arid,1032542.html",
-   "title": "Stall für 120 Kalbinnen und mehrere Pferde: Gemeinderat Seeon-Seebruck stimmt privilegiertem Vorhaben zu - Städtebauförderung war Thema",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-20T14:36:47+00:00"
-  },
-  "1032541": {
-   "sid": 1032541,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-bauantrag-unter-vorbehalt-zugestimmt-gemeinderat-chieming-macht-weg-frei-fuer-projekt-an-der-isinger-_arid,1032541.html",
-   "title": "Bauantrag unter Vorbehalt zugestimmt: Gemeinderat Chieming macht Weg frei für Projekt an der Isinger Straße",
-   "teaser": "",
-   "category": "Chieming",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-19T15:55:10+00:00"
-  },
-  "1032538": {
-   "sid": 1032538,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nachrichten-altenmarkt-an-der-alz_artikel,-auf-herbergssuche-beim-gauliedersingen-adventssingen-des-gauverbands-i-fuellt-die-klosterkirche-baumb-_arid,1032538.html",
-   "title": "Auf Herbergssuche beim Gauliedersingen: Adventssingen des Gauverbands I füllt die Klosterkirche Baumburg mit Zuhörern",
-   "teaser": "Die große Stifts- und Pfarrkirche St. Margareta Baumburg war genau der richtige Ort, um beim Gauliedersingen des Gauverbands I, in Form eines Adventssingens, die Mitwirkenden und ...",
-   "category": "Altenmarkt an der Alz",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032356": {
    "sid": 1032356,
@@ -1389,16 +1399,6 @@
    "plus": true,
    "topic": "Kultur",
    "first_seen": "2026-11-21T17:12:25+00:00"
-  },
-  "1024130": {
-   "sid": 1024130,
-   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-gospelchor-teisendorf-begeistert-kraeftiger-applaus-fuer-bewegende-momente-_arid,1024130.html",
-   "title": "Gospelchor Teisendorf begeistert - Kräftiger Applaus für bewegende Momente",
-   "teaser": "",
-   "category": "Kultur aus der Region",
-   "plus": true,
-   "topic": "Kultur",
-   "first_seen": "2026-11-24T12:32:05+00:00"
   }
  }
 }

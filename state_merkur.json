@@ -1,5 +1,621 @@
 {
  "items": {
+  "3460502276": {
+   "sid": 3460502276,
+   "url": "https://www.merkur.de/lokales/erding/erding-ort28651/erdinger-ob-zitiert-merz-geld-bekommt-ihr-von-uns-keines-94651441.html",
+   "title": "Erdinger OB zitiert Merz: „Geld bekommt ihr von uns keines\"",
+   "teaser": "Oberbürgermeister Max Gotz saß bei einer Veranstaltung vier Plätze neben Kanzler Friedrich Merz. Was der Kanzler dort zu den Kommunen sagte, brachte Gotz sichtlich auf.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T15:46:48+00:00",
+   "first_seen": "2026-12-23T15:46:48+00:00"
+  },
+  "137841654": {
+   "sid": 137841654,
+   "url": "https://www.merkur.de/bayern/brand-in-metzgerei-15-personen-durch-rauch-verletzt-94653079.html",
+   "title": "Brand in bayerischer Metzgerei: 15 Personen durch Rauch verletzt",
+   "teaser": "Bei einem Feuer in einer Metzgerei in Plech erlitten laut Polizei 15 Personen leichte Verletzungen durch Rauch.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T15:24:24+00:00",
+   "first_seen": "2026-12-23T15:24:24+00:00"
+  },
+  "1024143774": {
+   "sid": 1024143774,
+   "url": "https://www.merkur.de/bayern/nuernberg/13-jaehrige-aus-rothenburg-tauber-seit-montagabend-vermisst-94653073.html",
+   "title": "13-jährige Celine aus Bayern seit Montagabend vermisst",
+   "teaser": "Celine J. verließ am Montagabend die elterliche Wohnung und kehrte seitdem nicht zurück – die Polizei bittet um Hinweise.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T15:22:25+00:00",
+   "first_seen": "2026-12-23T15:22:25+00:00"
+  },
+  "160540355": {
+   "sid": 160540355,
+   "url": "https://www.merkur.de/bayern/schwaben/autos-durchbrechen-wildschutzzaun-und-landen-im-acker-94652987.html",
+   "title": "Crash auf der A96: Autos durchbrechen Wildschutzzaun und landen auf Acker",
+   "teaser": "Zwei Autos sind auf der A96 bei Wiedergeltingen kollidiert und in einen Acker geschleudert worden – zwei Personen wurden leicht verletzt.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T14:55:02+00:00",
+   "first_seen": "2026-12-23T14:55:02+00:00"
+  },
+  "2226700112": {
+   "sid": 2226700112,
+   "url": "https://www.merkur.de/bayern/nuernberg/nahverkehr-im-landkreis-hof-in-dieser-gemeinde-ist-die-anbindung-am-besten-und-wo-sie-fehlt-94637128.html",
+   "title": "Nahverkehr im Landkreis Hof: In dieser Gemeinde ist die Anbindung am besten – und wo sie fehlt",
+   "teaser": "Der ÖV-Atlas 2026 bewertet die Anbindung im Landkreis Hof als schlecht. Welche Gemeinde am besten und welche am schwächsten abschneidet, zeigt der Text.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T14:42:00+00:00",
+   "first_seen": "2026-12-23T14:42:00+00:00"
+  },
+  "597183852": {
+   "sid": 597183852,
+   "url": "https://www.merkur.de/bayern/nuernberg/brand-in-mehrfamilienhaus-vier-bewohner-in-kliniken-gebracht-94652960.html",
+   "title": "Brand in Mehrfamilienhaus: Vier Bewohner aus Bayern in Kliniken gebracht",
+   "teaser": "Bei einem Brand in Schillingsfürst erlitten vier Bewohner mutmaßlich Rauchgasvergiftungen. Der Schaden liegt im hohen fünfstelligen Bereich.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T14:41:05+00:00",
+   "first_seen": "2026-12-23T14:41:05+00:00"
+  },
+  "3438131995": {
+   "sid": 3438131995,
+   "url": "https://www.merkur.de/lokales/weilheim/peissenberg-ort29264/vhs-peissenberg-meldet-hohe-auslastung-und-will-vorjahr-knacken-94652940.html",
+   "title": "VHS in bayerischem Ort meldet hohe Auslastung – und will Vorjahr noch knacken",
+   "teaser": "Die neue Leiterin Marilena Provenzano zieht bei ihrer ersten Hauptversammlung eine positive Bilanz. Für 2025 vermeldet die Volkshochschule Peißenberg 623 Kurse und 2541 Teilnehmer.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:35:46+00:00",
+   "first_seen": "2026-12-23T14:35:46+00:00"
+  },
+  "3739601527": {
+   "sid": 3739601527,
+   "url": "https://www.merkur.de/lokales/starnberg/gauting-ort69895/lisa-boon-14-vermisst-polizei-in-gauting-bittet-um-hinweise-94652876.html",
+   "title": "14-jährige Lisa aus Gauting vermisst: Spur führt nach Stuttgart und Leipzig",
+   "teaser": "Seit Mitte November fehlt von einer 14-Jährigen aus Gauting jede Spur. Die Ermittler bitten nun die Bevölkerung um Mithilfe bei der Suche nach Lisa Boon.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:11:12+00:00",
+   "first_seen": "2026-12-23T14:11:12+00:00"
+  },
+  "1463922487": {
+   "sid": 1463922487,
+   "url": "https://www.merkur.de/lokales/freising/freising-ort28692/ki-angriff-und-stoerung-bei-paycenter-kunden-nicht-informiert-94652867.html",
+   "title": "KI-Angriff legt PayCenter lahm: 500.000 Kunden können nicht zahlen",
+   "teaser": "Ein Cyberangriff hat den Freisinger Zahlungsdienstleister PayCenter kurz vor Weihnachten komplett außer Betrieb gesetzt. Auch Bezahlkarten für Asylsuchende in Bayern und Österreich waren betroffen. Mittlerweile gibt es Entwarnung.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:06:58+00:00",
+   "first_seen": "2026-12-23T14:06:58+00:00"
+  },
+  "1863485088": {
+   "sid": 1863485088,
+   "url": "https://www.merkur.de/lokales/erding/erding-ort28651/volle-aula-beim-kag-weihnachtskonzert-stuehle-aus-allen-ecken-rangeschafft-94651469.html",
+   "title": "Volle Aula beim KAG-Weihnachtskonzert: Stühle aus allen Ecken rangeschafft",
+   "teaser": "Das Korbinian-Aigner-Gymnasium Erding hat sein Weihnachtskonzert gespielt – mit Händel, Vivaldi und Bigband. Eine Seniorin brachte den Abend auf den Punkt.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:03:00+00:00",
+   "first_seen": "2026-12-23T14:03:00+00:00"
+  },
+  "1636285223": {
+   "sid": 1636285223,
+   "url": "https://www.merkur.de/lokales/bad-toelz/reichersbeuern-ort101185/reichersbeuern-streicht-eltern-den-kita-zuschuss-von-100-euro-94651517.html",
+   "title": "Kosten zu hoch: Gemeinde streicht Eltern den Kita-Zuschuss von 100 Euro",
+   "teaser": "Ab Januar 2027 entfällt in Reichersbeuern der monatliche Kita-Elternzuschuss von 100 Euro. Grund die staatliche Finanzierungsreform, die die Mittel künftig direkt an die Einrichtungen leitet.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:03:00+00:00",
+   "first_seen": "2026-12-23T14:03:00+00:00"
+  },
+  "675013284": {
+   "sid": 675013284,
+   "url": "https://www.merkur.de/bayern/thermen-in-bayern-fuer-entspannung-und-wellness-nach-den-feiertagen-zr-94650278.html",
+   "title": "34 Thermen in Bayern für Entspannung zwischen den Feiertagen – mit Preisen im Überblick",
+   "teaser": "Thermen bieten Erholung an kalten Tagen. Im kostenlosen Thermen-Magazin stellen wir 34 Tipps in ganz Bayern vor – mit Highlights für jede Region.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T14:00:00+00:00",
+   "first_seen": "2026-12-23T14:00:00+00:00"
+  },
+  "1880312324": {
+   "sid": 1880312324,
+   "url": "https://www.merkur.de/lokales/wolfratshausen/wolfratshausen-ort29708/aus-initiative-wird-verein-13-frauen-gruenden-weiblich-wirkt-und-haben-einiges-vor-94649249.html",
+   "title": "Aus Initiative wird Verein: 13 Frauen gründen „weiblich.wirkt.“ – und haben einiges vor",
+   "teaser": "Kathi Kugler und Lisa Wiedemann führen den Verein. Sie wollen für politisches Engagement begeistern und Hemmschwellen abbauen.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:00:00+00:00",
+   "first_seen": "2026-12-23T14:00:00+00:00"
+  },
+  "3134367597": {
+   "sid": 3134367597,
+   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/germering-ort28724/mit-radtrikots-leben-retten-germeringer-bikeconvoy-sammelt-weiter-fuer-die-ukraine-94651282.html",
+   "title": "Mit Radtrikots Leben retten: Germeringer Bikeconvoy sammelt weiter für die Ukraine",
+   "teaser": "18 Rettungswagen hat die Initiative um den Germeringer Sebastian Herrmann bereits in die Ukraine gebracht. Nun sind weitere 30.000 Euro zusammengekommen – genug für zwei zusätzliche Fahrzeuge. Doch dabei soll es nicht bleiben. Mit Radtrikots, Rennen und Firmenaktionen wollen die Helfer weitere Spend",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:00:00+00:00",
+   "first_seen": "2026-12-23T14:00:00+00:00"
+  },
+  "2053300121": {
+   "sid": 2053300121,
+   "url": "https://www.merkur.de/lokales/freising/au-hallertau-ort114700/1860-kicker-eberwein-ueberrascht-loewen-fanclub-bei-weihnachtsfeier-94651489.html",
+   "title": "1860-Kicker Eberwein überrascht Löwen-Fanclub bei Weihnachtsfeier",
+   "teaser": "Michael Eberwein kam persönlich zur Weihnachtsfeier der Holledauer Löwen nach Mauern. Der Offensivspieler führt die interne Torschützenliste mit acht Treffern an.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:00:00+00:00",
+   "first_seen": "2026-12-23T14:00:00+00:00"
+  },
+  "1713715795": {
+   "sid": 1713715795,
+   "url": "https://www.merkur.de/lokales/region-miesbach/miesbach-ort29062/aigner-double-ascher-es-gibt-keine-bessere-fuer-das-bundespraesidentenamt-94651609.html",
+   "title": "Aigner-Double Ascher: „Es gibt keine Bessere\" für das Bundespräsidentenamt",
+   "teaser": "Angela Ascher spielte Ilse Aigner beim Nockherberg-Singspiel – und tippte schon 2021 auf sie als Bundespräsidentin. Vor ihrem Auftritt in Miesbach verrät sie, ob sie die Rolle bald wieder verkörpert.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:00:00+00:00",
+   "first_seen": "2026-12-23T14:00:00+00:00"
+  },
+  "789930004": {
+   "sid": 789930004,
+   "url": "https://www.merkur.de/lokales/starnberg/starnberg-ort29487/nach-ueber-40-toten-tauben-starnberg-soll-einen-taubenschlag-bekommen-94652298.html",
+   "title": "Nach über 40 toten Tauben: Starnberg soll einen Taubenschlag bekommen",
+   "teaser": "Der Tierschutzverein Starnberg fordert nach dem Paramyxovirus-Ausbruch einen betreuten Taubenschlag. Die Stadt stellt ein Grundstück am Seebahnhof in Aussicht – die Kosten will sie aber nicht tragen.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T14:00:00+00:00",
+   "first_seen": "2026-12-23T14:00:00+00:00"
+  },
+  "4039057930": {
+   "sid": 4039057930,
+   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/germering-ort28724/ueberflutete-abschnitte-meiden-wetterdienst-warnt-vor-dauerregen-germering-fuerstenfeldbruck-94652849.html",
+   "title": "„Überflutete Abschnitte meiden“: Wetterdienst warnt vor Dauerregen",
+   "teaser": "An Heiligabend und an den Folgetagen wird es ungemütlich. In Teilen der Brucker Region kommt es sogar zu Dauerregen.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T13:59:32+00:00",
+   "first_seen": "2026-12-23T13:59:32+00:00"
+  },
+  "459205139": {
+   "sid": 459205139,
+   "url": "https://www.merkur.de/bayern/traktor-vorfall-konzert-landwirt-bad-kissingen-wincent-weiss-strafbefehl-94652832.html",
+   "title": "Landwirt rast mit Traktor auf Wincent-Weiss-Fans zu: Konzertzuschauer verletzt – Aktion hat Nachspiel",
+   "teaser": "Weil Musikfans auf seiner Wiese einem Konzert lauschten, steuerte ein Landwirt seinen Traktor auf die Menge zu. Nun ist der Strafbefehl gegen ihn rechtskräftig.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T13:56:13+00:00",
+   "first_seen": "2026-12-23T13:56:13+00:00"
+  },
+  "2102613093": {
+   "sid": 2102613093,
+   "url": "https://www.merkur.de/bayern/unfall-auf-staatsstrasse-2091-waldkraiburg-vier-verletzte-kinder-crash-gesperrt-94652738.html",
+   "title": "Notarzteinsatz nach Frontalcrash in Oberbayern: Vier Verletzte bei Unfall – darunter Kinder",
+   "teaser": "Auf der Staatsstraße 2091 bei Waldkraiburg sind zwei Autos und ein Bus kollidiert. Vier Personen, darunter zwei Kinder, kamen nach dem Unfall ins Krankenhaus.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T13:28:11+00:00",
+   "first_seen": "2026-12-23T13:28:11+00:00"
+  },
+  "2284341268": {
+   "sid": 2284341268,
+   "url": "https://www.merkur.de/lokales/garmisch-partenkirchen/jedes-kind-hat-seinen-eigenen-takt-wie-das-spz-kindern-hilft-94652732.html",
+   "title": "Jedes Kind hat seinen eigenen Takt: Wie das SPZ Kindern hilft",
+   "teaser": "Wie das SPZ Familien bei Entwicklungsauffälligkeiten unterstützt",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T13:25:18+00:00",
+   "first_seen": "2026-12-23T13:25:18+00:00"
+  },
+  "663670690": {
+   "sid": 663670690,
+   "url": "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/200-saenger-im-stadion-taufkirchner-weihnachtssingen-erstmals-mit-blaskapelle-94651157.html",
+   "title": "200 Sänger im Stadion: Taufkirchner Weihnachtssingen erstmals mit Blaskapelle",
+   "teaser": "Beim Weihnachtssingen des SV-DJK Taufkirchen kamen rund 200 Besucher in den Sport- und Freizeitpark. Die Blaskapelle spielte 13 Lieder – das war neu in diesem Jahr.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T13:00:00+00:00",
+   "first_seen": "2026-12-23T13:00:00+00:00"
+  },
+  "4263457880": {
+   "sid": 4263457880,
+   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/germering-ort28724/stahlplatten-an-der-a96-bei-germering-sie-sollen-windradteile-sicher-liefern-94652602.html",
+   "title": "Rätsel um Stahlplatten an Autobahnauffahrt: Das ist ihr Zweck",
+   "teaser": "Viele Autofahrer wundern sich derzeit über die Stahlplatten, die ein Grasdreieck an der A96 bei Germering abdecken. Doch sie haben einen bestimmten Grund.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T12:33:25+00:00",
+   "first_seen": "2026-12-23T12:33:25+00:00"
+  },
+  "3155042952": {
+   "sid": 3155042952,
+   "url": "https://www.merkur.de/bayern/falsche-polizisten-sollen-senior-edelmetall-fuer-250-000-euro-abknoepfen-94652571.html",
+   "title": "Falsche Polizisten bringen Senior um Edelmetall im Wert von rund 250.000 Euro",
+   "teaser": "In Bindlach soll ein Senior Edelmetall im Wert von rund 250.000 Euro an einen unbekannten Abholer übergeben haben.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T12:20:29+00:00",
+   "first_seen": "2026-12-23T12:20:29+00:00"
+  },
+  "2199276195": {
+   "sid": 2199276195,
+   "url": "https://www.merkur.de/bayern/hochwasser-gefahr-besteht-in-bayern-mehrere-regionen-betroffen-ausuferung-ueberschwemmung-94652543.html",
+   "title": "„Ausuferungen und Überschwemmungen“: Hochwassergefahr in Bayern – mehrere Regionen betroffen",
+   "teaser": "Über die Wiehnachtsfeiertage ist in Bayern viel Regen angekündigt. Das hat Folgen: Für mehrere Regionen gelten amtliche Hochwasserwarnungen.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T12:09:12+00:00",
+   "first_seen": "2026-12-23T12:09:12+00:00"
+  },
+  "2328788762": {
+   "sid": 2328788762,
+   "url": "https://www.merkur.de/lokales/bad-toelz/bad-toelz-ort28297/verbieten-sie-es-vielleicht-hilft-es-vier-buechermenschen-in-oberbayern-kaempfen-gegen-das-ende-des-lesens-94651688.html",
+   "title": "„Verbieten Sie es – vielleicht hilft es“: Vier Büchermenschen in Oberbayern kämpfen gegen das Ende des Lesens",
+   "teaser": "Laut Pisa-Studie haben 32 Prozent der 15-Jährigen erhebliche Probleme, Texte zu verstehen. Eine Bibliotheksleiterin, eine Buchhändlerin, ein Lesepate und eine Schulleiterin aus dem Landkreis berichten, was sie dagegen tun.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T12:01:00+00:00",
+   "first_seen": "2026-12-23T12:01:00+00:00"
+  },
+  "1935277571": {
+   "sid": 1935277571,
+   "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/lkw-steht-in-vollbrand-b471-in-haar-beidseitig-gesperrt-94652520.html",
+   "title": "„Massive Rauchentwicklung“: Lkw steht in Vollbrand – Bundesstraße in Haar zeitweise gesperrt",
+   "teaser": "An der Kreuzung B471/Vockestraße/Grasbrunner Straße brennt ein Lastwagen lichterloh. Die Freiwillige Feuerwehr Haar ist seit 11.45 Uhr im Einsatz.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T12:00:42+00:00",
+   "first_seen": "2026-12-23T12:00:42+00:00"
+  },
+  "1906363305": {
+   "sid": 1906363305,
+   "url": "https://www.merkur.de/lokales/freising/neufahrn-ort29126/boellerverbot-am-neufahrner-marktplatz-bis-zu-50-000-euro-strafe-drohen-94651055.html",
+   "title": "Böllerverbot am Neufahrner Marktplatz: Bis zu 50.000 Euro Strafe drohen",
+   "teaser": "Der Gemeinderat Neufahrn hat das Abbrennen von Feuerwerk rund um den Marktplatz verboten. Bürgermeister Iyibas kündigt „drakonische Strafen\" an – und die Polizei soll kontrollieren.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T12:00:00+00:00",
+   "first_seen": "2026-12-23T12:00:00+00:00"
+  },
+  "4141171467": {
+   "sid": 4141171467,
+   "url": "https://www.merkur.de/bayern/regensburg/bus-und-bahn-im-vergleich-so-gut-ist-weiden-in-der-oberpfalz-an-den-nahverkehr-angebunden-94637127.html",
+   "title": "Bus und Bahn im Vergleich: So gut ist Weiden in der Oberpfalz an den Nahverkehr angebunden",
+   "teaser": "Der ÖV-Atlas 2026 bewertet die Anbindung von Weiden in der Oberpfalz als mittelmäßig: Platz 18 unter den 25 kreisfreien Städten Bayerns. Blick ins Bundesland.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T11:42:00+00:00",
+   "first_seen": "2026-12-23T11:42:00+00:00"
+  },
+  "3228255786": {
+   "sid": 3228255786,
+   "url": "https://www.merkur.de/bayern/passau/frontalcrash-auf-der-533-drei-verletzte-und-zwei-totalschaeden-94652378.html",
+   "title": "Frontalcrash auf der B 533: Drei Verletzte und zwei Totalschäden",
+   "teaser": "Bei einem Frontalzusammenstoß auf der B 533 bei Schöfweg sollen drei Menschen verletzt worden sein, ein 27-Jähriger schwerst.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T11:02:01+00:00",
+   "first_seen": "2026-12-23T11:02:01+00:00"
+  },
+  "1979126946": {
+   "sid": 1979126946,
+   "url": "https://www.merkur.de/lokales/erding/bockhorn-ort377212/kein-bus-kein-radweg-maierklopfen-bleibt-ohne-sichere-anbindung-94651207.html",
+   "title": "Kein Bus, kein Radweg: Maierklopfen bleibt ohne sichere Anbindung",
+   "teaser": "Eine Bürgerin fordert einen Geh- und Radweg zur nächsten Haltestelle – einen Kilometer entfernt in Untermailling.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T11:00:00+00:00",
+   "first_seen": "2026-12-23T11:00:00+00:00"
+  },
+  "1546804400": {
+   "sid": 1546804400,
+   "url": "https://www.merkur.de/lokales/wolfratshausen/wolfratshausen-ort29708/boeller-und-beschimpfungen-vater-warnt-vor-no-go-area-an-der-eiszeit-wolfratshausen-94651440.html",
+   "title": "Böller und Beschimpfungen: Vater warnt vor No-go-Area an der „Eiszeit“ in Wolfratshausen",
+   "teaser": "Ein Familienvater berichtet von Kindern, die an der Wolfratshauser „Eiszeit“ Böller werfen und Besucher beschimpfen. Der Stadt und der Polizei sind die Vorwürfe neu.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T11:00:00+00:00",
+   "first_seen": "2026-12-23T11:00:00+00:00"
+  },
+  "1708466795": {
+   "sid": 1708466795,
+   "url": "https://www.merkur.de/lokales/schongau/schongau-ort29421/grosse-spendenaktion-metzgerei-verteilt-15-000-euro-kurz-vor-weihnachten-94651589.html",
+   "title": "Große Spendenaktion: Metzgerei verteilt 15.000 Euro kurz vor Weihnachten",
+   "teaser": "Die Metzgerei Boneberger aus Schongau unterstützt seit 2010 fast jedes Jahr hilfsbedürftige Menschen und Organisationen in der Region mit je 15.000 Euro. Dieses Jahr profitieren neun Empfänger – von einer 82-Jährigen in Not bis zum Hospizmobil.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T11:00:00+00:00",
+   "first_seen": "2026-12-23T11:00:00+00:00"
+  },
+  "2374188359": {
+   "sid": 2374188359,
+   "url": "https://www.merkur.de/lokales/region-tegernsee/tegernsee-ort29547/software-unternehmer-uebernimmt-einziges-kino-im-tegernseer-tal-94651644.html",
+   "title": "Software-Unternehmer übernimmt einziges Kino im Tegernseer Tal",
+   "teaser": "Harald Paulus pachtet ab Januar das Lichtspielhaus in Weißach – für ihn ist es das erste Kino, das er auch betreibt. Seine eigene Software läuft dort bereits.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T11:00:00+00:00",
+   "first_seen": "2026-12-23T11:00:00+00:00"
+  },
+  "3373687145": {
+   "sid": 3373687145,
+   "url": "https://www.merkur.de/lokales/starnberg/seefeld-ort29435/seefeld-nutzt-den-bauturbo-aber-nur-dort-wo-schon-haeuser-stehen-94651242.html",
+   "title": "Seefeld nutzt den Bauturbo – aber nur dort, wo schon Häuser stehen",
+   "teaser": "Die Gemeinde Seefeld hat Leitlinien für den Bauturbo beschlossen. Ferienwohnungen und Komforterweiterungen sind ausdrücklich ausgeschlossen.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T10:52:00+00:00",
+   "first_seen": "2026-12-23T10:52:00+00:00"
+  },
+  "2558446389": {
+   "sid": 2558446389,
+   "url": "https://www.merkur.de/lokales/garmisch-partenkirchen/garmisch-partenkirchen-ort28711/gelbe-fussspuren-auf-der-chamonixstrasse-was-dahintersteckt-94652297.html",
+   "title": "Gelbe Fußspuren im Garmischer Zentrum: Was dahintersteckt",
+   "teaser": "Die rätselhaften Markierungen auf der Chamonixstraße in Garmisch-Partenkirchen sind keine offizielle Beschilderung. Sie kündigen eine barrierefreie Querung an – der Bau soll Ende Mai starten.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T10:45:00+00:00",
+   "first_seen": "2026-12-23T10:45:00+00:00"
+  },
+  "989502542": {
+   "sid": 989502542,
+   "url": "https://www.merkur.de/lokales/wuermtal/planegg-ort29296/plaetzchen-duft-oeffnet-verschlossene-senioren-im-planegger-pflegezentrum-94651590.html",
+   "title": "Weihnachtszeit weckt Erinnerungen",
+   "teaser": "In der staaden Zeit geht es im Evangelischen Pflegezentrum Planegg alles andere als ruhig zu. In der Adventszeit herrscht viel Trubel im Haus. Die kommenden Tage versprechen ruhiger zu werden.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T10:25:00+00:00",
+   "first_seen": "2026-12-23T10:25:00+00:00"
+  },
+  "1340491383": {
+   "sid": 1340491383,
+   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/fuerstenfeldbruck-ort65548/crash-bei-fuerstenfeldbruck-b471-nach-unfall-gesperrt-schwer-verletzt-94652279.html",
+   "title": "Crash auf B471 bei Fürstenfeldbruck: Frau nach Unfall mit schweren Verletzungen in Klinik",
+   "teaser": "Auf der B471 bei Fürstenfeldbruck ist es am Mittwoch zu einem Unfall gekommen. Eine Frau wurde schwer verletzt mit dem Helikopter in eine Klinik gebracht.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T10:23:46+00:00",
+   "first_seen": "2026-12-23T10:23:46+00:00"
+  },
+  "3147176094": {
+   "sid": 3147176094,
+   "url": "https://www.merkur.de/lokales/bad-toelz/lenggries-ort28977/unbekannte-spruehen-schriftzuege-auf-sylvensteinspeicher-94652258.html",
+   "title": "Unbekannte sprühen Schriftzüge auf Sylvensteindamm: 10.000 Euro Schaden",
+   "teaser": "In der Nacht auf Dienstag besprühten Unbekannte die Kronenmauer an der Dammwand am Sylvensteinspeicher mit blau-weißen Schriftzügen. Die Polizei sucht Zeugen und fahndet nach einem Wagen.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T10:13:58+00:00",
+   "first_seen": "2026-12-23T10:13:58+00:00"
+  },
+  "2441132176": {
+   "sid": 2441132176,
+   "url": "https://www.merkur.de/lokales/muenchen/weihnachtsmaerkte-und-eisstockbahnen-in-muenchen-die-geoeffnet-bleiben-zr-94650191.html",
+   "title": "Münchner Weihnachtsmärkte und Eisstockbahnen, die noch über die Feiertage geöffnet haben",
+   "teaser": "Während viele Weihnachtsmärkte vor dem Fest schließen, bieten ausgewählte Orte in München auch an den Feiertagen Glühwein, Kulinarik und Eisstockschießen an.",
+   "category": "",
+   "topic": "Bayern/München",
+   "plus": false,
+   "date": "2026-12-23T10:00:00+00:00",
+   "first_seen": "2026-12-23T10:00:00+00:00"
+  },
+  "1507189185": {
+   "sid": 1507189185,
+   "url": "https://www.merkur.de/lokales/erding/walpertskirchen-ort377243/nachbarschaftshilfe-walpertskirchen-liefert-300-essen-im-monat-94651210.html",
+   "title": "Nachbarschaftshilfe Walpertskirchen liefert 300 Essen im Monat",
+   "teaser": "Die Nachbarschaftshilfe Walpertskirchen unterstützt Bedürftige mit Fahrdienst, Seniorenessen und Hausaufgabenhilfe. Für das Essensangebot sucht der Verein noch Verstärkung im Fahrerteam.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T10:00:00+00:00",
+   "first_seen": "2026-12-23T10:00:00+00:00"
+  },
+  "2719512536": {
+   "sid": 2719512536,
+   "url": "https://www.merkur.de/lokales/freising/hohenkammer-ort377179/erst-abgelehnt-dann-doch-genehmigt-so-hilft-der-bauturbo-in-hohenkammer-94651350.html",
+   "title": "Erst abgelehnt, dann doch genehmigt: So hilft der Bauturbo in Hohenkammer",
+   "teaser": "Der Gemeinderat Hohenkammer hat zwei Neubauten per Sonderregelung ermöglicht. Warum der Geschäftsleiter den Bauturbo künftig immer „obendrauf“ fassen will, weiß das FT.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T10:00:00+00:00",
+   "first_seen": "2026-12-23T10:00:00+00:00"
+  },
+  "93417778": {
+   "sid": 93417778,
+   "url": "https://www.merkur.de/lokales/starnberg/starnberg-ort29487/caritas-warnt-vor-sozialer-katastrophe-obdachlosigkeit-im-landkreis-starnberg-94651366.html",
+   "title": "Obdachlose Familien im Kreis Starnberg: Caritas warnt vor sozialer Katastrophe",
+   "teaser": "Das Problem Wohnungslosigkeit spitzt sich zu. Die Caritas warnt vor einer sozialen Katastrophe im Landkreis Starnberg. Ihre Beratungsstelle registrierte heuer 180 Fälle, darunter viele Familien.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T10:00:00+00:00",
+   "first_seen": "2026-12-23T10:00:00+00:00"
+  },
+  "1764170909": {
+   "sid": 1764170909,
+   "url": "https://www.merkur.de/bayern/wetter-chaos-zu-weihnachten-mehrere-warnungen-veroeffentlicht-zr-94652126.html",
+   "title": "Wetter-Chaos zu Weihnachten: DWD warnt vor Sturm, Schnee und Dauerregen – Katwarn meldet Hochwasser-Gefahr",
+   "teaser": "Das klingt alles andere als nach einem idyllischen Weihnachtsfest. Zumindest, was das Wetter anbelangt. Mehrere Warnungen wurden kürzlich veröffentlicht.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T09:23:48+00:00",
+   "first_seen": "2026-12-23T09:23:48+00:00"
+  },
+  "2011164238": {
+   "sid": 2011164238,
+   "url": "https://www.merkur.de/bayern/brand-in-rosenheim-feuerwehr-rettet-mutter-und-kind-94652084.html",
+   "title": "Verheerender Brand in Rosenheim: Kind schwer verletzt aus Flammen gerettet – auch Mutter betroffen",
+   "teaser": "In der Nacht ist in Rosenheim ein Einfamilienhaus in Brand geraten. Einsatzkräfte retteten eine Mutter sowie ihr Kind, das schwerere Verletzungen erlitt.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T09:01:25+00:00",
+   "first_seen": "2026-12-23T09:01:25+00:00"
+  },
+  "2092502486": {
+   "sid": 2092502486,
+   "url": "https://www.merkur.de/bayern/weihnachten-bei-horst-seehofer-enkel-radau-und-keine-alexa-zr-94651021.html",
+   "title": "Seehofer plaudert aus dem Nähkästchen: Was bei ihm an Weihnachten Sendepause hat",
+   "teaser": "Volles Haus, lebhafte Enkel und eine Box, die Sendepause hat: Im Podcast „Grant und Gloria“ erzählt Horst Seehofer, wie er Weihnachten feiert und warum „Alexa“ dieses Mal nicht dabei sein soll.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T09:00:00+00:00",
+   "first_seen": "2026-12-23T09:00:00+00:00"
+  },
+  "1667350143": {
+   "sid": 1667350143,
+   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/fuerstenfeldbruck-ort65548/letzter-pruefling-besteht-simulatoren-im-flugmed-stehen-nun-still-94651106.html",
+   "title": "Nach 67 Jahren: Flugmed-Einrichtung am Fliegerhorst steht still – letzter Prüfling getestet",
+   "teaser": "Das Flugmedizinische Institut der Luftwaffe verlässt den Fliegerhorst. Nun haben sich die letzten Bewerber der Prüfung im Simulator gestellt.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T09:00:00+00:00",
+   "first_seen": "2026-12-23T09:00:00+00:00"
+  },
+  "3677245634": {
+   "sid": 3677245634,
+   "url": "https://www.merkur.de/lokales/region-miesbach/miesbach-ort29062/519-unterschriften-adfc-uebergibt-radweg-petition-an-landrat-zangenfeind-94651613.html",
+   "title": "519 Unterschriften: ADFC übergibt Radweg-Petition an Landrat Zangenfeind",
+   "teaser": "Der ADFC-Kreisverband Miesbach hat eine Unterschriftenliste für mehr Radwege im Landkreis Miesbach übergeben. Verbunden mit einem eindringlichen Appell an alle Grundeigentümer.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T09:00:00+00:00",
+   "first_seen": "2026-12-23T09:00:00+00:00"
+  },
+  "2626227031": {
+   "sid": 2626227031,
+   "url": "https://www.merkur.de/lokales/schongau/peiting-ort49612/trotz-geruechten-und-leerem-stall-bbv-kreisobmann-scholz-kandidiert-wieder-bauernverband-94651625.html",
+   "title": "Trotz Gerüchten und leerem Stall: BBV-Kreisobmann Scholz kandidiert wieder",
+   "teaser": "Wolfgang Scholz ist seit 20 Jahren Kreisvorsitzender des Bayerischen Bauernverbands im Landkreis Weilheim-Schongau. Warum sein Hof zwischenzeitlich komplett leer war, erklärt er nur in Teilen.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T09:00:00+00:00",
+   "first_seen": "2026-12-23T09:00:00+00:00"
+  },
+  "2203065368": {
+   "sid": 2203065368,
+   "url": "https://www.merkur.de/bayern/a8-bei-dasing-sperrung-nach-lkw-brand-richtung-muenchen-94652010.html",
+   "title": "Lkw brennt auf A8 lichterloh: Autobahn zeitweise gesperrt – Feuerwehr nennt brisante Details",
+   "teaser": "Nach dem Brand eines Lastwagens ist die A8 bei Dasing zeitweise gesperrt. Autofahrer in Richtung München müssen Geduld und zusätzliche Zeit mitbringen.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-23T08:29:15+00:00",
+   "first_seen": "2026-12-23T08:29:15+00:00"
+  },
+  "1140770024": {
+   "sid": 1140770024,
+   "url": "https://www.merkur.de/lokales/region-tegernsee/rottach-egern-ort29359/zwei-einbrueche-in-rottach-egern-an-einem-tag-taeter-durchsuchen-alle-schraenke-94652001.html",
+   "title": "Wieder ein Einbruch in Rottach-Egern: Täter durchsuchen alle Schränke",
+   "teaser": "Erneut wurde in Rottach-Egern eingebrochen. Die Polizei Bad Wiessee sucht Zeugen, die verdächtige Personen im Hagerweg gesehen haben.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T08:25:10+00:00",
+   "first_seen": "2026-12-23T08:25:10+00:00"
+  },
+  "3265608501": {
+   "sid": 3265608501,
+   "url": "https://www.merkur.de/lokales/weilheim/weilheim-ort29677/caritas-weilheim-mehrgenerationenhaus-seniorenbuero-zamma-94651573.html",
+   "title": "Sparmaßnahmen: Caritas legt Einrichtungen zusammen",
+   "teaser": "Die Caritas verlegt das Mehrgenerationenhaus Weilheim und das Seniorenbüro „Zamma“ wegen Sparmaßnahmen zur Kreisgeschäftsstelle an die Schmiedstraße. Ein Nachmieter für die bisherigen Räume im Ärztehaus wurde nach längerer Suche gefunden.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T08:06:00+00:00",
+   "first_seen": "2026-12-23T08:06:00+00:00"
+  },
+  "1080640098": {
+   "sid": 1080640098,
+   "url": "https://www.merkur.de/lokales/bad-toelz/lenggries-ort28977/buergermedaillen-fuer-vier-mehr-als-verdiente-lenggrieser-94651666.html",
+   "title": "„Ehrenamt macht Ort lebendig“: Bürgermedaillen für vier mehr als verdiente Lenggrieser",
+   "teaser": "In der Weihnachtssitzung hat der Lenggrieser Gemeinderat vier Bürger mit der silbernen Bürgermedaille geehrt. Einer von ihnen saß sogar 36 Jahre im Gemeinderat.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T08:01:00+00:00",
+   "first_seen": "2026-12-23T08:01:00+00:00"
+  },
+  "818319680": {
+   "sid": 818319680,
+   "url": "https://www.merkur.de/lokales/wolfratshausen/wolfratshausen-ort29708/streit-um-kindergartengebuehr-pfarrei-ist-irritiert-ueber-beschluss-des-stadtrats-94649197.html",
+   "title": "Streit um Kindergartengebühr: Pfarrei ist „irritiert“ über Beschluss des Stadtrats",
+   "teaser": "Die Pfarrei Isar-Loisachtal erhöht die Kindergartengebühren ab Januar – anders als die Stadt Wolfratshausen. Deren Entscheidung „irritiert“ den evangelischen Dekan Florian Gruber.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T08:00:00+00:00",
+   "first_seen": "2026-12-23T08:00:00+00:00"
+  },
+  "404100835": {
+   "sid": 404100835,
+   "url": "https://www.merkur.de/lokales/freising/freising-ort28692/krankenkasse-zahlt-nicht-senior-kann-sich-voruntersuchung-vor-augen-op-nicht-leisten-94651321.html",
+   "title": "Krankenkasse zahlt nicht: Senior kann sich Voruntersuchung vor Augen-OP nicht leisten",
+   "teaser": "Ludwig M. lebt von einer kleinen Rente und kann die Kosten für eine Voruntersuchung beim Grauen Star nicht aufbringen. Die Diakonie-Sozialberatung KASA springt mit Spendengeldern ein.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T08:00:00+00:00",
+   "first_seen": "2026-12-23T08:00:00+00:00"
+  },
+  "2266299142": {
+   "sid": 2266299142,
+   "url": "https://www.merkur.de/lokales/schongau/schongau-ort29421/schongauer-jahrbuch-welf-2026-enthuellt-jeanscafe-war-einst-rathaus-94651406.html",
+   "title": "Schongauer Jahrbuch „Welf 2026\" enthüllt: Jeanscafé war einst Rathaus",
+   "teaser": "Der Historische Verein Schongau hat das neue Jahrbuch „Welf 2026\" im Turmsaal des Münzgebäudes vorgestellt. Fünf Autoren präsentieren darin sieben Aufsätze – einer davon widmet sich einem 1939 hingerichteten Schongauer.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-23T08:00:00+00:00",
+   "first_seen": "2026-12-23T08:00:00+00:00"
+  },
   "1284897328": {
    "sid": 1284897328,
    "url": "https://www.merkur.de/bayern/passau/oeffentlicher-verkehr-im-landkreis-rottal-inn-wo-die-anbindung-am-besten-und-wo-am-schwaechsten-ist-94637126.html",
@@ -22,94 +638,6 @@
    "date": "2026-12-23T07:30:00+00:00",
    "first_seen": "2026-12-23T07:30:00+00:00"
   },
-  "3810703210": {
-   "sid": 3810703210,
-   "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/groesserer-polizeieinsatz-im-landkreis-muenchen-laute-sirenen-am-fruehen-morgen-94651869.html",
-   "title": "„Wohl eine Beziehungstat“: Großeinsatz in Ottobrunn – zwei Schwerverletzte",
-   "teaser": "Großeinsatz am frühen Morgen in Ottobrunn: brennende Fahrzeuge und zwei Schwerverletzte. Nach ersten Informationen handelt es sich wohl um eine Beziehungstat.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T06:58:58+00:00",
-   "first_seen": "2026-12-23T06:58:58+00:00"
-  },
-  "1800417965": {
-   "sid": 1800417965,
-   "url": "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/hubert-ohne-staller-star-verkauft-brezn-fuer-krebskranke-kinder-94651137.html",
-   "title": "„Hubert ohne Staller\"-Star verkauft Brezn für krebskranke Kinder",
-   "teaser": "Paul Sedlmeir stand in Schäftlarn hinter dem Tresen einer Bäckerei und packte Brezn in Tüten. Die Bäckerei spendete alle Brezn des Tages für die Elterninitiative Intern3.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T06:30:00+00:00",
-   "first_seen": "2026-12-23T06:30:00+00:00"
-  },
-  "3923722420": {
-   "sid": 3923722420,
-   "url": "https://www.merkur.de/lokales/erding/fraunberg-ort377220/mit-in-allen-teilen-fraunberger-wird-gewerksbester-im-metallbau-94651435.html",
-   "title": "Mit 1,0 Abschluss: Fraunberger wird Gewerksbester im Metallbau",
-   "teaser": "Severin Lex hat seine Meisterprüfung als Bester von 1531 Handwerkern abgeschlossen. Sein Meisterstück war ein Barschrank.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T06:01:00+00:00",
-   "first_seen": "2026-12-23T06:01:00+00:00"
-  },
-  "1139885684": {
-   "sid": 1139885684,
-   "url": "https://www.merkur.de/lokales/freising/freising-ort28692/350-perchten-erobern-freisinger-innenstadt-beim-jubilaeums-perchtenlauf-94651299.html",
-   "title": "350 Perchten erobern Freisinger Innenstadt beim Jubiläums-Perchtenlauf",
-   "teaser": "Die Frisinga Fratzen feiern am 2. Januar ihr 25-jähriges Bestehen mit einem großen Perchtenlauf. 14 Gruppen aus dem bayerischen Raum ziehen ab 18 Uhr durch die Stadt.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T06:00:00+00:00",
-   "first_seen": "2026-12-23T06:00:00+00:00"
-  },
-  "3845094785": {
-   "sid": 3845094785,
-   "url": "https://www.merkur.de/lokales/starnberg/gauting-ort69895/cm-tumor-weg-aerztin-aus-ingolstadt-nach-lungenkrebs-op-krebsfrei-94651581.html",
-   "title": "Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei",
-   "teaser": "Renate Radtke erhielt Ostern die Diagnose Lungenkrebs. Wenige Monate später fanden Ärzte keine lebenden Krebszellen mehr. Jetzt trainiert sie für einen Firmenlauf.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T06:00:00+00:00",
-   "first_seen": "2026-12-23T06:00:00+00:00"
-  },
-  "3603239313": {
-   "sid": 3603239313,
-   "url": "https://www.merkur.de/lokales/region-miesbach/schliersee-ort29415/hotel-reiter-in-schliersee-eigentuemerin-stellt-drei-zukunftsplaene-vor-94651629.html",
-   "title": "Hotel Reiter in Schliersee: Eigentümerin stellt drei Zukunftspläne vor",
-   "teaser": "Das seit Jahren leerstehende Hotel Reiter hat drei mögliche Zukunftsvarianten – von Sanierung bis Komplettneubau. Ein Ausschussmitglied fordert, die Vorhaben erst mit Holzlatten vor Ort abzustecken.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T05:51:00+00:00",
-   "first_seen": "2026-12-23T05:51:00+00:00"
-  },
-  "65961437": {
-   "sid": 65961437,
-   "url": "https://www.merkur.de/lokales/ebersberg/zorneding-ort80605/christophorus-gemeinde-zorneding-verliert-landeskirchen-zuschuesse-fuer-gebaeude-94651254.html",
-   "title": "Nur noch „B-Kategorie“: Landeskirche streicht alle Zuschüsse für Christophorus Gebäude",
-   "teaser": "Die evangelische Christophorus-Gemeinde in Zorneding erhält von der Landeskirche künftig kein Geld mehr für den Erhalt ihrer Kirchengebäude. Die örtliche Pfarrerin, Birgit Reichenbacher will jetzt an um die Kirche kämpfen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T05:50:00+00:00",
-   "first_seen": "2026-12-23T05:50:00+00:00"
-  },
-  "1208729752": {
-   "sid": 1208729752,
-   "url": "https://www.merkur.de/lokales/bad-toelz/lenggries-ort28977/ueberraschungsbesuch-im-altenheim-eishockeyprofis-tauschen-schlaeger-gegen-ausstechfoermchen-94651664.html",
-   "title": "Überraschungsbesuch im Altenheim: Eishockeyprofis tauschen Schläger gegen Ausstechförmchen",
-   "teaser": "Fünf Eishockeyprofis der Tölzer Löwen haben im Caritas-Altenheim St. Jakob Plätzchen gebacken. Der Besuch entstand aus einer Sozialpartnerschaft zwischen dem Verein und dem Caritaszentrum Bad Tölz-Wolfratshausen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T05:31:00+00:00",
-   "first_seen": "2026-12-23T05:31:00+00:00"
-  },
   "654334039": {
    "sid": 654334039,
    "url": "https://www.merkur.de/bayern/marshal-power-in-erding-schusswechsel-wird-doch-aufgearbeitet-94651386.html",
@@ -120,72 +648,6 @@
    "plus": false,
    "date": "2026-12-23T05:30:00+00:00",
    "first_seen": "2026-12-23T05:30:00+00:00"
-  },
-  "2479987368": {
-   "sid": 2479987368,
-   "url": "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/schleissheimer-narrenrat-kuert-martin-iii-und-susi-zum-kurfuerstenpaar-94651134.html",
-   "title": "Schleißheimer Narrenrat kürt Martin III. und Susi I. zum Kurfürstenpaar",
-   "teaser": "Der Schleißheimer Narrenrat hat bei seiner Saissonpremiere das neue Kurfürstenpaar vorgestellt. Bürgermeister Markus Böck bekam dabei eine besondere Auszeichnung überreicht.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T05:30:00+00:00",
-   "first_seen": "2026-12-23T05:30:00+00:00"
-  },
-  "1791986384": {
-   "sid": 1791986384,
-   "url": "https://www.merkur.de/lokales/region-holzkirchen/holzkirchen-ort28831/hoki-wird-neu-ausgeschrieben-stornogebuehr-soll-no-shows-stoppen-94651657.html",
-   "title": "Rufbus Hoki+ geht in Verlängerung: Neuer Anbieter soll System verbessern",
-   "teaser": "Der Rufbus Hoki+ im Landkreis-Norden steht 2027 vor einer Neuausschreibung. Ein Workshop soll klären, wie das Angebot in einem neuen Vertrag verbessert werden kann. Gesucht wird ein Anbieter, der den On-Demand-Service bis 2030 betreibt.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T05:30:00+00:00",
-   "first_seen": "2026-12-23T05:30:00+00:00"
-  },
-  "1266878132": {
-   "sid": 1266878132,
-   "url": "https://www.merkur.de/lokales/wolfratshausen/wolfratshausen-ort29708/hass-terror-sabotage-true-crime-podcast-nimmt-publikum-mit-zu-echten-ermittlern-94651482.html",
-   "title": "Hass, Terror, Sabotage: True-Crime-Podcast mit echten Ermittlern – Tickets zu gewinnen",
-   "teaser": "Münchner Merkur und tz laden am 26. Januar live ins Pressehaus ein. Tickets für die Veranstaltung mit echten Ermittlern gibt es im Eventskalender der Heimatzeitung zu gewinnen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T05:00:00+00:00",
-   "first_seen": "2026-12-23T05:00:00+00:00"
-  },
-  "3794595525": {
-   "sid": 3794595525,
-   "url": "https://www.merkur.de/lokales/weilheim/polling-weilheim-ort583340/freund-km-auf-motorhaube-geschleift-bewaehrung-fuer-versuchten-totschlag-94651486.html",
-   "title": "Freund 1 km auf Motorhaube geschleift: Bewährung für versuchten Totschlag",
-   "teaser": "Ein 20-Jähriger fuhr seinen Freund bei bis zu 60 km/h auf der Motorhaube durch Polling. Am letzten Verhandlungstag behauptete er plötzlich, Gas und Bremse verwechselt zu haben.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T05:00:00+00:00",
-   "first_seen": "2026-12-23T05:00:00+00:00"
-  },
-  "1898404723": {
-   "sid": 1898404723,
-   "url": "https://www.merkur.de/lokales/region-tegernsee/rottach-egern-ort29359/gemeindehaeuser-in-haslau-abgerissen-was-mit-dem-4000-grundstueck-passiert-94651553.html",
-   "title": "Gemeindehäuser in Haslau abgerissen: Platz für neue Pläne",
-   "teaser": "Die Gemeinde Rottach-Egern hat die leerstehenden Altbauten in der Haslau abreißen lassen. Eine Planung für das Grundstück gibt es noch nicht.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T05:00:00+00:00",
-   "first_seen": "2026-12-23T05:00:00+00:00"
-  },
-  "77742600": {
-   "sid": 77742600,
-   "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/pfarrer-schiessler-liest-heilige-nacht-und-trifft-den-nerv-des-publikums-94650506.html",
-   "title": "Pfarrer Schießler liest „Heilige Nacht\" – und trifft den Nerv des Publikums",
-   "teaser": "Rainer Maria Schießler hat Ludwig Thomas Weihnachtslegende im Wolf-Ferrari-Haus vorgetragen. Was ihn daran so bewegt, erklärt er mit einem einzigen Satz.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-23T04:30:00+00:00",
-   "first_seen": "2026-12-23T04:30:00+00:00"
   },
   "3357573656": {
    "sid": 3357573656,
@@ -231,17 +693,6 @@
    "date": "2026-12-22T20:00:00+00:00",
    "first_seen": "2026-12-22T20:00:00+00:00"
   },
-  "910548330": {
-   "sid": 910548330,
-   "url": "https://www.merkur.de/lokales/schongau/kinsau-ort377068/kinsauer-hausnamen-auf-schildern-das-aelteste-haus-ist-700-jahre-alt-94649843.html",
-   "title": "Kinsauer Hausnamen auf Schildern: Das älteste Haus ist 700 Jahre alt",
-   "teaser": "47 Gebäude in Kinsau tragen jetzt blaue Metallschilder mit ihren historischen Hausnamen. Der Trommlerzug hat dafür jedes Haus einzeln recherchiert.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T20:00:00+00:00",
-   "first_seen": "2026-12-22T20:00:00+00:00"
-  },
   "3480538285": {
    "sid": 3480538285,
    "url": "https://www.merkur.de/bayern/finanzbeamter-in-bayern-so-viel-verdienen-steuerbeamte-wirklich-94651728.html",
@@ -264,82 +715,16 @@
    "date": "2026-12-22T19:00:00+00:00",
    "first_seen": "2026-12-22T19:00:00+00:00"
   },
-  "613954886": {
-   "sid": 613954886,
-   "url": "https://www.merkur.de/lokales/weilheim/penzberg-ort29272/penzberger-klimabeirat-startet-neu-zwoelf-bewerber-fuer-drei-buergersitze-94649777.html",
-   "title": "Penzberger Klimabeirat startet neu: Zwölf Bewerber für drei Bürgersitze",
-   "teaser": "Zwölf Interessenten haben sich für einen der drei Bürgersitze im neuen Penzberger Klimabeirat beworben. Eines der ersten Projekte könnte in Hitzeschutzkonzept sein.",
+  "2536919056": {
+   "sid": 2536919056,
+   "url": "https://www.merkur.de/lokales/muenchen/monaco-franze-ampel-debatte-im-rathaus-mit-ob-krause-94651975.html",
+   "title": "Wirbel um Monaco-Franze-Ampel: OB Krause spricht Machtwort in kurioser Debatte",
+   "teaser": "Monaco-Franze-Zitate sind bekanntermaßen für alle Lebenslagen gut – übrigens auch für politische Debatten. Das zeigt sich jetzt im Münchner Rathaus.",
    "category": "",
-   "topic": "Bayern/Oberbayern",
+   "topic": "Bayern/München",
    "plus": false,
-   "date": "2026-12-22T19:00:00+00:00",
-   "first_seen": "2026-12-22T19:00:00+00:00"
-  },
-  "3478993034": {
-   "sid": 3478993034,
-   "url": "https://www.merkur.de/lokales/ebersberg/kirchseeon-ort28922/kirchseeon-ruestet-auf-gemeinde-kauft-sirenen-ohne-auf-foerderung-zu-warten-94651215.html",
-   "title": "Neue Sirenen, Batteriespeicher und Feldbett-Lager: Gemeinde rüstet sich für den Katastrophenfall",
-   "teaser": "Der Markt Kirchseeon will seine Sirenenanlagen für den Krisenfall modernisieren und ausbauen. Dabei will die Gemeinde nicht länger auf staatliche Zuschüsse warten und nimmt den Bevölkerungsschutz jetzt selbst in die Hand.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T18:48:00+00:00",
-   "first_seen": "2026-12-22T18:48:00+00:00"
-  },
-  "3407436610": {
-   "sid": 3407436610,
-   "url": "https://www.merkur.de/lokales/weilheim/penzberg-ort29272/ringen-ac-penzberg-verliert-aufstiegskampf-zur-bayernliga-kg-suedthueringen-zella-mehlis-94651620.html",
-   "title": "Athletenclub verliert ersten Aufstiegskampf – ist aber weiter zuversichtlich",
-   "teaser": "Die Ringer des AC Penzberg verloren den ersten Aufstiegskampf zur Bayernliga gegen die KG Südthüringen. Doch die Bayrisch Felser sind zuversichtlich.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T18:45:00+00:00",
-   "first_seen": "2026-12-22T18:45:00+00:00"
-  },
-  "2020941645": {
-   "sid": 2020941645,
-   "url": "https://www.merkur.de/lokales/bad-toelz/bad-toelz-ort28297/bananafishbones-begeistern-mit-neuen-songs-im-toelzer-kurhaus-94651266.html",
-   "title": "Bananafishbones begeistern mit neuen Songs im Kurhaus",
-   "teaser": "Die Bananafishbones präsentierten beim Weihnachtskonzert im Tölzer Kurhaus Songs ihres kommenden Albums. Die neue CD erscheint erst am 15. Januar – doch das Publikum tanzte schon jetzt in den Gängen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T18:03:00+00:00",
-   "first_seen": "2026-12-22T18:03:00+00:00"
-  },
-  "479387326": {
-   "sid": 479387326,
-   "url": "https://www.merkur.de/lokales/wolfratshausen/geretsried-ort46843/ehepaar-sammelt-seit-20-jahren-weihnachtswuensche-von-heim-bewohnern-94649209.html",
-   "title": "Ehepaar sammelt seit 20 Jahren Weihnachtswünsche von Heim-Bewohnern",
-   "teaser": "Gabriele und Roland Umlauft organisieren Geschenkpatenschaften für das Sankt-Ursula-Heim in Geretsried. Viele Bewohner haben krankheitsbedingt alle Kontakte zu Angehörigen verloren.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T18:00:00+00:00",
-   "first_seen": "2026-12-22T18:00:00+00:00"
-  },
-  "2419568173": {
-   "sid": 2419568173,
-   "url": "https://www.merkur.de/lokales/erding/fraunberg-ort377220/baeuerinnen-garant-fuer-starke-landwirtschaft-94649486.html",
-   "title": "Bäuerinnen: Garant für starke Landwirtschaft",
-   "teaser": "Beim Landfrauentag in Oberbierbach stand die Rolle der Bäuerinnen in der Landwirtschaft im Mittelpunkt. Für „Licht in die Herzen“ kamen 1200 Euro zusammen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T18:00:00+00:00",
-   "first_seen": "2026-12-22T18:00:00+00:00"
-  },
-  "408405307": {
-   "sid": 408405307,
-   "url": "https://www.merkur.de/lokales/freising/freising-ort28692/freising-eingefrorene-zuschuesse-fuer-sportvereine-fliessen-noch-2026-94651334.html",
-   "title": "Überraschende Wende: Stadt Freising zahlt Zuschüsse an Vereine jetzt doch sofort aus - zumindest großteils",
-   "teaser": "Das kommt überraschend: Die Stadt Freising überweist die eingefrorenen Kinder- und Jugendsportzuschüsse noch dieses Jahr. Ein Teil der Gelder bleibt aber offen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T18:00:00+00:00",
-   "first_seen": "2026-12-22T18:00:00+00:00"
+   "date": "2026-12-22T18:58:00+00:00",
+   "first_seen": "2026-12-22T18:58:00+00:00"
   },
   "1007416250": {
    "sid": 1007416250,
@@ -352,17 +737,6 @@
    "date": "2026-12-22T17:41:30+00:00",
    "first_seen": "2026-12-22T17:41:30+00:00"
   },
-  "56537386": {
-   "sid": 56537386,
-   "url": "https://www.merkur.de/lokales/garmisch-partenkirchen/nahverkehr-im-landkreis-garmisch-partenkirchen-wo-busse-und-bahnen-punkten-und-wo-sie-fehlen-94637124.html",
-   "title": "Nahverkehr im Landkreis Garmisch-Partenkirchen: Wo Busse und Bahnen punkten und wo sie fehlen",
-   "teaser": "Im ÖV-Atlas 2026 schneidet der Landkreis Garmisch-Partenkirchen eher schwach ab. Welche Gemeinde die beste Anbindung hat und welche die schwächste.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T17:40:00+00:00",
-   "first_seen": "2026-12-22T17:40:00+00:00"
-  },
   "606323986": {
    "sid": 606323986,
    "url": "https://www.merkur.de/lokales/muenchen/problemzuege-nach-prag-minister-sauer-es-ist-unterirdisch-laenderbahn-leo-express-94651401.html",
@@ -370,39 +744,6 @@
    "teaser": "Fahrgäste berichten über offene Türen während der Fahrt auf der Strecke München–Prag. Der Betreiber Leo Express darf seine Waggons vorübergehend nicht mehr in Bayern einsetzen. Am Mittwoch soll das Verbot aufgehoben werden. Verkehrsminister Bernreiter ist trotzdem schwer verärgert: Der Zustand sei „",
    "category": "",
    "topic": "Bayern/München",
-   "plus": false,
-   "date": "2026-12-22T17:00:00+00:00",
-   "first_seen": "2026-12-22T17:00:00+00:00"
-  },
-  "1644813348": {
-   "sid": 1644813348,
-   "url": "https://www.merkur.de/lokales/schongau/schwabsoien-ort114540/mehr-platz-fuer-kindergartenkinder-in-schwabsoien-94649825.html",
-   "title": "Mehr Platz für Kindergartenkinder in Schwabsoien",
-   "teaser": "Die Gemeinde Schwabsoien erweitert den Kindergarten Sonnenblume für 650.000 Euro. Die Bauarbeiten sollen in den Sommerferien beginnen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T17:00:00+00:00",
-   "first_seen": "2026-12-22T17:00:00+00:00"
-  },
-  "72033570": {
-   "sid": 72033570,
-   "url": "https://www.merkur.de/lokales/freising/allershausen-ort28137/kabelbrand-im-trafohaeuschen-legt-ganzen-ort-stundenlang-lahm-94651462.html",
-   "title": "Kabelbrand im Trafohäuschen legt ganz Leonhardsbuch stundenlang lahm",
-   "teaser": "Wegen eines Kabelbrands in einem Trafo Häuschen gab es am Samstag in Leonhardsbuch mehrere Stunden lang keinen Strom. Noch am Montagabend lief ein Notaggregat.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T17:00:00+00:00",
-   "first_seen": "2026-12-22T17:00:00+00:00"
-  },
-  "751874931": {
-   "sid": 751874931,
-   "url": "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/villa-der-kessler-zwillinge-steht-fuer-49-millionen-euro-zum-verkauf-94651910.html",
-   "title": "13 Monate nach Tod der Kessler-Zwillinge: Villa in Grünwald steht zum Verkauf",
-   "teaser": "13 Monate nach dem gemeinsamen Freitod der Kessler-Schwestern wird ihr Grünwalder Anwesen zum Kauf angeboten. Der Erlös soll an gemeinnützige Organisationen gehen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
    "plus": false,
    "date": "2026-12-22T17:00:00+00:00",
    "first_seen": "2026-12-22T17:00:00+00:00"
@@ -417,28 +758,6 @@
    "plus": false,
    "date": "2026-12-22T16:35:27+00:00",
    "first_seen": "2026-12-22T16:35:27+00:00"
-  },
-  "521756325": {
-   "sid": 521756325,
-   "url": "https://www.merkur.de/lokales/wuermtal/planegg-ort29296/afd-schriftzug-auf-gruenen-schaukasten-staatsschutz-ermittelt-in-planegg-94651576.html",
-   "title": "AfD-Schriftzug auf Grünen-Schaukasten: Staatsschutz ermittelt in Planegg",
-   "teaser": "Ein Unbekannter hat in Planegg drei Schaukästen von SPD, Grünen und Gruppe 21/Volt mit blauer Farbe beschmiert. Die Attacke folgt nur Tage nach einer Anti-AfD-Demo mit 250 Teilnehmern.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T16:20:38+00:00",
-   "first_seen": "2026-12-22T16:20:38+00:00"
-  },
-  "1041531795": {
-   "sid": 1041531795,
-   "url": "https://www.merkur.de/lokales/bad-toelz/bad-toelz-ort28297/rathaus-wertstoffhof-tourist-info-so-sind-toelzer-einrichtungen-ueber-weihnachten-erreichbar-94651431.html",
-   "title": "Rathaus, Wertstoffhof, Tourist-Info: So sind Tölzer Einrichtungen über Weihnachten erreichbar",
-   "teaser": "Die Stadt Bad Tölz hat die Öffnungszeiten ihrer Einrichtungen über die Feiertage angepasst. Stadtbibliothek und Stadtarchiv bleiben besonders lang geschlossen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T16:03:00+00:00",
-   "first_seen": "2026-12-22T16:03:00+00:00"
   },
   "587341288": {
    "sid": 587341288,
@@ -462,72 +781,6 @@
    "date": "2026-12-22T16:00:00+00:00",
    "first_seen": "2026-12-22T16:00:00+00:00"
   },
-  "1876246816": {
-   "sid": 1876246816,
-   "url": "https://www.merkur.de/lokales/wolfratshausen/geretsried-ort46843/griechische-weihnachten-kinder-singen-mit-triangel-geschenke-gibt-es-erst-spaeter-94646506.html",
-   "title": "„Damit die Tradition nicht verloren geht“: Mit Triangel von Tür zu Tür – griechische Weihnachtbräuche",
-   "teaser": "Geschmückte Boote statt Tannenbäume, Geschenke an Neujahr und eine Münze im Kuchen: Petros Mastoridis erzählt, wie seine Familie griechische Weihnacht feiert.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T16:00:00+00:00",
-   "first_seen": "2026-12-22T16:00:00+00:00"
-  },
-  "841556756": {
-   "sid": 841556756,
-   "url": "https://www.merkur.de/lokales/region-tegernsee/tegernsee-ort29547/tegernseer-seesauna-schafft-es-auf-platz-44-der-weltbesten-saunen-94649812.html",
-   "title": "Tegernseer Seesauna schafft es auf Platz 44 der weltbesten Saunen",
-   "teaser": "Die monte mare Seesauna am Tegernsee steht auf der Liste „The World's 100 Best Saunas & Baths 2026\". Deutschlandweit landet sie damit auf Platz fünf von 20 gelisteten Anlagen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T16:00:00+00:00",
-   "first_seen": "2026-12-22T16:00:00+00:00"
-  },
-  "3210308974": {
-   "sid": 3210308974,
-   "url": "https://www.merkur.de/lokales/freising/moosburg-ort29088/nach-13-jahren-muenstermusikdirektor-metz-bringt-zuhoerer-zum-stehen-94651079.html",
-   "title": "Tränen und warme Worte: Moosburger verabschieden Münstermusikdirektor",
-   "teaser": "Bei seinem letzten Konzert als Münstermusikdirektor gelang Stefan Metz mit dem Weihnachtsoratorium ein fulminanter Abschied. Nach dem letzten Ton wurde es emotional.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T16:00:00+00:00",
-   "first_seen": "2026-12-22T16:00:00+00:00"
-  },
-  "2685750820": {
-   "sid": 2685750820,
-   "url": "https://www.merkur.de/lokales/region-tegernsee/rottach-egern-ort29359/einbrecher-hebeln-ferienhaus-auf-und-finden-nichts-zu-stehlen-94651504.html",
-   "title": "Einbrecher hebeln Ferienhaus auf – und finden nichts zu stehlen",
-   "teaser": "Unbekannte sind in ein Einfamilienhaus in Rottach-Egern eingebrochen und haben sämtliche Schränke durchsucht. Die Eigentümer entdeckten den Einbruch erst, als sie jetzt zu den Feiertagen ankamen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T15:59:55+00:00",
-   "first_seen": "2026-12-22T15:59:55+00:00"
-  },
-  "2730714813": {
-   "sid": 2730714813,
-   "url": "https://www.merkur.de/lokales/starnberg/gauting-ort69895/sommerbad-gauting-bekommt-digitales-kassensystem-preise-bleiben-stabil-94651487.html",
-   "title": "Sommerbad Gauting bekommt digitales Kassensystem – Preise bleiben stabil",
-   "teaser": "Der Förderverein hatte 40.000 Euro fürs Gautinger Sommerbad gespendet, davon finanziert die Gemeinde nun ein neues digitales Kassensystem für 20.000 Euro. Der Eintritt soll künftig über einen Webshop buchbar sein.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T15:58:11+00:00",
-   "first_seen": "2026-12-22T15:58:11+00:00"
-  },
-  "3299062520": {
-   "sid": 3299062520,
-   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/olching-ort29215/cyberangriff-auf-olching-dieses-jahr-wird-das-nichts-mehr-94619366.html",
-   "title": "Nach Hackerangriff auf Olching: Update aus dem Rathaus – Erste Entwarnung",
-   "teaser": "Eine großflächige Cyber-Attacke gab es vor wenigen Wochen auf die Stadt Olching. Nun gibt es eine erste Entwarnung.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T14:48:20+00:00",
-   "first_seen": "2026-12-22T14:48:20+00:00"
-  },
   "4037697512": {
    "sid": 4037697512,
    "url": "https://www.merkur.de/bayern/schwaben/nahverkehr-im-vergleich-so-gut-ist-memmingen-laut-oev-atlas-2026-an-bus-und-bahn-angebunden-94637123.html",
@@ -538,61 +791,6 @@
    "plus": false,
    "date": "2026-12-22T14:40:00+00:00",
    "first_seen": "2026-12-22T14:40:00+00:00"
-  },
-  "2939624638": {
-   "sid": 2939624638,
-   "url": "https://www.merkur.de/lokales/ebersberg/grafing-ort28746/grafing-bewaffneter-ueberfall-vor-wohnhaus-raeuber-zwingen-mann-zu-boden-94651184.html",
-   "title": "Raubüberfall vor Villa „Am Schönblick“: Bewaffnete Täter fliehen – Fahndung der Polizei",
-   "teaser": "Spaziergänger stören die Täter im Wohngebiet „Am Schönblick“, sie flüchten in einem dunklen Auto. Die Kriminalpolizei Erding fahndet nach drei Männern.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T14:38:34+00:00",
-   "first_seen": "2026-12-22T14:38:34+00:00"
-  },
-  "435628386": {
-   "sid": 435628386,
-   "url": "https://www.merkur.de/lokales/dachau/dachau-ort28553/dachauer-landratsamt-wird-taeglich-im-netz-bedroht-94651180.html",
-   "title": "Dachauer Landratsamt wird täglich im Netz bedroht",
-   "teaser": "Das Dachauer Landratsamt wird nach Angaben von Landrat Stefan Löwl täglich, wahrscheinlich stündlich, von Cyberangriffen bedroht. Löwl erklärt, warum die Behörde dafür immer wieder kurzzeitig den Stecker zieht.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T14:36:35+00:00",
-   "first_seen": "2026-12-22T14:36:35+00:00"
-  },
-  "3987846249": {
-   "sid": 3987846249,
-   "url": "https://www.merkur.de/lokales/bad-toelz/bad-toelz-ort28297/vater-der-krippentradition-ausstellung-in-oberbayern-geht-wegen-grosser-resonanz-in-die-verlaengerung-94650843.html",
-   "title": "„Vater der Krippentradition“: Ausstellung in Oberbayern geht wegen großer Resonanz in die Verlängerung",
-   "teaser": "Der Tölzer Krippenverein verlängert die Ausstellung seiner Franziskus-Drehkrippe an der Franziskanerkirche. Sieben Szenen zeigen das Leben des Heiligen – eine davon den Ursprung der Krippentradition im Jahr 1223.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T14:04:00+00:00",
-   "first_seen": "2026-12-22T14:04:00+00:00"
-  },
-  "3074676935": {
-   "sid": 3074676935,
-   "url": "https://www.merkur.de/lokales/freising/nandlstadt-ort377198/rihan-tas-aus-nandlstadt-wird-80-buergermeister-gratuliert-persoenlich-94649607.html",
-   "title": "Rihan Tas aus Nandlstadt wird 80 – Bürgermeister gratuliert persönlich",
-   "teaser": "Nandlstadts Bürgermeister Gerhard Betz besuchte Rihan Tas zum runden Geburtstag in der Freisinger Straße. Verwandte sangen der Jubilarin dabei ein türkisches „Happy Birthday\".",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T14:00:00+00:00",
-   "first_seen": "2026-12-22T14:00:00+00:00"
-  },
-  "221823732": {
-   "sid": 221823732,
-   "url": "https://www.merkur.de/lokales/erding/erding-ort28651/ursula-muster-wird-100-ehemalige-nachbarn-reisen-extra-aus-kassel-an-94649670.html",
-   "title": "Ursula Muster wird 100: Ehemalige Nachbarn reisen extra aus Kassel an",
-   "teaser": "Die Erdingerin feierte ihren 100. Geburtstag im Seniorenheim – mit Oberbürgermeister, Band und Querflöten. Ihr Sohn verrät, wie er ihre Lebenserwartung um 30 Monate verlängert hat.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-22T14:00:00+00:00",
-   "first_seen": "2026-12-22T14:00:00+00:00"
   },
   "1149898647": {
    "sid": 1149898647,
@@ -759,104 +957,16 @@
    "date": "2026-12-21T21:30:00+00:00",
    "first_seen": "2026-12-21T21:30:00+00:00"
   },
-  "674988497": {
-   "sid": 674988497,
-   "url": "https://www.merkur.de/bayern/nuernberg/beliebter-radiosender-nach-30-jahren-vor-dem-aus-ein-riesenverlust-94649921.html",
-   "title": "Beliebter Radiosender nach 30 Jahren vor dem Aus – „Ein Riesenverlust“",
-   "teaser": "Trauer und Frust in Nürnberg: Nach 30 Jahren Sendezeit muss ein Radio Ende des Jahres seinen Betrieb einstellen. Grund sind eingestellte Förderungen.",
+  "3714773217": {
+   "sid": 3714773217,
+   "url": "https://www.merkur.de/lokales/muenchen/gasthof-hinterbruehl-schliesst-christkindlmarkt-mitten-in-der-saison-94652021.html",
+   "title": "Schock im Gasthof Hinterbrühl: Lokal „bis auf Weiteres“ geschlossen",
+   "teaser": "Erst der Insolvenzantrag, jetzt Probleme mit der Technik: Die Betreiber des Gasthofs erleben eine schlimme Pechsträhne. Das sagt der Insolvenzverwalter.",
    "category": "",
-   "topic": "Bayern",
+   "topic": "Bayern/München",
    "plus": false,
-   "date": "2026-12-21T20:00:00+00:00",
-   "first_seen": "2026-12-21T20:00:00+00:00"
-  },
-  "3284296925": {
-   "sid": 3284296925,
-   "url": "https://www.merkur.de/bayern/diese-urlaubsziele-erreicht-man-von-bayern-aus-mit-dem-nachtzug-94649918.html",
-   "title": "Einsteigen, schlafen, Europa entdecken: Diese Urlaubsziele erreicht man von Bayern aus mit dem Nachtzug",
-   "teaser": "Ob Rom, Amsterdam oder Venedig: abends in den Nachtzug von München oder Nürnberg aus einsteigen und in einer europäischen Metropole aufwachen.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T19:00:00+00:00",
-   "first_seen": "2026-12-21T19:00:00+00:00"
-  },
-  "1126207603": {
-   "sid": 1126207603,
-   "url": "https://www.merkur.de/bayern/b14-bei-fuerth-auto-ueberschlaegt-sich-bei-schwerem-unfall-94649981.html",
-   "title": "Nach schwerem Unfall in Bayern: Mann stirbt im Krankenhaus, Fahrerin weiterhin in Lebensgefahr",
-   "teaser": "Auf der B14 im Landkreis Fürth sind zwei Autos kollidiert. Vier Erwachsene wurden verletzt, ein Baby vorsorglich in eine Klinik gebracht. Ein Beteiligter starb später im Krankenhaus.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T18:44:55+00:00",
-   "first_seen": "2026-12-21T18:44:55+00:00"
-  },
-  "879930630": {
-   "sid": 879930630,
-   "url": "https://www.merkur.de/bayern/violettes-licht-ueber-fuerth-loest-ufo-alarm-aus-ein-gemuesebauer-steckt-dahinter-94649962.html",
-   "title": "Violettes Licht schreckt Franken auf – Eine Explosion? Ein Angriff? Die Erklärung ist überraschend",
-   "teaser": "Ein riesiger violetter Lichtschein am Himmel verblüffte diese Woche Fußballer des ASV Fürth. Die Ursache lag drei Kilometer entfernt – und hatte mit Pflanzen zu tun.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T18:08:01+00:00",
-   "first_seen": "2026-12-21T18:08:01+00:00"
-  },
-  "2812186751": {
-   "sid": 2812186751,
-   "url": "https://www.merkur.de/bayern/schwaben/flughafen-memmingen-shuttle-aus-stuttgart-wird-eingestellt-94649917.html",
-   "title": "Kein Shuttle zu bayerischem Flughafen mehr: Betreiber stellt Verbindung ein – „Tun wir nicht gerne“",
-   "teaser": "Der Allgäu Airport Express stellt seine Buslinie von Stuttgart über Ulm nach Memmingen ein. Grund sind der harte Preiskampf mit Konkurrenten und Staus.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T18:00:00+00:00",
-   "first_seen": "2026-12-21T18:00:00+00:00"
-  },
-  "803968732": {
-   "sid": 803968732,
-   "url": "https://www.merkur.de/bayern/nuernberg/oepnv-in-hof-so-gut-ist-die-stadt-laut-oev-atlas-2026-an-busse-und-bahnen-angebunden-94637119.html",
-   "title": "ÖPNV in Hof: So gut ist die Stadt laut ÖV-Atlas 2026 an Busse und Bahnen angebunden",
-   "teaser": "Der ÖV-Atlas 2026 bewertet das Nahverkehrsangebot in Hof als mittelmäßig: Platz 20 unter den 25 kreisfreien Städten in Bayern. Ein Blick auf das Bundesland.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T17:39:00+00:00",
-   "first_seen": "2026-12-21T17:39:00+00:00"
-  },
-  "245743894": {
-   "sid": 245743894,
-   "url": "https://www.merkur.de/bayern/drama-an-der-zugspitze-drei-verletzte-bei-hubschrauberrettung-94649530.html",
-   "title": "Dramatischer Einsatz auf der Zugspitze: Retter und Bergsteiger bei Hubschrauberbergung verletzt",
-   "teaser": "Dramatische Rettungseinsätze an der Zugspitze: Bei einer Hubschrauberbergung aus der Nordwand wurden zwei Alpinisten und ein Flugretter verletzt. Auch die Rettung einer 18-Jährigen wurde zum stundenlangen Kraftakt.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T17:26:00+00:00",
-   "first_seen": "2026-12-21T17:26:00+00:00"
-  },
-  "3430125097": {
-   "sid": 3430125097,
-   "url": "https://www.merkur.de/bayern/regensburg/traditionsreiches-volksfest-fuer-2027-abgesagt-stadt-nennt-konkrete-gruende-94649900.html",
-   "title": "„Traditionsreiches“ Volksfest für 2027 abgesagt – Stadt nennt konkrete Gründe",
-   "teaser": "Traurige Nachrichten für Volksfest-Fans in Bayern: Ein Klassiker findet im Jahr 2027 nicht mehr statt. Schuld sind vor allem finanzielle Gründe.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T17:11:33+00:00",
-   "first_seen": "2026-12-21T17:11:33+00:00"
-  },
-  "3451207014": {
-   "sid": 3451207014,
-   "url": "https://www.merkur.de/bayern/regensburg/volksfest-tradition-fuer-2027-abgesagt-stadt-nennt-konkrete-gruende-94649900.html",
-   "title": "„Traditionsreiches“ Volksfest für 2027 abgesagt – Stadt nennt konkrete Gründe",
-   "teaser": "Traurige Nachrichten für Volksfest-Fans in Bayern: Ein Klassiker findet im Jahr 2027 nicht mehr statt. Schuld sind vor allem finanzielle Gründe.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T17:11:33+00:00",
-   "first_seen": "2026-12-21T17:11:33+00:00"
+   "date": "2026-12-21T17:24:00+00:00",
+   "first_seen": "2026-12-21T17:24:00+00:00"
   },
   "3506257516": {
    "sid": 3506257516,
@@ -880,39 +990,6 @@
    "date": "2026-12-21T15:39:52+00:00",
    "first_seen": "2026-12-21T15:39:52+00:00"
   },
-  "1291216880": {
-   "sid": 1291216880,
-   "url": "https://www.merkur.de/bayern/nuernberg/jugendlicher-stirbt-bei-betriebsunfall-in-coburg-94649483.html",
-   "title": "Jugendlicher stirbt bei Betriebsunfall in Bayern",
-   "teaser": "Ein 17-Jähriger soll auf einem Firmengelände in Coburg von einem umkippenden schweren Gerät tödlich verletzt worden sein.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T15:05:34+00:00",
-   "first_seen": "2026-12-21T15:05:34+00:00"
-  },
-  "2865090272": {
-   "sid": 2865090272,
-   "url": "https://www.merkur.de/bayern/schwaben/flughafen-memmingen-frau-rennt-flugzeug-uebers-vorfeld-nach-94649429.html",
-   "title": "Vorfall am Allgäu Airport: Frau drückt Notfallknopf und rennt Flugzeug übers Vorfeld nach",
-   "teaser": "Nach einem verpassten Flug im Allgäu drückte eine Reisende einen Notfallknopf und eilte auf das Vorfeld. Der unerlaubte Schritt hat nun juristische Folgen.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T14:44:41+00:00",
-   "first_seen": "2026-12-21T14:44:41+00:00"
-  },
-  "3042767932": {
-   "sid": 3042767932,
-   "url": "https://www.merkur.de/bayern/regensburg/nahverkehr-im-landkreis-tirschenreuth-wo-die-anbindung-am-besten-und-wo-sie-am-schwaechsten-ist-94637118.html",
-   "title": "Nahverkehr im Landkreis Tirschenreuth: Wo die Anbindung am besten und wo sie am schwächsten ist",
-   "teaser": "Der ÖV-Atlas 2026 bewertet die Anbindung im Landkreis Tirschenreuth als schlecht. Welche Gemeinde dabei am besten und welche am schwächsten abschneidet.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T14:39:00+00:00",
-   "first_seen": "2026-12-21T14:39:00+00:00"
-  },
   "1191208259": {
    "sid": 1191208259,
    "url": "https://www.merkur.de/lokales/muenchen/altstadt-lehel-ort43327/mariannenplatz-soll-dem-lehel-seinen-ersten-dorfplatz-geben-94646094.html",
@@ -935,39 +1012,6 @@
    "date": "2026-12-21T14:18:17+00:00",
    "first_seen": "2026-12-21T14:18:17+00:00"
   },
-  "2098625174": {
-   "sid": 2098625174,
-   "url": "https://www.merkur.de/bayern/nuernberg/unfallflucht-in-nuernberg-schaden-von-rund-23-000-euro-94649326.html",
-   "title": "Unfallflucht in Nürnberg: Schaden von rund 23.000 Euro",
-   "teaser": "Ein unbekanntes Fahrzeug soll in Nürnberg einen geparkten VW Tiguan stark beschädigt haben – der Verursacher flüchtete.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T14:17:16+00:00",
-   "first_seen": "2026-12-21T14:17:16+00:00"
-  },
-  "3019069894": {
-   "sid": 3019069894,
-   "url": "https://www.merkur.de/bayern/passau/35-jaehriger-soll-bruder-gewuergt-haben-haftbefehl-erlassen-94649323.html",
-   "title": "35-Jähriger soll Bruder gewürgt haben – Haftbefehl erlassen",
-   "teaser": "Nach einem Streit zwischen zwei Brüdern in Landshut sitzt ein 35-Jähriger wegen des Verdachts des versuchten Totschlags in Haft.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T14:15:35+00:00",
-   "first_seen": "2026-12-21T14:15:35+00:00"
-  },
-  "1118484980": {
-   "sid": 1118484980,
-   "url": "https://www.merkur.de/bayern/brand-in-kolbermoor-mercedes-faengt-neben-wohnhaus-feuer-94649207.html",
-   "title": "Passanten wählen Notruf: Geparkter Mercedes geht in Oberbayern plötzlich in Flammen auf",
-   "teaser": "In Kolbermoor fing am Sonntagabend ein geparkter Mercedes Feuer. Dank aufmerksamer Passanten konnte die Feuerwehr ein Übergreifen auf ein Gebäude verhindern.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T13:25:29+00:00",
-   "first_seen": "2026-12-21T13:25:29+00:00"
-  },
   "1976938990": {
    "sid": 1976938990,
    "url": "https://www.merkur.de/lokales/muenchen/schwanthalerhoehe-ort43337/bahndeckel-theresienhoehe-darf-nicht-umgebaut-werden-wegen-urheberrecht-94645847.html",
@@ -978,17 +1022,6 @@
    "plus": false,
    "date": "2026-12-21T13:04:00+00:00",
    "first_seen": "2026-12-21T13:04:00+00:00"
-  },
-  "494055934": {
-   "sid": 494055934,
-   "url": "https://www.merkur.de/bayern/bornavirus-in-bayern-zwei-todesfaelle-in-augsburg-und-pfaffenhofen-94648971.html",
-   "title": "Zwei Menschen in Bayern nach Bornavirus-Infektion gestorben – ein Fall aus Oberbayern",
-   "teaser": "In Bayern sind zwei Menschen nach einer Infektion mit dem seltenen Bornavirus gestorben. Die Fälle traten in Augsburg und im Landkreis Pfaffenhofen an der Ilm auf.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-21T11:53:55+00:00",
-   "first_seen": "2026-12-21T11:53:55+00:00"
   },
   "2418723682": {
    "sid": 2418723682,
@@ -1286,39 +1319,6 @@
    "plus": false,
    "date": "2026-12-18T07:30:00+00:00",
    "first_seen": "2026-12-18T07:30:00+00:00"
-  },
-  "174865789": {
-   "sid": 174865789,
-   "url": "https://www.merkur.de/lokales/muenchen/trudering-riem-ort43347/wildtiere-gefunden-muenchner-experte-erklaert-wann-hilfe-wirklich-noetig-ist-94644634.html",
-   "title": "„Versterben in kürzester Zeit“: Münchner Experte erklärt, wann Hilfe bei Wildtieren schädlich ist",
-   "teaser": "Jacek Koppe von der Wildtierstation München erklärt, wann Finder Wildtieren wie Vögel helfen sollten – und wann nicht.",
-   "category": "",
-   "topic": "Bayern/München",
-   "plus": false,
-   "date": "2026-12-17T20:00:00+00:00",
-   "first_seen": "2026-12-17T20:00:00+00:00"
-  },
-  "4224678177": {
-   "sid": 4224678177,
-   "url": "https://www.merkur.de/lokales/muenchen/muenchen-dieter-reiter-taucht-wieder-auf-als-ehrenmitglied-der-innenstadtwirte-94643490.html",
-   "title": "Alt-OB Dieter Reiter zeigt sich wieder in München – und verrät, wo man ihn treffen kann",
-   "teaser": "Fast zehn Monate nach seiner Abwahl als Münchner Oberbürgermeister ist Dieter Reiter zurück in der Öffentlichkeit. Wie er jetzt lebt– und wo man ihn treffen kann.",
-   "category": "",
-   "topic": "Bayern/München",
-   "plus": false,
-   "date": "2026-12-17T10:19:40+00:00",
-   "first_seen": "2026-12-17T10:19:40+00:00"
-  },
-  "1857932647": {
-   "sid": 1857932647,
-   "url": "https://www.merkur.de/lokales/muenchen/die-spielsucht-bestimmte-sein-leben-familienvater-aus-muenchen-war-am-boden-94643372.html",
-   "title": "Die Spielsucht bestimmte sein Leben: Familienvater aus München war am Boden",
-   "teaser": "Willi Sirrenberg war spielsüchtig. Er verlor viel Geld, das schnelle Glück hatte ihn fest im Griff. Der Vater von zwei Töchtern hilft jetzt anderen Menschen.",
-   "category": "",
-   "topic": "Bayern/München",
-   "plus": false,
-   "date": "2026-12-17T09:39:16+00:00",
-   "first_seen": "2026-12-17T09:39:16+00:00"
   }
  }
 }

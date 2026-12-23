@@ -1,5 +1,31 @@
 {
  "items": {
+  "3164684966": {
+   "sid": 3164684966,
+   "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/traunstein-verschollenes-auto-wieder-aufgetaucht-94646864.html",
+   "title": "Glücksgefühle in Traunstein kurz vor Weihnachten – Verschollenes Auto wieder aufgetaucht",
+   "teaser": "Traunstein – Ein verzweifelter Fahrzeughalter fand in Traunstein sein eigenes Auto nicht mehr. Kurz vor Weihnachten gab es nun gute Neuigkeiten.",
+   "category": "",
+   "topic": "Region/Polizeimeldungen",
+   "plus": false,
+   "date": "2026-12-23T13:33:48+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-23T13:33:48+00:00"
+  },
+  "162208338": {
+   "sid": 162208338,
+   "url": "https://www.chiemgau24.de/chiemgau/achental/unterwoessen-ort58750/unterwoessen-schulmodernisierung-thema-im-gemeinderat-94648697.html",
+   "title": "Jahresbilanz in Unterwössen: Schulmodernisierung kostet bis 2032 wohl zehn Millionen Euro",
+   "teaser": "Nach seinen ersten Monaten im Amt hat Unterwössens Erster Bürgermeister Johannes Weber Jahresbilanz gezogen. Neben teuren Zukunftsplänen für die Bildung würdigte er im Gemeinderat besonders die Einsatzkräfte und gab einen Ausblick auf 2027.",
+   "category": "",
+   "topic": "Region/Achental",
+   "plus": true,
+   "date": "2026-12-23T10:07:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-23T10:07:00+00:00"
+  },
   "878067621": {
    "sid": 878067621,
    "url": "https://www.chiemgau24.de/chiemgau/trostberg/trostberg-ort29593/trostberg-bundesverdienstkreuz-fuer-marlene-seeholzer-94651849.html",
@@ -2431,19 +2457,6 @@
    "pc": 2,
    "first_seen": "2026-11-28T11:11:00+00:00"
   },
-  "560599156": {
-   "sid": 560599156,
-   "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/unterwoessen-fluechtigen-taeter-nach-tankbetrug-in-unterwoessen-gestellt-94612640.html",
-   "title": "Flüchtigen Täter nach Tankbetrug in Unterwössen gestellt",
-   "teaser": "Am Freitag (27. November), gegen 19:50 Uhr, wurde der Polizeiinspektion Traunstein ein flüchtiger BMW mit tschechischer Zulassung nach Tankbetrug in Unterwössen mitgeteilt. Der Fahrzeugführer tankte an einer Tankstelle im Ortsbereich Unterwössen für 78,– Euro und verließ diese mit seinem Pkw im weit",
-   "category": "",
-   "topic": "Region/Polizeimeldungen",
-   "plus": false,
-   "date": "2026-11-28T10:29:08+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-11-28T10:29:08+00:00"
-  },
   "750294032": {
    "sid": 750294032,
    "url": "https://www.chiemgau24.de/chiemgau/achental/unterwoessen-ort58750/es-schwelt-und-gaert-wer-bezahlt-den-einsatz-beim-unterwoessner-hackschnitzelbrand-94611650.html",
@@ -3105,19 +3118,6 @@
    "date": "2026-10-31T06:26:00+00:00",
    "sec": "/chiemgau/achental/",
    "first_seen": "2026-10-31T06:26:00+00:00",
-   "pc": 2
-  },
-  "2623741485": {
-   "sid": 2623741485,
-   "url": "https://www.chiemgau24.de/chiemgau/achental/schleching-ort52253/schleching-treffen-der-bergsteigerdoerfer-fuer-nachhaltigen-tourismus-94558913.html",
-   "title": "Warum sich die Bergsteigerdörfer in Schleching für den Schutz der Alpen vernetzen",
-   "teaser": "Gemeinsam für einen nachhaltigen Tourismus: In Schleching haben sich Vertreter bayerischer Bergsteigerdörfer mit dem Alpenverein getroffen, um über den Schutz des alpinen Raums zu beraten. Dabei richtete sich der Blick bereits auf ein großes Vorhaben.",
-   "category": "",
-   "topic": "Region/Achental",
-   "plus": true,
-   "date": "2026-10-29T10:05:00+00:00",
-   "sec": "/chiemgau/achental/",
-   "first_seen": "2026-10-29T10:05:00+00:00",
    "pc": 2
   }
  }
