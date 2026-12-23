@@ -1,5 +1,45 @@
 {
  "items": {
+  "1033187": {
+   "sid": 1033187,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-bei-eisenkottreffen-keinen-konkreten-plan-zu-iran-_arid,1033187.html",
+   "title": "Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-23T01:25:55+00:00"
+  },
+  "1033185": {
+   "sid": 1033185,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-will-gebaeude-bei-weissem-haus-fuer-bueros-kaufen-_arid,1033185.html",
+   "title": "Trump will Gebäude bei Weißem Haus für Büros kaufen",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-23T01:25:55+00:00"
+  },
+  "1033184": {
+   "sid": 1033184,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schweitzer-feiert-weihnachten-mit-veganem-braten-_arid,1033184.html",
+   "title": "Schweitzer feiert Weihnachten mit veganem Braten",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-23T01:25:55+00:00"
+  },
+  "1033181": {
+   "sid": 1033181,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-treffen-zwischen-trump-und-eisenkot-hat-begonnen-_arid,1033181.html",
+   "title": "Treffen zwischen Trump und Eisenkot hat begonnen",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-23T01:25:55+00:00"
+  },
   "1033179": {
    "sid": 1033179,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kiels-handballer-feiern-klaren-heimsieg-zum-jahresausklang-_arid,1033179.html",
@@ -23,7 +63,7 @@
   "1033177": {
    "sid": 1033177,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-erstmals-beide-raketenstufen-bei-starshiptest-aufgefangen-_arid,1033177.html",
-   "title": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
+   "title": "Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
    "teaser": "Starbase (dpa) - Elon Musk will den Mars erschließen. Jetzt absolvierte das Starship erneut einen Testflug - und erstmals konnten sowohl die Rakete als auch der Booster wieder ...",
    "category": "Wissenschaft",
    "plus": false,
@@ -34,8 +74,8 @@
    "sid": 1033176,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-schwerer-unfall-zwischen-auto-und-escooter-_arid,1033176.html",
    "title": "Schwerer Unfall zwischen Auto und E-Scooter",
-   "teaser": "Bad Reichenhall – Ein schwerer Unfall zwischen einem Pkw und einem E-Scooter-Fahrer passierte am Dienstagabend auf der Münchener Allee in Bad Reichenhall.",
-   "category": "Bad Reichenhall",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-22T20:52:10+00:00"
@@ -43,7 +83,7 @@
   "1033174": {
    "sid": 1033174,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-medien-usmilitaeruebungen-bei-kuba-_arid,1033174.html",
-   "title": "Medien: US-Militärübungen bei Kuba",
+   "title": "US-Militär führt Übungen bei Kuba durch",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -63,19 +103,19 @@
   "1033171": {
    "sid": 1033171,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-will-gelaende-des-weissen-hauses-erweitern-_arid,1033171.html",
-   "title": "Trump will Gelände des Weißen Hauses erweitern",
+   "title": "Was steckt hinter Trumps Plan für ein größeres Weißes Haus?",
    "teaser": "",
    "category": "",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-22T20:52:10+00:00"
   },
   "1033170": {
    "sid": 1033170,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-verfolgung-von-exprinz-andrew-mann-schuldig-gesprochen-_arid,1033170.html",
    "title": "Verfolgung von Ex-Prinz Andrew: Mann schuldig gesprochen",
-   "teaser": "",
-   "category": "",
+   "teaser": "London (dpa) - Mit einer Sturmhaube über dem Gesicht und mit seinem Auto soll ein Brite den Ex-Prinzen Andrew verfolgt haben. Im Internet recherchierte er zu den Royals und Gewalt. ...",
+   "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-22T20:52:10+00:00"
@@ -84,20 +124,20 @@
    "sid": 1033169,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-_arid,1033169.html",
    "title": "Ab Januar weniger feste Kontrollen an deutschen Grenzen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berlin (dpa) - Weniger stationäre Kontrollen, mehr mobile Fahndungen: Ab Januar soll sich der Alltag an deutschen Grenzen ändern. Wie das Bundesinnenministerium den Schritt begründet.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-22T20:52:10+00:00"
   },
   "1033168": {
    "sid": 1033168,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schlammlawine-in-peru-mindestens-23-tote-_arid,1033168.html",
    "title": "Schlammlawine in Peru: Mindestens 23 Tote",
-   "teaser": "",
-   "category": "",
+   "teaser": "Lima (dpa) - Mehrere Busse und Autos werden am Osthang der Anden von einer Schlammlawine erfasst. Neben den Toten gibt rund 120 Verletzte. Nach weitere Opfern wird gesucht.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-22T20:52:10+00:00"
   },
   "1033167": {
@@ -854,8 +894,8 @@
    "sid": 1032970,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-freude-ueber-gluecksbringer-grundschulen-berchtesgaden-und-au-beteiligen-sich-an-aktion-der-malteser-_arid,1032970.html",
    "title": "Freude über Glücksbringer: Grundschulen Berchtesgaden und Au beteiligen sich an Aktion der Malteser",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berchtesgaden – Den Gedanken des heiligen Martin über den Martinstag hinaus lebendig werden zu lassen und ein Stück Martinslicht bis in die Weihnachtszeit weiterzutragen – das war das ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-22T15:01:20+00:00"
@@ -873,9 +913,9 @@
   "1032966": {
    "sid": 1032966,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-fast-20-000-euro-fuer-die-kinder-in-der-region-christbaumspendenaktion-uebertrifft-das-vorjahr-_arid,1032966.html",
-   "title": "Fast 20 000 Euro für die Kinder in der Region:  Christbaum-Spendenaktion übertrifft das Vorjahr",
-   "teaser": "",
-   "category": "",
+   "title": "Fast 20 000 Euro für die Kinder in der Region:  Christbaum-Spendenaktion übertrifft das Vorjahr",
+   "teaser": "Bischofswiesen – Christbäume, Glühwein, viele bekannte Gesichter und am Ende eine Zahl, die sich sehen lassen kann: Bei der vierten Christbaum-Spendenaktion »Ein Baum. Ein Lächeln.« ...",
+   "category": "Bischofswiesen",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-22T15:01:20+00:00"
@@ -957,7 +997,7 @@
    "teaser": "",
    "category": "Kultur aus der Region",
    "plus": true,
-   "topic": "Kultur",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-22T15:01:20+00:00"
   },
   "1032942": {
@@ -1150,16 +1190,6 @@
    "topic": "Sport/Fußball",
    "first_seen": "2026-12-21T17:56:21+00:00"
   },
-  "1032892": {
-   "sid": 1032892,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-toedlicher-baumsturz-an-ostern-ermittlungen-eingestellt-_arid,1032892.html",
-   "title": "Tödlicher Baumsturz an Ostern - Ermittlungen eingestellt",
-   "teaser": "Mittelangeln/Flensburg (dpa) - Windböen bis Stärke acht, ein umstürzender Baum und drei Tote: Die Ermittlungen zum Unglück im Norden Schleswig-Holsteins sind beendet. Wie die ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-21T17:56:21+00:00"
-  },
   "1032888": {
    "sid": 1032888,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-cyberangriffe-ezbaufseherin-raet-zu-bargeld-fuer-notfall-_arid,1032888.html",
@@ -1199,16 +1229,6 @@
    "plus": false,
    "topic": "Sport/Fußball",
    "first_seen": "2026-12-22T07:04:46+00:00"
-  },
-  "1032879": {
-   "sid": 1032879,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-frankreichs-aussenminister-barrot-besucht-gazastreifen-_arid,1032879.html",
-   "title": "Frankreichs Außenminister Barrot besucht Gazastreifen",
-   "teaser": "Gaza/Paris (dpa) - Frankreich und Israels neue Regierung setzen auf eine Verbesserung ihrer Beziehungen. Nun hat der französische Außenminister Barrot für kurze Zeit den Gazastreifen ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-21T17:56:21+00:00"
   },
   "1032878": {
    "sid": 1032878,
@@ -1685,7 +1705,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-jugendliche-bauen-humanoiden-roboter-und-bringen-ihm-das-sprechen-bei-_arid,1032772.html",
    "title": "Jugendliche bauen humanoiden Roboter und bringen ihm das Sprechen bei",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgaden",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-21T17:56:21+00:00"
@@ -1695,7 +1715,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-marktbuecherei-bricht-rekord-um-rekord-leiterin-will-aus-dem-haus-am-anger-einen-ort-fuer-alle-machen-_arid,1032770.html",
    "title": "Marktbücherei bricht Rekord um Rekord: Leiterin will aus dem Haus am Anger einen Ort für alle machen",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgaden",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-21T17:56:21+00:00"
@@ -1723,9 +1743,9 @@
   "1032764": {
    "sid": 1032764,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/ramsau_artikel,-boellerfrei-ins-neue-jahr-ramsau-wirbt-fuer-freiwilligen-verzicht-_arid,1032764.html",
-   "title": "Böllerfrei ins neue Jahr: Ramsau wirbt für freiwilligen Verzicht",
+   "title": "Böllerfrei ins neue Jahr: Ramsau wirbt für freiwilligen Verzicht",
    "teaser": "",
-   "category": "",
+   "category": "Ramsau",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-21T07:56:00+00:00"
@@ -2780,6 +2800,16 @@
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
+  "1032442": {
+   "sid": 1032442,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-100millionenabloese-leipzigs-nusa-muss-bis-sommer-bleiben-_arid,1032442.html",
+   "title": "100-Millionen-Ablöse? Leipzigs Nusa muss bis Sommer bleiben",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-23T01:25:55+00:00"
+  },
   "1032434": {
    "sid": 1032434,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-justin-timberlake-ich-wurde-missbraucht-_arid,1032434.html",
@@ -3065,16 +3095,6 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-samplingstreit-um-kraftwerkbeat-geht-weiter-in-strassburg-_arid,1032290.html",
    "title": "Sampling-Streit um Kraftwerk-Beat geht weiter - in Straßburg",
    "teaser": "Karlsruhe/Straßburg (dpa) - Der seit fast 30 Jahren währende Streit um eine zwei Sekunden lange Tonfolge aus »Metall auf Metall« geht in die Verlängerung. An wen sich die ...",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-17T15:24:15+00:00"
-  },
-  "1032284": {
-   "sid": 1032284,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-prominente-fordern-afdverbotsverfahren-sofort-vorbereiten-_arid,1032284.html",
-   "title": "Prominente fordern: AfD-Verbotsverfahren sofort vorbereiten",
-   "teaser": "Berlin (dpa) - Ein AfD-Verbotsverfahren soll nicht nur geprüft, sondern vorbereitet werden: Dafür machen Daniel Brühl, Hape Kerkeling und weitere Promis in einem offenen Brief Druck.",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -3407,7 +3427,7 @@
    "teaser": "",
    "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-16T12:53:59+00:00"
   },
   "1031948": {
@@ -3976,26 +3996,6 @@
    "title": "Deutsche Abfahrerinnen wieder mit Rückstand auf Podestplätze",
    "teaser": "",
    "category": "Ski-Alpin",
-   "plus": false,
-   "topic": "Sport/Wintersport",
-   "first_seen": "2026-12-13T03:20:07+00:00"
-  },
-  "1031488": {
-   "sid": 1031488,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kreuzbandriss-saisonaus-fuer-feurstein-haugan-bangt-_arid,1031488.html",
-   "title": "Kreuzbandriss: Saison-Aus für Feurstein - Haugan bangt",
-   "teaser": "",
-   "category": "Ski-Alpin",
-   "plus": false,
-   "topic": "Sport/Wintersport",
-   "first_seen": "2026-12-13T03:20:07+00:00"
-  },
-  "1031484": {
-   "sid": 1031484,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-olympiasieger-raimund-mit-lichtblick-bei-heimweltcup-_arid,1031484.html",
-   "title": "Olympiasieger Raimund mit Lichtblick bei Heim-Weltcup",
-   "teaser": "",
-   "category": "Skispringen",
    "plus": false,
    "topic": "Sport/Wintersport",
    "first_seen": "2026-12-13T03:20:07+00:00"
