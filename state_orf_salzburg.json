@@ -1,5 +1,38 @@
 {
  "items": {
+  "1251181069": {
+   "sid": 1251181069,
+   "url": "https://salzburg.orf.at/stories/3384839/",
+   "title": "Frontalzusammenstoß in Maxglan: Ein Verletzter",
+   "teaser": "Bei einem Frontalzusammenstoß zweier Autos in Salzburg-Maxglan ist in der Nacht ersten Informationen zufolge eine Person verletzt worden.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-23T06:21:16+00:00",
+   "first_seen": "2026-12-23T06:21:16+00:00"
+  },
+  "4237545030": {
+   "sid": 4237545030,
+   "url": "https://salzburg.orf.at/stories/3384792/",
+   "title": "Fahnder: Oft Drogen in Weihnachtspost",
+   "teaser": "An den Spitzentagen vor Weihnachten bearbeiten die die zwölf Verteilzentren der Österreichischen Post 1,5 Millionen Pakete und sieben Millionen Briefe. Dabei sei immer öfter auch Suchtgift in den Pakten, beobachten Fahnder der Salzburger Polizei. Auch Dealer würden für ihre Lieferungen zunehmend den",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-23T05:00:00+00:00",
+   "first_seen": "2026-12-23T05:00:00+00:00"
+  },
+  "526849933": {
+   "sid": 526849933,
+   "url": "https://salzburg.orf.at/stories/3384799/",
+   "title": "Aus für Galerie Ruzicska nach 22 Jahren",
+   "teaser": "Mit Jahresende muss im Stadtteil Herrnau die renommierte Galerie Ruzicska nach 22 Jahren aus wirtschaftlichen Gründen schließen. Innerhalb kurzer Zeit verschwindet damit die fünfte Galerie aus der eigentlich kunstaffinen Landeshauptstadt. Es drohe ein Galerie-Sterben, fürchten Kunstkenner.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-23T04:30:00+00:00",
+   "first_seen": "2026-12-23T04:30:00+00:00"
+  },
   "3245643595": {
    "sid": 3245643595,
    "url": "https://salzburg.orf.at/stories/3384700/",
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-19T11:30:00+00:00",
    "first_seen": "2026-12-19T11:30:00+00:00"
-  },
-  "396205077": {
-   "sid": 396205077,
-   "url": "https://salzburg.orf.at/stories/3384396/",
-   "title": "Verletzte bei Pkw-Crash, Drogen sichergestellt",
-   "teaser": "Bei einem schweren Verkehrsunfall in Thalgau (Flachgau) sind Freitagabend mehrere Personen verletzt worden – zum Teil schwer. Der 24-jährige Lenker war auf der Fuschler Straße unterwegs, als sein Wagen mehrere Bäume rammte. Laut Polizei wurden Drogen in dem Wrack gefunden.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-19T10:45:08+00:00",
-   "first_seen": "2026-12-19T10:45:08+00:00"
-  },
-  "632028823": {
-   "sid": 632028823,
-   "url": "https://salzburg.orf.at/stories/3384394/",
-   "title": "Heuer nur halb so viel Regen und Schnee",
-   "teaser": "Das sehr trockene Jahr 2026 spiegelt sich zum Ende hin auch in der Niederschlagsstatistik für Salzburg. Daran haben auch Regen und Schneefälle am vergangenen Wochenende wenig geändert. Vielerorts hat es heuer nur etwa halb so viel geregnet oder geschneit wie im langjährigen Durchschnitt.",
-   "category": "Wetter",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-19T10:27:15+00:00",
-   "first_seen": "2026-12-19T10:27:15+00:00"
-  },
-  "2206243985": {
-   "sid": 2206243985,
-   "url": "https://salzburg.orf.at/stories/3384378/",
-   "title": "Schwerer Auffahrunfall im Grenzland",
-   "teaser": "In Freilassing (Bayern) sind bei einem schweren Auffahrunfall am Samstag mehrere Personen verletzt worden – darunter auch zwei Salzburger.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-19T08:29:23+00:00",
-   "first_seen": "2026-12-19T08:29:23+00:00"
   }
  }
 }
