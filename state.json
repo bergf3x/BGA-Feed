@@ -1,5 +1,15 @@
 {
  "items": {
+  "1033432": {
+   "sid": 1033432,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-eusanktionen-russen-boykottieren-judoturnier-in-paris-_arid,1033432.html",
+   "title": "Nach EU-Sanktionen: Russen boykottieren Judoturnier in Paris",
+   "teaser": "Paris/Moskau (dpa) - Wie geplant soll eines der Grand-Slam-Turniere im Judo im Februar in Paris stattfinden. Russische Sportler dürften nur unter neutralem Status starten. Doch dazu ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-24T21:36:23+00:00"
+  },
   "1033429": {
    "sid": 1033429,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-starker-wind-beeintraechtigt-luftverkehr-an-usostkueste-_arid,1033429.html",
@@ -13,7 +23,7 @@
   "1033428": {
    "sid": 1033428,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mindestens-ein-verletzter-bei-explosion-an-heiligabend-_arid,1033428.html",
-   "title": "Mindestens ein Verletzter bei Explosion an Heiligabend",
+   "title": "Frau verletzt bei Explosion an Heiligabend - Person vermisst",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -103,7 +113,7 @@
   "1033412": {
    "sid": 1033412,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-carl-nach-schwedenkritik-ich-mache-mein-ding-weiter-_arid,1033412.html",
-   "title": "Carl nach Schweden-Kritik: »Ich mache mein Ding weiter«",
+   "title": "Carl nach Schweden-Kritik: Ich mache »mein Ding« weiter",
    "teaser": "Erfurt (dpa) - Nach ihrer Doping-Sperre läuft es bei der Langlauf-Olympiasiegerin ausgezeichnet. Dass ihr nicht jede den Erfolg gönnt, interessiert die Thüringerin nicht.",
    "category": "Ski nordisch",
    "plus": false,
@@ -593,9 +603,9 @@
   "1033308": {
    "sid": 1033308,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/marktschellenberg_artikel,-der-lagei-und-die-volksmusik-herbert-lagler-aus-marktschellenberg-mit-85-jahren-verstorben-_arid,1033308.html",
-   "title": "Der »Lagei« und die Volksmusik: Herbert Lagler aus Marktschellenberg mit  85 Jahren verstorben",
+   "title": "Der »Lagei« und die Volksmusik: Herbert Lagler aus Marktschellenberg mit  85 Jahren verstorben",
    "teaser": "",
-   "category": "",
+   "category": "Marktschellenberg",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -603,9 +613,9 @@
   "1033306": {
    "sid": 1033306,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-im-dienst-der-menschen-fuer-die-franziskanerpatres-beginnt-weihnachten-erst-nach-dem-heiligen-abend-_arid,1033306.html",
-   "title": "Im Dienst der Menschen: Für die Franziskanerpatres beginnt Weihnachten erst nach dem Heiligen Abend",
+   "title": "Im Dienst der Menschen: Für die Franziskanerpatres beginnt Weihnachten erst nach dem Heiligen Abend",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgaden",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -764,8 +774,8 @@
    "sid": 1033267,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-mehr-ruhe-fuer-das-rotwild-sechs-wildruhezonen-im-berchtesgadener-land-ausgewiesen-_arid,1033267.html",
    "title": "Mehr Ruhe für das Rotwild: Sechs Wildruhezonen im Berchtesgadener Land ausgewiesen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berchtesgaden – Damit das heimische Rotwild gut durch die kalte Jahreszeit kommt, wurden im Bereich der Bayerischen Staatsforsten (BaySF) sechs Wildruhezonen eingerichtet. Das ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T15:49:07+00:00"
@@ -1074,8 +1084,8 @@
    "sid": 1033179,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kiels-handballer-feiern-klaren-heimsieg-zum-jahresausklang-_arid,1033179.html",
    "title": "Kiels Handballer feiern klaren Heimsieg zum Jahresausklang",
-   "teaser": "Kiel (dpa) - 10.285 Fans feiern in Kiel nicht nur den Heimsieg: Harald Reinkind bleibt bis 2028. Auf dem Feld setzt der THW gegen Frisch Auf Göppingen früh die Ausrufezeichen.",
-   "category": "Sport",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-22T20:52:10+00:00"
@@ -1094,8 +1104,8 @@
    "sid": 1033176,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-schwerer-unfall-zwischen-auto-und-escooter-_arid,1033176.html",
    "title": "Schwerer Verkehrsunfall in Bad Reichenhall: E-Scooter-Fahrer schwebt in Lebensgefahr",
-   "teaser": "",
-   "category": "",
+   "teaser": "Bad Reichenhall – Ein schwerer Unfall zwischen einem Pkw und einem E-Scooter-Fahrer passierte am Dienstagabend auf der Münchener Allee in Bad Reichenhall.",
+   "category": "Bad Reichenhall",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-22T20:52:10+00:00"
@@ -1124,8 +1134,8 @@
    "sid": 1033166,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-kehlsteinhauswiederaufbau-expertengremium-steht-bereits-fest-keine-unnoetigen-zeitverluste-_arid,1033166.html",
    "title": "Kehlsteinhaus-Wiederaufbau: Expertengremium steht bereits fest – »Keine unnötigen Zeitverluste«",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berchtesgaden – Bayerns Tourismusministerin und heimische Landtagsabgeordnete Michaela Kaniber zeigt sich erfreut über die gestrige Entscheidung des Bayerischen Ministerrats zum ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T15:49:07+00:00"
@@ -1283,9 +1293,9 @@
   "1033119": {
    "sid": 1033119,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-nacht-der-musicals-der-anzeiger-verlost-dreimal-zwei-karten-_arid,1033119.html",
-   "title": "»Nacht der Musicals«: Der »Anzeiger« verlost dreimal zwei Karten",
-   "teaser": "Berchtesgaden – Die größten Musical-Hits aller Zeiten werden bei der »Nacht der Musicals« am Montag, 8. März, um 20 Uhr im AlpenCongress Berchtesgaden präsentiert. Für die Show verlost ...",
-   "category": "Berchtesgaden",
+   "title": "»Nacht der Musicals«: Der »Anzeiger« verlost dreimal zwei Karten",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T21:21:22+00:00"
@@ -1343,9 +1353,9 @@
   "1033112": {
    "sid": 1033112,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kabinett-beschliesst-wiederaufbau-des-kehlsteinhauses-baubeginn-im-sommer-2027-angestrebt-_arid,1033112.html",
-   "title": "Kabinett beschließt Wiederaufbau des Kehlsteinhauses –  Baubeginn im Sommer 2027 angestrebt",
-   "teaser": "",
-   "category": "",
+   "title": "Kabinett beschließt Wiederaufbau des Kehlsteinhauses –  Baubeginn im Sommer 2027 angestrebt",
+   "teaser": "Berchtesgaden – Knapp zwei Monate nach dem Brand am Kehlsteinhaus hat das Bayerische Kabinett gestern grünes Licht für den Wiederaufbau gegeben. Das teilten der Zweckverband ...",
+   "category": "Regional",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-22T15:01:20+00:00"
@@ -1404,8 +1414,8 @@
    "sid": 1033091,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kretzschmar-ueber-handballtrikots-sieht-furchtbar-aus-_arid,1033091.html",
    "title": "Kretzschmar über Handball-Trikots: »Sieht furchtbar aus«",
-   "teaser": "",
-   "category": "",
+   "teaser": "Magdeburg (dpa) - Stefan Kretzschmar stört die Werbeflut auf den Handball-Trikots. Magdeburgs Trainer Bennet Wiegert erklärt, warum schönere Arbeitsoutfits auf Kosten des Spielerkaders ...",
+   "category": "Sport",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-22T15:01:20+00:00"
@@ -2100,6 +2110,16 @@
    "topic": "Kultur",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
+  "1032864": {
+   "sid": 1032864,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mehr-als-100-kilogramm-illegaler-boeller-an-grenze-entdeckt-_arid,1032864.html",
+   "title": "Mehr als 100 Kilogramm illegaler Böller an Grenze entdeckt",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-24T21:36:23+00:00"
+  },
   "1032862": {
    "sid": 1032862,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-formsuche-vor-der-tournee-wie-ein-abgestochener-adler-_arid,1032862.html",
@@ -2350,16 +2370,6 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-20T22:26:25+00:00"
   },
-  "1032808": {
-   "sid": 1032808,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-hockeymaenner-sind-mannschaft-des-jahres-_arid,1032808.html",
-   "title": "Hockey-Männer sind Mannschaft des Jahres",
-   "teaser": "Baden-Baden (dpa) - Nach WM-Gold jubeln die deutschen Hockey-Männer nun auch bei der Wahl zur Mannschaft des Jahres. Wer musste sich ihnen geschlagen geben?",
-   "category": "Fußball",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-22T07:04:46+00:00"
-  },
   "1032807": {
    "sid": 1032807,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-_arid,1032807.html",
@@ -2497,7 +2507,7 @@
    "teaser": "",
    "category": "",
    "plus": true,
-   "topic": "Nachrichten/Digital",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-21T17:56:21+00:00"
   },
   "1032770": {
@@ -2523,11 +2533,11 @@
   "1032765": {
    "sid": 1032765,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/ramsau_artikel,-irritationen-um-jahresparkschein-wer-hat-preiserhoehung-beschlossen-_arid,1032765.html",
-   "title": "Irritationen um Jahresparkschein: Wer hat Preiserhöhung beschlossen?",
+   "title": "Irritationen um Jahresparkschein: Wer hat Preiserhöhung beschlossen?",
    "teaser": "",
-   "category": "Ramsau",
+   "category": "",
    "plus": true,
-   "topic": "Region/Berchtesgadener Land",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032764": {
@@ -2638,16 +2648,6 @@
    "category": "Skispringen",
    "plus": false,
    "topic": "Sport/Wintersport",
-   "first_seen": "2026-12-20T14:36:47+00:00"
-  },
-  "1032724": {
-   "sid": 1032724,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-titel-traenen-und-kritik-mueller-mahnt-nach-meistercoup-_arid,1032724.html",
-   "title": "Titel, Tränen und Kritik: Müller mahnt nach Meister-Coup",
-   "teaser": "Vancouver (dpa) - Thomas Müller zeigt nach seinem Triumph mit den Vancouver Whitecaps große Gefühle, wählt aber auch kritische Worte. Als eine Art Vaterfigur hat die Bayern-Legende ...",
-   "category": "Fußball",
-   "plus": false,
-   "topic": "Sport/Fußball",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032723": {
@@ -3330,16 +3330,6 @@
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
-  "1032370": {
-   "sid": 1032370,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-erster-sohn-fuer-mark-zuckerberg-und-priscilla-chan-_arid,1032370.html",
-   "title": "Erster Sohn für Mark Zuckerberg und Priscilla Chan",
-   "teaser": "Menlo Park (dpa) - Drei Töchter haben sie schon, nun ist ein Junge dazugekommen: Mark Zuckerberg und seine Frau Priscilla Chan stellen Baby Leo vor.",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-17T23:39:17+00:00"
-  },
   "1032362": {
    "sid": 1032362,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-fachmagazin-ki-in-der-mathematik-ist-durchbruch-des-jahres-_arid,1032362.html",
@@ -3999,6 +3989,16 @@
    "plus": false,
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-24T16:31:51+00:00"
+  },
+  "1031670": {
+   "sid": 1031670,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-stoerungen-bei-instagram-und-whatsapp-nach-stunden-behoben-_arid,1031670.html",
+   "title": "Störungen bei Instagram und Whatsapp nach Stunden behoben",
+   "teaser": "München (dpa) - Nutzer von Instagram, Facebook und Whatsapp melden seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was war da los?",
+   "category": "Digitales",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-24T21:36:23+00:00"
   }
  }
 }
