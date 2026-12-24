@@ -1,5 +1,71 @@
 {
  "items": {
+  "3942039070": {
+   "sid": 3942039070,
+   "url": "https://salzburg.orf.at/stories/3384928/",
+   "title": "Nach Krebserkrankung: Flachgauer läuft Marathon",
+   "teaser": "Nach der Diagnose Lymphdrüsenkrebs und vier Chemotherapie-Zyklen hat Tobias Falk aus Lamprechtshausen (Flachgau) ein außergewöhnliches Ziel verfolgt: einen Marathon zu laufen. Selbst als das Rennen in Pisa wegen des Unwetters verkürzt wurde, ließ er sich nicht aufhalten.",
+   "category": "Sport",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-24T14:45:00+00:00",
+   "first_seen": "2026-12-24T14:45:00+00:00"
+  },
+  "1648841260": {
+   "sid": 1648841260,
+   "url": "https://salzburg.orf.at/stories/3385020/",
+   "title": "Drogenfahrt und Alko-Unfall zu Weihnachten",
+   "teaser": "Gleich zwei Lenker hat die Polizei in Salzburg am Mittwoch und Donnerstag aus dem Verkehr gezogen: Ein 34-Jähriger war in der Stadt Salzburg mit Kokain im Blut und ohne Führerschein unterwegs, eine 20-Jährige verursachte mit 1,5 Promille einen Unfall in Obertauern (Pongau).",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-24T13:59:04+00:00",
+   "first_seen": "2026-12-24T13:59:04+00:00"
+  },
+  "1272214724": {
+   "sid": 1272214724,
+   "url": "https://salzburg.orf.at/stories/3384984/",
+   "title": "Sonderfahrpläne zu Weihnachten und Silvester",
+   "teaser": "Die Salzburg Linien sind während der Weihnachtstage wieder mit angepassten Fahrplänen unterwegs. Die innerstädtischen Obus- und Autobuslinien verkehren am Donnerstag nach dem regulären Samstag-Fahrplan.",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-24T13:00:00+00:00",
+   "first_seen": "2026-12-24T13:00:00+00:00"
+  },
+  "3963452661": {
+   "sid": 3963452661,
+   "url": "https://salzburg.orf.at/stories/3384978/",
+   "title": "Ärzte warnen vor Ansturm auf Notdienst über Weihnachten",
+   "teaser": "Die Grippewelle und zahlreiche Covid-Fälle belasten auch heuer rund um die Feiertage das Gesundheitssystem. Aufgrund der geschlossenen Hausarztpraxen und der Zunahme akuter Erkrankungen rechnen die Notfalldienste mit einem deutlichen Anstieg der Patientenzahlen.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-24T11:32:07+00:00",
+   "first_seen": "2026-12-24T11:32:07+00:00"
+  },
+  "4108593027": {
+   "sid": 4108593027,
+   "url": "https://salzburg.orf.at/stories/3384969/",
+   "title": "Einsamkeit und Konflikte: Hilfe auch an den Feiertagen",
+   "teaser": "An den Weihnachtsfeiertagen sind zahlreiche Krisentelefonnummern im Land Salzburg erreichbar. Gerade zu Weihnachten treten manchmal Konflikte offen zutage, und viele Menschen kämpfen mit Einsamkeit. Die Krisenhotlines im Land bieten anonym und vertraulich Hilfe und sind rund um die Uhr erreichbar. B",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-24T10:57:42+00:00",
+   "first_seen": "2026-12-24T10:57:42+00:00"
+  },
+  "474790261": {
+   "sid": 474790261,
+   "url": "https://salzburg.orf.at/stories/3384992/",
+   "title": "Ehepaar von unbekannter Person attackiert",
+   "teaser": "Am vergangenen Samstag ist ein österreichisches Ehepaar in der Fußgängerzone im benachbarten Freilassing von einer bislang unbekannten Person angegangen worden. Zunächst kam es zu einer verbalen Auseinandersetzung, in weiterer Folge auch zu Handgreiflichkeiten.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-24T09:45:00+00:00",
+   "first_seen": "2026-12-24T09:45:00+00:00"
+  },
   "206401872": {
    "sid": 206401872,
    "url": "https://salzburg.orf.at/stories/3384953/",
@@ -14,8 +80,8 @@
   "1785137677": {
    "sid": 1785137677,
    "url": "https://salzburg.orf.at/stories/3384967/",
-   "title": "Frau verletzte Partner schwer mit Messer",
-   "teaser": "Eine 41-Jährige hat am Mittwochabend in Maria Alm (Pinzgau) ihren 44-jährigen Partner in der gemeinsamen Wohnung mit einem Messer schwer verletzt. Der Tat ging laut Polizei ein Beziehungsstreit voraus.",
+   "title": "Frau soll Partner schwer mit Messer verletzt haben",
+   "teaser": "Eine 41-Jährige soll am Mittwochabend in Maria Alm (Pinzgau) ihren 44-jährigen Partner in der gemeinsamen Wohnung mit einem Messer schwer verletzt haben. Der Tat ging laut Polizei ein Beziehungsstreit voraus.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -373,72 +439,6 @@
    "plus": false,
    "date": "2026-12-21T08:47:31+00:00",
    "first_seen": "2026-12-21T08:47:31+00:00"
-  },
-  "3182840917": {
-   "sid": 3182840917,
-   "url": "https://salzburg.orf.at/stories/3384549/",
-   "title": "Grödig baut Kleinkraftwerk beim Almkanal",
-   "teaser": "Die Gemeinde Grödig am Untersberg (Flachgau) baut 2027 ein Wasserkraftwerk am Almkanal. Damit kommt sie ihrem Ziel viel näher, den gesamten Strombedarf ihrer öffentlichen Gebäude aus Wasser- und Sonnenkraft zu decken. Die letzten Einsprüche gegen das Projekt wurden abgewiesen.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T07:06:31+00:00",
-   "first_seen": "2026-12-21T07:06:31+00:00"
-  },
-  "645560158": {
-   "sid": 645560158,
-   "url": "https://salzburg.orf.at/stories/3384537/",
-   "title": "Ferienwohnungen: Rechtsstreit über Eigennutzung",
-   "teaser": "Der Kauf touristisch gewidmeter Ferienwohnungen hat für manche Eigentümer in Salzburg rechtliche Konsequenzen. In Kaprun (Pinzgau) muss ein Immobilienunternehmen eine verkaufte Wohnung zurücknehmen, weil die Käufer diese nicht selbst als Feriendomizil nutzen dürfen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T06:14:12+00:00",
-   "first_seen": "2026-12-21T06:14:12+00:00"
-  },
-  "1063339551": {
-   "sid": 1063339551,
-   "url": "https://salzburg.orf.at/stories/3384536/",
-   "title": "Impfen in Apotheken: Start im Februar",
-   "teaser": "Den Impfstoff in der Apotheke abholen und sich gleich dort impfen lassen – das soll im Land Salzburg ab 1. Februar möglich sein. Allerdings wird das neue Angebot zum Start noch nicht in allen Apotheken verfügbar sein.",
-   "category": "Ratgeber: Gesundheit",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T06:06:51+00:00",
-   "first_seen": "2026-12-21T06:06:51+00:00"
-  },
-  "4147990761": {
-   "sid": 4147990761,
-   "url": "https://salzburg.orf.at/stories/3384493/",
-   "title": "Wärmepumpen: Kritik an behördlicher Bürokratie",
-   "teaser": "Ein Unternehmer für Haustechnik in Maishofen (Pinzgau) protestiert gegen Auflagen der Bezirkshauptmannschaft Zell am See. Er spricht von überbordender Bürokratie. Es geht um die Vorschrift, dass Wärmepumpen alle fünf Jahre überprüft werden müssen.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T05:00:00+00:00",
-   "first_seen": "2026-12-21T05:00:00+00:00"
-  },
-  "2715970449": {
-   "sid": 2715970449,
-   "url": "https://salzburg.orf.at/stories/3384538/",
-   "title": "Kinderbetreuung „Insel“ kämpft um Neustart",
-   "teaser": "Die Kinderbetreuungseinrichtung „Insel“ im Süden der Stadt Salzburg kämpft weiter ums Überleben. Nach dem Aus für die Kinderbetreuung hofft Geschäftsführerin Cornelia Lindner auf einen Neustart im kommenden Jahr. Dafür brauche es finanzielle Unterstützung und mindestens 25 Kinder.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T04:50:00+00:00",
-   "first_seen": "2026-12-21T04:50:00+00:00"
-  },
-  "1021678193": {
-   "sid": 1021678193,
-   "url": "https://salzburg.orf.at/stories/3384516/",
-   "title": "Eisstau bedroht Ortschaft in Thomatal",
-   "teaser": "In Thomatal (Lungau) drohte Sonntag der Thomataler Bach wegen eines massiven Eisstaus über die Ufer zu treten. Auf einer Länge von rund 150 Metern hatte sich das Eis im Bachbett aufgestaut. Ein nahe gelegener Betrieb und der Ortsteil Gruben waren laut Einsatzkräften gefährdet.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-20T16:59:17+00:00",
-   "first_seen": "2026-12-20T16:59:17+00:00"
   }
  }
 }
