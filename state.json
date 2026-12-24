@@ -1,5 +1,65 @@
 {
  "items": {
+  "1033370": {
+   "sid": 1033370,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-drei-tote-nach-einsturz-von-lagerhalle-in-texas-_arid,1033370.html",
+   "title": "Drei Tote nach Einsturz von Lagerhalle in Texas",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-24T01:57:21+00:00"
+  },
+  "1033369": {
+   "sid": 1033369,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-openaichef-will-usbehoerde-zur-kiregulierung-_arid,1033369.html",
+   "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+   "teaser": "San Francisco (dpa) - Aus der KI-Branche gibt es regelmäßig Warnungen, die Technologie könne außer Kontrolle geraten. Der Vorreiter OpenAI hätte gern eine Behörde, die den Entwicklern ...",
+   "category": "Digitales",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-24T01:57:21+00:00"
+  },
+  "1033368": {
+   "sid": 1033368,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit-_arid,1033368.html",
+   "title": "Steinmeier würdigt Vielfalt und ermutigt zur Dankbarkeit",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-24T01:57:21+00:00"
+  },
+  "1033365": {
+   "sid": 1033365,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-handelsstreitpause-mit-china-sechs-monate-verlaengert-_arid,1033365.html",
+   "title": "Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
+   "teaser": "Washington/Peking (dpa) - Seit Monaten schwelt der Zollstreit zwischen Peking und Washington. Kurz vor Ende einer Pause gibt es Neuigkeiten.",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-24T01:57:21+00:00"
+  },
+  "1033364": {
+   "sid": 1033364,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-spacex-starlinktempolimit-in-ukraine-teilweise-aufgehoben-_arid,1033364.html",
+   "title": "SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-24T01:57:21+00:00"
+  },
+  "1033363": {
+   "sid": 1033363,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-lebensgefahr-17jaehriger-faehrt-150-kilometer-auf-ice-mit-_arid,1033363.html",
+   "title": "Lebensgefahr: 17-Jähriger fährt 150 Kilometer auf ICE mit",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-24T01:57:21+00:00"
+  },
   "1033361": {
    "sid": 1033361,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-brasilien-anschlaege-um-lulas-amtseinfuehrung-geplant-_arid,1033361.html",
@@ -24,20 +84,20 @@
    "sid": 1033359,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-historisch-uebergangsgeneralsekretaerin-fuer-un-bestaetigt-_arid,1033359.html",
    "title": "»Historisch«: Übergangs-Generalsekretärin für UN bestätigt",
-   "teaser": "",
-   "category": "",
+   "teaser": "New York (dpa) - Lange Beratungen des UN-Sicherheitsrats über eine Nachfolge für Generalsekretär Guterres führten nur zu einer Übergangslösung. Jetzt ist die Diplomatin Pollard ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T21:21:22+00:00"
   },
   "1033358": {
    "sid": 1033358,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ukraine-luftangriff-trifft-rotes-kreuz-in-kiew-_arid,1033358.html",
    "title": "Ukraine: Luftangriff trifft Rotes Kreuz in Kiew",
-   "teaser": "",
-   "category": "",
+   "teaser": "Kiew (dpa) - Ausländische Vertretungen in Kiew waren wiederholt von russischen Luftangriffen betroffen. Nun traf es das Internationale Komitee vom Roten Kreuz – mit welchen Folgen?",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T21:21:22+00:00"
   },
   "1033357": {
@@ -54,20 +114,20 @@
    "sid": 1033353,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-fdpmitglieder-wollen-mehrheiten-auch-mit-afdhilfe-zulassen-_arid,1033353.html",
    "title": "FDP-Mitglieder wollen Mehrheiten auch mit AfD-Hilfe zulassen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berlin (dpa) - Die FDP hat hart mit sich gerungen, nun haben die Mitglieder entschieden: Der Umgang der Partei mit der AfD soll sich ändern.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T21:21:22+00:00"
   },
   "1033352": {
    "sid": 1033352,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-amoktat-in-muehlhausen-hinweise-auf-rechtsextreme-gesinnung-_arid,1033352.html",
    "title": "Amoktat in Mühlhausen: Hinweise auf rechtsextreme Gesinnung",
-   "teaser": "",
-   "category": "",
+   "teaser": "Mühlhausen (dpa) - Der 17-jährige Verdächtige soll an einer Schule in Mühlhausen drei Menschen mit einem Messer verletzt haben. Nun prüfen Ermittler, ob seine rechtsextreme Gesinnung ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T21:21:22+00:00"
   },
   "1033349": {
@@ -344,7 +404,7 @@
    "sid": 1033256,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-tesla-darf-schwaebischen-maschinenbauer-emag-kaufen-_arid,1033256.html",
    "title": "Tesla darf schwäbischen Maschinenbauer Emag kaufen",
-   "teaser": "Salach (dpa) - Der US-Autobauer hatte einen Antrag beim Bundeskartellamt gestellt, um den Robotik-Spezialisten in Baden-Württemberg zu kaufen. Es ist nicht der erste Mittelständler, ...",
+   "teaser": "",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -393,8 +453,8 @@
   "1033237": {
    "sid": 1033237,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ballistische-raketen-tauchen-kiew-in-finsternis-_arid,1033237.html",
-   "title": "Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
-   "teaser": "Moskau (dpa) - Zwischen Russland und der Ukraine ist nach Moskauer Angaben die erste von drei kurzen Waffenruhen in Kraft getreten. Das teilte das russische Verteidigungsministerium ...",
+   "title": "Erste von drei Waffenruhen im Ukraine-Krieg beginnt",
+   "teaser": "Kiew/Moskau (dpa) - Drei kurze Feuerpausen sollen Weihnachten und den Jahreswechsel sichern. Kiew wollte stattdessen eine längere Waffenruhe – warum Moskau nicht mitzieht und was nun ...",
    "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
@@ -534,8 +594,8 @@
    "sid": 1033198,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mehrheit-fuer-leichtere-abschiebung-von-euobdachlosen-_arid,1033198.html",
    "title": "Mehrheit für leichtere Abschiebung von EU-Obdachlosen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berlin (dpa) - Die Innenminister wollen Abschiebungen von obdachlosen EU-Bürgern erleichtern. Eine Umfrage zeigt, wie die Bevölkerung dazu steht – und welche Haltung gegenüber ...",
+   "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T07:53:12+00:00"
@@ -644,8 +704,8 @@
    "sid": 1033176,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-schwerer-unfall-zwischen-auto-und-escooter-_arid,1033176.html",
    "title": "Schwerer Verkehrsunfall in Bad Reichenhall: E-Scooter-Fahrer schwebt in Lebensgefahr",
-   "teaser": "",
-   "category": "",
+   "teaser": "Bad Reichenhall – Ein schwerer Unfall zwischen einem Pkw und einem E-Scooter-Fahrer passierte am Dienstagabend auf der Münchener Allee in Bad Reichenhall.",
+   "category": "Bad Reichenhall",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-22T20:52:10+00:00"
@@ -903,9 +963,9 @@
   "1033119": {
    "sid": 1033119,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-nacht-der-musicals-der-anzeiger-verlost-dreimal-zwei-karten-_arid,1033119.html",
-   "title": "»Nacht der Musicals«: Der »Anzeiger« verlost dreimal zwei Karten",
-   "teaser": "Berchtesgaden – Die größten Musical-Hits aller Zeiten werden bei der »Nacht der Musicals« am Montag, 8. März, um 20 Uhr im AlpenCongress Berchtesgaden präsentiert. Für die Show verlost ...",
-   "category": "Berchtesgaden",
+   "title": "»Nacht der Musicals«: Der »Anzeiger« verlost dreimal zwei Karten",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T21:21:22+00:00"
@@ -914,8 +974,8 @@
    "sid": 1033118,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-gymnasium-schickt-weihnachtspakete-nach-rumaenien-_arid,1033118.html",
    "title": "Gymnasium schickt Weihnachtspakete nach Rumänien",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berchtesgaden – Am Gymnasium Berchtesgaden sind jetzt 135 Päckchen mit vorwiegend Lebensmitteln abgeholt worden.",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T21:21:22+00:00"
@@ -933,7 +993,7 @@
   "1033116": {
    "sid": 1033116,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-besinnliche-stunden-mit-musik-und-politik-erste-gemeinsame-weihnachtsfeier-von-spd-und-jusos-im-berc-_arid,1033116.html",
-   "title": "Besinnliche Stunden mit Musik und Politik: Erste gemeinsame Weihnachtsfeier von SPD und Jusos im Berchtesgadener Land",
+   "title": "Besinnliche Stunden mit Musik und Politik: Erste gemeinsame Weihnachtsfeier von SPD und Jusos im Berchtesgadener Land",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -943,9 +1003,9 @@
   "1033115": {
    "sid": 1033115,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/ramsau_artikel,-lichterglanz-und-weihnachtszauber-christkindlmarkt-der-grundschule-und-des-kindergartens-ramsau-_arid,1033115.html",
-   "title": "Lichterglanz und Weihnachtszauber: Christkindlmarkt der Grundschule und des Kindergartens Ramsau",
-   "teaser": "Ramsau – In vorweihnachtlichem Glanz erstrahlte am Freitag der Pausenhof der Grundschule Ramsau. Die Grundschule und der Kindergarten luden zu ihrem gemeinsamen Christkindlmarkt ein ...",
-   "category": "Ramsau",
+   "title": "Lichterglanz und Weihnachtszauber: Christkindlmarkt der Grundschule und des Kindergartens Ramsau",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T15:49:07+00:00"
@@ -975,7 +1035,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-rund-200-besucher-bei-der-kleinen-auszeit-im-advent-in-der-stiftskirche-_arid,1033110.html",
    "title": "Rund 200 Besucher bei der »Kleinen Auszeit im Advent« in der Stiftskirche",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgaden",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T07:53:12+00:00"
@@ -1024,7 +1084,7 @@
    "sid": 1033095,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-litauen-fuehrt-uebergewinnsteuer-fuer-oelkonzerne-ein-_arid,1033095.html",
    "title": "Litauen führt Übergewinnsteuer für Ölkonzerne ein",
-   "teaser": "",
+   "teaser": "Vilnius (dpa) - Geopolitische Krisen treiben die Ölpreise nach oben und sorgen für Gewinnsprünge bei Unternehmen der Branche. Litauen will die Profite nun besteuern - und mit den ...",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -1200,16 +1260,6 @@
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-22T15:01:20+00:00"
   },
-  "1033052": {
-   "sid": 1033052,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-anschlagsversuch-zwei-letten-in-haft-wegen-terrorverdachts-_arid,1033052.html",
-   "title": "Anschlagsversuch: Zwei Letten in Haft wegen Terrorverdachts",
-   "teaser": "Stuttgart (dpa) - In Südbaden sollen zwei Männer Material für Molotowcocktails nahe einem Rüstungsunternehmen deponiert haben. Was war ihr Motiv? Wer steckt hinter der Tat?",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
   "1033051": {
    "sid": 1033051,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-frauenhandball-zwischen-glanz-und-not-wir-brauchen-geld-_arid,1033051.html",
@@ -1220,16 +1270,6 @@
    "topic": "Sport",
    "first_seen": "2026-12-22T15:01:20+00:00"
   },
-  "1033048": {
-   "sid": 1033048,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kleinkind-verhungert-mutter-wegen-mordes-angeklagt-_arid,1033048.html",
-   "title": "Kleinkind verhungert - Mutter wegen Mordes angeklagt",
-   "teaser": "Flensburg (dpa) - Ein einjähriger Junge soll an Unterernährung gestorben sein. Nun wurde Anklage gegen die Mutter wegen Mordes erhoben. Und ein Haftbefehl erlassen.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
   "1033046": {
    "sid": 1033046,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-glueh-beats-freiburger-ginter-tritt-als-dj-auf-_arid,1033046.html",
@@ -1238,16 +1278,6 @@
    "category": "1. Fußball Bundesliga",
    "plus": false,
    "topic": "Sport/Fußball",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
-  "1033042": {
-   "sid": 1033042,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-warum-an-weihnachten-so-wenige-babys-geboren-werden-_arid,1033042.html",
-   "title": "Warum an Weihnachten so wenige Babys geboren werden",
-   "teaser": "Wiesbaden (dpa) - Über Weihnachten gibt es laut Statistik so wenige Geburten wie zu keiner anderen Zeit des Jahres. Das hat einen eindeutigen Grund.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-22T15:01:20+00:00"
   },
   "1033041": {
@@ -1308,16 +1338,6 @@
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-22T07:04:46+00:00"
-  },
-  "1033028": {
-   "sid": 1033028,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-krise-der-un-was-eine-generalsekretaerin-auf-zeit-bedeutet-_arid,1033028.html",
-   "title": "Krise der UN? Was eine Generalsekretärin auf Zeit bedeutet",
-   "teaser": "New York (dpa) - Der Sicherheitsrat der Vereinten Nationen hat sich auf eine Übergangslösung an der UN-Spitze verständigt. Der eigentliche Personalstreit ist damit nicht beigelegt - ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-22T07:04:46+00:00"
   },
   "1033027": {
@@ -1464,7 +1484,7 @@
    "sid": 1032989,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-uskongress-beschliesst-gesetze-zu-chiplieferungen-nach-china-_arid,1032989.html",
    "title": "US-Kongress beschließt Gesetze zu Chiplieferungen nach China",
-   "teaser": "Washington (dpa) - Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch.",
+   "teaser": "",
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
@@ -1614,8 +1634,8 @@
    "sid": 1032949,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/schoenau-am-koenigssee_artikel,-unbekannter-entfernt-absperrung-trotz-akuter-lawinengefahr-am-jenner-_arid,1032949.html",
    "title": "Unbekannter entfernt Absperrung trotz akuter Lawinengefahr am Jenner",
-   "teaser": "",
-   "category": "",
+   "teaser": "Schönau am Königssee – Trotz akuter Lawinengefahr hat ein bislang Unbekannter am Sonntag eine Wegabsperrung am Jenner entfernt und einen zehn Meter langen Absperrzaun samt Sperrtafel ...",
+   "category": "Schönau am Königssee",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-21T17:56:21+00:00"
@@ -2245,9 +2265,9 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-jugendliche-bauen-humanoiden-roboter-und-bringen-ihm-das-sprechen-bei-_arid,1032772.html",
    "title": "Jugendliche bauen humanoiden Roboter und bringen ihm das Sprechen bei",
    "teaser": "",
-   "category": "Berchtesgaden",
+   "category": "",
    "plus": true,
-   "topic": "Region/Berchtesgadener Land",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-21T17:56:21+00:00"
   },
   "1032770": {
@@ -2880,16 +2900,6 @@
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
-  "1032514": {
-   "sid": 1032514,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-frankreichs-schulden-erreichen-naechsten-rekordwert-_arid,1032514.html",
-   "title": "Frankreichs Schulden erreichen nächsten Rekordwert",
-   "teaser": "Paris (dpa) - Der besorgniserregende französische Schuldenberg wächst weiter. Und der Haushaltsentwurf für 2027 sieht bereits den nächsten Anstieg vor.",
-   "category": "Wirtschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-12-18T20:33:08+00:00"
-  },
   "1032512": {
    "sid": 1032512,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-mercedes-auf-parkplatz-in-brand-geraten-rettungswagenbesatzung-verhindert-schlimmeres-_arid,1032512.html",
@@ -3124,7 +3134,7 @@
    "sid": 1032433,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-theranosgruenderin-holmes-will-betrugsverurteilung-kippen-_arid,1032433.html",
    "title": "Theranos-Gründerin Holmes will Betrugs-Verurteilung kippen",
-   "teaser": "",
+   "teaser": "San Jose (dpa) - Die Doku »You Can See Everything« brachte Elizabeth Holmes ins Rampenlicht zurück. Nun will die Theranos-Gründerin aus dem Gefängnis freikommen.",
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
@@ -3369,6 +3379,16 @@
    "plus": true,
    "topic": "Kultur",
    "first_seen": "2026-12-17T19:59:44+00:00"
+  },
+  "1032208": {
+   "sid": 1032208,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-lkw-mit-rinderhaelften-kippt-um-a3ueberleitung-gesperrt-_arid,1032208.html",
+   "title": "Lkw mit Rinderhälften kippt um - A3-Überleitung gesperrt",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-24T01:57:21+00:00"
   },
   "1032194": {
    "sid": 1032194,
@@ -3979,26 +3999,6 @@
    "plus": false,
    "topic": "Sport/Wintersport",
    "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "1031608": {
-   "sid": 1031608,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ueber-550-kramperl-zogen-durch-traunstein-_arid,1031608.html",
-   "title": "Über 550 Kramperl zogen durch Traunstein",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-13T18:31:11+00:00"
-  },
-  "1031595": {
-   "sid": 1031595,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-panthers-ueberrollen-herzogenaurach-tvtbasketballer-gewinnen-mit-10275-und-bleiben-tabellenfuehrer-_arid,1031595.html",
-   "title": "Panthers überrollen Herzogenaurach: TVT-Basketballer gewinnen mit 102:75 und bleiben Tabellenführer",
-   "teaser": "Die Basketballer des TV Traunstein (TVT) haben ihren Fans zum Jahresabschluss ein echtes Basketballfest beschert. Vor rund 600 Zuschauern in der voll besetzten Sportarena am ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-14T08:18:55+00:00"
   }
  }
 }
