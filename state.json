@@ -1,5 +1,45 @@
 {
  "items": {
+  "1033440": {
+   "sid": 1033440,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schlammlawine-in-peru-zahl-der-toten-steigt-auf-64-_arid,1033440.html",
+   "title": "Schlammlawine in Peru: Zahl der Toten steigt auf 64",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T01:53:28+00:00"
+  },
+  "1033439": {
+   "sid": 1033439,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-keine-anklage-gegen-kiefer-sutherland-wegen-straftat-_arid,1033439.html",
+   "title": "Keine Anklage gegen Kiefer Sutherland wegen Straftat",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T01:53:28+00:00"
+  },
+  "1033438": {
+   "sid": 1033438,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-issastronauten-absolvieren-ausseneinsatz-an-weihnachten-_arid,1033438.html",
+   "title": "ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+   "teaser": "Washington (dpa) - 6 Stunden und 20 Minuten verbringen zwei ISS-Astronauten an Heiligabend bei einem Außeneinsatz. Die Probleme mit dem Kühlkreislauf konnten sie aber noch nicht ganz ...",
+   "category": "Wissenschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-25T01:53:28+00:00"
+  },
+  "1033436": {
+   "sid": 1033436,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten-_arid,1033436.html",
+   "title": "Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T01:53:28+00:00"
+  },
   "1033432": {
    "sid": 1033432,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-eusanktionen-russen-boykottieren-judoturnier-in-paris-_arid,1033432.html",
@@ -13,7 +53,7 @@
   "1033429": {
    "sid": 1033429,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-starker-wind-beeintraechtigt-luftverkehr-an-usostkueste-_arid,1033429.html",
-   "title": "Starker Wind beeinträchtigt Luftverkehr an US-Ostküste",
+   "title": "Sturzfluten und Stürme treffen US-Ostküste an Weihnachten",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -64,30 +104,30 @@
    "sid": 1033417,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mann-wirft-zwillinge-der-expartnerin-aus-drittem-stock-_arid,1033417.html",
    "title": "Mann wirft Zwillinge der Ex-Partnerin aus drittem Stock",
-   "teaser": "",
-   "category": "",
+   "teaser": "Paris (dpa) - Zu Weihnachten erschüttert ein unfassbares Verbrechen Frankreich. Ein Mann hat die beiden knapp drei Monate alten Säuglinge seiner Ex-Partnerin aus dem Fenster geworfen. ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T16:31:51+00:00"
   },
   "1033416": {
    "sid": 1033416,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-waessrige-statt-weisse-weihnachten-gefahr-in-den-alpen-_arid,1033416.html",
    "title": "»Wässrige statt weiße Weihnachten« - Gefahr in den Alpen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Offenbach (dpa) - Christkind oder Weihnachtsmann könnten »beruhigt auf ihre Geschenke-Reise gehen und sollten am ehesten einen Regenschirm parat haben, statt den ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T16:31:51+00:00"
   },
   "1033415": {
    "sid": 1033415,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mindestens-27-tote-bei-selbstmordanschlag-in-pakistan-_arid,1033415.html",
    "title": "Mindestens 27 Tote bei Selbstmordanschlag in Pakistan",
-   "teaser": "",
-   "category": "",
+   "teaser": "Islamabad (dpa) - Pakistan kämpft mit einer massiven Zunahme an Terrorakten in den vergangenen Jahren. Jetzt wird eine Trauerfeier Ziel eines Anschlags. Was ist bislang bekannt?",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T16:31:51+00:00"
   },
   "1033414": {
@@ -573,9 +613,9 @@
   "1033322": {
    "sid": 1033322,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-erst-wenn-die-geister-da-waren-ist-heiliger-abend-als-einzige-bass-ziehen-die-gerer-buttnmandl-am-24-_arid,1033322.html",
-   "title": "»Erst wenn die Geister da waren, ist Heiliger Abend«: Als einzige Bass ziehen die Gerer Buttnmandl am 24. Dezember durch das Hochtal",
+   "title": "»Erst wenn die Geister da waren, ist Heiliger Abend«: Als einzige Bass ziehen die Gerer Buttnmandl am 24. Dezember durch das Hochtal",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgaden",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -603,9 +643,9 @@
   "1033308": {
    "sid": 1033308,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/marktschellenberg_artikel,-der-lagei-und-die-volksmusik-herbert-lagler-aus-marktschellenberg-mit-85-jahren-verstorben-_arid,1033308.html",
-   "title": "Der »Lagei« und die Volksmusik: Herbert Lagler aus Marktschellenberg mit  85 Jahren verstorben",
+   "title": "Der »Lagei« und die Volksmusik: Herbert Lagler aus Marktschellenberg mit  85 Jahren verstorben",
    "teaser": "",
-   "category": "Marktschellenberg",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -613,9 +653,9 @@
   "1033306": {
    "sid": 1033306,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-im-dienst-der-menschen-fuer-die-franziskanerpatres-beginnt-weihnachten-erst-nach-dem-heiligen-abend-_arid,1033306.html",
-   "title": "Im Dienst der Menschen: Für die Franziskanerpatres beginnt Weihnachten erst nach dem Heiligen Abend",
+   "title": "Im Dienst der Menschen: Für die Franziskanerpatres beginnt Weihnachten erst nach dem Heiligen Abend",
    "teaser": "",
-   "category": "Berchtesgaden",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -914,10 +954,10 @@
    "sid": 1033220,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-webbteleskop-findet-hinweise-auf-erste-sterne-_arid,1033220.html",
    "title": "»Webb«-Teleskop findet Hinweise auf erste Sterne",
-   "teaser": "Garching/Cambridge (dpa) - In der frühen Galaxie Hebe fanden Astronomen Hinweise auf Wasserstoff und Helium, aber nicht auf schwerere Elemente. Was die Beobachtung über die ersten ...",
-   "category": "Wissenschaft",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T07:53:12+00:00"
   },
   "1033216": {
@@ -1030,16 +1070,6 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T07:53:12+00:00"
   },
-  "1033194": {
-   "sid": 1033194,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-millionen-stroemen-auf-deutschlands-weihnachtsmaerkte-_arid,1033194.html",
-   "title": "Millionen strömen auf Deutschlands Weihnachtsmärkte",
-   "teaser": "Berlin (dpa) - Glühwein, Buden, volle Plätze: Erste Städte und Veranstalter haben Besucherzahlen vorgelegt. Wie fällt die Weihnachtsmarkt-Bilanz bundesweit aus?",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T07:53:12+00:00"
-  },
   "1033188": {
    "sid": 1033188,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gruftplatz-nahe-bei-marilyn-monroe-wird-versteigert-_arid,1033188.html",
@@ -1049,36 +1079,6 @@
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-23T07:53:12+00:00"
-  },
-  "1033187": {
-   "sid": 1033187,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-bei-eisenkottreffen-keinen-konkreten-plan-zu-iran-_arid,1033187.html",
-   "title": "Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran",
-   "teaser": "Mar-a-Lago (dpa) - Der neue israelische Ministerpräsident trifft erstmals Trump. Es ging bei dem Gespräch auch um den Iran-Krieg.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T01:25:55+00:00"
-  },
-  "1033185": {
-   "sid": 1033185,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-will-gebaeude-bei-weissem-haus-fuer-bueros-kaufen-_arid,1033185.html",
-   "title": "Trump will Gebäude bei Weißem Haus für Büros kaufen",
-   "teaser": "Washington (dpa) - Der US-Präsident will das Gelände des Weißen Hauses erweitern und hat dazu einen Gebäudekomplex im Blick. Das stößt auf Kritik. Was er dort machen will.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T01:25:55+00:00"
-  },
-  "1033184": {
-   "sid": 1033184,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schweitzer-feiert-weihnachten-mit-veganem-braten-_arid,1033184.html",
-   "title": "Schweitzer feiert Weihnachten mit veganem Braten",
-   "teaser": "Berlin/Mainz (dpa) - Der frühere rheinland-pfälzische Ministerpräsident setzt auf Nüsse, Seitan und Kartoffelsalat ohne Ei. Kochen überlässt er allerdings lieber anderen.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T01:25:55+00:00"
   },
   "1033179": {
    "sid": 1033179,
@@ -1094,18 +1094,28 @@
    "sid": 1033178,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rapper-50-cent-fuer-drogenvergehen-begnadigt-_arid,1033178.html",
    "title": "Rapper 50 Cent für Drogenvergehen begnadigt",
-   "teaser": "New York (dpa) - Vor rund 30 Jahren wurde 50 Cent wegen Besitzes und versuchten Verkaufs von Drogen verurteilt. Das beeinträchtige weiterhin sein Leben, sagt der US-Rapper. Jetzt hat ...",
+   "teaser": "",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-22T20:52:10+00:00"
   },
+  "1033177": {
+   "sid": 1033177,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bei-starshiptest-erstmals-beide-raketenstufen-aufgefangen-_arid,1033177.html",
+   "title": "Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
+   "teaser": "Starbase (dpa) - Elon Musk will den Mars erschließen. Jetzt absolvierte das Starship erneut einen Testflug - und erstmals konnten sowohl die Rakete als auch der Booster wieder ...",
+   "category": "Wissenschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-25T01:53:28+00:00"
+  },
   "1033176": {
    "sid": 1033176,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-schwerer-unfall-zwischen-auto-und-escooter-_arid,1033176.html",
    "title": "Schwerer Verkehrsunfall in Bad Reichenhall: E-Scooter-Fahrer schwebt in Lebensgefahr",
-   "teaser": "Bad Reichenhall – Ein schwerer Unfall zwischen einem Pkw und einem E-Scooter-Fahrer passierte am Dienstagabend auf der Münchener Allee in Bad Reichenhall.",
-   "category": "Bad Reichenhall",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-22T20:52:10+00:00"
@@ -1293,9 +1303,9 @@
   "1033119": {
    "sid": 1033119,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-nacht-der-musicals-der-anzeiger-verlost-dreimal-zwei-karten-_arid,1033119.html",
-   "title": "»Nacht der Musicals«: Der »Anzeiger« verlost dreimal zwei Karten",
-   "teaser": "",
-   "category": "",
+   "title": "»Nacht der Musicals«: Der »Anzeiger« verlost dreimal zwei Karten",
+   "teaser": "Berchtesgaden – Die größten Musical-Hits aller Zeiten werden bei der »Nacht der Musicals« am Montag, 8. März, um 20 Uhr im AlpenCongress Berchtesgaden präsentiert. Für die Show verlost ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T21:21:22+00:00"
@@ -1464,7 +1474,7 @@
    "sid": 1033073,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wmo-el-ni%C3%B1ohoehepunkt-im-januar-_arid,1033073.html",
    "title": "WMO: El Niño-Höhepunkt im Januar",
-   "teaser": "Genf (dpa) - El Niño hat bisherige Rekorde gebrochen und beeinflusst weltweit Dürren und Niederschläge. Was die WMO für die kommenden Monate erwartet – auch für Nord- und Mitteleuropa.",
+   "teaser": "",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -1737,7 +1747,7 @@
    "teaser": "London (dpa) - Seit Jahren laufen Untersuchungen, ob Manchester City gegen Finanzregeln der englischen Premier League verstoßen hat. Nun ist ein weiteres Verfahren abgeschlossen.",
    "category": "Fußball",
    "plus": false,
-   "topic": "Sport/Fußball",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-22T00:39:20+00:00"
   },
   "1032993": {
@@ -2304,7 +2314,7 @@
    "sid": 1032822,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wie-die-afd-den-kulturbetrieb-veraendern-koennte-_arid,1032822.html",
    "title": "Wie die AfD den Kulturbetrieb verändern könnte",
-   "teaser": "",
+   "teaser": "Magdeburg/Dessau-Roßlau (dpa) - Kulturförderung nur mit Patriotismus-Erklärung? In Sachsen-Anhalt wird sichtbar, welche Vorstellungen die AfD von Kunst und Kultur hat.",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -2334,7 +2344,7 @@
    "sid": 1032812,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-starshiptestflug-abgesagt-problem-am-boden-_arid,1032812.html",
    "title": "Fangversuch bei Starship-Testflug gelungen",
-   "teaser": "",
+   "teaser": "Starbase (dpa) - Elon Musk will den Mars erschließen. Jetzt ist das Starship erneut zu einem Testflug aufgebrochen - es gibt einen ersten Erfolg.",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -2537,7 +2547,7 @@
    "teaser": "",
    "category": "",
    "plus": true,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032764": {
@@ -2849,6 +2859,16 @@
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-19T05:16:33+00:00"
+  },
+  "1032597": {
+   "sid": 1032597,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-was-geschah-am-19-dezember-_arid,1032597.html",
+   "title": "Was geschah am 19. Dezember?",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T01:53:28+00:00"
   },
   "1032587": {
    "sid": 1032587,
@@ -3300,16 +3320,6 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-18T08:53:47+00:00"
   },
-  "1032389": {
-   "sid": 1032389,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-alte-new-yorker-ubahn-wird-zur-buehne-fuer-kostuemfans-_arid,1032389.html",
-   "title": "Alte New Yorker U-Bahn wird zur Bühne für Kostüm-Fans",
-   "teaser": "New York (dpa) - In der Vorweihnachtszeit lässt das New Yorker Verkehrsmuseum historische Züge durch Manhattan fahren. Hunderte Mitfahrende machen das zu einem riesigen ...",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-18T08:53:47+00:00"
-  },
   "1032385": {
    "sid": 1032385,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-die-tage-werden-wieder-laenger-zumindest-minimal-_arid,1032385.html",
@@ -3539,6 +3549,16 @@
    "plus": false,
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-16T21:46:18+00:00"
+  },
+  "1032163": {
+   "sid": 1032163,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-psg-gewinnt-erneut-den-interkontinentalpokal-_arid,1032163.html",
+   "title": "PSG gewinnt erneut den Interkontinental-Pokal",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-25T01:53:28+00:00"
   },
   "1032156": {
    "sid": 1032156,
@@ -3979,26 +3999,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031713": {
-   "sid": 1031713,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-startup-vay-bringt-ferngesteuerte-mietwagen-nach-austin-_arid,1031713.html",
-   "title": "Start-up Vay bringt ferngesteuerte Mietwagen nach Austin",
-   "teaser": "Austin/Berlin (dpa) - Ein Mietwagen rollt ohne Fahrer vor die Haustür - gesteuert aus der Ferne. In Austin startet das Berliner Start-up Vay jetzt in seiner zweiten US-Stadt. Was ...",
-   "category": "Digitales",
-   "plus": false,
-   "topic": "Nachrichten/Digital",
-   "first_seen": "2026-12-24T16:31:51+00:00"
-  },
-  "1031670": {
-   "sid": 1031670,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-stoerungen-bei-instagram-und-whatsapp-nach-stunden-behoben-_arid,1031670.html",
-   "title": "Störungen bei Instagram und Whatsapp nach Stunden behoben",
-   "teaser": "München (dpa) - Nutzer von Instagram, Facebook und Whatsapp melden seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was war da los?",
-   "category": "Digitales",
-   "plus": false,
-   "topic": "Nachrichten/Digital",
-   "first_seen": "2026-12-24T21:36:23+00:00"
   }
  }
 }
