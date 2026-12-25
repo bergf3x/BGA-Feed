@@ -1,5 +1,27 @@
 {
  "items": {
+  "3218081412": {
+   "sid": 3218081412,
+   "url": "https://salzburg.orf.at/stories/3385099/",
+   "title": "Weihnachten füllt Kirchen vorübergehend",
+   "teaser": "Das Hochfest der Katholischen Kirche und die prächtige musikalische Messgestaltung zu Weihnachten bremsen den Schwund der Kirchgängerinnen zumindest vorübergehend. Generell ist die Zahl der regelmäßigen Messbesucher seit 2017 um 30 Prozent gesunken, meldet die Erzdiözese Salzburg.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-25T18:00:00+00:00",
+   "first_seen": "2026-12-25T18:00:00+00:00"
+  },
+  "4065506020": {
+   "sid": 4065506020,
+   "url": "https://salzburg.orf.at/stories/3385103/",
+   "title": "Neukirchen: Murenabgang verlegt Güterweg",
+   "teaser": "Am Nachmittag des Christtags ist die Feuerwehr Neukirchen (Pinzgau) zu einem Murenabgang beim Güterweg Schwabreit/Tratten gerufen worden. Die Erdmassen haben die Straße verlegt, aber niemanden verletzt. 27 Feuerwehrleute haben die Fahrbahn rasch geräumt, der Güterweg bleibt aus Sicherheitsgründen de",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-25T16:30:39+00:00",
+   "first_seen": "2026-12-25T16:30:39+00:00"
+  },
   "559098634": {
    "sid": 559098634,
    "url": "https://salzburg.orf.at/stories/3385097/",
@@ -26,7 +48,7 @@
    "sid": 675926638,
    "url": "https://salzburg.orf.at/stories/3385057/",
    "title": "Bäcker tüfteln an Brotspezialitäten",
-   "teaser": "Wachsendes Kundeninteresse an aufwändiger Handwerksbäckerei statt industrieller Massenware beobachten derzeit Salzburger Bäcker und investieren viel Zeit und Herzblut in besondere Rezepte – wie etwa das eines Flachgauer Pannettone – oder die Verfeinerung traditioneller Backverfahren, um künftig noch",
+   "teaser": "Wachsendes Kundeninteresse an aufwändiger Handwerksbäckerei statt industrieller Massenware beobachten derzeit Salzburger Bäcker und investieren viel Zeit und Herzblut in besondere Rezepte – wie etwa das eines Flachgauer Panettone – oder die Verfeinerung traditioneller Backverfahren, um künftig noch ",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -417,28 +439,6 @@
    "plus": false,
    "date": "2026-12-22T12:00:00+00:00",
    "first_seen": "2026-12-22T12:00:00+00:00"
-  },
-  "3138046930": {
-   "sid": 3138046930,
-   "url": "https://salzburg.orf.at/stories/3384745/",
-   "title": "Betrug mit Prominenten und Anzahlung",
-   "teaser": "Aus den Medien bekannte Österreicher, die angeblich für besonders lukrative Online-Anlageformen werben und 250 Euro Anzahlung, die zu leisten sind. – Bei dieser Kombination sollten unbedingt Alarmglocken schrillen, betont die Salzburger Polizei am Dienstag. Ein 77-Jähriger aus Neumarkt (Flachgau) ha",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-22T11:35:09+00:00",
-   "first_seen": "2026-12-22T11:35:09+00:00"
-  },
-  "1981402017": {
-   "sid": 1981402017,
-   "url": "https://salzburg.orf.at/stories/3384690/",
-   "title": "Lienbacher-Prozess mit Diversion beendet",
-   "teaser": "Das Landesgericht Salzburg hat das Strafverfahren gegen Ex-Landwirtschaftskammerdirektor Nikolaus Lienbacher mit einer Diversion vorläufig beendet. Es ging um Untreue. Er soll einer Mitarbeiterin eigenmächtig das Gehalt erhöht haben. Die Staatsanwaltschaft legte Beschwerde gegen die Diversion ein.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-22T06:09:57+00:00",
-   "first_seen": "2026-12-22T06:09:57+00:00"
   }
  }
 }

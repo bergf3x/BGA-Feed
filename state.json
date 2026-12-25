@@ -1,5 +1,55 @@
 {
  "items": {
+  "1033502": {
+   "sid": 1033502,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-spurs-siegen-trotz-sorgen-um-wembanyama-bei-new-york-knicks-_arid,1033502.html",
+   "title": "Spurs siegen trotz Sorgen um Wembanyama bei New York Knicks",
+   "teaser": "New York (dpa) - Im ersten NBA-Weihnachtsspiel zwischen Meister New York Knicks und Vize San Antonio Spurs siegen die Gäste. Bei den Spurs überragt Victor Wembanyama, der für zwei ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-25T21:38:36+00:00"
+  },
+  "1033500": {
+   "sid": 1033500,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-regen-statt-weisser-weihnacht-pegel-steigen-hochwasserwarnung-fuer-landkreise-traunstein-und-berchtes-_arid,1033500.html",
+   "title": "Regen statt weißer Weihnacht: Pegel steigen – Hochwasserwarnung für Landkreise Traunstein und Berchtesgadener Land",
+   "teaser": "Dauerregen sorgt in Bayern über die Feiertage für steigende Pegel. Wir geben einen Überblick über die Situation in der Region.",
+   "category": "Regional",
+   "plus": false,
+   "topic": "Region/Berchtesgadener Land",
+   "first_seen": "2026-12-25T21:38:36+00:00"
+  },
+  "1033499": {
+   "sid": 1033499,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-unfall-mit-flixtrain-frau-verliert-beide-unterschenkel-_arid,1033499.html",
+   "title": "Unfall mit Flixtrain: Frau verliert beide Unterschenkel",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T21:38:36+00:00"
+  },
+  "1033497": {
+   "sid": 1033497,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-jens-spahn-geht-nicht-weiter-gegen-aeusserungen-von-rapper-vor-_arid,1033497.html",
+   "title": "Jens Spahn geht nicht weiter gegen Äußerungen von Rapper vor",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T21:38:36+00:00"
+  },
+  "1033496": {
+   "sid": 1033496,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-explosion-an-heiligabend-in-nrw-vermisster-vermutlich-tot-_arid,1033496.html",
+   "title": "Explosion an Heiligabend in NRW: Vermisster vermutlich tot",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T21:38:36+00:00"
+  },
   "1033492": {
    "sid": 1033492,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-suedafrikanischer-sprinter-stirbt-mit-28-an-heiligabend-_arid,1033492.html",
@@ -64,8 +114,8 @@
    "sid": 1033480,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gottesdienst-ohne-koenigin-die-royals-in-der-kirche-_arid,1033480.html",
    "title": "Gottesdienst ohne Königin: Die Royals in der Kirche",
-   "teaser": "",
-   "category": "",
+   "teaser": "Sandringham (dpa) - Am ersten Weihnachtsfeiertag gehen die britischen Royals traditionell in die Kirche auf dem Landsitz Sandringham. In diesem Jahr fehlen aber nicht nur Harry und ...",
+   "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-25T16:37:18+00:00"
@@ -74,18 +124,18 @@
    "sid": 1033479,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mann-auf-offener-strasse-bei-hannover-erschossen-_arid,1033479.html",
    "title": "Mann auf offener Straße bei Hannover erschossen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Laatzen (dpa) - An Heiligabend fallen in der Region Hannover auf offener Straße Schüsse. Ein Mann stirbt. Die Polizei sucht den Täter. Anwohner sind geschockt.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T16:37:18+00:00"
   },
   "1033477": {
    "sid": 1033477,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-britische-poplegende-vor-zehn-jahren-starb-george-michael-_arid,1033477.html",
    "title": "Britische Poplegende: Vor zehn Jahren starb George Michael",
-   "teaser": "",
-   "category": "",
+   "teaser": "London (dpa) - George Michael prägte die Popmusik der 80er und 90er Jahre. Seine Songs begeistern Generationen, nicht nur zu Weihnachten. Zuletzt war der unvergessene britische ...",
+   "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-25T09:03:00+00:00"
@@ -253,8 +303,8 @@
   "1033446": {
    "sid": 1033446,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine-_arid,1033446.html",
-   "title": "Weihnachtliche Ukraine-Waffenruhe wirkt nicht an der Front",
-   "teaser": "Kiew/Moskau (dpa) - Weihnachten ohne Angriffe im Hinterland, doch an der Front fliegen weiter Drohnen: Kiew und Moskau beschuldigen sich gegenseitig. Was die Waffenruhe tatsächlich ...",
+   "title": "Weihnachts-Waffenruhe in der Ukraine beendet",
+   "teaser": "Kiew (dpa) - Russische und ukrainische Militärs haben die Weihnachts-Waffenruhe weitgehend respektiert. Mit dem Ende der Feuerpause sind wieder neue Angriffe zu erwarten.",
    "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
@@ -293,8 +343,8 @@
   "1033440": {
    "sid": 1033440,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schlammlawine-in-peru-zahl-der-toten-steigt-auf-64-_arid,1033440.html",
-   "title": "Schlammlawine in Peru: Zahl der Toten steigt auf 64",
-   "teaser": "Lima (dpa) - Auch zwei Tage nach dem Abgang der verheerenden Schlammlawine in den peruanischen Anden suchen Rettungskräfte weiter nach Opfern. Dutzende werden noch vermisst.",
+   "title": "Schlammlawine in Peru: Zahl der Toten steigt auf 70",
+   "teaser": "Lima (dpa) - Auch am vierten Tag nach dem Abgang der verheerenden Schlammlawine in den peruanischen Anden suchen Rettungskräfte weiter nach Opfern. Dutzende werden noch vermisst.",
    "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
@@ -434,7 +484,7 @@
    "sid": 1033413,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-angst-ueberwunden-nina-chuba-traut-sich-allein-zum-pilates-_arid,1033413.html",
    "title": "Angst überwunden: Nina Chuba traut sich allein zum Pilates",
-   "teaser": "Berlin (dpa) - Als bekannte Sängerin von gleichaltrigen Leuten umgeben im Sportkurs - Nina Chuba hat lange gebraucht, um ihre Angst davor abzulegen. Warum sie ein Leben als ...",
+   "teaser": "",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -907,7 +957,7 @@
    "teaser": "",
    "category": "Regionalsport BGD",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
   "1033322": {
@@ -933,9 +983,9 @@
   "1033315": {
    "sid": 1033315,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-schaetze-aus-frueherer-zeit-produkte-der-berchtesgadener-handwerkskunst-erlangen-sammlerwert-_arid,1033315.html",
-   "title": "Schätze aus früherer Zeit: Produkte der Berchtesgadener Handwerkskunst erlangen Sammlerwert",
-   "teaser": "",
-   "category": "",
+   "title": "Schätze aus früherer Zeit: Produkte der Berchtesgadener Handwerkskunst erlangen Sammlerwert",
+   "teaser": "Berchtesgaden – Wer in diesen Tagen über den Berchtesgadener Christkindlmarkt geht, dem werden unweigerlich die vielen vergrößerten Produkte der Berchtesgadener Handwerkskunst ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T21:21:22+00:00"
@@ -953,7 +1003,7 @@
   "1033310": {
    "sid": 1033310,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-zweite-wunschbaumaktion-fuer-pflegekinder-landkreis-lobt-grossartige-beteiligung-_arid,1033310.html",
-   "title": "Zweite Wunschbaumaktion für Pflegekinder: Landkreis lobt großartige Beteiligung",
+   "title": "Zweite Wunschbaumaktion für Pflegekinder: Landkreis lobt großartige Beteiligung",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -963,9 +1013,9 @@
   "1033308": {
    "sid": 1033308,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/marktschellenberg_artikel,-der-lagei-und-die-volksmusik-herbert-lagler-aus-marktschellenberg-mit-85-jahren-verstorben-_arid,1033308.html",
-   "title": "Der »Lagei« und die Volksmusik: Herbert Lagler aus Marktschellenberg mit  85 Jahren verstorben",
+   "title": "Der »Lagei« und die Volksmusik: Herbert Lagler aus Marktschellenberg mit  85 Jahren verstorben",
    "teaser": "",
-   "category": "",
+   "category": "Marktschellenberg",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -973,9 +1023,9 @@
   "1033306": {
    "sid": 1033306,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-im-dienst-der-menschen-fuer-die-franziskanerpatres-beginnt-weihnachten-erst-nach-dem-heiligen-abend-_arid,1033306.html",
-   "title": "Im Dienst der Menschen: Für die Franziskanerpatres beginnt Weihnachten erst nach dem Heiligen Abend",
+   "title": "Im Dienst der Menschen: Für die Franziskanerpatres beginnt Weihnachten erst nach dem Heiligen Abend",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgaden",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -1134,8 +1184,8 @@
    "sid": 1033267,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-mehr-ruhe-fuer-das-rotwild-sechs-wildruhezonen-im-berchtesgadener-land-ausgewiesen-_arid,1033267.html",
    "title": "Mehr Ruhe für das Rotwild: Sechs Wildruhezonen im Berchtesgadener Land ausgewiesen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berchtesgaden – Damit das heimische Rotwild gut durch die kalte Jahreszeit kommt, wurden im Bereich der Bayerischen Staatsforsten (BaySF) sechs Wildruhezonen eingerichtet. Das ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T15:49:07+00:00"
@@ -1170,16 +1220,6 @@
    "topic": "Sport",
    "first_seen": "2026-12-23T15:49:07+00:00"
   },
-  "1033262": {
-   "sid": 1033262,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-drei-tote-bei-brand-in-pflegeeinrichtung-in-norditalien-_arid,1033262.html",
-   "title": "Drei Tote bei Brand in Pflegeeinrichtung in Norditalien",
-   "teaser": "Como (dpa) - In einer Pflegeeinrichtung nahe Como bricht in den frühen Morgenstunden ein Feuer aus. Zwei Bewohner sterben am Unglücksort, ein Verletzter später im Krankenhaus.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T15:49:07+00:00"
-  },
   "1033256": {
    "sid": 1033256,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-tesla-darf-schwaebischen-maschinenbauer-emag-kaufen-_arid,1033256.html",
@@ -1199,6 +1239,16 @@
    "plus": true,
    "topic": "Kultur",
    "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033250": {
+   "sid": 1033250,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wie-pedro-cueto-trotz-amputation-von-der-formel-1-traeumt-_arid,1033250.html",
+   "title": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt",
+   "teaser": "Andorra la Vella (dpa) - Pedro Cueto liebt Autos. Der Zwölfjährige will einmal Formel-1-Fahrer werden. Trotz Krebsdiagnose und Verlust seines rechten Beins hält er an seinem Traum ...",
+   "category": "Formel 1",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-25T21:38:36+00:00"
   },
   "1033249": {
    "sid": 1033249,
@@ -1334,7 +1384,7 @@
    "sid": 1033178,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rapper-50-cent-fuer-drogenvergehen-begnadigt-_arid,1033178.html",
    "title": "Rapper 50 Cent für Drogenvergehen begnadigt",
-   "teaser": "",
+   "teaser": "New York (dpa) - Vor rund 30 Jahren wurde 50 Cent wegen Besitzes und versuchten Verkaufs von Drogen verurteilt. Das beeinträchtige weiterhin sein Leben, sagt der US-Rapper. Jetzt hat ...",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -1384,8 +1434,8 @@
    "sid": 1033166,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-kehlsteinhauswiederaufbau-expertengremium-steht-bereits-fest-keine-unnoetigen-zeitverluste-_arid,1033166.html",
    "title": "Kehlsteinhaus-Wiederaufbau: Expertengremium steht bereits fest – »Keine unnötigen Zeitverluste«",
-   "teaser": "Berchtesgaden – Bayerns Tourismusministerin und heimische Landtagsabgeordnete Michaela Kaniber zeigt sich erfreut über die gestrige Entscheidung des Bayerischen Ministerrats zum ...",
-   "category": "Berchtesgaden",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T15:49:07+00:00"
@@ -2154,10 +2204,10 @@
    "sid": 1032949,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/schoenau-am-koenigssee_artikel,-unbekannter-entfernt-absperrung-trotz-akuter-lawinengefahr-am-jenner-_arid,1032949.html",
    "title": "Unbekannter entfernt Absperrung trotz akuter Lawinengefahr am Jenner",
-   "teaser": "Schönau am Königssee – Trotz akuter Lawinengefahr hat ein bislang Unbekannter am Sonntag eine Wegabsperrung am Jenner entfernt und einen zehn Meter langen Absperrzaun samt Sperrtafel ...",
-   "category": "Schönau am Königssee",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Region/Berchtesgadener Land",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-21T17:56:21+00:00"
   },
   "1032948": {
@@ -2400,16 +2450,6 @@
    "topic": "Sport",
    "first_seen": "2026-12-21T17:56:21+00:00"
   },
-  "1032857": {
-   "sid": 1032857,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-chinesischer-badmintonstar-schlaegt-kiroboter-nur-knapp-_arid,1032857.html",
-   "title": "Chinesischer Badminton-Star schlägt KI-Roboter nur knapp",
-   "teaser": "Peking (dpa) - Erst verliert er einen Satz deutlich, dann gelingt ihm die Wende. Ein Duell zwischen Mensch und Maschine sorgt in China für Aufsehen.",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-21T17:56:21+00:00"
-  },
   "1032856": {
    "sid": 1032856,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-lyten-unterzeichnet-kaufvertrag-fuer-northvolttochter-_arid,1032856.html",
@@ -2428,16 +2468,6 @@
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-12-21T07:56:00+00:00"
-  },
-  "1032845": {
-   "sid": 1032845,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-st-brown-bei-detroits-sieg-im-nflspitzenspiel-verletzt-_arid,1032845.html",
-   "title": "St. Brown bei Detroits Sieg im NFL-Spitzenspiel verletzt",
-   "teaser": "Minneapolis (dpa) - Amon-Ra St. Brown hat mit den Detroit Lions nach einem Sieg im Spitzenspiel gegen Minnesota weiter gute Chancen auf den Divisions-Sieg in der NFL, droht jedoch ...",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032842": {
@@ -3100,16 +3130,6 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-19T05:16:33+00:00"
   },
-  "1032542": {
-   "sid": 1032542,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-stall-fuer-120-kalbinnen-und-mehrere-pferde-gemeinderat-seeonseebruck-stimmt-privilegiertem-vorhaben-_arid,1032542.html",
-   "title": "Stall für 120 Kalbinnen und mehrere Pferde: Gemeinderat Seeon-Seebruck stimmt privilegiertem Vorhaben zu - Städtebauförderung war Thema",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-20T14:36:47+00:00"
-  },
   "1032538": {
    "sid": 1032538,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-auf-herbergssuche-beim-gauliedersingen-adventssingen-des-gauverbands-i-fuellt-die-klosterkirche-baumb-_arid,1032538.html",
@@ -3158,16 +3178,6 @@
    "category": "Salzburg",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
-   "first_seen": "2026-12-18T20:33:08+00:00"
-  },
-  "1032523": {
-   "sid": 1032523,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sex-pistols-sagen-abschlusskonzerte-ihrer-tour-ab-_arid,1032523.html",
-   "title": "Sex Pistols sagen Abschlusskonzerte ihrer Tour ab",
-   "teaser": "London (dpa) - Gleich mehrere Konzerte haben die Sex Pistols in dieser Woche bereits krankheitsbedingt abgesagt. Nun fällt auch der Tourabschluss in London aus – sehr zur Enttäuschung ...",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
   "1032520": {
@@ -3989,16 +3999,6 @@
    "plus": false,
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031782": {
-   "sid": 1031782,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zum-schutz-der-bedrohten-schleiereule-neue-arbeitsgruppe-nimmt-besonders-bauernhoefe-in-den-blick-_arid,1031782.html",
-   "title": "Zum Schutz der bedrohten Schleiereule: Neue Arbeitsgruppe nimmt besonders Bauernhöfe in den Blick",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-16T01:36:18+00:00"
   }
  }
 }

@@ -1,5 +1,15 @@
 {
  "items": {
+  "1033501": {
+   "sid": 1033501,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-vier-verletzte-und-50-000-euro-schaden-bei-unfall-bei-arlaching-_arid,1033501.html",
+   "title": "Vier Verletzte und 50 000 Euro Schaden bei Unfall bei Arlaching",
+   "teaser": "Chieming – Vier Menschen sind bei einem schweren Verkehrsunfall auf der Staatsstraße 2095 zwischen Chieming und Seebruck am Freitagabend leicht verletzt worden. Auf Höhe Arlaching ...",
+   "category": "Chieming",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-25T21:38:36+00:00"
+  },
   "1033467": {
    "sid": 1033467,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-streit-vor-traunsteiner-diskothek-eskaliert-28jaehriger-verletzt-_arid,1033467.html",
@@ -89,6 +99,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-24T08:53:55+00:00"
+  },
+  "1033336": {
+   "sid": 1033336,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-saurier-spurensuche-durch-die-urzeit-sonderausstellung-im-siegsdorfer-mammutmuseum-oeffnet-am-sonnta-_arid,1033336.html",
+   "title": "»Saurier - Spurensuche durch die Urzeit«: Sonderausstellung im Siegsdorfer Mammut-Museum öffnet am Sonntag",
+   "teaser": "Siegsdorf – Im Rahmen einer offiziellen Eröffnungsfeier stellten die Verantwortlichen des Siegsdorfer Mammut-Museums den Gästen die neue Sonderausstellung »Saurier – Spurensuche durch ...",
+   "category": "Siegsdorf",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-25T21:38:36+00:00"
   },
   "1033335": {
    "sid": 1033335,
@@ -509,26 +529,6 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-21T07:56:00+00:00"
-  },
-  "1032782": {
-   "sid": 1032782,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-haushaltsdebatte-stadt-traunstein-pocht-vor-allem-auch-auf-eine-gute-kinderbetreuung-_arid,1032782.html",
-   "title": "Haushaltsdebatte: Stadt Traunstein pocht vor allem auch auf eine gute Kinderbetreuung",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-21T07:56:00+00:00"
-  },
-  "1032775": {
-   "sid": 1032775,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-rund-2000-zuschauer-erleben-krampusspektakel-im-waginger-kurpark-_arid,1032775.html",
-   "title": "Rund 2000 Zuschauer erleben Krampusspektakel im Waginger Kurpark",
-   "teaser": "Waging am See – Für einen Abend gehörte der Kurpark den Krampussen und anderen finsteren Gestalten. Mit furchteinflößenden Masken, schweren Glocken und zotteligen Fellgewändern zogen ...",
-   "category": "Waging am See",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-20T18:53:05+00:00"
   },
   "1032575": {
    "sid": 1032575,
