@@ -1,5 +1,25 @@
 {
  "items": {
+  "1033467": {
+   "sid": 1033467,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-streit-vor-traunsteiner-diskothek-eskaliert-28jaehriger-verletzt-_arid,1033467.html",
+   "title": "Streit vor Traunsteiner Diskothek eskaliert – 28-Jähriger verletzt",
+   "teaser": "Traunstein – Bei einer Auseinandersetzung vor einer Diskothek an der Güterhallenstraße ist in der Nacht auf Freitag ein 28-Jähriger aus Surberg leicht verletzt worden. Die Polizei ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033351": {
+   "sid": 1033351,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-wieder-sehr-viele-besucher-interesse-am-christkindlmarkt-lag-auch-heuer-wieder-auf-rekordniveau-_arid,1033351.html",
+   "title": "Wieder sehr viele Besucher: Interesse am Christkindlmarkt lag auch heuer wieder auf Rekordniveau",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
   "1033350": {
    "sid": 1033350,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-gegen-die-einsamkeit-am-heiligen-abend-stadtkirche-veranstaltet-auch-heuer-wieder-weihnachten-gemein-_arid,1033350.html",
@@ -89,6 +109,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T15:49:07+00:00"
+  },
+  "1033253": {
+   "sid": 1033253,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-die-reiselust-ist-geweckt-weltpremiere-in-der-villa-sawallisch-_arid,1033253.html",
+   "title": "Die Reiselust ist geweckt: Weltpremiere in der Villa Sawallisch",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-25T09:03:00+00:00"
   },
   "1033155": {
    "sid": 1033155,
@@ -499,26 +529,6 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-20T14:36:47+00:00"
-  },
-  "1032711": {
-   "sid": 1032711,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-messerbedrohungen-und-schlaegereien-grosseinsatz-der-polizei-am-traunsteiner-bahnhof-_arid,1032711.html",
-   "title": "Messerbedrohungen und Schlägereien – Großeinsatz der Polizei am Traunsteiner Bahnhof",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-20T08:13:50+00:00"
-  },
-  "1032623": {
-   "sid": 1032623,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-autofahrer-findet-seinen-wagen-nicht-mehr-polizei-bittet-um-hinweise-_arid,1032623.html",
-   "title": "Gute Nachricht: Verschwundenes Auto ist wieder da",
-   "teaser": "Traunstein – Die Suche nach dem blauen VW Golf in Traunstein ist beendet. Das als vermisst gemeldete Fahrzeug wurde inzwischen gefunden.",
-   "category": "Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-19T10:52:41+00:00"
   },
   "1032575": {
    "sid": 1032575,
@@ -1384,16 +1394,6 @@
    "sid": 1024932,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-das-chiemgau-jugendsymphonieorchester-bereitet-sich-intensiv-auf-seine-konzerte-vor-_arid,1024932.html",
    "title": "Das Chiemgau Jugendsymphonieorchester bereitet sich intensiv auf seine Konzerte vor",
-   "teaser": "",
-   "category": "Kultur aus der Region",
-   "plus": true,
-   "topic": "Kultur",
-   "first_seen": "2026-11-21T17:12:25+00:00"
-  },
-  "1024541": {
-   "sid": 1024541,
-   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-mit-over-the-rainbow-zurueck-soehne-traunreuts-bringen-feinen-jazz-zum-swingenden-klassentreffen-ins-k-_arid,1024541.html",
-   "title": "Mit »Over The Rainbow« zurück: »Söhne Traunreuts« bringen feinen Jazz zum swingenden Klassentreffen ins k1",
    "teaser": "",
    "category": "Kultur aus der Region",
    "plus": true,

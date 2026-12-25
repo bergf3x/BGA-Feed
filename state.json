@@ -1,21 +1,231 @@
 {
  "items": {
-  "1033440": {
-   "sid": 1033440,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schlammlawine-in-peru-zahl-der-toten-steigt-auf-64-_arid,1033440.html",
-   "title": "Schlammlawine in Peru: Zahl der Toten steigt auf 64",
+  "1033477": {
+   "sid": 1033477,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-britische-poplegende-vor-zehn-jahren-starb-george-michael-_arid,1033477.html",
+   "title": "Britische Poplegende: Vor zehn Jahren starb George Michael",
    "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033476": {
+   "sid": 1033476,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-china-setzt-touchscreens-im-auto-grenzen-_arid,1033476.html",
+   "title": "China setzt Touchscreens im Auto Grenzen",
+   "teaser": "Peking (dpa) - Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen nun die Bedienung von Autos ins Visier.",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033473": {
+   "sid": 1033473,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rippe-gebrochen-nflprofi-st-brown-will-trotzdem-spielen-_arid,1033473.html",
+   "title": "Rippe gebrochen - NFL-Profi St. Brown will trotzdem spielen",
+   "teaser": "Detroit (dpa) - Nun ist es raus: Amon-Ra St. Brown hat sich vor der entscheidenden Phase der regulären NFL-Saison eine Rippe gebrochen. Der Deutsch-Amerikaner will aber auf die Zähne ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033467": {
+   "sid": 1033467,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-streit-vor-traunsteiner-diskothek-eskaliert-28jaehriger-verletzt-_arid,1033467.html",
+   "title": "Streit vor Traunsteiner Diskothek eskaliert – 28-Jähriger verletzt",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033465": {
+   "sid": 1033465,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-eralp-zu-rotgruenrot-noch-keine-einigung-beim-haushalt-_arid,1033465.html",
+   "title": "Eralp zu Rot-Grün-Rot: Noch keine Einigung beim Haushalt",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033464": {
+   "sid": 1033464,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trauer-schock-abschied-emotionale-sportmomente-2026-_arid,1033464.html",
+   "title": "Trauer, Schock, Abschied: Emotionale Sport-Momente 2026",
+   "teaser": "Im Sport geht es nicht nur um Sieg und Niederlage. Es sind vor allem die Emotionen, die nachhaltig in Erinnerung bleiben. So wie im zu Ende gehenden Jahr.",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033463": {
+   "sid": 1033463,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-_arid,1033463.html",
+   "title": "China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
+   "teaser": "Peking/Washington (dpa) - Gerade erst haben China und die USA ihre Zollpause verlängert. Doch Trumps Ankündigung, den Zugang Chinas zu modernen KI-Chips weiter einzuschränken, sorgt ...",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033461": {
+   "sid": 1033461,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-reiche-zu-reformen-erwartung-noch-einmal-gestiegen-_arid,1033461.html",
+   "title": "Reiche zu Reformen: »Erwartung noch einmal gestiegen«",
+   "teaser": "Berlin (dpa) - Die Bundeswirtschaftsministerin lobt die Exportstärke deutscher Unternehmen. Auch Gewerkschaften hätten sich bewegt. Jetzt sei die Politik in der Pflicht, sagt die ...",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033460": {
+   "sid": 1033460,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-china-will-2027-neue-mondlandefaehre-testen-_arid,1033460.html",
+   "title": "China will 2027 neue Mondlandefähre testen",
+   "teaser": "Peking (dpa) - Noch vor 2030 will China erstmals Menschen auf den Mond bringen. Ob die dafür entwickelte Landefähre sicher auf dem Erdtrabanten arbeiten kann, soll sich schon im ...",
+   "category": "Wissenschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033457": {
+   "sid": 1033457,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-das-fest-nach-dem-fest-auf-den-wintermaerkten-geht-es-weiter-_arid,1033457.html",
+   "title": "Das Fest nach dem Fest: Auf den Wintermärkten geht es weiter",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033455": {
+   "sid": 1033455,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-patientenschuetzer-alarmiert-mehr-als-80-braende-in-kliniken-_arid,1033455.html",
+   "title": "Patientenschützer alarmiert: Mehr als 80 Brände in Kliniken",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033454": {
+   "sid": 1033454,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sogar-bei-notfaellen-ki-knickt-bei-widerworten-schnell-ein-_arid,1033454.html",
+   "title": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein",
+   "teaser": "Boston (dpa) - Bekommt KI Kontra, ändert sie gern mal ihre Meinung: Dieses Muster lässt sich vielfach belegen – sogar, wenn es um Notfälle geht. Das kann gefährlich werden.",
+   "category": "Wissenschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033453": {
+   "sid": 1033453,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sydney-erlebt-kuehlste-weihnachten-in-zwei-jahrzehnten-_arid,1033453.html",
+   "title": "Sydney erlebt kühlste Weihnachten in zwei Jahrzehnten",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033451": {
+   "sid": 1033451,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rocklaenge-oder-high-heels-als-anzeichen-der-wirtschaftslage-_arid,1033451.html",
+   "title": "Rocklänge oder High Heels als Anzeichen der Wirtschaftslage?",
+   "teaser": "",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033450": {
+   "sid": 1033450,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-steigende-zinsen-gute-zeiten-fuer-sparerinnen-und-sparer-_arid,1033450.html",
+   "title": "Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
+   "teaser": "",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033449": {
+   "sid": 1033449,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-warum-menschen-in-deutschland-eautos-kaufen-oder-nicht-_arid,1033449.html",
+   "title": "Warum Menschen in Deutschland E-Autos kaufen - oder nicht",
+   "teaser": "",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033448": {
+   "sid": 1033448,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-influencer-jake-paul-erneut-mit-koniederlage-im-boxring-_arid,1033448.html",
+   "title": "Influencer Jake Paul erneut mit K.o.-Niederlage im Boxring",
+   "teaser": "Dubai (dpa) - Ein Jahr nach seiner Niederlage gegen Anthony Joshua ist auch der nächste Kampf für Jake Paul eine schmerzhafte Angelegenheit. Nach dem vorzeitigen Ende gibt es auch noch ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033446": {
+   "sid": 1033446,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine-_arid,1033446.html",
+   "title": "Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033444": {
+   "sid": 1033444,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-krimiautor-kutscher-fordert-afdverbotsverfahren-_arid,1033444.html",
+   "title": "Krimiautor Kutscher fordert AfD-Verbotsverfahren",
+   "teaser": "Berlin (dpa) - Volker Kutschers Krimis sind die Vorlage für »Babylon Berlin«. Einen Wahlerfolg der Rechtsextremen hielt der Autor lange für undenkbar. Warum er sich dabei ...",
+   "category": "Boulevard",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033442": {
+   "sid": 1033442,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-deutsche-topkonzerne-wachsen-besonders-eine-branche-hemmt-_arid,1033442.html",
+   "title": "Deutsche Top-Konzerne wachsen - besonders eine Branche hemmt",
+   "teaser": "",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033441": {
+   "sid": 1033441,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-220-millionen-dollar-nbastar-der-knicks-vor-megavertrag-_arid,1033441.html",
+   "title": "220 Millionen Dollar: NBA-Star der Knicks vor Mega-Vertrag",
+   "teaser": "New York (dpa) - Karl-Anthony Towns hat nach dem Meistertitel mit den New York Knicks lange um einen neuen Vertrag gerungen. Es ging um sehr viel Geld, nun scheint alles klar zu ein.",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
+  "1033440": {
+   "sid": 1033440,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schlammlawine-in-peru-zahl-der-toten-steigt-auf-64-_arid,1033440.html",
+   "title": "Schlammlawine in Peru: Zahl der Toten steigt auf 64",
+   "teaser": "Lima (dpa) - Auch zwei Tage nach dem Abgang der verheerenden Schlammlawine in den peruanischen Anden suchen Rettungskräfte weiter nach Opfern. Dutzende werden noch vermisst.",
+   "category": "Brennpunkt",
+   "plus": false,
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T01:53:28+00:00"
   },
   "1033439": {
    "sid": 1033439,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-keine-anklage-gegen-kiefer-sutherland-wegen-straftat-_arid,1033439.html",
    "title": "Keine Anklage gegen Kiefer Sutherland wegen Straftat",
-   "teaser": "",
-   "category": "",
+   "teaser": "Los Angeles (dpa) - Im Januar 2026 war Kiefer Sutherland festgenommen worden. Der Schauspieler soll einen Fahrdienst-Fahrer bedroht haben. Er kam gegen Kaution frei. Nun trifft die ...",
+   "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-25T01:53:28+00:00"
@@ -34,10 +244,10 @@
    "sid": 1033436,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten-_arid,1033436.html",
    "title": "Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
-   "teaser": "",
-   "category": "",
+   "teaser": "Rom (dpa) - Leo XIV. sendet an Weihnachten eine Botschaft der Hoffnung: Auch in schwierigen Zeiten sei Frieden möglich. Jeder Einzelne könne mit Liebe und Mitmenschlichkeit dazu ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T01:53:28+00:00"
   },
   "1033432": {
@@ -67,7 +277,7 @@
    "teaser": "",
    "category": "",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-24T16:31:51+00:00"
   },
   "1033425": {
@@ -84,10 +294,10 @@
    "sid": 1033423,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gericht-verbietet-metabrillen-in-den-niederlanden-_arid,1033423.html",
    "title": "Gericht verbietet Meta-Brillen in den Niederlanden",
-   "teaser": "",
-   "category": "",
+   "teaser": "Amsterdam (dpa) - Die Smart Glasses des US-Konzerns sehen gewöhnlichen Seh- und Sonnenbrillen zum Verwechseln ähnlich und können unauffällig filmen. Warum ein Gericht darin eine Gefahr ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T16:31:51+00:00"
   },
   "1033422": {
@@ -324,10 +534,10 @@
    "sid": 1033378,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-dihk-hohe-energiekosten-sorgen-fuer-produktionsverlagerungen-_arid,1033378.html",
    "title": "DIHK: Hohe Energiekosten sorgen für Produktionsverlagerungen",
-   "teaser": "Berlin (dpa) - Zum Ende des Jahres scheint es in der Wirtschaft keinen Stimmungsumschwung zu geben. Ein Grund sind die weiterhin hohen Energiekosten.",
-   "category": "Wirtschaft",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
   "1033375": {
@@ -344,7 +554,7 @@
    "sid": 1033372,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rekord-mehr-als-eine-million-neue-suvs-in-einem-jahr-_arid,1033372.html",
    "title": "Rekord: Mehr als eine Million neue SUVs in einem Jahr",
-   "teaser": "",
+   "teaser": "Flensburg (dpa) - Dass die Bauart den Markt dominiert, dürfte auch am Boom der Elektromobilität liegen. Im Fahrzeugbestand liegt allerdings ein anderes Segment vorn - noch.",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -384,7 +594,7 @@
    "sid": 1033365,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-handelsstreitpause-mit-china-sechs-monate-verlaengert-_arid,1033365.html",
    "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "teaser": "",
+   "teaser": "Washington/Peking (dpa) - Im Zollkonflikt der beiden größten Volkswirtschaften zeichnet sich vorerst Entspannung ab. Doch der Zwist um den Export von KI-Chips spitzt sich zu. Peking ...",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -514,7 +724,7 @@
    "sid": 1033343,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-defekter-schneepflug-verursacht-laengere-oelspur-verkehrsbehinderungen-_arid,1033343.html",
    "title": "Defekter Schneepflug verursacht längere Ölspur – Verkehrsbehinderungen",
-   "teaser": "Traunstein – Ein defekter Schneepflug hat am Dienstag im Stadtgebiet Traunstein für Verkehrsbehinderungen gesorgt. Gegen 11 Uhr verlor das Fahrzeug Hydrauliköl und hinterließ eine ...",
+   "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
@@ -613,9 +823,9 @@
   "1033322": {
    "sid": 1033322,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-erst-wenn-die-geister-da-waren-ist-heiliger-abend-als-einzige-bass-ziehen-die-gerer-buttnmandl-am-24-_arid,1033322.html",
-   "title": "»Erst wenn die Geister da waren, ist Heiliger Abend«: Als einzige Bass ziehen die Gerer Buttnmandl am 24. Dezember durch das Hochtal",
+   "title": "»Erst wenn die Geister da waren, ist Heiliger Abend«: Als einzige Bass ziehen die Gerer Buttnmandl am 24. Dezember durch das Hochtal",
    "teaser": "",
-   "category": "Berchtesgaden",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -640,12 +850,22 @@
    "topic": "Sport",
    "first_seen": "2026-12-23T15:49:07+00:00"
   },
+  "1033310": {
+   "sid": 1033310,
+   "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-zweite-wunschbaumaktion-fuer-pflegekinder-landkreis-lobt-grossartige-beteiligung-_arid,1033310.html",
+   "title": "Zweite Wunschbaumaktion für Pflegekinder: Landkreis lobt großartige Beteiligung",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Region/Berchtesgadener Land",
+   "first_seen": "2026-12-25T09:03:00+00:00"
+  },
   "1033308": {
    "sid": 1033308,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/marktschellenberg_artikel,-der-lagei-und-die-volksmusik-herbert-lagler-aus-marktschellenberg-mit-85-jahren-verstorben-_arid,1033308.html",
-   "title": "Der »Lagei« und die Volksmusik: Herbert Lagler aus Marktschellenberg mit  85 Jahren verstorben",
+   "title": "Der »Lagei« und die Volksmusik: Herbert Lagler aus Marktschellenberg mit  85 Jahren verstorben",
    "teaser": "",
-   "category": "",
+   "category": "Marktschellenberg",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -653,9 +873,9 @@
   "1033306": {
    "sid": 1033306,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-im-dienst-der-menschen-fuer-die-franziskanerpatres-beginnt-weihnachten-erst-nach-dem-heiligen-abend-_arid,1033306.html",
-   "title": "Im Dienst der Menschen: Für die Franziskanerpatres beginnt Weihnachten erst nach dem Heiligen Abend",
+   "title": "Im Dienst der Menschen: Für die Franziskanerpatres beginnt Weihnachten erst nach dem Heiligen Abend",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgaden",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -684,7 +904,7 @@
    "sid": 1033298,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-netzkosten-gerechter-verteilen-solarhaushalte-zahlen-mehr-_arid,1033298.html",
    "title": "Netzkosten gerechter verteilen - Solarhaushalte zahlen mehr",
-   "teaser": "",
+   "teaser": "Bonn (dpa) - Haushalte mit eigener Solaranlage müssen ab 2029 einen höheren Grundpreis fürs Stromnetz zahlen. Die Neuregelung soll für mehr Gerechtigkeit sorgen. Balkonkraftwerke sind ...",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -784,17 +1004,17 @@
    "sid": 1033270,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zahl-der-coronafaelle-steigt-deutlich-in-deutschland-_arid,1033270.html",
    "title": "Zahl der Corona-Fälle steigt deutlich in Deutschland",
-   "teaser": "Berlin (dpa) - Das RKI meldet rund 900 Covid-19-Erkrankungen pro 100.000 Einwohner – deutlich mehr als eine Woche zuvor. Welche Varianten derzeit zirkulieren und wie Forschende sie ...",
-   "category": "Wissenschaft",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T15:49:07+00:00"
   },
   "1033269": {
    "sid": 1033269,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gesellschafter-stimmen-fuer-verkauf-des-adlon-_arid,1033269.html",
    "title": "Gesellschafter stimmen für Verkauf des Adlon",
-   "teaser": "",
+   "teaser": "Berlin (dpa) - Eine Mehrheit der Gesellschafter des Adlon hat dem Verkauf zugestimmt – ein früherer Anlauf war noch gescheitert. Im neuen Jahr soll die Suche nach einem Käufer ...",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -864,11 +1084,21 @@
    "sid": 1033256,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-tesla-darf-schwaebischen-maschinenbauer-emag-kaufen-_arid,1033256.html",
    "title": "Tesla darf schwäbischen Maschinenbauer Emag kaufen",
-   "teaser": "",
+   "teaser": "Salach (dpa) - Der US-Autobauer hatte einen Antrag beim Bundeskartellamt gestellt, um den Robotik-Spezialisten in Baden-Württemberg zu kaufen. Es ist nicht der erste Mittelständler, ...",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-23T15:49:07+00:00"
+  },
+  "1033253": {
+   "sid": 1033253,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-die-reiselust-ist-geweckt-weltpremiere-in-der-villa-sawallisch-_arid,1033253.html",
+   "title": "Die Reiselust ist geweckt: Weltpremiere in der Villa Sawallisch",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-25T09:03:00+00:00"
   },
   "1033251": {
    "sid": 1033251,
@@ -944,8 +1174,8 @@
    "sid": 1033223,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-fuer-105-milliarden-dollar-las-vegas-bekommt-nbateam-_arid,1033223.html",
    "title": "Für 10,5 Milliarden Dollar: Las Vegas bekommt NBA-Team",
-   "teaser": "Las Vegas (dpa) - Die NBA wird um eine neue Mannschaft erweitert. In Las Vegas wird die 31. Franchise der US-amerikanischen Basketballliga entstehen und erstmals in der Saison 2029/30 ...",
-   "category": "Sport",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-23T07:53:12+00:00"
@@ -955,9 +1185,9 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-webbteleskop-findet-hinweise-auf-erste-sterne-_arid,1033220.html",
    "title": "»Webb«-Teleskop findet Hinweise auf erste Sterne",
    "teaser": "",
-   "category": "",
+   "category": "Wissenschaft",
    "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-23T07:53:12+00:00"
   },
   "1033216": {
@@ -994,7 +1224,7 @@
    "sid": 1033208,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wie-und-wo-die-royals-weihnachten-verbringen-_arid,1033208.html",
    "title": "Wie und wo die Royals Weihnachten verbringen",
-   "teaser": "London (dpa) - Zum Christfest besinnen sich die britischen Royals ihrer deutschen Wurzeln. Traditionell trifft sich die Familie auf dem Landsitz Sandringham. Doch seit einigen Jahren ...",
+   "teaser": "",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -1040,41 +1270,11 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T07:53:12+00:00"
   },
-  "1033199": {
-   "sid": 1033199,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-natochef-rutte-warnt-vor-putins-falle-_arid,1033199.html",
-   "title": "Nato-Chef Rutte warnt vor Putins Falle",
-   "teaser": "Brüssel (dpa) - Nato-Generalsekretär Mark Rutte rechnet derzeit nicht mit einem Krieg zwischen Russland und der Nato. Andere Dinge bereiten ihm allerdings durchaus Sorgen.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T07:53:12+00:00"
-  },
-  "1033198": {
-   "sid": 1033198,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mehrheit-fuer-leichtere-abschiebung-von-euobdachlosen-_arid,1033198.html",
-   "title": "Mehrheit für leichtere Abschiebung von EU-Obdachlosen",
-   "teaser": "Berlin (dpa) - Die Innenminister wollen Abschiebungen von obdachlosen EU-Bürgern erleichtern. Eine Umfrage zeigt, wie die Bevölkerung dazu steht – und welche Haltung gegenüber ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T07:53:12+00:00"
-  },
-  "1033197": {
-   "sid": 1033197,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-verfassungsschutz-warnt-vor-mehr-russischen-angriffen-_arid,1033197.html",
-   "title": "Knapp vereitelter Brandanschlag – Rüstungsfirmen im Visier",
-   "teaser": "Stuttgart (dpa) - Zwei Männer sollen Pyrotechnik und brennbare Flüssigkeit nahe einer südbadischen Firma für Drohnenkomponenten deponiert haben. Wie gefährdet sind Beschäftigte und ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T07:53:12+00:00"
-  },
   "1033188": {
    "sid": 1033188,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gruftplatz-nahe-bei-marilyn-monroe-wird-versteigert-_arid,1033188.html",
    "title": "Gruftplatz nahe bei Marilyn Monroe wird versteigert",
-   "teaser": "Los Angeles (dpa) - 1962 wurde die Hollywood-Ikone Marilyn Monroe auf einem kleinen Friedhof in Los Angeles beigesetzt. In einer Wandgruft, nahe ihrer Ruhestätte, kann man jetzt eine ...",
+   "teaser": "",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -1084,8 +1284,8 @@
    "sid": 1033179,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kiels-handballer-feiern-klaren-heimsieg-zum-jahresausklang-_arid,1033179.html",
    "title": "Kiels Handballer feiern klaren Heimsieg zum Jahresausklang",
-   "teaser": "",
-   "category": "",
+   "teaser": "Kiel (dpa) - 10.285 Fans feiern in Kiel nicht nur den Heimsieg: Harald Reinkind bleibt bis 2028. Auf dem Feld setzt der THW gegen Frisch Auf Göppingen früh die Ausrufezeichen.",
+   "category": "Sport",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-22T20:52:10+00:00"
@@ -1104,7 +1304,7 @@
    "sid": 1033177,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bei-starshiptest-erstmals-beide-raketenstufen-aufgefangen-_arid,1033177.html",
    "title": "Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
-   "teaser": "Starbase (dpa) - Elon Musk will den Mars erschließen. Jetzt absolvierte das Starship erneut einen Testflug - und erstmals konnten sowohl die Rakete als auch der Booster wieder ...",
+   "teaser": "",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -1114,8 +1314,8 @@
    "sid": 1033176,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-schwerer-unfall-zwischen-auto-und-escooter-_arid,1033176.html",
    "title": "Schwerer Verkehrsunfall in Bad Reichenhall: E-Scooter-Fahrer schwebt in Lebensgefahr",
-   "teaser": "",
-   "category": "",
+   "teaser": "Bad Reichenhall – Ein schwerer Unfall zwischen einem Pkw und einem E-Scooter-Fahrer passierte am Dienstagabend auf der Münchener Allee in Bad Reichenhall.",
+   "category": "Bad Reichenhall",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-22T20:52:10+00:00"
@@ -1144,8 +1344,8 @@
    "sid": 1033166,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-kehlsteinhauswiederaufbau-expertengremium-steht-bereits-fest-keine-unnoetigen-zeitverluste-_arid,1033166.html",
    "title": "Kehlsteinhaus-Wiederaufbau: Expertengremium steht bereits fest – »Keine unnötigen Zeitverluste«",
-   "teaser": "Berchtesgaden – Bayerns Tourismusministerin und heimische Landtagsabgeordnete Michaela Kaniber zeigt sich erfreut über die gestrige Entscheidung des Bayerischen Ministerrats zum ...",
-   "category": "Berchtesgaden",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T15:49:07+00:00"
@@ -1204,7 +1404,7 @@
    "sid": 1033157,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-vampirroman-soll-mord-inspiriert-haben-autor-festgenommen-_arid,1033157.html",
    "title": "Vampirroman soll Mord inspiriert haben - Autor festgenommen",
-   "teaser": "",
+   "teaser": "Guadalajara (dpa) - Ein 18-Jähriger soll in Mexiko bei einem Mord Szenen aus einem Vampirroman nachgestellt haben. Nun wird dem Autor Anstiftung zu einer Straftat vorgeworfen. Das ...",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -1303,9 +1503,9 @@
   "1033119": {
    "sid": 1033119,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-nacht-der-musicals-der-anzeiger-verlost-dreimal-zwei-karten-_arid,1033119.html",
-   "title": "»Nacht der Musicals«: Der »Anzeiger« verlost dreimal zwei Karten",
-   "teaser": "Berchtesgaden – Die größten Musical-Hits aller Zeiten werden bei der »Nacht der Musicals« am Montag, 8. März, um 20 Uhr im AlpenCongress Berchtesgaden präsentiert. Für die Show verlost ...",
-   "category": "Berchtesgaden",
+   "title": "»Nacht der Musicals«: Der »Anzeiger« verlost dreimal zwei Karten",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T21:21:22+00:00"
@@ -1334,7 +1534,7 @@
    "sid": 1033116,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-besinnliche-stunden-mit-musik-und-politik-erste-gemeinsame-weihnachtsfeier-von-spd-und-jusos-im-berc-_arid,1033116.html",
    "title": "Besinnliche Stunden mit Musik und Politik: Erste gemeinsame Weihnachtsfeier von SPD und Jusos im Berchtesgadener Land",
-   "teaser": "Berchtesgadener Land – Nachdem sich im Herbst dieses Jahres die Jusos im Berchtesgadener Land als Jugendorganisation der SPD wieder neu gegründet hatten, haben nun SPD und Jusos im ...",
+   "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
@@ -1664,7 +1864,7 @@
    "sid": 1033014,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wie-weihnachtsbeleuchtung-tiere-und-pflanzen-verwirrt-_arid,1033014.html",
    "title": "Wie Weihnachtsbeleuchtung Tiere und Pflanzen verwirrt",
-   "teaser": "",
+   "teaser": "Berlin (dpa) - Insekten umkreisen Lichterketten bis zur Erschöpfung, Zugvögel können die Orientierung verlieren. Selbst bei Stadtpflanzen zeigen sich Folgen des weihnachtlichen ...",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -1694,7 +1894,7 @@
    "sid": 1033006,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-frankfurter-buchmesse-soll-zum-festival-werden-_arid,1033006.html",
    "title": "Frankfurter Buchmesse soll zum Festival werden",
-   "teaser": "",
+   "teaser": "Frankfurt/Main (dpa) - Barack Obama oder die Kaulitz-Brüder? Der neue Direktor der Frankfurter Buchmesse will mehr Party und hofft auf »emotionale Momente«.",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -1747,7 +1947,7 @@
    "teaser": "London (dpa) - Seit Jahren laufen Untersuchungen, ob Manchester City gegen Finanzregeln der englischen Premier League verstoßen hat. Nun ist ein weiteres Verfahren abgeschlossen.",
    "category": "Fußball",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Sport/Fußball",
    "first_seen": "2026-12-22T00:39:20+00:00"
   },
   "1032993": {
@@ -2210,16 +2410,6 @@
    "topic": "Sport",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
-  "1032844": {
-   "sid": 1032844,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-netzagentur-wegen-gasversorgung-nicht-in-sorge-_arid,1032844.html",
-   "title": "Netzagentur wegen Gasversorgung »nicht in Sorge«",
-   "teaser": "Köln (dpa) - Gas ist weltweit verfügbar, aber teuer: Hohe Rechnungen belasten Haushalte und Unternehmen. Was die Netzagentur gegen die Kosten tun kann – und was nicht.",
-   "category": "Wirtschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-12-21T07:56:00+00:00"
-  },
   "1032842": {
    "sid": 1032842,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-in-die-tonne-treten-gladbach-steht-vor-dem-abstieg-_arid,1032842.html",
@@ -2260,16 +2450,6 @@
    "topic": "Sport",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
-  "1032832": {
-   "sid": 1032832,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zverev-hat-grosses-vor-wie-der-tennisstar-2027-startet-_arid,1032832.html",
-   "title": "Zverev hat »Großes« vor - Wie der Tennisstar 2027 startet",
-   "teaser": "Alexander Zverev steckt inmitten der Vorbereitung auf die neue Saison. 2026 schließt der Sportler des Jahres mit einem umstrittenen Event ab - und startet vor den Australian Open ...",
-   "category": "Tennis",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-22T07:04:46+00:00"
-  },
   "1032829": {
    "sid": 1032829,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-lange-nacht-und-kopfnuss-als-belohnung-schalke-feiert-ayhan-_arid,1032829.html",
@@ -2284,20 +2464,10 @@
    "sid": 1032827,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kleiner-und-teurer-deutschlands-lieblingstanne-unter-druck-_arid,1032827.html",
    "title": "Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
-   "teaser": "",
+   "teaser": "Braunschweig (dpa) - Die Nordmanntanne stammt aus feuchten Gebirgslagen im Kaukasus. In Deutschland ist sie sehr beliebt – doch die häufigere Trockenheit setzt den Bäumen zu. Ist es ...",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-21T07:56:00+00:00"
-  },
-  "1032826": {
-   "sid": 1032826,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-dhbfrauen-nehmen-gold-ins-visier-viel-scheisse-gefressen-_arid,1032826.html",
-   "title": "DHB-Frauen auf dem Weg nach ganz oben: »Alles auf Gold«",
-   "teaser": "Kattowitz (dpa) - Mit Ballermann-Musik und Sekt feiern Deutschlands Handballerinnen EM-Silber. Der nächste Gold-Anlauf ist schon ausgerufen. Vieles spricht dafür, dass der Höhenflug ...",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032824": {
@@ -2349,26 +2519,6 @@
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-20T22:26:25+00:00"
-  },
-  "1032811": {
-   "sid": 1032811,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-clemens-scheitert-bei-dartswm-an-greaves-littler-weiter-_arid,1032811.html",
-   "title": "Clemens scheitert bei Darts-WM an Greaves - Littler weiter",
-   "teaser": "London (dpa) - Gabriel Clemens verpasst bei der Darts-WM den Einzug in die dritte Runde. Gegnerin Beau Greaves schreibt dagegen weiter Geschichte. Keine allzu große Mühe hat Luke ...",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-20T22:26:25+00:00"
-  },
-  "1032810": {
-   "sid": 1032810,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zverev-aicher-und-hockeymaenner-sind-sportler-des-jahres-_arid,1032810.html",
-   "title": "Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
-   "teaser": "Baden-Baden (dpa) - Zverev galt bei der Wahl zum Sportler des Jahres ohnehin als großer Favorit. Bei den Frauen ging es deutlich knapper zu. In der Kategorie der Mannschaft des Jahres ...",
-   "category": "Tennis",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-22T07:04:46+00:00"
   },
   "1032809": {
    "sid": 1032809,
@@ -2547,28 +2697,18 @@
    "teaser": "",
    "category": "",
    "plus": true,
-   "topic": "Nachrichten/Wissenschaft",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032764": {
    "sid": 1032764,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/ramsau_artikel,-boellerfrei-ins-neue-jahr-ramsau-wirbt-fuer-freiwilligen-verzicht-_arid,1032764.html",
-   "title": "Böllerfrei ins neue Jahr: Ramsau wirbt für freiwilligen Verzicht",
+   "title": "Böllerfrei ins neue Jahr: Ramsau wirbt für freiwilligen Verzicht",
    "teaser": "",
-   "category": "Ramsau",
+   "category": "",
    "plus": true,
-   "topic": "Region/Berchtesgadener Land",
+   "topic": "Sport/Fußball",
    "first_seen": "2026-12-21T07:56:00+00:00"
-  },
-  "1032761": {
-   "sid": 1032761,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen-_arid,1032761.html",
-   "title": "Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-   "teaser": "Berlin (dpa) - In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der ...",
-   "category": "Wirtschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032753": {
    "sid": 1032753,
@@ -2620,16 +2760,6 @@
    "topic": "Sport/Fußball",
    "first_seen": "2026-12-20T18:53:05+00:00"
   },
-  "1032740": {
-   "sid": 1032740,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-haendler-unzufrieden-mit-schwachem-weihnachtsgeschaeft-_arid,1032740.html",
-   "title": "Händler unzufrieden mit schwachem Weihnachtsgeschäft",
-   "teaser": "Berlin (dpa) - Die Menschen kaufen in diesem Jahr in der Vorweihnachtszeit weniger ein - zumindest melden die deutschen Einzelhändler maue Geschäfte. Aber noch besteht Hoffnung für die ...",
-   "category": "Wirtschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-12-20T14:36:47+00:00"
-  },
   "1032737": {
    "sid": 1032737,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-dinos-und-einhoerner-auf-den-wunschzetteln-ganz-oben-_arid,1032737.html",
@@ -2638,16 +2768,6 @@
    "category": "",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-20T14:36:47+00:00"
-  },
-  "1032733": {
-   "sid": 1032733,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ploetzlich-wintermeister-die-gruende-fuer-leverkusens-erfolg-_arid,1032733.html",
-   "title": "Plötzlich Wintermeister: Die Gründe für Leverkusens Erfolg",
-   "teaser": "Leverkusen (dpa) - Bayer Leverkusen beschenkt sich zu Weihnachten mit der Tabellenführung in der Bundesliga. Was macht die Mannschaft von Trainer Carles Martínez in dieser Saison ...",
-   "category": "1. Fußball Bundesliga",
-   "plus": false,
-   "topic": "Sport/Fußball",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032728": {
@@ -2718,26 +2838,6 @@
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-20T08:13:50+00:00"
-  },
-  "1032701": {
-   "sid": 1032701,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-_arid,1032701.html",
-   "title": "Tesla plant Tausende neue Mitarbeiter für Werksausbau",
-   "teaser": "Grünheide (dpa) - 20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der »Gigafactory« mit Vorbereitungen zum Ausbau der Cybercab-Produktion ...",
-   "category": "Wirtschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-12-20T08:13:50+00:00"
-  },
-  "1032696": {
-   "sid": 1032696,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-teure-tickets-weniger-ziele-fliegen-wird-2027-schwieriger-_arid,1032696.html",
-   "title": "Teure Tickets, weniger Ziele: Fliegen wird 2027 schwieriger",
-   "teaser": "Frankfurt/Main (dpa) - Teure Energie setzt Airlines und Flughäfen zu. Zugleich buchen Urlauber kurzfristiger und weichen auf nähere Ziele aus – was die Branche für den Winter erwartet.",
-   "category": "Wirtschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-20T08:13:50+00:00"
   },
   "1032692": {
@@ -2848,16 +2948,6 @@
    "category": "Skispringen",
    "plus": false,
    "topic": "Sport/Wintersport",
-   "first_seen": "2026-12-19T05:16:33+00:00"
-  },
-  "1032608": {
-   "sid": 1032608,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ig-metall-zu-beitraegen-gegen-deindustrialisierung-bereit-_arid,1032608.html",
-   "title": "Gewerkschafterinnen: Metalltarifvertrag kann Jobs retten",
-   "teaser": "Frankfurt/Main (dpa) - Der neue Manteltarifvertrag der Metall- und Elektroindustrie enthält Lohnzuwächse ebenso wie Instrumente für Ausnahmen. Was den Gewerkschafterinnen Benner und ...",
-   "category": "Wirtschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-19T05:16:33+00:00"
   },
   "1032597": {
@@ -3250,16 +3340,6 @@
    "topic": "Sport/Wintersport",
    "first_seen": "2026-12-18T20:33:08+00:00"
   },
-  "1032464": {
-   "sid": 1032464,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-beliebtestes-weihnachtslied-stille-nacht-gewinnt-umfrage-_arid,1032464.html",
-   "title": "Beliebtestes Weihnachtslied: »Stille Nacht« gewinnt Umfrage",
-   "teaser": "Hannover (dpa) - Klassische Weihnachtslieder sind bei den Deutschen beliebt – selbst über die christlichen Kirchen hinaus. Wie sieht es mit den Popsongs aus?",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-18T20:33:08+00:00"
-  },
   "1032452": {
    "sid": 1032452,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-skistar-vonn-nach-krebsop-darum-denke-ich-an-ein-comeback-_arid,1032452.html",
@@ -3280,16 +3360,6 @@
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-23T01:25:55+00:00"
   },
-  "1032434": {
-   "sid": 1032434,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-justin-timberlake-ich-wurde-missbraucht-_arid,1032434.html",
-   "title": "Justin Timberlake: »Ich wurde missbraucht«",
-   "teaser": "New York (dpa) - Musikstar Justin Timberlake gibt in der Doku »Timberlake« Einblicke in schwierige Kapitel seines Lebens. In der dritten Folge geht es um seine Probleme mit ...",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-18T08:53:47+00:00"
-  },
   "1032433": {
    "sid": 1032433,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-theranosgruenderin-holmes-will-betrugsverurteilung-kippen-_arid,1032433.html",
@@ -3308,16 +3378,6 @@
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-18T08:53:47+00:00"
-  },
-  "1032410": {
-   "sid": 1032410,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-diese-buecher-bringt-das-fruehjahr-2027-_arid,1032410.html",
-   "title": "Diese Bücher bringt das Frühjahr 2027",
-   "teaser": "Berlin (dpa) - Von Haruki Murakami bis Doris Dörrie: Im Frühjahr erscheinen neue Bücher prominenter Autoren. Darunter sind Familiengeschichten, Thriller und ein persönlicher Blick auf ...",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-18T08:53:47+00:00"
   },
   "1032385": {
@@ -3864,7 +3924,7 @@
    "sid": 1031831,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zebras-mit-skylineblick-nairobinationalpark-wird-80-_arid,1031831.html",
    "title": "Zebras mit Skyline-Blick – Nairobi-Nationalpark wird 80",
-   "teaser": "Nairobi (dpa) - Gnus und Zebras, Löwen und Giraffen nur wenige Kilometer entfernt von hupenden Kleinbussen, geschäftigen Märkten und den Bürotürmen der Innenstadt: In der ...",
+   "teaser": "",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -3939,66 +3999,6 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-16T01:36:18+00:00"
-  },
-  "1031779": {
-   "sid": 1031779,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-und-auf-dem-flyer-soll-der-qrcode-stehen-freiwilligenagentur-erstellte-leitfaden-erfolgreiche-verei-_arid,1031779.html",
-   "title": "Und auf dem Flyer soll der QR-Code stehen – Freiwilligenagentur erstellte »Leitfaden Erfolgreiche Vereinsarbeit«",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-16T01:36:18+00:00"
-  },
-  "1031772": {
-   "sid": 1031772,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-von-kulturpanther-bis-kulturmonolith-dr-birgit-loeffler-gab-rueckblick-und-praesentierte-vorhaben-fuer-2-_arid,1031772.html",
-   "title": "Von Kulturpanther bis Kulturmonolith: Dr. Birgit Löffler gab Rückblick und präsentierte Vorhaben für 2027",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031770": {
-   "sid": 1031770,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-der-naechste-transfercoup-fussballbayernligist-sv-kirchanschoering-verpflichtet-quirin-rackl-_arid,1031770.html",
-   "title": "Der nächste Transfercoup: Fußball-Bayernligist SV Kirchanschöring verpflichtet Quirin Rackl",
-   "teaser": "Nächster Transfercoup beim Fußball-Bayernligisten SV Kirchanschöring: Die Gelb-Schwarzen konnten Quirin Rackl verpflichten – einen Rupertiwinkler aus dem Nachbarort Petting.",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031769": {
-   "sid": 1031769,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-als-schlusslicht-in-die-weihnachtspause-basketballer-der-djk-traunstein-verlieren-bayernligaduell-be-_arid,1031769.html",
-   "title": "Als Schlusslicht in die Weihnachtspause: Basketballer der DJK Traunstein verlieren Bayernliga-Duell beim SB München II",
-   "teaser": "Die Basketballer der DJK Traunstein (12. Platz/1:9 Siege) kehrten mit einer satten 82:118-Niederlage vom Auswärtsspiel beim SB DJK München II (3./7:2) zurück. Sie rutschten wieder ganz ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031768": {
-   "sid": 1031768,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-niederlage-auf-die-eigene-kappe-nehmen-eishockeybezirksligist-dec-inzell-verspielt-51fuehrung-_arid,1031768.html",
-   "title": "»Niederlage auf die eigene Kappe nehmen«: Eishockey-Bezirksligist DEC Inzell verspielt 5:1-Führung",
-   "teaser": "Der DEC Inzell hat in der Eishockey-Bezirksliga eine bittere Niederlage gegen die Woodpeckers des ESV Dachau einstecken müssen. Nach einer 5:1-Führung zur Hälfte der Spielzeit unterlag ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031758": {
-   "sid": 1031758,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-deutscher-dreifachsieg-beim-raceeuropacup-reichelmeir-jansing-und-buccioni-am-goetschen-auf-dem-podes-_arid,1031758.html",
-   "title": "Deutscher Dreifachsieg beim Race-Europacup: Reichelmeir, Jansing und Buccioni am Götschen auf dem Podest",
-   "teaser": "Der deutsche Race-Nachwuchs hat am heimischen Götschen einen Saisonauftakt nach Maß gefeiert. Beim ersten Europacup der Saison im Parallel-Slalom in Bischofswiesen sorgten die ...",
-   "category": "Regionalsport BGD",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-15T05:42:49+00:00"
   }
  }
 }

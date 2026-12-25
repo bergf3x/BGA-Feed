@@ -1,5 +1,60 @@
 {
  "items": {
+  "814778648": {
+   "sid": 814778648,
+   "url": "https://salzburg.orf.at/stories/3385046/",
+   "title": "Starkregen überflutet Bahnhof Seekirchen",
+   "teaser": "Der anhaltende Regen und eine defekte Hebeanlage haben am Heiligen Abend die Feuerwehr in Seekirchen (Flachgau) gefordert. Die Unterführung, Technikräume und zwei Liftschächte hatten sich mit Regenwasser gefüllt, das 25 Einsatzkräfte mit Tauchpumpen entfernen mussten.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-25T08:03:25+00:00",
+   "first_seen": "2026-12-25T08:03:25+00:00"
+  },
+  "2832754301": {
+   "sid": 2832754301,
+   "url": "https://salzburg.orf.at/stories/3385018/",
+   "title": "Keine Weihnachtsruhe für Salzburgs Eishockeyteams",
+   "teaser": "Während viele Sportlerinnen und Sportler die Weihnachtsfeiertage zur Erholung nutzen, geht es für Salzburgs Eishockeyteams auch über die Feiertage intensiv weiter. Sowohl für den EC Red Bull Salzburg in der ICE Hockey League als auch für die Zeller Eisbären in der Alps Hockey League stehen zwischen ",
+   "category": "Sport",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-25T07:00:00+00:00",
+   "first_seen": "2026-12-25T07:00:00+00:00"
+  },
+  "132775199": {
+   "sid": 132775199,
+   "url": "https://salzburg.orf.at/stories/3385034/",
+   "title": "Verkehrsunfall und Christbaumbrand",
+   "teaser": "Ein schwerer Verkehrsunfall und ein brennender Christbaum haben die Einsatzkräfte in Salzburg der Nacht auf den Christtag beschäftigt. Fünf Autoinsassen sind dabei in Ramingstein (Lungau) verletzt worden, in Salzburg-Lehen war der Brand dagegen rasch gelöscht.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-25T05:35:56+00:00",
+   "first_seen": "2026-12-25T05:35:56+00:00"
+  },
+  "1925075323": {
+   "sid": 1925075323,
+   "url": "https://salzburg.orf.at/stories/3384976/",
+   "title": "Zivilschutzverband baut Expertennetz aus",
+   "teaser": "Der Salzburger Zivilschutzverband stellt sich neu auf: Die Bevölkerung soll stärker für Ausnahmesituationen sensibilisiert werden. Dafür wird ein dichteres Netz an Ansprechpersonen in den Bezirken geschaffen.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-25T05:00:00+00:00",
+   "first_seen": "2026-12-25T05:00:00+00:00"
+  },
+  "4269410953": {
+   "sid": 4269410953,
+   "url": "https://salzburg.orf.at/stories/3384989/",
+   "title": "Flachau rüstet sich für Weltcup-Doppel bei Nacht",
+   "teaser": "Nach den Weihnachtsfeiertagen geht es in Flachau (Pongau) in die entscheidende Phase: Am kommenden Montag beginnen die letzten Vorbereitungen für das Weltcup-Doppel der Damen mit zwei Rennen unter Flutlicht.",
+   "category": "Sport",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-25T05:00:00+00:00",
+   "first_seen": "2026-12-25T05:00:00+00:00"
+  },
   "3942039070": {
    "sid": 3942039070,
    "url": "https://salzburg.orf.at/stories/3384928/",
@@ -384,61 +439,6 @@
    "plus": false,
    "date": "2026-12-21T13:07:20+00:00",
    "first_seen": "2026-12-21T13:07:20+00:00"
-  },
-  "2848465232": {
-   "sid": 2848465232,
-   "url": "https://salzburg.orf.at/stories/3384619/",
-   "title": "Austria Salzburg hat neuen Trainer gefunden",
-   "teaser": "Gut eine Woche nach dem Rücktritt von Langzeit-Trainer Christian Schaider wird Austria Salzburg am Dienstag einen neuen Chefcoach präsentieren: Er heißt Atdhe Nuhiu, ist 37 Jahre alt und ehemaliger kosovarischer Teamspieler.",
-   "category": "Sport",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T12:25:46+00:00",
-   "first_seen": "2026-12-21T12:25:46+00:00"
-  },
-  "859089406": {
-   "sid": 859089406,
-   "url": "https://salzburg.orf.at/stories/3384586/",
-   "title": "Mehr Regionalzüge, Fernverkehr beeinträchtigt",
-   "teaser": "Der neue ÖBB-Fahrplan bringt ab Neujahr mehr Regionalverbindungen, aber auch monatelange Einschränkungen im Fernverkehr. Grund sind Bauarbeiten im Großen Deutschen Eck über Rosenheim und auf der Tauernbahn zwischen Schwarzach und Spittal an der Drau.",
-   "category": "Verkehr",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T11:40:00+00:00",
-   "first_seen": "2026-12-21T11:40:00+00:00"
-  },
-  "1701711480": {
-   "sid": 1701711480,
-   "url": "https://salzburg.orf.at/stories/3384580/",
-   "title": "Tourismusförderungsfonds: KPÖ fordert Prüfung",
-   "teaser": "Nach den Tourismusverbänden nimmt die Salzburger KPÖ nun den Tourismusförderungsfonds des Landes ins Visier. Der Landesrechnungshof solle prüfen, wie der Fonds finanziert wird, wohin Millionenbeträge fließen, und wer über Vergaben entscheidet.",
-   "category": "Politik Inland",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T11:30:00+00:00",
-   "first_seen": "2026-12-21T11:30:00+00:00"
-  },
-  "737014408": {
-   "sid": 737014408,
-   "url": "https://salzburg.orf.at/stories/3384597/",
-   "title": "Rauriser Literaturpreis an Janica Irina Madjar",
-   "teaser": "Die Schweizerin Janica Irina Madjar bekommt für ihren Debütroman „Den Berg auf der Zunge“ den mit 10.000 Euro dotierten Rauriser Literaturpreis 2027. Das gab Kulturlandesrätin Daniela Gutschi (ÖVP) am Montag bekannt. Das prämierte Buch beschäftigt sich auch mit dem alpinen Massentourismus.",
-   "category": "Kultur",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T10:42:18+00:00",
-   "first_seen": "2026-12-21T10:42:18+00:00"
-  },
-  "1155362993": {
-   "sid": 1155362993,
-   "url": "https://salzburg.orf.at/stories/3384563/",
-   "title": "Autos kollidieren auf schneeglatter Autobahn",
-   "teaser": "Auf der Tauernautobahn (A10) sind Sonntagabend im Lungau drei Autos auf schneeglatter Fahrbahn kollidiert. Eines begann zu rauchen. Die Feuerwehr Zederhaus rückte mit drei Einsatzfahrzeugen aus.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-21T08:47:31+00:00",
-   "first_seen": "2026-12-21T08:47:31+00:00"
   }
  }
 }
