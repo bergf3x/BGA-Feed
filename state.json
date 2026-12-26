@@ -1,5 +1,25 @@
 {
  "items": {
+  "1033564": {
+   "sid": 1033564,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-toedliche-schuesse-vor-imbiss-in-dresden-festnahme-_arid,1033564.html",
+   "title": "Tödliche Schüsse vor Imbiss in Dresden - Festnahme",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T23:05:36+00:00"
+  },
+  "1033563": {
+   "sid": 1033563,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-erstmals-seit-monaten-greift-israel-wieder-nahe-beirut-an-_arid,1033563.html",
+   "title": "Erstmals seit Monaten greift Israel wieder nahe Beirut an",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T23:05:36+00:00"
+  },
   "1033562": {
    "sid": 1033562,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-brand-auf-dem-lacknerhof-grossaufgebot-der-feuerwehr-im-einsatz-_arid,1033562.html",
@@ -13,7 +33,7 @@
   "1033561": {
    "sid": 1033561,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf-_arid,1033561.html",
-   "title": "Polizei stockt Einsatzkräfte vor Protest in Tel Aviv auf",
+   "title": "Ausschreitungen bei Protesten gegen Regierung in Israel",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -63,19 +83,19 @@
   "1033553": {
    "sid": 1033553,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-kurzer-pause-hisbollah-im-libanon-protestiert-weiter-_arid,1033553.html",
-   "title": "Nach kurzer Pause: Hisbollah im Libanon protestiert weiter",
-   "teaser": "",
-   "category": "",
+   "title": "Hisbollah-Proteste im Libanon - Flüge werden gestrichen",
+   "teaser": "Beirut (dpa) - Reisende müssen sich zu Fuß zum Flughafen durchschlagen, von brennenden Reifen steigen Rauchwolken auf. Wegen Protestaktionen der Hisbollah müssen nun auch Flüge ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T15:18:48+00:00"
   },
   "1033551": {
    "sid": 1033551,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-harry-potter-rowling-verteidigt-essiedu-gegen-rassismus-_arid,1033551.html",
    "title": "Harry Potter: Rowling verteidigt Essiedu gegen Rassismus",
-   "teaser": "",
-   "category": "",
+   "teaser": "London (dpa) - Paapa Essiedu spielt in der neuen Harry-Potter-Serie Severus Snape und ist dafür rassistisch angefeindet worden. Jetzt äußert sich J.K. Rowling zur Besetzung.",
+   "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-26T15:18:48+00:00"
@@ -1008,16 +1028,6 @@
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
-  "1033383": {
-   "sid": 1033383,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-umbau-bei-demokratie-leben-vier-von-zehn-projekten-neu-_arid,1033383.html",
-   "title": "Umbau bei »Demokratie Leben«: Vier von zehn Projekten neu",
-   "teaser": "Berlin (dpa) - Das Bundesprogramm hat 2027 weniger Geld zur Verfügung und wird in Teilen neu aufgestellt. Dafür steckt Bundesfamilienministerin Prien viel Kritik ein. Sie selbst sieht ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
   "1033379": {
@@ -3199,16 +3209,6 @@
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-19T15:55:10+00:00"
-  },
-  "1032560": {
-   "sid": 1032560,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-die-finanzen-fuer-2027-wurden-vorgestellt-nicht-alles-wuenschenswerte-wird-machbar-sein-_arid,1032560.html",
-   "title": "Die Finanzen für 2027 wurden vorgestellt: Nicht alles Wünschenswerte wird machbar sein",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-19T10:52:41+00:00"
   },
   "1032549": {
    "sid": 1032549,

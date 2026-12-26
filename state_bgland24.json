@@ -1,5 +1,27 @@
 {
  "items": {
+  "3121552559": {
+   "sid": 3121552559,
+   "url": "https://www.bgland24.de/bgland/region-bad-reichenhall/bad-reichenhall-ort28289/fotos-grosseinsatz-in-bad-reichenhall-am-samstag-26-dezember-94654768.html",
+   "title": "Großeinsatz in Bad Reichenhall am Samstag (26. Dezember)",
+   "teaser": "",
+   "category": "",
+   "topic": "Region/Bad Reichenhall",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-26T23:05:36+00:00"
+  },
+  "2977033888": {
+   "sid": 2977033888,
+   "url": "https://www.bgland24.de/welt/wissen/der-zahnarzt-der-als-erster-mensch-ein-permanentes-kunstherz-bekam-zr-94654798.html",
+   "title": "Der Zahnarzt, der als erster Mensch ein permanentes Kunstherz bekam",
+   "teaser": "",
+   "category": "",
+   "topic": "Nachrichten/Welt",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-26T23:05:36+00:00"
+  },
   "1914562952": {
    "sid": 1914562952,
    "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/rosenheim-wolf-schleicht-durch-die-alpen-spurensuche-statt-abschuss-94652153.html",
@@ -2713,18 +2735,6 @@
    "sec": "/",
    "first_seen": "2026-12-22T12:04:00+00:00"
   },
-  "3824785678": {
-   "sid": 3824785678,
-   "url": "https://www.bgland24.de/welt/news/crans-montana-17-beschuldigte-40-000-akten-zr-94650782.html",
-   "title": "Crans-Montana: 17 Beschuldigte, 40.000 Akten",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Welt",
-   "plus": false,
-   "date": "2026-12-22T12:01:35+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-22T12:01:35+00:00"
-  },
   "2492620203": {
    "sid": 2492620203,
    "url": "https://www.bgland24.de/bgland/region-berchtesgaden/berchtesgaden-ort28361/berchtesgaden-wiederaufbau-des-kehlsteinhauses-beschlossen-94650754.html",
@@ -4687,18 +4697,6 @@
    "sec": "/bgland/region-bad-reichenhall/",
    "pc": 2,
    "first_seen": "2026-12-18T11:32:21+00:00"
-  },
-  "351533340": {
-   "sid": 351533340,
-   "url": "https://www.bgland24.de/sport/eishockey/starbulls-rosenheim/starbulls-eishockey-kultschlaeger-von-1981-versteigerung-fuer-heimatlichter-weihnachts-spendenaktion-94644278.html",
-   "title": "Liebhaberstück für Starbulls-Fans: Kultschläger von 1981 wird für HeimatLichter versteigert",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-18T10:05:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-18T10:05:00+00:00"
   }
  }
 }
