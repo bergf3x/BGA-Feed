@@ -5,9 +5,18 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:18:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:44:13 +0000</lastBuildDate>
     <item>
-      <title>Automatischer Notruf verriet Alkolenker in Wals-Siezenheim</title>
+      <title>Überflutungen und Ölaustritt: Feuerwehr gefordert</title>
+      <link>https://salzburg.orf.at/stories/3385170/</link>
+      <guid isPermaLink="false">orf_salzburg-3694196642</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Ein Wasserrohrbruch im Messezentrum, überflutete Häuser und ein Ölaustritt auf einer Baustelle haben die Salzburger Berufsfeuerwehr den ganzen Samstag über beschäftigt. Im Keller der Messehalle 1 mussten die Einsatzkräfte Wasser abpumpen. In Salzburg-Parsch verhinderten sie, dass ölverunreinigtes Wa</description>
+    </item>
+    <item>
+      <title>Automatischer Notruf verriet Alkolenker</title>
       <link>https://salzburg.orf.at/stories/3385157/</link>
       <guid isPermaLink="false">orf_salzburg-2432021771</guid>
       <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
@@ -356,15 +365,6 @@
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
       <description>An den Spitzentagen vor Weihnachten bearbeiten die zwölf Verteilzentren der Österreichischen Post 1,5 Millionen Pakete und sieben Millionen Briefe. Dabei sei immer öfter auch Suchtgift in den Pakten, beobachten Fahnder der Salzburger Polizei. Auch Dealer würden für ihre Lieferungen zunehmend den Pos</description>
-    </item>
-    <item>
-      <title>Galerie Nikolaus Ruzicska schließt nach 22 Jahren</title>
-      <link>https://salzburg.orf.at/stories/3384799/</link>
-      <guid isPermaLink="false">orf_salzburg-526849933</guid>
-      <pubDate>Wed, 23 Dec 2026 04:30:00 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Mit Jahresende beendet im Stadtteil Herrnau die renommierte Galerie Ruzicska nach 22 Jahren ihre Tätigkeit. Innerhalb kurzer Zeit verschwindet damit die fünfte Galerie aus der eigentlich kunstaffinen Landeshauptstadt. Es drohe ein Galerie-Sterben, fürchten Kunstkenner.</description>
     </item>
   </channel>
 </rss>

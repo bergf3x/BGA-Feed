@@ -1,9 +1,20 @@
 {
  "items": {
+  "3694196642": {
+   "sid": 3694196642,
+   "url": "https://salzburg.orf.at/stories/3385170/",
+   "title": "Überflutungen und Ölaustritt: Feuerwehr gefordert",
+   "teaser": "Ein Wasserrohrbruch im Messezentrum, überflutete Häuser und ein Ölaustritt auf einer Baustelle haben die Salzburger Berufsfeuerwehr den ganzen Samstag über beschäftigt. Im Keller der Messehalle 1 mussten die Einsatzkräfte Wasser abpumpen. In Salzburg-Parsch verhinderten sie, dass ölverunreinigtes Wa",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-26T19:00:00+00:00",
+   "first_seen": "2026-12-26T19:00:00+00:00"
+  },
   "2432021771": {
    "sid": 2432021771,
    "url": "https://salzburg.orf.at/stories/3385157/",
-   "title": "Automatischer Notruf verriet Alkolenker in Wals-Siezenheim",
+   "title": "Automatischer Notruf verriet Alkolenker",
    "teaser": "Ein automatischer Notruf hat die Polizei am Samstag in den frühen Morgenstunden zu einem Unfall in Wals-Siezenheim (Flachgau) geführt. Ein 34-jähriger Autofahrer war gegen eine Gartenmauer geprallt. Ein Alkomattest ergab 1,24 Promille.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
@@ -428,17 +439,6 @@
    "plus": false,
    "date": "2026-12-23T05:00:00+00:00",
    "first_seen": "2026-12-23T05:00:00+00:00"
-  },
-  "526849933": {
-   "sid": 526849933,
-   "url": "https://salzburg.orf.at/stories/3384799/",
-   "title": "Galerie Nikolaus Ruzicska schließt nach 22 Jahren",
-   "teaser": "Mit Jahresende beendet im Stadtteil Herrnau die renommierte Galerie Ruzicska nach 22 Jahren ihre Tätigkeit. Innerhalb kurzer Zeit verschwindet damit die fünfte Galerie aus der eigentlich kunstaffinen Landeshauptstadt. Es drohe ein Galerie-Sterben, fürchten Kunstkenner.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-23T04:30:00+00:00",
-   "first_seen": "2026-12-23T04:30:00+00:00"
   }
  }
 }

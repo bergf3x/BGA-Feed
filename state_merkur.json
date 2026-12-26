@@ -1,5 +1,60 @@
 {
  "items": {
+  "1889563939": {
+   "sid": 1889563939,
+   "url": "https://www.merkur.de/bayern/schwaben/oeffentlicher-verkehr-im-landkreis-ostallgaeu-diese-gemeinde-steht-am-besten-da-diese-am-schlechtesten-94637149.html",
+   "title": "Öffentlicher Verkehr im Landkreis Ostallgäu: Diese Gemeinde steht am besten da, diese am schlechtesten",
+   "teaser": "Der ÖV-Atlas 2026 bescheinigt dem Landkreis Ostallgäu ein schwaches Nahverkehrsangebot. Welche Gemeinde am besten und welche am schlechtesten abschneidet.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-26T17:47:00+00:00",
+   "first_seen": "2026-12-26T17:47:00+00:00"
+  },
+  "2354743480": {
+   "sid": 2354743480,
+   "url": "https://www.merkur.de/bayern/wetter-in-bayern-dwd-warnt-ab-sonntag-vor-glaette-und-schnee-94654744.html",
+   "title": "Wetter in Bayern: Nach milden Feiertagen ab Sonntag Glättegefahr und Schnee",
+   "teaser": "Am zweiten Weihnachtsfeiertag zeigt sich das Wetter in Bayern noch überwiegend mild mit sonnigen Phasen an den Alpen. Ab Sonntag droht jedoch Glätte.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-26T17:32:40+00:00",
+   "first_seen": "2026-12-26T17:32:40+00:00"
+  },
+  "1900703252": {
+   "sid": 1900703252,
+   "url": "https://www.merkur.de/lokales/bad-toelz/schlehdorf-ort29411/400-zuhoerer-feiern-maxjoseph-in-rappelvoller-kirche-st-tertulin-94653278.html",
+   "title": "400 Zuhörer feiern Maxjoseph in rappelvoller Kirche St. Tertulin",
+   "teaser": "Das Münchner Ensemble Maxjoseph spielte am vierten Adventssonntag in der Pfarrkirche Schlehdorf. Trotz Nieselregens ließen die Besucher den Abend noch beim Glühwein vor der Kirche ausklingen.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-26T17:00:00+00:00",
+   "first_seen": "2026-12-26T17:00:00+00:00"
+  },
+  "1526560399": {
+   "sid": 1526560399,
+   "url": "https://www.merkur.de/bayern/kita-gebuehren-in-bayern-mutter-zahlt-fast-4000-euro-mehr-94654717.html",
+   "title": "Fast 4000 Euro mehr im Jahr: Mutter aus Bayern von Kita-Gebührenerhöhung hart getroffen – „Ist ein Brett“",
+   "teaser": "In Bayern sorgt die Kita-Reform für Debatten. In einer Gemeinde steigen die Beiträge drastisch. Eine Mutter schildert, wie die Mehrkosten ihren Alltag belasten. Der Bürgermeister äußert sich zu den Erhöhungen.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-26T16:05:03+00:00",
+   "first_seen": "2026-12-26T16:05:03+00:00"
+  },
+  "4164358005": {
+   "sid": 4164358005,
+   "url": "https://www.merkur.de/lokales/wolfratshausen/geretsried-ort46843/stiftung-beschenkt-180-kinder-mit-herzens-wuenschen-94652851.html",
+   "title": "Stiftung beschenkt 180 Kinder mit Herzens­wünschen – auch zwei Geretsrieder Schulen darunter",
+   "teaser": "Die Stiftung Startchance hat kurz vor Weihnachten Kinder aus sozial benachteiligten Familien an zwei Geretsrieder Schulen beschenkt. Für manche war es die erste Begegnung mit Weihnachtstraditionen überhaupt.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-26T16:00:00+00:00",
+   "first_seen": "2026-12-26T16:00:00+00:00"
+  },
   "3954158352": {
    "sid": 3954158352,
    "url": "https://www.merkur.de/lokales/bad-toelz/bad-heilbrunn-ort28281/staffellauf-zum-christbaum-heilbrunner-kinder-schmuecken-baum-94653467.html",
@@ -91,7 +146,7 @@
   "1308573057": {
    "sid": 1308573057,
    "url": "https://www.merkur.de/lokales/erding/flughafen-muenchen-ort60188/flughafen-muenchen-syrische-mutter-und-tochter-vor-rueckflug-94654590.html",
-   "title": "Syrische Mutter und ihre Tochter (4) hängen wochenlang am Flughafen München fest – nun soll Abschiebung folgen",
+   "title": "„Akt der Unmenschlichkeit“: Syrische Mutter und Tochter (4) nach Wochen am Flughafen München abgeschoben",
    "teaser": "Seit Mitte November saßen eine syrische Mutter und ihr vierjähriges Kind am Münchner Flughafen fest. Am Samstag war für beide eine Flugreise nach Damaskus gebucht.",
    "category": "",
    "topic": "Bayern/Oberbayern",
@@ -748,17 +803,6 @@
    "date": "2026-12-25T09:00:00+00:00",
    "first_seen": "2026-12-25T09:00:00+00:00"
   },
-  "3544402320": {
-   "sid": 3544402320,
-   "url": "https://www.merkur.de/lokales/garmisch-partenkirchen/murnau-ort29105/csu-will-gratis-parken-in-murnau-von-15-auf-30-minuten-verdoppeln-94653305.html",
-   "title": "Semmeltaste: Murnauer CSU fordert mehr Zeit – Unterstützung kommt vom Seniorenbeirat",
-   "teaser": "Die CSU fordert die Rückkehr zur 30-Minuten-Semmeltaste im Murnauer Innerortsbereich. Der Seniorenbeirat begrüßt den Vorstoß – der Bürgermeister hält sich zurück.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-25T08:46:00+00:00",
-   "first_seen": "2026-12-25T08:46:00+00:00"
-  },
   "1671429620": {
    "sid": 1671429620,
    "url": "https://www.merkur.de/bayern/regensburg/unfall-bei-barbing-39-jaehrige-prallt-gegen-zwei-baeume-94654071.html",
@@ -769,17 +813,6 @@
    "plus": false,
    "date": "2026-12-25T08:45:34+00:00",
    "first_seen": "2026-12-25T08:45:34+00:00"
-  },
-  "317288469": {
-   "sid": 317288469,
-   "url": "https://www.merkur.de/lokales/wolfratshausen/geretsried-ort46843/kinder-spenden-530-euro-bei-weihnachtsfeier-der-kroatischen-gemeinde-geretsried-94652835.html",
-   "title": "Kroatische Gemeinde feiert Weihnachten: 1000 Euro Spenden fürs Kirchendach gesammelt",
-   "teaser": "Ein Zeichen der Gemeinschaft und Hilfsbereitschaft hat die kroatische Gemeinde gesetzt. Bei einer Spendenaktion kamen 1000 Euro zusammen.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-25T08:00:00+00:00",
-   "first_seen": "2026-12-25T08:00:00+00:00"
   },
   "2605983035": {
    "sid": 2605983035,
@@ -1000,39 +1033,6 @@
    "plus": false,
    "date": "2026-12-24T07:13:57+00:00",
    "first_seen": "2026-12-24T07:13:57+00:00"
-  },
-  "1295689702": {
-   "sid": 1295689702,
-   "url": "https://www.merkur.de/bayern/sozialkaufhaeuser-in-roth-und-bayreuth-gerettet-30-jobs-sicher-94653206.html",
-   "title": "Insolvente Sozialkaufhäuser in Bayern gerettet: Neuer Träger sichert 30 Arbeitsplätze",
-   "teaser": "Die insolventen Sozialkaufhäuser in Roth und Bayreuth werden gerettet: Ein gemeinnütziger Träger übernimmt den Betrieb und sichert rund 30 Arbeitsplätze.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-24T04:50:00+00:00",
-   "first_seen": "2026-12-24T04:50:00+00:00"
-  },
-  "3609538405": {
-   "sid": 3609538405,
-   "url": "https://www.merkur.de/bayern/mischlingshuendin-wilma-sucht-erfahrene-halter-sie-testet-gerade-ihre-grenzen-aus-94652576.html",
-   "title": "Mischlingshündin Wilma sucht erfahrene Halter – sie testet gerade ihre Grenzen aus",
-   "teaser": "Mischlingshündin Wilma sucht im Tierheim Berganza erfahrene Halter. Sie testet aktuell ihre Grenzen aus und braucht noch viel Training.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-23T21:30:00+00:00",
-   "first_seen": "2026-12-23T21:30:00+00:00"
-  },
-  "2710357436": {
-   "sid": 2710357436,
-   "url": "https://www.merkur.de/bayern/grossbaustellen-in-bayern-diese-projekte-verzoegern-sich-2027-94653475.html",
-   "title": "Doch nicht 2027: Diese Großprojekte in Bayern dauern länger als geplant",
-   "teaser": "Ob auf Schienen, Straßen oder im Kulturbereich: Bei vielen bayerischen Großprojekten platzt der ursprüngliche Zeitplan. Was erst 2028 oder später fertig wird.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-23T21:29:57+00:00",
-   "first_seen": "2026-12-23T21:29:57+00:00"
   },
   "1114170801": {
    "sid": 1114170801,

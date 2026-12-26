@@ -1,10 +1,60 @@
 {
  "items": {
+  "1033562": {
+   "sid": 1033562,
+   "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-brand-auf-dem-lacknerhof-grossaufgebot-der-feuerwehr-im-einsatz-_arid,1033562.html",
+   "title": "Brand auf dem Lacknerhof – Großaufgebot der Feuerwehr im Einsatz",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Region/Berchtesgadener Land",
+   "first_seen": "2026-12-26T19:44:13+00:00"
+  },
+  "1033561": {
+   "sid": 1033561,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf-_arid,1033561.html",
+   "title": "Polizei stockt Einsatzkräfte vor Protest in Tel Aviv auf",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T19:44:13+00:00"
+  },
+  "1033557": {
+   "sid": 1033557,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nigeria-etwa-40-tote-bei-gedraenge-um-essensspenden-_arid,1033557.html",
+   "title": "Nigeria: Etwa 40 Tote bei Gedränge um Essensspenden",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T19:44:13+00:00"
+  },
+  "1033556": {
+   "sid": 1033556,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-buerger-schenken-staat-weniger-zur-schuldentilgung-_arid,1033556.html",
+   "title": "Bürger schenken Staat weniger zur Schuldentilgung",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T19:44:13+00:00"
+  },
+  "1033555": {
+   "sid": 1033555,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-autofahrerin-in-oesterreich-aus-reissendem-fluss-gerettet-_arid,1033555.html",
+   "title": "Autofahrerin in Österreich aus reißendem Fluss gerettet",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T19:44:13+00:00"
+  },
   "1033554": {
    "sid": 1033554,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-slapstickeigentor-leeds-verliert-bei-aston-villa-_arid,1033554.html",
-   "title": "Nach Slapstick-Eigentor: Leeds verliert bei Aston Villa",
-   "teaser": "Birmingham (dpa) - Aston Villa gewinnt am Boxing Day der Premier League das Duell der beiden Europapokal-Anwärter mit Leeds United. Der frühere Werder-Spieler Ilia Gruev trifft dabei ...",
+   "title": "Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
+   "teaser": "London (dpa) - Luka Vuskovic gewinnt mit Brighton & Hove Albion und seinem deutschen Trainer Fabian Hürzeler klar beim FC Fulham. Die beiden anderen deutschen Coaches müssen am Boxing ...",
    "category": "Fußball",
    "plus": false,
    "topic": "Sport/Fußball",
@@ -34,8 +84,8 @@
    "sid": 1033550,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-patrice-aminati-ich-habe-nur-noch-wenige-asse-im-aermel-_arid,1033550.html",
    "title": "Patrice Aminati: »Ich habe nur noch wenige Asse im Ärmel«",
-   "teaser": "",
-   "category": "",
+   "teaser": "Dresden (dpa) - Die Influencerin und Mutter Patrice Aminati ist unheilbar an Krebs erkrankt. Doch sie kämpft und will alles tun, um möglichst lange zu leben. Doch nun wurde sie einmal ...",
+   "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-26T15:18:48+00:00"
@@ -54,30 +104,30 @@
    "sid": 1033546,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wartechaos-am-duesseldorfer-flughafen-gepaeckaufgabe-gestoert-_arid,1033546.html",
    "title": "Wartechaos am Düsseldorfer Flughafen - Gepäckaufgabe gestört",
-   "teaser": "",
-   "category": "",
+   "teaser": "Düsseldorf (dpa) - Für viele Reisende ist der zweite Weihnachtstag am Düsseldorfer Flughafen nicht reibungslos angelaufen: Wer sein Gepäck aufgeben wollte, bekam nicht selten Probleme.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T15:18:48+00:00"
   },
   "1033545": {
    "sid": 1033545,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-neuer-regen-sturm-an-der-see-und-schnee-in-den-bergen-_arid,1033545.html",
    "title": "Neuer Regen, Sturm an der See und Schnee in den Bergen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Offenbach (dpa) - In Gipfellagen und an der See sind Sturmböen mit Geschwindigkeiten von 100 Kilometern pro Stunde und mehr drin. Skifahrern in den Alpen winkt Neuschnee.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T15:18:48+00:00"
   },
   "1033544": {
    "sid": 1033544,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-uskriegsschiff-vor-kuba-usmilitaer-haelt-sich-bedeckt-_arid,1033544.html",
    "title": "US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt",
-   "teaser": "",
-   "category": "",
+   "teaser": "Washington (dpa) - An Heiligabend beobachten Kreuzfahrt-Touristen ein Schiff der US-Marine vor Kuba - inmitten der gestiegenen Spannungen zwischen beiden Ländern weckt dies neue ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T15:18:48+00:00"
   },
   "1033543": {
@@ -970,16 +1020,6 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
-  "1033382": {
-   "sid": 1033382,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-26-bergleute-in-bolivien-gerettet-_arid,1033382.html",
-   "title": "26 Bergleute in Bolivien gerettet",
-   "teaser": "La Paz (dpa) - Sie waren nach Sturzfluten im Westen Boliviens in einer Goldmine eingeschlossen. Nach einer dramatischen Rettungsaktion ist die Freude groß. Einen Grund zur Trauer gibt ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
   "1033379": {
    "sid": 1033379,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-quizfrage-wann-hat-jesus-geburtstag-_arid,1033379.html",
@@ -1000,16 +1040,6 @@
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
-  "1033375": {
-   "sid": 1033375,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew-_arid,1033375.html",
-   "title": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-   "teaser": "Kiew/Moskau (dpa) - Im Ukraine-Krieg soll bis Freitag eine Weihnachts-Waffenruhe halten. Der ukrainische Präsident Selenskyj will eine Verlängerung. Doch der Kreml bremst. Derweil gibt ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
   "1033372": {
    "sid": 1033372,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rekord-mehr-als-eine-million-neue-suvs-in-einem-jahr-_arid,1033372.html",
@@ -1019,16 +1049,6 @@
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-24T08:53:55+00:00"
-  },
-  "1033370": {
-   "sid": 1033370,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-drei-tote-nach-einsturz-von-lagerhalle-in-texas-_arid,1033370.html",
-   "title": "Drei Tote nach Einsturz von Lagerhalle in Texas",
-   "teaser": "Laredo (dpa) - Auf Videos ist zu sehen, wie die Halle wie ein Kartenhaus in sich zusammenfällt. Wie es zu dem Einsturz gekommen ist, wird noch ermittelt.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-24T01:57:21+00:00"
   },
   "1033369": {
    "sid": 1033369,
@@ -1213,9 +1233,9 @@
   "1033319": {
    "sid": 1033319,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-aus-fuer-klebevignette-statt-pickerl-nur-mehr-kennzeichenerfassung-_arid,1033319.html",
-   "title": "»Aus« für Klebe-Vignette – Statt Pickerl nur mehr Kennzeichen-Erfassung",
+   "title": "»Aus« für Klebe-Vignette – Statt Pickerl nur mehr Kennzeichen-Erfassung",
    "teaser": "",
-   "category": "",
+   "category": "Salzburg",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-26T15:18:48+00:00"
@@ -1223,9 +1243,9 @@
   "1033318": {
    "sid": 1033318,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-erst-das-bitte-dann-der-pinsel-seit-15-jahren-betreut-angela-dollinger-die-malwerkstatt-beim-berchte-_arid,1033318.html",
-   "title": "Erst das »Bitte«, dann der Pinsel: Seit 15 Jahren betreut Angela Dollinger die Malwerkstatt beim »Berchtesgadener Advent«",
+   "title": "Erst das »Bitte«, dann der Pinsel: Seit 15 Jahren betreut Angela Dollinger die Malwerkstatt beim »Berchtesgadener Advent«",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgaden",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-25T16:37:18+00:00"
@@ -1233,7 +1253,7 @@
   "1033316": {
    "sid": 1033316,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-besuch-auf-vier-pfoten-elf-neue-hundeteams-der-malteser-absolvieren-erfolgreich-die-abschlusspruefung-_arid,1033316.html",
-   "title": "Besuch auf vier Pfoten: Elf neue Hundeteams der Malteser absolvieren erfolgreich die Abschlussprüfung",
+   "title": "Besuch auf vier Pfoten: Elf neue Hundeteams der Malteser absolvieren erfolgreich die Abschlussprüfung",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -1707,7 +1727,7 @@
    "teaser": "Elf Erwachsene und achtzehn kleine Judokas kamen zur Vereinsmeisterschaft des TSV Berchtesgaden, um sich in spannenden Kämpfen zu beweisen. Hierbei konnten auch die Zuschauer einmal ...",
    "category": "Regionalsport BGD",
    "plus": false,
-   "topic": "Nachrichten/Digital",
+   "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-23T07:53:12+00:00"
   },
   "1033158": {
@@ -2877,7 +2897,7 @@
    "teaser": "",
    "category": "",
    "plus": true,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032764": {
@@ -3379,16 +3399,6 @@
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-20T18:53:05+00:00"
-  },
-  "1032498": {
-   "sid": 1032498,
-   "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-verdichtetes-in-komprimierter-form-bischofswieser-hans-dieter-bobek-veroeffentlicht-gedichte-und-betr-_arid,1032498.html",
-   "title": "Verdichtetes in komprimierter Form: Bischofswieser Hans Dieter Bobek veröffentlicht Gedichte und Betrachtungen",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Berchtesgadener Land",
-   "first_seen": "2026-12-19T19:50:54+00:00"
   },
   "1032481": {
    "sid": 1032481,
@@ -3989,16 +3999,6 @@
    "plus": false,
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-16T01:36:18+00:00"
-  },
-  "1031895": {
-   "sid": 1031895,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-unsere-wichtelzeitung-begeistert-kleine-leser-letzte-ausgabe-erscheint-am-freitag-_arid,1031895.html",
-   "title": "Unsere Wichtelzeitung begeistert kleine Leser – Letzte Ausgabe erscheint am Freitag",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-16T12:53:59+00:00"
   }
  }
 }
