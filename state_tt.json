@@ -1,5 +1,15 @@
 {
  "items": {
+  "1033543": {
+   "sid": 1033543,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-christkindl-in-der-geburtshilfe-in-traunstein-_arid,1033543.html",
+   "title": "»Christkindl« in der Geburtshilfe in Traunstein",
+   "teaser": "Drei »Christkindl« erblickten am Heiligen Abend in der Geburtshilfe in Traunstein das Licht der Welt. Nur bei zwei Kindern waren die Eltern damit einverstanden, dass wir ein Foto ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-26T15:18:48+00:00"
+  },
   "1033501": {
    "sid": 1033501,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-vier-verletzte-und-50-000-euro-schaden-bei-unfall-bei-arlaching-_arid,1033501.html",
@@ -90,6 +100,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T21:21:22+00:00"
   },
+  "1033338": {
+   "sid": 1033338,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-26jaehriger-wegen-gefaehrlicher-koerperverletzung-zu-drei-jahren-haft-verurteilt-cousin-muss-wegen-bel-_arid,1033338.html",
+   "title": "26-Jähriger wegen gefährlicher Körperverletzung zu drei Jahren Haft verurteilt – Cousin muss wegen Beleidigung Geldstrafe zahlen",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-26T15:18:48+00:00"
+  },
   "1033337": {
    "sid": 1033337,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-150-christkindln-aus-siegsdorf-auf-herbergssuche-rosi-bauers-lebenswerk-bekommt-nun-eine-neue-heimat-_arid,1033337.html",
@@ -134,8 +154,8 @@
    "sid": 1033255,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/trostberg_artikel,-bundesverdienstkreuz-fuer-marlene-seeholzer-aus-trostberg-_arid,1033255.html",
    "title": "Bundesverdienstkreuz für Marlene Seeholzer aus Trostberg",
-   "teaser": "Trostberg – Für ihr jahrzehntelanges Engagement für ihre Mitmenschen und das Gemeinwohl ist Maria Magdalena »Marlene« Seeholzer aus Trostberg mit dem Verdienstkreuz am Bande des ...",
-   "category": "Trostberg",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T15:49:07+00:00"
@@ -507,26 +527,6 @@
    "teaser": "Bergen – Die aktive Mannschaft der Feuerwehr Holzhausen hört fortan auf das Kommando von Michael Schuster. Georg Steiner junior ist sein Stellvertreter. Die beiden jungen Kommandanten ...",
    "category": "Bergen",
    "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-21T17:56:21+00:00"
-  },
-  "1032790": {
-   "sid": 1032790,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-vergnuegliche-verwechslungskomoedie-vorbereitungen-auf-das-perfekte-desasterdinner-beim-theaterverein-_arid,1032790.html",
-   "title": "Vergnügliche Verwechslungskomödie: Vorbereitungen auf »Das (perfekte) Desaster-Dinner« beim Theaterverein Siegsdorf laufen",
-   "teaser": "",
-   "category": "Siegsdorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T00:39:20+00:00"
-  },
-  "1032788": {
-   "sid": 1032788,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-gemeinde-inzell-uebernimmt-die-haelfte-der-zusaetzlichen-kosten-neuregelung-der-kindergartenbeitraege-b-_arid,1032788.html",
-   "title": "Gemeinde Inzell übernimmt die Hälfte der zusätzlichen Kosten – Neuregelung der Kindergartenbeiträge beschlossen",
-   "teaser": "",
-   "category": "",
-   "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-21T17:56:21+00:00"
   },
