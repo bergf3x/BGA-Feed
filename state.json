@@ -1,5 +1,45 @@
 {
  "items": {
+  "1033509": {
+   "sid": 1033509,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-polizei-beendet-geiselnahme-in-niederlaendischer-klinik-_arid,1033509.html",
+   "title": "Polizei beendet Geiselnahme in niederländischer Klinik",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T01:48:59+00:00"
+  },
+  "1033508": {
+   "sid": 1033508,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-unwetter-in-usa-viele-haushalte-zu-weihnachten-ohne-strom-_arid,1033508.html",
+   "title": "Unwetter in USA: Viele Haushalte zu Weihnachten ohne Strom",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T01:48:59+00:00"
+  },
+  "1033505": {
+   "sid": 1033505,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kurz-nach-waffenruheende-explosionen-in-kiew-gemeldet-_arid,1033505.html",
+   "title": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T01:48:59+00:00"
+  },
+  "1033504": {
+   "sid": 1033504,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bears-machen-playoffs-im-klassiker-gegen-packers-perfekt-_arid,1033504.html",
+   "title": "Bears machen Playoffs im Klassiker gegen Packers perfekt",
+   "teaser": "Chicago (dpa) - Ein Sieg gegen die Green Bay Packers sichert Chicago am ersten Weihnachtsfeiertag den Playoff-Einzug. Auch die Detroit Lions um Amon-Ra St. Brown dürfen sich freuen.",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-26T01:48:59+00:00"
+  },
   "1033502": {
    "sid": 1033502,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-spurs-siegen-trotz-sorgen-um-wembanyama-bei-new-york-knicks-_arid,1033502.html",
@@ -13,9 +53,9 @@
   "1033500": {
    "sid": 1033500,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-regen-statt-weisser-weihnacht-pegel-steigen-hochwasserwarnung-fuer-landkreise-traunstein-und-berchtes-_arid,1033500.html",
-   "title": "Regen statt weißer Weihnacht: Pegel steigen – Hochwasserwarnung für Landkreise Traunstein und Berchtesgadener Land",
-   "teaser": "Dauerregen sorgt in Bayern über die Feiertage für steigende Pegel. Wir geben einen Überblick über die Situation in der Region.",
-   "category": "Regional",
+   "title": "Regen statt weißer Weihnacht: Pegel steigen – Hochwasserwarnung für Landkreise Traunstein und Berchtesgadener Land",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-25T21:38:36+00:00"
@@ -64,30 +104,30 @@
    "sid": 1033491,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-finnland-schiesst-russische-rakete-ab-nato-reagiert-_arid,1033491.html",
    "title": "Finnland schießt russische Rakete ab - Nato reagiert",
-   "teaser": "",
-   "category": "",
+   "teaser": "Helsinki (dpa) - Das über Finnland abgeschossene Flugobjekt war mutmaßlich ein russischer Marschflugkörper. Der neue Ermittlungsstand ruft die Nato-Bündnispartner auf den Plan.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T16:37:18+00:00"
   },
   "1033487": {
    "sid": 1033487,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-papst-mahnt-menschlichkeit-in-zeiten-von-krieg-und-krisen-_arid,1033487.html",
    "title": "Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Rom (dpa) - Dunkelheit, Kälte und Hunger: Leo XIV. lenkt in seiner Weihnachtsbotschaft den Blick auf Kinder in der Ukraine, Gaza und im Sudan. Vor Zehntausenden Gläubigen spendet er ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T16:37:18+00:00"
   },
   "1033484": {
    "sid": 1033484,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen-_arid,1033484.html",
-   "title": "Eisenkot trifft Netanjahu inmitten politischer Spannungen",
-   "teaser": "",
-   "category": "",
+   "title": "Eisenkot will Netanjahu regelmäßig treffen",
+   "teaser": "Jerusalem (dpa) - Israels neuer Ministerpräsident Gadi Eisenkot trifft Oppositionsführer Netanjahu – während dieser seine Anhänger zum Sturz der Regierung aufruft.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T16:37:18+00:00"
   },
   "1033483": {
@@ -794,8 +834,8 @@
    "sid": 1033357,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-flensburger-handballer-feiern-heimsieg-_arid,1033357.html",
    "title": "Flensburger Handballer feiern Heimsieg",
-   "teaser": "Flensburg (dpa) - Erst stockt das gefürchtete Tempospiel, dann setzt Flensburg mit einem 4:1-Lauf ein Zeichen. Wie der Tabellendritte den Heimsieg gegen den Bergischen HC klarmacht.",
-   "category": "Sport",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-23T21:21:22+00:00"
@@ -814,10 +854,10 @@
    "sid": 1033352,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-amoktat-in-muehlhausen-hinweise-auf-rechtsextreme-gesinnung-_arid,1033352.html",
    "title": "Amoktat in Mühlhausen: Hinweise auf rechtsextreme Gesinnung",
-   "teaser": "Mühlhausen (dpa) - Der 17-jährige Verdächtige soll an einer Schule in Mühlhausen drei Menschen mit einem Messer verletzt haben. Nun prüfen Ermittler, ob seine rechtsextreme Gesinnung ...",
-   "category": "Brennpunkt",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-23T21:21:22+00:00"
   },
   "1033350": {
@@ -1090,16 +1130,6 @@
    "topic": "Sport/Fußball",
    "first_seen": "2026-12-23T15:49:07+00:00"
   },
-  "1033287": {
-   "sid": 1033287,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-weihnachtswetter-zum-zu-hause-bleiben-_arid,1033287.html",
-   "title": "Weihnachtswetter zum zu Hause bleiben",
-   "teaser": "Offenbach (dpa) - Mild, wechselhaft und windig: An den Festtagen macht man es sich am besten zu Hause gemütlich. Wo es dennoch eine Chance auf Schnee gibt.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-23T15:49:07+00:00"
-  },
   "1033286": {
    "sid": 1033286,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-hackerangriff-bei-daenischem-mutterkonzern-von-netto-_arid,1033286.html",
@@ -1138,16 +1168,6 @@
    "category": "1. Fußball Bundesliga",
    "plus": false,
    "topic": "Sport/Fußball",
-   "first_seen": "2026-12-23T15:49:07+00:00"
-  },
-  "1033271": {
-   "sid": 1033271,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gauck-afdregierung-herausforderung-kritik-an-merz-_arid,1033271.html",
-   "title": "Gauck: AfD-Regierung »Herausforderung« - Kritik an Merz",
-   "teaser": "Berlin (dpa) - Traditionell richtet sich der Bundespräsident mit einer Weihnachtsansprache an die Bürger. Kurz vor Frank-Walter Steinmeiers Auftritt meldet sich auch sein Vorgänger ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-23T15:49:07+00:00"
   },
   "1033270": {
@@ -1434,8 +1454,8 @@
    "sid": 1033166,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-kehlsteinhauswiederaufbau-expertengremium-steht-bereits-fest-keine-unnoetigen-zeitverluste-_arid,1033166.html",
    "title": "Kehlsteinhaus-Wiederaufbau: Expertengremium steht bereits fest – »Keine unnötigen Zeitverluste«",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berchtesgaden – Bayerns Tourismusministerin und heimische Landtagsabgeordnete Michaela Kaniber zeigt sich erfreut über die gestrige Entscheidung des Bayerischen Ministerrats zum ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-23T15:49:07+00:00"
@@ -1487,7 +1507,7 @@
    "teaser": "Buenos Aires (dpa) - Emotionales Ende des Prozesses um den Tod der Fußball-Ikone Maradona: Die Hauptangeklagten werden zu hohen Strafen verurteilt. Angehörige des Weltmeisters von 1986 ...",
    "category": "Fußball",
    "plus": false,
-   "topic": "Sport/Fußball",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-22T20:52:10+00:00"
   },
   "1033157": {
@@ -2320,6 +2340,16 @@
    "topic": "Sport/Fußball",
    "first_seen": "2026-12-21T17:56:21+00:00"
   },
+  "1032889": {
+   "sid": 1032889,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ki-schreibt-musik-und-gedichte-weil-rechnen-lange-dauert-_arid,1032889.html",
+   "title": "KI schreibt Musik und Gedichte, weil Rechnen lange dauert",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-26T01:48:59+00:00"
+  },
   "1032888": {
    "sid": 1032888,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-cyberangriffe-ezbaufseherin-raet-zu-bargeld-fuer-notfall-_arid,1032888.html",
@@ -2435,16 +2465,6 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wnbastar-aja-wilson-ist-schwanger-und-verlobt-_arid,1032860.html",
    "title": "WNBA-Star A'ja Wilson ist schwanger und verlobt",
    "teaser": "Los Angeles (dpa) - Sie spielt in der WNBA, er in der NBA: A'ja Wilson und Bam Adebayo sind verlobt. Und Nachwuchs ist ebenfalls unterwegs.",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-21T17:56:21+00:00"
-  },
-  "1032858": {
-   "sid": 1032858,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-episch-britische-presse-feiert-dartspionierin-greaves-_arid,1032858.html",
-   "title": "»Episch«: Britische Presse feiert Darts-Pionierin Greaves",
-   "teaser": "London (dpa) - Beau Greaves siegt und siegt. Zwei weitere Erfolge - und sie könnte bei der Darts-WM auf Luke Littler treffen. Bemerkenswert ist ihre WM-Leistung schon jetzt.",
    "category": "Sport",
    "plus": false,
    "topic": "Sport",
@@ -2737,7 +2757,7 @@
    "teaser": "",
    "category": "",
    "plus": true,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032764": {
@@ -3179,6 +3199,16 @@
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-18T20:33:08+00:00"
+  },
+  "1032523": {
+   "sid": 1032523,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sex-pistols-sagen-abschlusskonzerte-ihrer-tour-ab-_arid,1032523.html",
+   "title": "Sex Pistols sagen Abschlusskonzerte ihrer Tour ab",
+   "teaser": "London (dpa) - Gleich mehrere Konzerte haben die Sex Pistols in dieser Woche bereits krankheitsbedingt abgesagt. Nun fällt auch der Tourabschluss in London aus – sehr zur Enttäuschung ...",
+   "category": "Boulevard",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-26T01:48:59+00:00"
   },
   "1032520": {
    "sid": 1032520,
@@ -3939,36 +3969,6 @@
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-16T01:36:18+00:00"
-  },
-  "1031831": {
-   "sid": 1031831,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zebras-mit-skylineblick-nairobinationalpark-wird-80-_arid,1031831.html",
-   "title": "Zebras mit Skyline-Blick – Nairobi-Nationalpark wird 80",
-   "teaser": "",
-   "category": "Wissenschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031816": {
-   "sid": 1031816,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-dubiose-wellnesstrends-peptide-rindertalg-parasitenkuren-_arid,1031816.html",
-   "title": "Dubiose Wellness-Trends: Peptide, Rindertalg, Parasitenkuren",
-   "teaser": "London (dpa) - Peptide zur Regeneration, Kräuterkuren gegen Parasiten, Ganzkörper-MRTs gegen Krebs: In sozialen Medien preisen Influencer Wellness-Trends an. Doch Mediziner warnen vor ...",
-   "category": "Wissenschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-15T05:42:49+00:00"
-  },
-  "1031814": {
-   "sid": 1031814,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-studie-europas-waelder-brauchen-milliarden-neuer-setzlinge-_arid,1031814.html",
-   "title": "Studie: Europas Wälder brauchen Milliarden neuer Setzlinge",
-   "teaser": "Wien (dpa) - Die Temperaturen steigen - und viele Baumarten vertragen diesen Wandel nicht. Um Wälder in Europa zu erhalten, ist ein Umbau nötig. Eine Studie entwirft ein Szenario.",
-   "category": "Wissenschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-15T05:42:49+00:00"
   },
   "1031802": {
    "sid": 1031802,
