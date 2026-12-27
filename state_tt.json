@@ -1,5 +1,15 @@
 {
  "items": {
+  "1033608": {
+   "sid": 1033608,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-ruhige-weihnachtstage-fuer-die-feuerwehren-im-landkreis-traunstein-_arid,1033608.html",
+   "title": "Ruhige Weihnachtstage für die Feuerwehren im Landkreis Traunstein",
+   "teaser": "Auf ruhige Weihnachtstage ohne besondere Vorkommnisse können die Feuerwehren im Landkreis Traunstein zurückblicken. Vom Vorabend des Heiligabends bis Sonntagmorgen wurden die ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-27T09:28:34+00:00"
+  },
   "1033543": {
    "sid": 1033543,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-christkindl-in-der-geburtshilfe-in-traunstein-_arid,1033543.html",
@@ -45,7 +55,7 @@
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-gegen-die-einsamkeit-am-heiligen-abend-stadtkirche-veranstaltet-auch-heuer-wieder-weihnachten-gemein-_arid,1033350.html",
    "title": "Gegen die Einsamkeit am Heiligen Abend: Stadtkirche veranstaltet auch heuer wieder »Weihnachten gemeinsam feiern«",
    "teaser": "",
-   "category": "Traunstein",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-24T08:53:55+00:00"
@@ -54,8 +64,8 @@
    "sid": 1033349,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-zeichen-fuer-voelkerverstaendigung-in-der-stadt-friedenslicht-in-traunstein-brennt-wieder-_arid,1033349.html",
    "title": "Zeichen für Völkerverständigung in der Stadt: Friedenslicht in Traunstein brennt wieder",
-   "teaser": "Traunstein – Das Friedenslicht aus Bethlehem brennt wieder in Traunstein. Gemeindereferent Ulrich Englmaier von der Stadtkirche Traunstein und Domenic Hainz von der Pfadfinderschaft ...",
-   "category": "Traunstein",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T21:21:22+00:00"
@@ -109,6 +119,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-26T19:44:13+00:00"
+  },
+  "1033341": {
+   "sid": 1033341,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-forschungen-ohne-kord-ernstson-professor-hat-den-chiemgauimpaktverein-verlassen-_arid,1033341.html",
+   "title": "Forschungen ohne Kord Ernstson: Professor hat den Chiemgau-Impakt-Verein verlassen",
+   "teaser": "",
+   "category": "Grabenstätt",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-27T09:28:34+00:00"
   },
   "1033338": {
    "sid": 1033338,
@@ -490,16 +510,6 @@
    "topic": "Kultur",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
-  "1032851": {
-   "sid": 1032851,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-autofahrerin-ueberquert-bahnuebergang-in-matzing-bei-rot-_arid,1032851.html",
-   "title": "Autofahrerin überquert Bahnübergang in Matzing bei Rot",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-21T07:56:00+00:00"
-  },
   "1032794": {
    "sid": 1032794,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-musik-und-strahlende-gewinner-weihnachtslosaktion-beim-teisendorfer-winter-zamm-kema-_arid,1032794.html",
@@ -519,16 +529,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-21T07:56:00+00:00"
-  },
-  "1032792": {
-   "sid": 1032792,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/vachendorf_artikel,-trinkwasser-der-muehlener-gruppe-wird-teurer-zweckverband-erhoeht-verbrauchsgebuehr-auf-232-euro-pro-ku-_arid,1032792.html",
-   "title": "Trinkwasser der Mühlener Gruppe wird teurer: Zweckverband erhöht Verbrauchsgebühr auf 2,32 Euro pro Kubikmeter",
-   "teaser": "",
-   "category": "Vachendorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-21T17:56:21+00:00"
   },
   "1032575": {
    "sid": 1032575,

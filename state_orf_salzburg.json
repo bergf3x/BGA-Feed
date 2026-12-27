@@ -1,5 +1,38 @@
 {
  "items": {
+  "2553095768": {
+   "sid": 2553095768,
+   "url": "https://salzburg.orf.at/stories/3385187/",
+   "title": "Wasserretter dichten undichte Güllegrube ab",
+   "teaser": "Ein ungewöhnlicher Einsatz hat die Wasserrettung in St. Johann im Pongau in eine Güllegrube geführt. Durch ein undichtes Rohr drang bei Starkregen Wasser ein. Ein Rückstau in den Stall drohte – die Wasserretter konnten die Öffnung abdichten.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-27T09:00:00+00:00",
+   "first_seen": "2026-12-27T09:00:00+00:00"
+  },
+  "2167805721": {
+   "sid": 2167805721,
+   "url": "https://salzburg.orf.at/stories/3385186/",
+   "title": "Verletzte Skifahrerin aus Tiefschnee gerettet",
+   "teaser": "Eine Skifahrerin ist am Samstag auf der Schmittenhöhe bei Zell am See (Pinzgau) abseits der präparierten Pisten im Tiefschnee stecken geblieben. Die am Bein verletzte Frau wurde von der Bergrettung gemeinsam mit Mitarbeitern der Schmittenhöhebahn geborgen und ins Tal gebracht.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-27T08:35:00+00:00",
+   "first_seen": "2026-12-27T08:35:00+00:00"
+  },
+  "2284646013": {
+   "sid": 2284646013,
+   "url": "https://salzburg.orf.at/stories/3385146/",
+   "title": "40 Millionen Euro für Wildbachverbauung vorgesehen",
+   "teaser": "Trotz des vergangenen Dürresommers sind in Salzburg für 2027 rund 40 Millionen Euro für die Wildbachverbauung vorgesehen. Der Großteil des Geldes fließt in Projekte im Pinzgau und im Pongau.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-27T05:00:00+00:00",
+   "first_seen": "2026-12-27T05:00:00+00:00"
+  },
   "3694196642": {
    "sid": 3694196642,
    "url": "https://salzburg.orf.at/stories/3385170/",
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-23T11:03:13+00:00",
    "first_seen": "2026-12-23T11:03:13+00:00"
-  },
-  "1226266211": {
-   "sid": 1226266211,
-   "url": "https://salzburg.orf.at/stories/3384819/",
-   "title": "700.000 Euro mehr für Gewaltschutz",
-   "teaser": "In Salzburg steigt die Unterstützung für Anlaufstellen gegen Gewalt um 700.000 Euro auf insgesamt 1,5 Millionen Euro. Frauenministerin Eva-Maria Holzleitner (SPÖ) hat angekündigt, die Fördermittel zur Beratung von Frauen und Mädchen deutlich aufzustocken, zeigen sich ihre Salzburger Parteikollegen h",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-23T09:00:00+00:00",
-   "first_seen": "2026-12-23T09:00:00+00:00"
-  },
-  "1251181069": {
-   "sid": 1251181069,
-   "url": "https://salzburg.orf.at/stories/3384839/",
-   "title": "Betrunkener rammt Kleinwagen, zwei Verletzte",
-   "teaser": "Ein alkoholisierter Autofahrer hat laut Polizei in der Nacht auf Mittwoch in Salzburg-Maxglan einen schweren Unfall verursacht. Der 49-jährige Salzburger stieß mit seinem BMW auf der Innsbrucker Bundesstraße frontal mit dem Kleinwagen eines 18-jährigen Pinzgauers zusammen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-23T06:21:16+00:00",
-   "first_seen": "2026-12-23T06:21:16+00:00"
-  },
-  "4237545030": {
-   "sid": 4237545030,
-   "url": "https://salzburg.orf.at/stories/3384792/",
-   "title": "Fahnder: Oft Drogen in Weihnachtspost",
-   "teaser": "An den Spitzentagen vor Weihnachten bearbeiten die zwölf Verteilzentren der Österreichischen Post 1,5 Millionen Pakete und sieben Millionen Briefe. Dabei sei immer öfter auch Suchtgift in den Pakten, beobachten Fahnder der Salzburger Polizei. Auch Dealer würden für ihre Lieferungen zunehmend den Pos",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-23T05:00:00+00:00",
-   "first_seen": "2026-12-23T05:00:00+00:00"
   }
  }
 }
