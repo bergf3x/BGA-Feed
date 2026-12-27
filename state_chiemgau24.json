@@ -1,5 +1,70 @@
 {
  "items": {
+  "618530268": {
+   "sid": 618530268,
+   "url": "https://www.chiemgau24.de/chiemgau/traunstein/ruhpolding-ort48543/senf-aus-ruhpolding-warum-zwei-frauen-evi-mogntratzerl-gruendeten-94621014.html",
+   "title": "Senf aus Ruhpolding: Wie zwei Frauen ihre Marke „Evi’s Mogntratzerl“ gründeten",
+   "teaser": "Evi Kurz hat ein Rezept für Senf, das sie nicht verrät. Tochter Miriam dagegen weiß ganz genau, wie daraus eine kleine Marke werden kann. Gemeinsam haben die beiden „Evi’s Mogntratzerl“ aufgebaut. Heute verkaufen sie Senf, Marmeladen und mehr auf Märkten in der Region – und sparen damit für etwas, d",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": true,
+   "date": "2026-12-27T16:30:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-27T16:30:00+00:00"
+  },
+  "3013787830": {
+   "sid": 3013787830,
+   "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/laufen-ort478592/stille-nacht-feier-oberndorf-besucher-aller-welt-94655019.html",
+   "title": "Böllerschüsse und internationale Gäste: Oberndorf singt „Stille Nacht! Heilige Nacht!“",
+   "teaser": "Am Donnerstag (24. Dezember) sind wieder viele Besucher aus Laufen und aller Welt nach Oberndorf gepilgert. Bei der traditionellen Feier vor der Stille Nacht-Kapelle im Salzachtal erwartete sie ein stimmungsvoller Auftakt zum Heiligen Abend.",
+   "category": "",
+   "topic": "Region/Rupertiwinkel",
+   "plus": false,
+   "date": "2026-12-27T11:48:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-27T11:48:00+00:00"
+  },
+  "3466199144": {
+   "sid": 3466199144,
+   "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/teisendorf-ort45305/teisendorf-hanomag-motor-soll-nach-100-jahren-wieder-laufen-94605893.html",
+   "title": "Neues Leben für „Kommissbrot“? Traunsteiner Sammler will gestrandeten Hanomag-Motor reparieren",
+   "teaser": "Im Jahr 1928 hat ein schwerer Motorschaden die Reise zweier Studenten in Teisendorf jäh beendet. Jahrzehnte später stößt ein Bastler auf die Hintergründe des historischen Fundstücks – und fasst einen ehrgeizigen Plan für das betagte Aggregat.",
+   "category": "",
+   "topic": "Region/Rupertiwinkel",
+   "plus": true,
+   "date": "2026-12-27T11:40:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-27T11:40:00+00:00"
+  },
+  "1445269502": {
+   "sid": 1445269502,
+   "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/teisendorf-ort45305/teisendorf-muelltonne-zwischen-wohnhaus-und-garage-geraet-in-brand-94655098.html",
+   "title": "Großeinsatz bei Teisendorf: Mülltonne zwischen Wohnhaus und Garage gerät in Brand",
+   "teaser": "Eine brennende Mülltonne zwischen einem Wohnhaus und einer Garage hat in Ufering bei Teisendorf einen größeren Einsatz ausgelöst. Anwohner und Feuerwehrkräfte konnten durch ihr schnelles Eingreifen Schlimmeres verhindern.",
+   "category": "",
+   "topic": "Region/Rupertiwinkel",
+   "plus": false,
+   "date": "2026-12-27T11:40:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-27T11:40:00+00:00"
+  },
+  "1729641710": {
+   "sid": 1729641710,
+   "url": "https://www.chiemgau24.de/chiemgau/traunstein/landkreis-traunstein-feuerwehren-ziehen-positive-bilanz-94654886.html",
+   "title": "19 Alarmierungen über Weihnachten – Feuerwehren im Landkreis Traunstein ziehen positive Bilanz",
+   "teaser": "Mit insgesamt 19 Alarmierungen verliefen die Weihnachtstage für die Feuerwehren im Landkreis Traunstein vergleichsweise ruhig. Neben mehreren Verkehrsunfällen beschäftigten eine Vermisstensuche, ein brennender Mülleimer und ein Kalb in Not die Einsatzkräfte.",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": false,
+   "date": "2026-12-27T11:30:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2026-12-27T11:30:00+00:00"
+  },
   "1483141700": {
    "sid": 1483141700,
    "url": "https://www.chiemgau24.de/chiemgau/traunstein/herausforderung-klimawandel-traunsteins-kreisbrandrat-grundner-im-interview-94651047.html",
@@ -1989,19 +2054,6 @@
    "pc": 2,
    "first_seen": "2026-12-09T15:09:53+00:00"
   },
-  "1146406743": {
-   "sid": 1146406743,
-   "url": "https://www.chiemgau24.de/chiemgau/traunstein/nussdorf-im-chiemgau-ort478541/aiging-wirtschaftsminister-gotthardt-zu-gast-bei-eberl-94629553.html",
-   "title": "Neuer Wirtschaftsminister Gotthardt schwärmt in Aiging von Pumuckl und Marvel",
-   "teaser": "Kurz nach seinem Amtsantritt hat Bayerns neuer Wirtschaftsminister Tobias Gotthardt die Eberl Gruppe in Aiging besucht. Vor Ort zeigte sich der Nachfolger von Hubert Aiwanger fasziniert von weltbekannten Sammelfiguren und einem erfolgreichen Mittelstand.",
-   "category": "",
-   "topic": "Region/Traunstein",
-   "plus": true,
-   "date": "2026-12-09T15:00:00+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-09T15:00:00+00:00"
-  },
   "451513661": {
    "sid": 451513661,
    "url": "https://www.chiemgau24.de/chiemgau/chiemsee/prien-am-chiemsee-ort46683/radverkehrskonzept-fuer-prien-erste-ortsbegehung-der-fachleute-94629241.html",
@@ -2105,19 +2157,6 @@
    "sec": "/chiemgau/",
    "pc": 2,
    "first_seen": "2026-12-08T10:10:00+00:00"
-  },
-  "183602851": {
-   "sid": 183602851,
-   "url": "https://www.chiemgau24.de/chiemgau/traunstein/siegsdorf-ort45020/siegsdorf-christkindlmarkt-auf-dem-rathausplatz-94628121.html",
-   "title": "Christkindlmarkt in Siegsdorf lockt Hunderte Besucher an den Rathausplatz",
-   "teaser": "Festliche Klänge, handgemachte Geschenkideen und reger Andrang: Drei Tage lang hat sich der Rathausplatz in Siegsdorf in ein stimmungsvolles Adventsdorf verwandelt. Sowohl die Veranstalter als auch die Standbetreiber zogen eine erfreuliche Bilanz.",
-   "category": "",
-   "topic": "Region/Traunstein",
-   "plus": true,
-   "date": "2026-12-08T08:23:33+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-08T08:23:33+00:00"
   },
   "916010086": {
    "sid": 916010086,
@@ -2509,32 +2548,6 @@
    "pc": 2,
    "first_seen": "2026-12-03T10:03:00+00:00"
   },
-  "2448256922": {
-   "sid": 2448256922,
-   "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/teisendorf-ort45305/teisendorf-viel-kritik-am-baugebiet-saegmuehle-94614200.html",
-   "title": "Streit um „Sägmühle“, beim Hochwasserschutz „verarscht“: Kritische Teisendorfer haken nach",
-   "teaser": "Heftige Diskussionen bei der jüngsten Bürgerversammlung in Teisendorf: Vor allem das geplante Neubaugebiet „Sägmühle“, dass für bis zu 500 neue Bürger sorgen könnte, stößt auf reichlich Gegenwind. Doch auch bei weiteren Themen gibt es kritische Nachfragen und Meinungen.",
-   "category": "",
-   "topic": "Region/Rupertiwinkel",
-   "plus": true,
-   "date": "2026-12-02T10:15:00+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-02T10:15:00+00:00"
-  },
-  "1057379582": {
-   "sid": 1057379582,
-   "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/teisendorf-ort45305/teisendorf-bildervortrag-ueber-syrien-im-bergbaumuseum-94614237.html",
-   "title": "Syrien damals und heute: Bewegender Bildervortrag im Bergbaumuseum Achthal",
-   "teaser": "Wie hat sich Syrien in den vergangenen 50 Jahren verändert? Bei einem Bildervortrag im Bergbaumuseum Achthal bei Teisendorf haben Reisende eindrucksvolle Vergleiche zwischen historischen Aufnahmen und dem heutigen, vom Krieg gezeichneten Land gezogen.",
-   "category": "",
-   "topic": "Region/Rupertiwinkel",
-   "plus": true,
-   "date": "2026-12-01T07:54:00+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-01T07:54:00+00:00"
-  },
   "2689833148": {
    "sid": 2689833148,
    "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/traunstein-polizeioberrat-andreas-niess-ist-neuer-dienststellenleiter-94616292.html",
@@ -2560,19 +2573,6 @@
    "sec": "/chiemgau/",
    "pc": 2,
    "first_seen": "2026-11-29T16:18:58+00:00"
-  },
-  "2270023682": {
-   "sid": 2270023682,
-   "url": "https://www.chiemgau24.de/chiemgau/rupertiwinkel/freilassing-ort46550/freilassing-antraege-zu-verkehr-bei-buergerversammlung-94611481.html",
-   "title": "Gefahrenstelle Lindenstraße und Parkplatz-Wunsch: Bürgerversammlung sorgt für Diskussionsstoff",
-   "teaser": "Die Bürgerversammlung in Freilassing hat einiges an Diskussionsstoff geboten: Die Bürgeranträge reichten mediterranen Partnerschaftsplänen bis zum Straßenverkehr. Letzteres konzentrierte sich auf die Lindenstraße und einen zweiten Behindertenparkplatz vor der Bahnhofsapotheke.",
-   "category": "",
-   "topic": "Region/Rupertiwinkel",
-   "plus": true,
-   "date": "2026-11-29T16:00:00+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-11-29T16:00:00+00:00"
   },
   "2412671382": {
    "sid": 2412671382,
