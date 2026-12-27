@@ -5,7 +5,16 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:39:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:03:21 +0000</lastBuildDate>
+    <item>
+      <title>Dachstein West hofft auf Gästeplus durch Skiweltcup</title>
+      <link>https://salzburg.orf.at/stories/3385235/</link>
+      <guid isPermaLink="false">orf_salzburg-3036349653</guid>
+      <pubDate>Sun, 27 Dec 2026 16:30:00 +0000</pubDate>
+      <category>Wirtschaft</category>
+      <topic>Region/Salzburg</topic>
+      <description>Rund 14.000 Skifans werden am Montag und Dienstag beim Damen-Skiweltcup in Gosau in Oberösterreich erwartet. Auch die Salzburger Orte der Skiregion Dachstein West hoffen auf Impulse: Mehr internationale Bekanntheit soll langfristig für eine bessere Auslastung der Gästebetten sorgen.</description>
+    </item>
     <item>
       <title>Bus verlor rund 200 Liter Diesel in Wagrain</title>
       <link>https://salzburg.orf.at/stories/3385227/</link>
@@ -356,15 +365,6 @@
       <category>Chronik</category>
       <topic>Region/Salzburg</topic>
       <description>Die anstehende Generalsanierung des Sportzentrums Rif in Hallein (Tennengau) könnte sich verzögern. Eigentlich sollte der Umbau 2028 starten, noch steht aber die Finanzierungszusage des Bundes aus. Der Antrag dazu sei fertig und soll laut Geschäftsführerin Sabrina Rohrmoser nun an das Finanzminister</description>
-    </item>
-    <item>
-      <title>Orgelschnäppchen nach Kirchenauflösung</title>
-      <link>https://salzburg.orf.at/stories/3384957/</link>
-      <guid isPermaLink="false">orf_salzburg-1747039316</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Salzburgs Pfarren profitieren derzeit in besonderer Weise von der Auflassung von Kirchen in Deutschland und den Niederlanden. Über den Gebrauchtinsturmentenhandel werden deren Kirchenorgeln um den Bruchteil des Preises neuer Instrumente auch für Salzburger Gotteshäuser erschwinglich.</description>
     </item>
   </channel>
 </rss>

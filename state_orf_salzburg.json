@@ -1,5 +1,16 @@
 {
  "items": {
+  "3036349653": {
+   "sid": 3036349653,
+   "url": "https://salzburg.orf.at/stories/3385235/",
+   "title": "Dachstein West hofft auf Gästeplus durch Skiweltcup",
+   "teaser": "Rund 14.000 Skifans werden am Montag und Dienstag beim Damen-Skiweltcup in Gosau in Oberösterreich erwartet. Auch die Salzburger Orte der Skiregion Dachstein West hoffen auf Impulse: Mehr internationale Bekanntheit soll langfristig für eine bessere Auslastung der Gästebetten sorgen.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-27T16:30:00+00:00",
+   "first_seen": "2026-12-27T16:30:00+00:00"
+  },
   "2265910368": {
    "sid": 2265910368,
    "url": "https://salzburg.orf.at/stories/3385227/",
@@ -428,17 +439,6 @@
    "plus": false,
    "date": "2026-12-24T05:00:00+00:00",
    "first_seen": "2026-12-24T05:00:00+00:00"
-  },
-  "1747039316": {
-   "sid": 1747039316,
-   "url": "https://salzburg.orf.at/stories/3384957/",
-   "title": "Orgelschnäppchen nach Kirchenauflösung",
-   "teaser": "Salzburgs Pfarren profitieren derzeit in besonderer Weise von der Auflassung von Kirchen in Deutschland und den Niederlanden. Über den Gebrauchtinsturmentenhandel werden deren Kirchenorgeln um den Bruchteil des Preises neuer Instrumente auch für Salzburger Gotteshäuser erschwinglich.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-23T18:00:00+00:00",
-   "first_seen": "2026-12-23T18:00:00+00:00"
   }
  }
 }

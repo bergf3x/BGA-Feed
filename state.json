@@ -1,5 +1,45 @@
 {
  "items": {
+  "1033673": {
+   "sid": 1033673,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-prognose-saicic-siegt-in-serbien-klar-bei-praesidentenwahl-_arid,1033673.html",
+   "title": "Prognose: Saicic siegt in Serbien klar bei Präsidentenwahl",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-27T21:03:21+00:00"
+  },
+  "1033672": {
+   "sid": 1033672,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-historischer-neundarter-schindler-steht-im-wmachtelfinale-_arid,1033672.html",
+   "title": "Historischer Neun-Darter: Schindler steht im WM-Achtelfinale",
+   "teaser": "London (dpa) - Erster deutscher Major-Sieger überhaupt war Martin Schindler schon. Jetzt hat er bei der WM in London den nächsten Meilenstein erreicht: einen historischen Neun-Darter.",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-27T21:03:21+00:00"
+  },
+  "1033671": {
+   "sid": 1033671,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-drei-migranten-sterben-bei-bootsunglueck-suedlich-von-kreta-_arid,1033671.html",
+   "title": "Drei Migranten sterben bei Bootsunglück südlich von Kreta",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-27T21:03:21+00:00"
+  },
+  "1033670": {
+   "sid": 1033670,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-united-verlaesst-tabellenende-jubilaeumstor-fuer-havertz-_arid,1033670.html",
+   "title": "United verlässt Tabellenende - Jubiläums-Tor für Havertz",
+   "teaser": "Manchester (dpa) - Englands Rekordchampion Manchester United holt gegen Nottingham wichtige Punkte. Auch ein Stürmer, an dem die Bayern interessiert sein sollen, trifft. Für Arsenal ...",
+   "category": "Fußball",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-27T21:03:21+00:00"
+  },
   "1033669": {
    "sid": 1033669,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-winterwechsel-von-koelns-el-mala-komplett-ausgeschlossen-_arid,1033669.html",
@@ -40,6 +80,16 @@
    "topic": "Sport/Fußball",
    "first_seen": "2026-12-27T16:39:30+00:00"
   },
+  "1033645": {
+   "sid": 1033645,
+   "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-eine-streichholzschachtel-voll-zeit-_arid,1033645.html",
+   "title": "Eine Streichholzschachtel voll Zeit",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Region/Berchtesgadener Land",
+   "first_seen": "2026-12-27T21:03:21+00:00"
+  },
   "1033636": {
    "sid": 1033636,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun-_arid,1033636.html",
@@ -73,7 +123,7 @@
   "1033628": {
    "sid": 1033628,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zirkusartist-nach-sturz-aus-fuenf-metern-im-krankenhaus-_arid,1033628.html",
-   "title": "Zirkusartist nach Sturz aus fünf Metern im Krankenhaus",
+   "title": "Circus Krone: Artist nach Sturz auf dem Weg der Besserung",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -124,10 +174,10 @@
    "sid": 1033617,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-royale-festtage-der-koenig-die-ki-und-der-fehlende-sohn-_arid,1033617.html",
    "title": "Royale Festtage: Der König, die KI und der fehlende Sohn",
-   "teaser": "",
-   "category": "",
+   "teaser": "London (dpa) - Die britischen Royals verbringen die Festtage auf dem königlichen Landsitz Sandringham. Zwei sehr prominente Mitglieder fehlen - und der König nutzt seine Ansprache für ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-27T09:28:34+00:00"
   },
   "1033611": {
@@ -174,10 +224,10 @@
    "sid": 1033604,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-letzte-wetterwoche-des-jahres-wird-mild-nass-und-windig-_arid,1033604.html",
    "title": "Woche startet mild, nass und windig - Silvester kühler",
-   "teaser": "",
-   "category": "",
+   "teaser": "Offenbach (dpa) - Die letzten Tage des Jahres bringen Regen, eher milde Temperaturen und teils stürmische Böen. An Silvester wird es kühler – und in bestimmten Regionen möglicherweise ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-27T09:28:34+00:00"
   },
   "1033600": {
@@ -444,8 +494,8 @@
    "sid": 1033562,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-brand-auf-dem-lacknerhof-grossaufgebot-der-feuerwehr-im-einsatz-_arid,1033562.html",
    "title": "Brand auf dem Lacknerhof – Schaden im sechsstelligen Bereich",
-   "teaser": "Bad Reichenhall – Mehr als 100 Feuerwehrkräfte waren am Stephanitag bei einem Brand auf dem Lacknerhof im Bad Reichenhaller Ortsteil Nonn im Einsatz. Der Dachstuhl des Stadels neben ...",
-   "category": "Bad Reichenhall",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-26T19:44:13+00:00"
@@ -544,8 +594,8 @@
    "sid": 1033546,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wartechaos-am-duesseldorfer-flughafen-gepaeckaufgabe-gestoert-_arid,1033546.html",
    "title": "Wartechaos am Düsseldorfer Flughafen - Gepäckaufgabe gestört",
-   "teaser": "Düsseldorf (dpa) - Für viele Reisende ist der zweite Weihnachtstag am Düsseldorfer Flughafen nicht reibungslos angelaufen: Wer sein Gepäck aufgeben wollte, bekam nicht selten Probleme.",
-   "category": "Brennpunkt",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T15:18:48+00:00"
@@ -624,8 +674,8 @@
    "sid": 1033535,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-millionenstrafe-fuer-bucks-trent-jr-zurueck-in-portland-_arid,1033535.html",
    "title": "Nach Millionenstrafe für Bucks: Trent Jr. zurück in Portland",
-   "teaser": "Milwaukee/Portland (dpa) - Die NBA bestraft die Milwaukee Bucks für die Umgehung des Salary Cap beim Vertrag von Gary Trent Jr. zuletzt hart, auch der Spieler verliert viel Geld. Jetzt ...",
-   "category": "Sport",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-26T08:41:23+00:00"
@@ -833,9 +883,9 @@
   "1033500": {
    "sid": 1033500,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-regen-statt-weisser-weihnacht-pegel-steigen-hochwasserwarnung-fuer-landkreise-traunstein-und-berchtes-_arid,1033500.html",
-   "title": "Regen statt weißer Weihnacht: Hochwasserwarnung für Landkreise Traunstein und Berchtesgadener Land aufgehoben",
-   "teaser": "Dauerregen sorgt in Bayern über die Feiertage für steigende Pegel. Wir geben einen Überblick über die Situation in der Region.",
-   "category": "Regional",
+   "title": "Regen statt weißer Weihnacht: Hochwasserwarnung für Landkreise Traunstein und Berchtesgadener Land aufgehoben",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-25T21:38:36+00:00"
@@ -960,16 +1010,6 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-25T16:37:18+00:00"
   },
-  "1033479": {
-   "sid": 1033479,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mann-auf-offener-strasse-bei-hannover-erschossen-_arid,1033479.html",
-   "title": "Mann auf offener Straße bei Hannover erschossen",
-   "teaser": "Laatzen (dpa) - An Heiligabend fallen in der Region Hannover auf offener Straße Schüsse. Ein Mann stirbt. Die Polizei sucht den Täter. Anwohner sind geschockt.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-25T16:37:18+00:00"
-  },
   "1033477": {
    "sid": 1033477,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-britische-poplegende-vor-zehn-jahren-starb-george-michael-_arid,1033477.html",
@@ -1008,16 +1048,6 @@
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-25T09:03:00+00:00"
-  },
-  "1033465": {
-   "sid": 1033465,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-eralp-zu-rotgruenrot-noch-keine-einigung-beim-haushalt-_arid,1033465.html",
-   "title": "Linke Eralp sieht bei Koalitionsgesprächen noch große Hürde",
-   "teaser": "Berlin (dpa) - Elif Eralp sieht die rot-grün-roten Koalitionsverhandlungen auf Kurs – doch beim Haushalt noch ein großes Fragezeichen. Was sie zu Steuererhöhungen sagt, zur SPD und zu ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T09:03:00+00:00"
   },
   "1033464": {
@@ -1195,7 +1225,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-handballer-haeseler-verpasst-heimwm-wegen-fussverletzung-_arid,1033422.html",
    "title": "Handballer Häseler verpasst Heim-WM wegen Fußverletzung",
    "teaser": "Gummersbach (dpa) - Mathis Häseler fällt wegen einer Fußverletzung für die Handball-WM im eigenen Land aus. Fest steht auch schon, wer den Gummersbacher Rechtsaußen im Aufgebot ...",
-   "category": "Sport",
+   "category": "\"Operation notwendig\"",
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-24T16:31:51+00:00"
@@ -1450,6 +1480,16 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-26T15:18:48+00:00"
   },
+  "1033336": {
+   "sid": 1033336,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-saurier-spurensuche-durch-die-urzeit-sonderausstellung-im-siegsdorfer-mammutmuseum-oeffnet-am-sonnta-_arid,1033336.html",
+   "title": "»Saurier - Spurensuche durch die Urzeit«: Sonderausstellung im Siegsdorfer Mammut-Museum öffnet am Sonntag",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-27T21:03:21+00:00"
+  },
   "1033335": {
    "sid": 1033335,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-skilanglaeuferinnen-mit-starker-bilanz-charlotte-boehme-beim-continentalcup-zweimal-in-den-top-ten-_arid,1033335.html",
@@ -1523,9 +1563,9 @@
   "1033319": {
    "sid": 1033319,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-aus-fuer-klebevignette-statt-pickerl-nur-mehr-kennzeichenerfassung-_arid,1033319.html",
-   "title": "»Aus« für Klebe-Vignette – Statt Pickerl nur mehr Kennzeichen-Erfassung",
+   "title": "»Aus« für Klebe-Vignette – Statt Pickerl nur mehr Kennzeichen-Erfassung",
    "teaser": "",
-   "category": "",
+   "category": "Salzburg",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-26T15:18:48+00:00"
@@ -1595,7 +1635,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/marktschellenberg_artikel,-letzte-marktgemeinderatssitzung-gemeinschaft-unterstuetzung-und-eine-gute-soziale-infrastruktur-_arid,1033311.html",
    "title": "Letzte Marktgemeinderatssitzung: »Gemeinschaft, Unterstützung und eine gute soziale Infrastruktur«",
    "teaser": "",
-   "category": "",
+   "category": "Marktschellenberg",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-26T08:41:23+00:00"
@@ -1939,16 +1979,6 @@
    "plus": false,
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-23T07:53:12+00:00"
-  },
-  "1033179": {
-   "sid": 1033179,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kiels-handballer-feiern-klaren-heimsieg-zum-jahresausklang-_arid,1033179.html",
-   "title": "Kiels Handballer feiern klaren Heimsieg zum Jahresausklang",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-22T20:52:10+00:00"
   },
   "1033178": {
    "sid": 1033178,
@@ -2880,16 +2910,6 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-20T22:26:25+00:00"
   },
-  "1032807": {
-   "sid": 1032807,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-_arid,1032807.html",
-   "title": "Schalke jubelt im Abstiegskracher gegen Gladbach spät",
-   "teaser": "Gelsenkirchen (dpa) - Der FC Schalke 04 bejubelt sein erstes Heim-Tor in dieser Saison, doch Borussia Mönchengladbach wehrt sich. Mit der letzten Aktion des Spiels schlägt Mertcan ...",
-   "category": "1. Fußball Bundesliga",
-   "plus": false,
-   "topic": "Sport/Fußball",
-   "first_seen": "2026-12-20T22:26:25+00:00"
-  },
   "1032800": {
    "sid": 1032800,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-skinewcomer-verzichtet-auf-podestplatz-und-spricht-von-hass-_arid,1032800.html",
@@ -3399,16 +3419,6 @@
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-19T19:50:54+00:00"
-  },
-  "1032502": {
-   "sid": 1032502,
-   "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-vogelstimmen-zur-weihnachtsfeier-altpostler-feiern-in-teisendorf-zwitscherer-zu-gast-_arid,1032502.html",
-   "title": "Vogelstimmen zur Weihnachtsfeier: Altpostler feiern in Teisendorf - Zwitscherer zu Gast",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Berchtesgadener Land",
-   "first_seen": "2026-12-20T08:13:50+00:00"
   },
   "1032481": {
    "sid": 1032481,
@@ -3989,16 +3999,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-16T12:53:59+00:00"
-  },
-  "1031911": {
-   "sid": 1031911,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ministerin-baer-fuer-eigenstaendige-fluege-ins-all-von-europa-_arid,1031911.html",
-   "title": "Ministerin Bär für eigenständige Flüge ins All von Europa",
-   "teaser": "",
-   "category": "Wissenschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-16T01:36:18+00:00"
   }
  }
 }

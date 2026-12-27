@@ -1,5 +1,38 @@
 {
  "items": {
+  "1134832092": {
+   "sid": 1134832092,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/usa-israel-iran-krieg-im-news-ticker-vom-21-bis-27-dezember,VePqfp9",
+   "title": "Nahost-Ticker: Iran will Atomprogramm verstärkt fortsetzen",
+   "teaser": "Der Iran will seine nuklearen Aktivitäten eigenen Angaben zufolge \"stärker als zuvor\" fortsetzen. \"Wir verhandeln mit keiner Seite über diese Frage\", erklärte der Chef der iranischen Atomenergiebehörde, Mohammed Eslami. Alle News im Ticker.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2026-12-27T20:58:41+00:00",
+   "first_seen": "2026-12-27T20:58:41+00:00"
+  },
+  "3669674579": {
+   "sid": 3669674579,
+   "url": "https://www.br.de/nachrichten/sport/eishockey-del-muenchen-gewinnt-derby-gegen-ingolstadt-mit-kuriosem-goalie-goal-hager-historisch,Vf1cR2c",
+   "title": "Irres Goalie-Goal: München gewinnt Derby - Hager historisch",
+   "teaser": "Das Derby zwischen dem ERC Ingolstadt und dem EHC Red Bull München in der DEL wird zum Kuriosum: Antoine Bibeau gelingt das wahrscheinlich verrückteste Goalie-Goal der Liga-Geschichte. Patrick Hager gelingt zudem Historisches.",
+   "category": "Sport",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-27T18:47:00+00:00",
+   "first_seen": "2026-12-27T18:47:00+00:00"
+  },
+  "2661942763": {
+   "sid": 2661942763,
+   "url": "https://www.br.de/nachrichten/bayern/einsatz-in-allgaeuer-alpen-zwei-maenner-nach-sturz-gerettet,Vf1cEJp",
+   "title": "Einsatz in Allgäuer Alpen: Zwei Männer nach Sturz gerettet",
+   "teaser": "Mit der Seilbahn auf den Pfänder und zu Fuß wieder runter: Das war der Plan zweier Brüder für den zweiten Weihnachtsfeiertag. Doch das nasse Wetter der vergangenen Tage hatte den Boden stark aufgeweicht – die Wanderer waren darauf nicht vorbereitet.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-27T18:26:24+00:00",
+   "first_seen": "2026-12-27T18:26:24+00:00"
+  },
   "2952785050": {
    "sid": 2952785050,
    "url": "https://www.br.de/nachrichten/sport/wintersport-ticker-alle-news-vom-27-12-2026-bis-03-01-2027,Vf0Qi5i",
@@ -26,7 +59,7 @@
    "sid": 2417903427,
    "url": "https://www.br.de/nachrichten/bayern/am-2-weihnachtstag-eibsee-von-ausflueglern-ueberrannt,Vev4I4h",
    "title": "Am 2. Weihnachtstag: Eibsee von Ausflüglern überrannt",
-   "teaser": "Strahlender Sonnenschein, tiefblaues Wasser und heillos überfüllt: Am zweiten Weihnachtsfeiertag haben Ausflügler den Eibsee im Wettersteingebirge überrannt. Autos in langen Staus, Busse und Bergbahnen überfüllt. Der Skipass-Verkauf wurde eigestellt.",
+   "teaser": "Strahlender Sonnenschein, tiefblaues Wasser und heillos überfüllt: Am zweiten Weihnachtsfeiertag haben Besucher den Eibsee im Wettersteingebirge überrannt. Autos in langen Staus, Busse und Bergbahnen überfüllt, der Skipass-Verkauf wurde eingestellt.",
    "category": "Bayern",
    "topic": "Bayern",
    "plus": false,
@@ -968,17 +1001,6 @@
    "date": "2026-12-23T16:17:41+00:00",
    "first_seen": "2026-12-23T16:17:41+00:00"
   },
-  "3534031027": {
-   "sid": 3534031027,
-   "url": "https://www.br.de/nachrichten/bayern/weihnachten-einsame-menschen-laden-sich-gegenseitig-ein,VeXUayE",
-   "title": "Weihnachten: Einsame Menschen laden sich gegenseitig ein",
-   "teaser": "Während viele auf Weihnachten und Zeit mit der Familie hinfiebern, sind andere an den Feiertagen allein. Über Nachbarschaftsplattformen können sie trotzdem in Gesellschaft feiern – bei anderen, die zu sich nach Hause einladen.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-23T15:57:12+00:00",
-   "first_seen": "2026-12-23T15:57:12+00:00"
-  },
   "1816010056": {
    "sid": 1816010056,
    "url": "https://www.br.de/nachrichten/wirtschaft/stoerung-bei-finanzdienstleister-paycenter-das-muessen-sie-wissen,VedDT8Z",
@@ -1708,8 +1730,8 @@
   "539359424": {
    "sid": 539359424,
    "url": "https://www.br.de/nachrichten/deutschland-welt/russland-ukraine-krieg-im-news-ticker-vom-21-bis-27-dezember,VeQn8Wq",
-   "title": "Ukraine-Ticker: Ukraine greift Russland mit eigenen Raketen an",
-   "teaser": "Die Ukraine hat laut Präsident Selenskyj erstmals ein Ziel in Russland nur mit eigener Raketentechnik getroffen. Man habe dabei die Marschflugkörper FP-5 und Neptun sowie die ballistischen Raketen Sapsan und FP-7 eingesetzt. Alle News im Ticker.",
+   "title": "Ukraine-Ticker: Flugobjekt in Finnland war russische Rakete",
+   "teaser": "Die am Mittwoch über Finnland abgeschossene Rakete war der finnischen Polizei zufolge ein russischer Marschflugkörper. Die Ukraine hat laut Selenskyj erstmals ein Ziel in Russland nur mit eigener Raketentechnik getroffen. Alle News im Ticker.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -1803,17 +1825,6 @@
    "plus": false,
    "date": "2026-12-21T10:59:17+00:00",
    "first_seen": "2026-12-21T10:59:17+00:00"
-  },
-  "2692887938": {
-   "sid": 2692887938,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/ereignisse-im-usa-israel-iran-krieg-aus-kw-51-im-rueckblick,Vdlnrpl",
-   "title": "Ereignisse im USA-Israel-Iran-Krieg aus KW 51 im Rückblick",
-   "teaser": "Entwicklungen, Reaktionen und Nachrichten zum USA-Israel-Iran-Krieg vom 14. bis 20. Dezember 2026 im Rückblick.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-21T10:57:32+00:00",
-   "first_seen": "2026-12-21T10:57:32+00:00"
   },
   "550756036": {
    "sid": 550756036,
@@ -2276,17 +2287,6 @@
    "plus": false,
    "date": "2026-12-18T16:15:02+00:00",
    "first_seen": "2026-12-18T16:15:02+00:00"
-  },
-  "573167687": {
-   "sid": 573167687,
-   "url": "https://www.br.de/nachrichten/sport/pavlovic-faellt-aus-verletzungspech-beim-fc-bayern-geht-weiter,VeAGiwX",
-   "title": "Pavlovic fällt aus: Verletzungspech beim FC Bayern geht weiter",
-   "teaser": "Die Personalprobleme beim FC Bayern spitzen sich vor dem letzten Bundesligaspiel des Jahres gegen Werder Bremen weiter zu. Nun fällt offenbar auch Aleksandar Pavlovic aus. Besonders im defensiven Mittelfeld wird es eng.",
-   "category": "Sport",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-18T15:06:10+00:00",
-   "first_seen": "2026-12-18T15:06:10+00:00"
   },
   "2391819058": {
    "sid": 2391819058,
