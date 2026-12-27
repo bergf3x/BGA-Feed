@@ -1,5 +1,55 @@
 {
  "items": {
+  "1033572": {
+   "sid": 1033572,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-notoperation-alhilals-trainer-inzaghi-plagt-der-blinddarm-_arid,1033572.html",
+   "title": "Notoperation: Al-Hilals Trainer Inzaghi plagt der Blinddarm",
+   "teaser": "Riad (dpa) - Eine Club-Mitteilung aus Saudi-Arabien sorgt für einen Schrecken auch in Italien: Doch Coach Simone Inzaghi soll bald zurück bei seinem Club sein.",
+   "category": "Fußball",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2026-12-27T02:36:03+00:00"
+  },
+  "1033571": {
+   "sid": 1033571,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bluttat-in-florida-drei-kinder-und-eine-frau-erstochen-_arid,1033571.html",
+   "title": "Bluttat in Florida: Drei Kinder und eine Frau erstochen",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-27T02:36:03+00:00"
+  },
+  "1033570": {
+   "sid": 1033570,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ausschreitungen-bei-protesten-gegen-regierung-in-israel-_arid,1033570.html",
+   "title": "Ausschreitungen bei Protesten gegen Regierung in Israel",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-27T02:36:03+00:00"
+  },
+  "1033569": {
+   "sid": 1033569,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-usluftwaffe-verlegt-tankflugzeuge-nach-florida-_arid,1033569.html",
+   "title": "US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-27T02:36:03+00:00"
+  },
+  "1033568": {
+   "sid": 1033568,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-hitzewelle-in-brasilien-mit-temperaturen-ueber-40-grad-_arid,1033568.html",
+   "title": "Hitzewelle in Brasilien mit Temperaturen über 40 Grad",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-27T02:36:03+00:00"
+  },
   "1033564": {
    "sid": 1033564,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-toedliche-schuesse-vor-imbiss-in-dresden-festnahme-_arid,1033564.html",
@@ -34,40 +84,40 @@
    "sid": 1033561,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf-_arid,1033561.html",
    "title": "Ausschreitungen bei Protesten gegen Regierung in Israel",
-   "teaser": "",
-   "category": "",
+   "teaser": "Tel Aviv/Berlin (dpa) - Den dritten Samstag in Folge demonstrieren Regierungsgegner gegen die neue israelische Führung. Ein massives Polizeiaufgebot begleitet die Proteste.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T19:44:13+00:00"
   },
   "1033557": {
    "sid": 1033557,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nigeria-etwa-40-tote-bei-gedraenge-um-essensspenden-_arid,1033557.html",
    "title": "Nigeria: Etwa 40 Tote bei Gedränge um Essensspenden",
-   "teaser": "",
-   "category": "",
+   "teaser": "Abuja (dpa) - Gerade an Weihnachten endet in Nigeria das Gedränge um Lebensmittel immer wieder tödlich. In diesem Jahr sterben in zwei Städten insgesamt rund 40 Menschen.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T19:44:13+00:00"
   },
   "1033556": {
    "sid": 1033556,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-buerger-schenken-staat-weniger-zur-schuldentilgung-_arid,1033556.html",
    "title": "Bürger schenken Staat weniger zur Schuldentilgung",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berlin (dpa) - Seit 20 Jahren gibt es ein Konto, das kaum einer kennt: Wer dem Staat Geld zu Schuldentilgung schenken will, kann es dorthin überweisen. Viel ist in diesem Jahr nicht ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T19:44:13+00:00"
   },
   "1033555": {
    "sid": 1033555,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-autofahrerin-in-oesterreich-aus-reissendem-fluss-gerettet-_arid,1033555.html",
    "title": "Autofahrerin in Österreich aus reißendem Fluss gerettet",
-   "teaser": "",
-   "category": "",
+   "teaser": "Lunz am See (dpa) - Mitten in der Nacht stürzt eine Frau in Niederösterreich mit ihrem Pkw in einen Hochwasser führenden Fluss. Wie Einsatzkräfte die Frau fanden.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-26T19:44:13+00:00"
   },
   "1033554": {
@@ -930,16 +980,6 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
-  "1033404": {
-   "sid": 1033404,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-hisbollah-kuendigt-proteststopp-ueber-weihnachten-an-_arid,1033404.html",
-   "title": "Hisbollah kündigt Protest-Stopp über Weihnachten an",
-   "teaser": "Beirut (dpa) - Immer wieder legen Straßenaktionen der Hisbollah im Libanon Teile der Hauptstadt Beirut lahm. Über die Weihnachtsfeiertage soll nun eine Pause eingelegt werden.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
   "1033403": {
    "sid": 1033403,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-vincent-wagner-nicht-ueber-das-ziel-klassenerhalt-geredet-_arid,1033403.html",
@@ -948,16 +988,6 @@
    "category": "1. Fußball Bundesliga",
    "plus": false,
    "topic": "Sport/Fußball",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
-  "1033401": {
-   "sid": 1033401,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kindergelderhoehung-verspaetet-gruene-verlangen-zusage-_arid,1033401.html",
-   "title": "Kindergeld-Erhöhung verspätet - Grüne verlangen Zusage",
-   "teaser": "Berlin (dpa) - Die geplante Kindergeld-Erhöhung ist nicht mehr rechtzeitig vor dem Jahreswechsel beschlossen worden. Die Grünen im Bundestag haben eine klare Forderung an die ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
   "1033396": {
@@ -988,26 +1018,6 @@
    "category": "Sport",
    "plus": false,
    "topic": "Sport",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
-  "1033392": {
-   "sid": 1033392,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mehr-als-3100-angriffe-auf-bahnbeschaeftigte-_arid,1033392.html",
-   "title": "Mehr als 3.100 Angriffe auf Bahn-Beschäftigte",
-   "teaser": "Potsdam (dpa) - Die Gewalt gegen Mitarbeiter von Bahn-Unternehmen reißt nicht ab. Ein Fall hat 2026 besonders für Entsetzen gesorgt. Nun gibt es neue Zahlen.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
-  "1033390": {
-   "sid": 1033390,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-supermond-ueber-teilen-deutschlands-zu-sehen-_arid,1033390.html",
-   "title": "Supermond über Teilen Deutschlands zu sehen",
-   "teaser": "Berlin (dpa) - Wolken und Regen machten den Blick auf den Supervollmond vielerorts schwierig. Wo die Sicht am besten war und wo man jetzt noch eine Chance hat, ihn zu sehen.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-24T08:53:55+00:00"
   },
   "1033386": {
@@ -1243,9 +1253,9 @@
   "1033319": {
    "sid": 1033319,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-aus-fuer-klebevignette-statt-pickerl-nur-mehr-kennzeichenerfassung-_arid,1033319.html",
-   "title": "»Aus« für Klebe-Vignette – Statt Pickerl nur mehr Kennzeichen-Erfassung",
+   "title": "»Aus« für Klebe-Vignette – Statt Pickerl nur mehr Kennzeichen-Erfassung",
    "teaser": "",
-   "category": "Salzburg",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-26T15:18:48+00:00"
@@ -1253,9 +1263,9 @@
   "1033318": {
    "sid": 1033318,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-erst-das-bitte-dann-der-pinsel-seit-15-jahren-betreut-angela-dollinger-die-malwerkstatt-beim-berchte-_arid,1033318.html",
-   "title": "Erst das »Bitte«, dann der Pinsel: Seit 15 Jahren betreut Angela Dollinger die Malwerkstatt beim »Berchtesgadener Advent«",
+   "title": "Erst das »Bitte«, dann der Pinsel: Seit 15 Jahren betreut Angela Dollinger die Malwerkstatt beim »Berchtesgadener Advent«",
    "teaser": "",
-   "category": "Berchtesgaden",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-25T16:37:18+00:00"
@@ -1263,7 +1273,7 @@
   "1033316": {
    "sid": 1033316,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-besuch-auf-vier-pfoten-elf-neue-hundeteams-der-malteser-absolvieren-erfolgreich-die-abschlusspruefung-_arid,1033316.html",
-   "title": "Besuch auf vier Pfoten: Elf neue Hundeteams der Malteser absolvieren erfolgreich die Abschlussprüfung",
+   "title": "Besuch auf vier Pfoten: Elf neue Hundeteams der Malteser absolvieren erfolgreich die Abschlussprüfung",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -1619,6 +1629,16 @@
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
    "first_seen": "2026-12-23T07:53:12+00:00"
+  },
+  "1033204": {
+   "sid": 1033204,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wie-wird-2027-warum-horoskope-und-co-uns-so-faszinieren-_arid,1033204.html",
+   "title": "Wie wird 2027? Warum Horoskope und Co. uns so faszinieren",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-27T02:36:03+00:00"
   },
   "1033188": {
    "sid": 1033188,
@@ -2907,7 +2927,7 @@
    "teaser": "",
    "category": "",
    "plus": true,
-   "topic": "Nachrichten/Digital",
+   "topic": "Sport/Fußball",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032764": {
@@ -2917,7 +2937,7 @@
    "teaser": "",
    "category": "",
    "plus": true,
-   "topic": "Sport/Fußball",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-21T07:56:00+00:00"
   },
   "1032753": {
@@ -2928,16 +2948,6 @@
    "category": "Sport",
    "plus": false,
    "topic": "Sport/Wintersport",
-   "first_seen": "2026-12-20T14:36:47+00:00"
-  },
-  "1032746": {
-   "sid": 1032746,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-effizienz-und-ein-ire-darum-ist-magdeburg-aufstiegskandidat-_arid,1032746.html",
-   "title": "Effizienz und ein Ire: Darum ist Magdeburg Aufstiegskandidat",
-   "teaser": "Magdeburg (dpa) - Der 1. FC Magdeburg geht mit Platz zwei und historischen Bestwerten in die Winterpause. Was den Aufschwung des Teams ausmacht – und welche Rolle ein Ire dabei spielt.",
-   "category": "2. Fußball Bundesliga",
-   "plus": false,
-   "topic": "Sport/Fußball",
    "first_seen": "2026-12-20T14:36:47+00:00"
   },
   "1032744": {
@@ -3139,16 +3149,6 @@
    "plus": false,
    "topic": "Sport/Wintersport",
    "first_seen": "2026-12-19T05:16:33+00:00"
-  },
-  "1032597": {
-   "sid": 1032597,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-was-geschah-am-19-dezember-_arid,1032597.html",
-   "title": "Was geschah am 19. Dezember?",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-25T01:53:28+00:00"
   },
   "1032587": {
    "sid": 1032587,
