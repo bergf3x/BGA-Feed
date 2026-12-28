@@ -1,9 +1,49 @@
 {
  "items": {
+  "1033679": {
+   "sid": 1033679,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-explosionen-in-beirut-erneut-hisbollahproteste-_arid,1033679.html",
+   "title": "Explosionen in Beirut - erneut Hisbollah-Proteste",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-28T01:09:21+00:00"
+  },
+  "1033678": {
+   "sid": 1033678,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-trump-warnt-vor-kubas-raketen-und-drohnen-_arid,1033678.html",
+   "title": "Trump warnt vor Kubas Raketen und Drohnen",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-28T01:09:21+00:00"
+  },
+  "1033677": {
+   "sid": 1033677,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-heftiger-wintersturm-zieht-auf-usostkueste-zu-_arid,1033677.html",
+   "title": "Heftiger Wintersturm zieht auf US-Ostküste zu",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-28T01:09:21+00:00"
+  },
+  "1033675": {
+   "sid": 1033675,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-jets-duepieren-die-patriots-krimi-in-baltimore-_arid,1033675.html",
+   "title": "Jets düpieren die Patriots - Krimi in Baltimore",
+   "teaser": "New Jersey (dpa) - Wenige Tage nach ihrem Coup gegen die Kansas City Chiefs kommen die New England Patriots in der NFL gewaltig unter die Räder. Dabei müssen die Jets sogar eine ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-28T01:09:21+00:00"
+  },
   "1033673": {
    "sid": 1033673,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-prognose-saicic-siegt-in-serbien-klar-bei-praesidentenwahl-_arid,1033673.html",
-   "title": "Prognose: Saicic siegt in Serbien klar bei Präsidentenwahl",
+   "title": "Wahlerfolg von Saicic festigt Machtwechsel in Serbien",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -14,7 +54,7 @@
    "sid": 1033672,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-historischer-neundarter-schindler-steht-im-wmachtelfinale-_arid,1033672.html",
    "title": "Historischer Neun-Darter: Schindler steht im WM-Achtelfinale",
-   "teaser": "London (dpa) - Erster deutscher Major-Sieger überhaupt war Martin Schindler schon. Jetzt hat er bei der WM in London den nächsten Meilenstein erreicht: einen historischen Neun-Darter.",
+   "teaser": "London (dpa) - Erster deutscher Major-Sieger überhaupt war Martin Schindler schon. Jetzt hat er bei der WM den nächsten Meilenstein erreicht. Auch Beau Greaves gelingt eine Premiere. ...",
    "category": "Sport",
    "plus": false,
    "topic": "Sport",
@@ -94,10 +134,10 @@
    "sid": 1033636,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun-_arid,1033636.html",
    "title": "Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
-   "teaser": "",
-   "category": "",
+   "teaser": "Jaunde (dpa) - Tausende Menschen wollen in Kameruns Hauptstadt einen Rapper sehen. Am Stadion drängen sich wohl mehr Besucher als erwartet. Ein Gerichtsmediziner befürchtet, dass die ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-27T16:39:30+00:00"
   },
   "1033635": {
@@ -124,10 +164,10 @@
    "sid": 1033628,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-zirkusartist-nach-sturz-aus-fuenf-metern-im-krankenhaus-_arid,1033628.html",
    "title": "Circus Krone: Artist nach Sturz auf dem Weg der Besserung",
-   "teaser": "",
-   "category": "",
+   "teaser": "München (dpa) - Ein Salto am Doppelten Riesenrad, dann stürzt ein Artist aus rund fünf Metern Höhe vor 3.000 Zuschauern. Was bei dem Auftritt in München geschah – und wie es dem Mann ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-27T16:39:30+00:00"
   },
   "1033624": {
@@ -157,7 +197,7 @@
    "teaser": "",
    "category": "",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-27T16:39:30+00:00"
   },
   "1033619": {
@@ -385,9 +425,9 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bus-und-bahnfahrten-werden-2027-vielerorts-wieder-teurer-_arid,1033582.html",
    "title": "Bus- und Bahnfahrten werden 2027 vielerorts wieder teurer",
    "teaser": "",
-   "category": "Wirtschaft",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-27T09:28:34+00:00"
   },
   "1033578": {
@@ -950,16 +990,6 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T16:37:18+00:00"
   },
-  "1033487": {
-   "sid": 1033487,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-papst-mahnt-menschlichkeit-in-zeiten-von-krieg-und-krisen-_arid,1033487.html",
-   "title": "Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
-   "teaser": "Rom (dpa) - Dunkelheit, Kälte und Hunger: Leo XIV. lenkt in seiner Weihnachtsbotschaft den Blick auf Kinder in der Ukraine, Gaza und im Sudan. Vor Zehntausenden Gläubigen spendet er ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-25T16:37:18+00:00"
-  },
   "1033486": {
    "sid": 1033486,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sorgen-und-geld-zverev-beendet-tennisjahr-mit-showevent-_arid,1033486.html",
@@ -970,16 +1000,6 @@
    "topic": "Sport",
    "first_seen": "2026-12-27T16:39:30+00:00"
   },
-  "1033484": {
-   "sid": 1033484,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen-_arid,1033484.html",
-   "title": "Eisenkot will Netanjahu regelmäßig treffen",
-   "teaser": "Jerusalem (dpa) - Israels neuer Ministerpräsident Gadi Eisenkot trifft Oppositionsführer Netanjahu – während dieser seine Anhänger zum Sturz der Regierung aufruft.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-25T16:37:18+00:00"
-  },
   "1033483": {
    "sid": 1033483,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-draussen-dunkel-drinnen-muede-schlafen-wir-im-winter-laenger-_arid,1033483.html",
@@ -988,16 +1008,6 @@
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-25T16:37:18+00:00"
-  },
-  "1033482": {
-   "sid": 1033482,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-weiter-raetselraten-zu-mersfaellen-virologe-keine-panik-_arid,1033482.html",
-   "title": "Weiter Rätselraten zu Mers-Fällen - Virologe: keine Panik",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-25T16:37:18+00:00"
   },
   "1033480": {
@@ -1919,16 +1929,6 @@
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-23T07:53:12+00:00"
-  },
-  "1033219": {
-   "sid": 1033219,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-thunder-verlieren-trotz-starkem-isaiah-hartenstein-_arid,1033219.html",
-   "title": "Thunder verlieren trotz starkem Isaiah Hartenstein",
-   "teaser": "Oklahoma City (dpa) - Isaiah Hartenstein präsentiert sich bei den Oklahoma City Thunder weiter in starker Form. Gegen Detroit kassiert der NBA-Meister von 2025 dennoch die nächste ...",
-   "category": "Fußball",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-25T16:37:18+00:00"
   },
   "1033214": {
    "sid": 1033214,

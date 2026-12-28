@@ -1,5 +1,27 @@
 {
  "items": {
+  "500300441": {
+   "sid": 500300441,
+   "url": "https://www.merkur.de/bayern/schaeferhund-berner-sennen-mix-spike-sucht-ein-zuhause-mit-garten-in-ruhiger-umgebung-94655510.html",
+   "title": "Schäferhund-Berner-Sennen-Mix Spike sucht ein Zuhause mit Garten in ruhiger Umgebung",
+   "teaser": "Schäferhund-Mix Spike wartet im Tierheim Berganza auf ein neues Zuhause. Bei Fremden ist er zunächst manchmal skeptisch, dann verschmust.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-27T21:30:00+00:00",
+   "first_seen": "2026-12-27T21:30:00+00:00"
+  },
+  "3456224955": {
+   "sid": 3456224955,
+   "url": "https://www.merkur.de/lokales/muenchen/gestuerzter-circus-krone-artist-seine-botschaft-aus-dem-krankenhaus-in-muenchen-es-geht-mir-sehr-gut-94655597.html",
+   "title": "Gestürzter Circus-Krone-Artist mit gebrochenem Arm: Botschaft aus dem Krankenhaus – „Es geht mir sehr gut“",
+   "teaser": "Es ist eine Verletzung – aber zum Glück keine schlimme. Das sagt der Artist, der am Samstag (26. Dezember) im Circus Krone vom sogenannten Todesrad stürzte. Er schickt jetzt eine Botschaft direkt aus dem Krankenhaus.",
+   "category": "",
+   "topic": "Bayern/München",
+   "plus": false,
+   "date": "2026-12-27T21:08:07+00:00",
+   "first_seen": "2026-12-27T21:08:07+00:00"
+  },
   "4267675028": {
    "sid": 4267675028,
    "url": "https://www.merkur.de/lokales/muenchen/obergiesing-fasangarten-ort68446/fall-giesing-staubwolke-muenchen-groesste-sprengung-agfa-hochhaus-bilder-94655582.html",
@@ -572,6 +594,17 @@
    "date": "2026-12-27T06:41:07+00:00",
    "first_seen": "2026-12-27T06:41:07+00:00"
   },
+  "2427569462": {
+   "sid": 2427569462,
+   "url": "https://www.merkur.de/bayern/fassungslos-konzert-in-neu-ulm-zwei-tage-vorher-abgesagt-band-zr-94654883.html",
+   "title": "Eklat in Bayern: Mega-Konzert zwei Tage vorher abgesagt – Band fassungslos",
+   "teaser": "Für einige Musik-Fans wird die Weihnachtszeit von einer unerwarteten Konzert-Absage überschattet. Zu den Hintergründen gehen die Darstellungen auseinander.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-27T06:41:07+00:00",
+   "first_seen": "2026-12-27T06:41:07+00:00"
+  },
   "4269780991": {
    "sid": 4269780991,
    "url": "https://www.merkur.de/bayern/scheune-steht-in-vollbrand-ueber-100-einsatzkraefte-vor-ort-94654874.html",
@@ -1001,28 +1034,6 @@
    "date": "2026-12-25T12:00:00+00:00",
    "first_seen": "2026-12-25T12:00:00+00:00"
   },
-  "2057336156": {
-   "sid": 2057336156,
-   "url": "https://www.merkur.de/bayern/schwaben/oeffentlicher-nahverkehr-im-landkreis-oberallgaeu-hier-ist-die-anbindung-am-besten-hier-am-schwaechsten-94637139.html",
-   "title": "Öffentlicher Nahverkehr im Landkreis Oberallgäu: Hier ist die Anbindung am besten, hier am schwächsten",
-   "teaser": "Der ÖV-Atlas 2026 bescheinigt dem Landkreis Oberallgäu ein schwaches Angebot. Welche Gemeinde am besten und welche am schlechtesten abschneidet.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-25T11:45:00+00:00",
-   "first_seen": "2026-12-25T11:45:00+00:00"
-  },
-  "2528578489": {
-   "sid": 2528578489,
-   "url": "https://www.merkur.de/bayern/lawinenwarnung-in-bayern-alpenpaesse-nach-schnee-gesperrt-94654134.html",
-   "title": "Neue Sperren im Zillertal und Pitztal, Dorf abgeschnitten – Lawinengefahr auch in Bayern",
-   "teaser": "Heftige Schneefälle sorgen in Tirol für Sperren, ein Ort ist abgeschnitten. In Bayern bleibt die Lawinengefahr am Samstag vor allem in den Berchtesgadener Alpen groß.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-25T10:58:34+00:00",
-   "first_seen": "2026-12-25T10:58:34+00:00"
-  },
   "2517501490": {
    "sid": 2517501490,
    "url": "https://www.merkur.de/lokales/muenchen/neuhausen-nymphenburg-ort43338/kaethe-kollwitz-gymnasium-20-000-buecher-aber-die-bibliothek-bleibt-zu-94650548.html",
@@ -1308,17 +1319,6 @@
    "plus": false,
    "date": "2026-12-19T17:00:00+00:00",
    "first_seen": "2026-12-19T17:00:00+00:00"
-  },
-  "1861487120": {
-   "sid": 1861487120,
-   "url": "https://www.merkur.de/lokales/muenchen/feueralarm-am-muenchner-hauptbahnhof-bahn-station-geraeumt-94647178.html",
-   "title": "Feueralarm am Hauptbahnhof: Bahnsprecherin erklärt, was den Alarm auslöste – S-Bahn wieder frei",
-   "teaser": "Mitten im vorweihnachtlichen Einkaufsverkehr hat ein Feueralarm zu Beeinträchtigungen am Münchner Hauptbahnhof geführt: Der unterirdische S-Bahn-Halt wurde zwischenzeitlich geräumt.",
-   "category": "",
-   "topic": "Bayern/München",
-   "plus": false,
-   "date": "2026-12-19T15:51:58+00:00",
-   "first_seen": "2026-12-19T15:51:58+00:00"
   }
  }
 }
