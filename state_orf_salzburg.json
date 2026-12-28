@@ -1,5 +1,71 @@
 {
  "items": {
+  "1983463209": {
+   "sid": 1983463209,
+   "url": "https://salzburg.orf.at/stories/3385370/",
+   "title": "Crepaz bleibt kaufmännischer Direktor der Salzburger Festspiele",
+   "teaser": "Lukas Crepaz soll die kaufmännische Direktion der Salzburger Festspiele bis März 2032 leiten. Die Eckpunkte für seine dritte Amtsperiode stehen fest, der Vertrag wird noch ausgearbeitet. Eine zentrale Aufgabe bleibt das Projekt „Festspielbezirk 2030“.",
+   "category": "Kultur",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-28T15:50:00+00:00",
+   "first_seen": "2026-12-28T15:50:00+00:00"
+  },
+  "4130150340": {
+   "sid": 4130150340,
+   "url": "https://salzburg.orf.at/stories/3385292/",
+   "title": "Wirtschaftskammer kritisiert Paketsteuer",
+   "teaser": "Die Salzburger Wirtschaftskammer fordert eine Abänderung der Paketabgabe. Diese soll ja seit 1. Oktober 2026 den stationären Handel stärken, indem Versandhäuser pro Paket 2,40 Euro zahlen müssen.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-28T15:00:00+00:00",
+   "first_seen": "2026-12-28T15:00:00+00:00"
+  },
+  "1068722949": {
+   "sid": 1068722949,
+   "url": "https://salzburg.orf.at/stories/3385327/",
+   "title": "Böllerverbot: Bundesweite Regelung gefordert",
+   "teaser": "Nach Wien setzt sich nun auch die Stadt Salzburg für ein bundesweites Böllerverbot ein. Kurz vor Jahreswechsel hat sich Bürgermeister Bernhard Auinger (SPÖ) in einem Schreiben an Bundeskanzler Christian Stocker (ÖVP) gewandt und kommt damit einem Antrag des Gemeinderats vom 16. Dezember 2026 nach.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-28T13:00:00+00:00",
+   "first_seen": "2026-12-28T13:00:00+00:00"
+  },
+  "264484830": {
+   "sid": 264484830,
+   "url": "https://salzburg.orf.at/stories/3385315/",
+   "title": "B 311: Nach Hangrutsch wieder geöffnet",
+   "teaser": "Nach dem Hangrutsch zwischen Taxenbach und Lend (Pinzgau) laufen seit Montagvormittag die Räumungsarbeiten an der Pinzgauer Straße (B 311). Seit Montag, 17.30 Uhr ist die derzeit gesperrte Straße wieder zweispurig befahrbar. Am morgigen Dienstag soll sie ab 7.30 Uhr Früh während der fortlaufenden Ar",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-28T12:45:00+00:00",
+   "first_seen": "2026-12-28T12:45:00+00:00"
+  },
+  "2474883319": {
+   "sid": 2474883319,
+   "url": "https://salzburg.orf.at/stories/3385286/",
+   "title": "Reinigungsmittel: Halleiner Firma trotzt Krise",
+   "teaser": "Der Wasch- und Reinigungsmittel-Markt schrumpft. Während der Corona-Pandemie erlebte er ja einen Boom. Bei Werner&Mertz in Hallein (Tennengau) stieg der Umsatz zuletzt aber trotzdem. Das Unternehmen führt das vor allem auf das gestiegene Umweltbewusstsein und die ökologischen Produkte im Sortiment z",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-28T11:35:00+00:00",
+   "first_seen": "2026-12-28T11:35:00+00:00"
+  },
+  "2337989505": {
+   "sid": 2337989505,
+   "url": "https://salzburg.orf.at/stories/3385297/",
+   "title": "Wölfe rissen heuer 53 Nutztiere",
+   "teaser": "Die Wolfsbilanz des Landes Salzburg weist für das Jahr 2026 insgesamt 53 gerissene Nutztiere aus, darunter 35 Schafe, 13 Ziegen und fünf Kälber. Weitere 50 Nutztiere wurden vermisst und drei verletzt. Bis Ende Oktober konnten in Salzburg acht Wölfe genetisch nachgewiesen werden.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-28T11:11:44+00:00",
+   "first_seen": "2026-12-28T11:11:44+00:00"
+  },
   "2960554087": {
    "sid": 2960554087,
    "url": "https://salzburg.orf.at/stories/3385255/",
@@ -15,7 +81,7 @@
    "sid": 2842511654,
    "url": "https://salzburg.orf.at/stories/3385254/",
    "title": "Gesetzlich kein Recht auf Umtausch",
-   "teaser": "Jedes zehnte Geschenk wird laut Statistik nach den Feiertagen umgetauscht – etwa, weil die Größe nicht stimmt oder es schlichtweg das falsche gewesen ist. Gesetzlich gibt es in Österreich kein Recht auf Umtausch, sondern es sind Kulanzregelungen, die im Geschäft und Online-Handel recht unterschiedli",
+   "teaser": "Jedes zehnte Geschenk wird laut Statistik nach den Feiertagen umgetauscht – etwa, weil die Größe nicht stimmt oder es schlichtweg das falsche gewesen ist. Gesetzlich gibt es in Österreich kein Recht auf Umtausch, sondern es sind Kulanzregelungen.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -25,8 +91,8 @@
   "2734177970": {
    "sid": 2734177970,
    "url": "https://salzburg.orf.at/stories/3381062/",
-   "title": "Auer- und Birkhähne: Streit um die Ausnahmejagd",
-   "teaser": "Fast jeder vierte Birkhahn-Abschuss in Österreich entfällt auf Salzburg. Laut der jüngsten Jagdstatistik wurden 2025 im Bundesland 83 Auerhähne und 359 Birkhähne erlegt. Land Salzburg und Jägerschaft halten die Ausnahmejagd für nachhaltig. BirdLife und Landesumweltanwaltschaft haben ihre Zweifel.",
+   "title": "Auer- und Birkhähne: Streit über die Ausnahmejagd",
+   "teaser": "Laut jüngster Jagdstatistik entfielen 2025 fast jeder vierte Birkhahnabschuss und knapp jeder fünfte Auerhahnabschuss in Österreich auf Salzburg. Das Land und die Jägerschaft halten die Ausnahmejagd für nachhaltig. BirdLife und die Landesumweltanwaltschaft bezweifeln das.",
    "category": "Wirtschaft",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -373,72 +439,6 @@
    "plus": false,
    "date": "2026-12-25T05:35:56+00:00",
    "first_seen": "2026-12-25T05:35:56+00:00"
-  },
-  "1925075323": {
-   "sid": 1925075323,
-   "url": "https://salzburg.orf.at/stories/3384976/",
-   "title": "Zivilschutzverband baut Expertennetz aus",
-   "teaser": "Der Salzburger Zivilschutzverband stellt sich neu auf: Die Bevölkerung soll stärker für Ausnahmesituationen sensibilisiert werden. Dafür wird ein dichteres Netz an Ansprechpersonen in den Bezirken geschaffen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-25T05:00:00+00:00",
-   "first_seen": "2026-12-25T05:00:00+00:00"
-  },
-  "4269410953": {
-   "sid": 4269410953,
-   "url": "https://salzburg.orf.at/stories/3384989/",
-   "title": "Flachau rüstet sich für Weltcup-Doppel bei Nacht",
-   "teaser": "Nach den Weihnachtsfeiertagen geht es in Flachau (Pongau) in die entscheidende Phase: Am kommenden Montag beginnen die letzten Vorbereitungen für das Weltcup-Doppel der Damen mit zwei Rennen unter Flutlicht.",
-   "category": "Sport",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-25T05:00:00+00:00",
-   "first_seen": "2026-12-25T05:00:00+00:00"
-  },
-  "3942039070": {
-   "sid": 3942039070,
-   "url": "https://salzburg.orf.at/stories/3384928/",
-   "title": "Nach Krebserkrankung: Flachgauer läuft Marathon",
-   "teaser": "Nach der Diagnose Lymphdrüsenkrebs und vier Chemotherapie-Zyklen hat Tobias Falk aus Lamprechtshausen (Flachgau) ein außergewöhnliches Ziel verfolgt: einen Marathon zu laufen. Selbst als das Rennen in Pisa wegen des Unwetters verkürzt wurde, ließ er sich nicht aufhalten.",
-   "category": "Sport",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-24T14:45:00+00:00",
-   "first_seen": "2026-12-24T14:45:00+00:00"
-  },
-  "1648841260": {
-   "sid": 1648841260,
-   "url": "https://salzburg.orf.at/stories/3385020/",
-   "title": "Drogenfahrt und Alko-Unfall zu Weihnachten",
-   "teaser": "Gleich zwei Lenker hat die Polizei in Salzburg am Mittwoch und Donnerstag aus dem Verkehr gezogen: Ein 34-Jähriger war in der Stadt Salzburg mit Kokain im Blut und ohne Führerschein unterwegs, eine 20-Jährige verursachte mit 1,5 Promille einen Unfall in Obertauern (Pongau).",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-24T13:59:04+00:00",
-   "first_seen": "2026-12-24T13:59:04+00:00"
-  },
-  "1272214724": {
-   "sid": 1272214724,
-   "url": "https://salzburg.orf.at/stories/3384984/",
-   "title": "Sonderfahrpläne zu Weihnachten und Silvester",
-   "teaser": "Die Salzburg Linien sind während der Weihnachtstage wieder mit angepassten Fahrplänen unterwegs. Die innerstädtischen Obus- und Autobuslinien verkehren am Donnerstag nach dem regulären Samstag-Fahrplan.",
-   "category": "Verkehr",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-24T13:00:00+00:00",
-   "first_seen": "2026-12-24T13:00:00+00:00"
-  },
-  "3963452661": {
-   "sid": 3963452661,
-   "url": "https://salzburg.orf.at/stories/3384978/",
-   "title": "Ärzte warnen vor Ansturm auf Notdienst über Weihnachten",
-   "teaser": "Die Grippewelle und zahlreiche Covid-Fälle belasten auch heuer rund um die Feiertage das Gesundheitssystem. Aufgrund der geschlossenen Hausarztpraxen und der Zunahme akuter Erkrankungen rechnen die Notfalldienste mit einem deutlichen Anstieg der Patientenzahlen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-24T11:32:07+00:00",
-   "first_seen": "2026-12-24T11:32:07+00:00"
   }
  }
 }

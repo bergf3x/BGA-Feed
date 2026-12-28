@@ -1,5 +1,55 @@
 {
  "items": {
+  "1033810": {
+   "sid": 1033810,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-90jaehriger-bei-unfall-am-maxplatz-leicht-verletzt-_arid,1033810.html",
+   "title": "90-Jähriger bei Unfall am Maxplatz leicht verletzt",
+   "teaser": "Traunstein – Ein 90-Jähriger aus Grabenstätt ist am Montagvormittag bei einem Verkehrsunfall am Maxplatz in Traunstein leicht verletzt worden. Der Mann war aus ungeklärter Ursache ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T19:05:12+00:00"
+  },
+  "1033803": {
+   "sid": 1033803,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-autofahrer-fluechtet-vor-polizeikontrolle-zeugen-gesucht-_arid,1033803.html",
+   "title": "Autofahrer flüchtet vor Polizeikontrolle – Zeugen gesucht",
+   "teaser": "Ein 29-jähriger Österreicher ist am Montagvormittag auf der A8 bei Siegsdorf vor einer Polizeikontrolle geflüchtet. Die Beamten konnten den Mann wenig später im Gewerbegebiet von ...",
+   "category": "Siegsdorf",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T19:05:12+00:00"
+  },
+  "1033753": {
+   "sid": 1033753,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-19jaehriger-kommt-mit-auto-von-strasse-ab-und-beschaedigt-gartenzaun-_arid,1033753.html",
+   "title": "19-Jähriger kommt mit Auto von Straße ab und beschädigt Gartenzaun",
+   "teaser": "Traunreut – Ein 19-jähriger Autofahrer ist am Sonntagnachmittag auf der Staatsstraße 2104 bei Pierling von der Fahrbahn abgekommen und an einen Gartenzaun geprallt. Verletzt wurde bei ...",
+   "category": "Traunreut",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T19:05:12+00:00"
+  },
+  "1033667": {
+   "sid": 1033667,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-demokratie-da-hast-du-was-drauf-akgschueler-gewannen-bundesweit-zweiten-platz-_arid,1033667.html",
+   "title": "»Demokratie – da hast du was drauf!«: AKG-Schüler gewannen bundesweit zweiten Platz",
+   "teaser": "Traunstein – »Kinder! Frühstück! Heute gibt es Demokratie!« So ruft die Mutter ihre Kinder zum Start in den Tag – in Zeiten, in denen die Demokratie nicht mehr selbstverständlich zu ...",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T19:05:12+00:00"
+  },
+  "1033665": {
+   "sid": 1033665,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/schleching_artikel,-mit-gottes-segen-ins-neue-pferdejahr-pfarrer-martin-strasser-segnete-die-roesser-_arid,1033665.html",
+   "title": "Mit Gottes Segen ins neue Pferdejahr: Pfarrer Martin Straßer segnete die Rösser",
+   "teaser": "",
+   "category": "Schleching",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T19:05:12+00:00"
+  },
   "1033664": {
    "sid": 1033664,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-waging-setzt-auf-doppelte-kompetenz-gemeinderat-will-dem-tourismusbeauftragten-einen-referenten-zur-_arid,1033664.html",
@@ -9,6 +59,26 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-28T08:10:44+00:00"
+  },
+  "1033663": {
+   "sid": 1033663,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-tournee-abendsegen-konzert-mit-harfe-und-horn-in-der-chieminger-pfarrkirche-_arid,1033663.html",
+   "title": "Tournee »Abendsegen«: Konzert mit Harfe und Horn in der Chieminger Pfarrkirche",
+   "teaser": "",
+   "category": "Chieming",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T19:05:12+00:00"
+  },
+  "1033662": {
+   "sid": 1033662,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-naegel-mit-koepfen-machen-gemeinde-treibt-trinkwasserschutz-fuer-quelle-brand-voran-_arid,1033662.html",
+   "title": "»Nägel mit Köpfen machen«: Gemeinde treibt Trinkwasserschutz für Quelle Brand voran",
+   "teaser": "Ruhpolding – Die Quelle Brand soll in das Trinkwasserschutzprogramm der Gemeinde Ruhpolding aufgenommen werden. »Wir kommen jetzt in die Phase, wo wir Nägel mit Köpfen machen wollen«, ...",
+   "category": "\"Sachstand zur Erschließung der Quelle Brand im Gemeinderat - Jahresrechnung 2025 beschlossen\"",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T19:05:12+00:00"
   },
   "1033661": {
    "sid": 1033661,
@@ -364,7 +434,7 @@
    "sid": 1033137,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-ein-adventsabend-auf-der-alm-lesung-und-volksmusik-beim-bsonderen-weg-in-ruhpolding-_arid,1033137.html",
    "title": "Ein Adventsabend auf der Alm: Lesung und Volksmusik beim »b'sonderen Weg« in Ruhpolding",
-   "teaser": "Ruhpolding – Eine adventliche Lesung mit Volksmusik erwartete die Teilnehmer des »b'sonderen Wegs« auf der Schwarzachenalm. Im liebevoll dekorierten Stall des Zellerbauernkasers ...",
+   "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
@@ -439,76 +509,6 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-22T15:01:20+00:00"
-  },
-  "1033101": {
-   "sid": 1033101,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/taching-am-see_artikel,-85jaehriger-geraet-in-gegenverkehr-beifahrerin-leicht-verletzt-_arid,1033101.html",
-   "title": "85-Jähriger gerät in Gegenverkehr – Beifahrerin leicht verletzt",
-   "teaser": "Taching am See – Ein 85-jähriger Autofahrer hat am Dienstagvormittag in Taching am See die Kontrolle über seinen Wagen verloren und ist mit einem entgegenkommenden Auto ...",
-   "category": "Taching am See",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
-  "1033080": {
-   "sid": 1033080,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/seeon-seebruck_artikel,-autofahrerin-kommt-von-strasse-ab-drogentest-positiv-_arid,1033080.html",
-   "title": "Autofahrerin kommt von Straße ab – Drogentest positiv",
-   "teaser": "Seeon-Seebruck – Eine Autofahrerin ist am Montag auf der Staatsstraße 2094 von der Fahrbahn abgekommen und an einen Leitpfosten sowie ein Verkehrszeichen geprallt. Trotz der ...",
-   "category": "Seeon-Seebruck",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
-  "1033077": {
-   "sid": 1033077,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/unterwoessen_artikel,-rund-zehn-millionen-euro-fuer-die-schule-unterwoessens-buergermeister-zog-in-letzter-gemeinderatssitz-_arid,1033077.html",
-   "title": "Rund zehn Millionen Euro für die Schule – Unterwössens Bürgermeister  zog in letzter Gemeinderatssitzung des Jahres Bilanz",
-   "teaser": "",
-   "category": "Unterwössen",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
-  "1033041": {
-   "sid": 1033041,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/surberg_artikel,-riskante-ueberholmanoever-und-vollbremsungen-polizei-sucht-skodafahrer-_arid,1033041.html",
-   "title": "Riskante Überholmanöver und Vollbremsungen – Polizei sucht Skodafahrer",
-   "teaser": "Surberg – Durch seine riskante und aggressive Fahrweise hat ein bislang unbekannter Autofahrer am Samstagnachmittag auf der Staatsstraße 2105 zwischen Traunstein und Waging mehrfach ...",
-   "category": "Surberg",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
-  "1032961": {
-   "sid": 1032961,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/surberg_artikel,-korridorsanierung-wirft-ihre-schatten-voraus-deutsche-bahn-hat-eine-baustelleneinrichtungsflaeche-in-_arid,1032961.html",
-   "title": "Korridorsanierung wirft ihre Schatten voraus: Deutsche Bahn hat eine Baustelleneinrichtungsfläche in Surberg geschaffen",
-   "teaser": "",
-   "category": "Surberg",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T07:04:46+00:00"
-  },
-  "1032960": {
-   "sid": 1032960,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grassau_artikel,-gemeinderat-grassau-entschied-sich-gegen-die-uebernahme-des-zuschusses-von-100-euro-fuer-die-kindergar-_arid,1032960.html",
-   "title": "Gemeinderat Grassau entschied sich gegen die Übernahme des Zuschusses von 100 Euro für die Kindergartengebühren",
-   "teaser": "",
-   "category": "Grassau",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T07:04:46+00:00"
-  },
-  "1032959": {
-   "sid": 1032959,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/uebersee_artikel,-drei-vom-brand-in-ueberseer-mehrfamilienhaus-betroffene-parteien-sammeln-spenden-fuenfkoepfige-familie-_arid,1032959.html",
-   "title": "Drei vom Brand in Überseer Mehrfamilienhaus betroffene Parteien sammeln Spenden – Fünfköpfige Familie hat eine Wohnung gefunden",
-   "teaser": "Übersee – Eine erfreuliche Nachricht kurz vor Weihnachten: Die junge Familie, die als eine der vier Parteien von dem Brand in Übersee betroffen war, hat eine möblierte Wohnung ...",
-   "category": "Übersee",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T07:04:46+00:00"
   },
   "1032948": {
    "sid": 1032948,
