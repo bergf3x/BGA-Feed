@@ -1,5 +1,65 @@
 {
  "items": {
+  "1033664": {
+   "sid": 1033664,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-waging-setzt-auf-doppelte-kompetenz-gemeinderat-will-dem-tourismusbeauftragten-einen-referenten-zur-_arid,1033664.html",
+   "title": "Waging setzt auf doppelte Kompetenz: Gemeinderat will dem Tourismusbeauftragten einen Referenten zur Seite stellen",
+   "teaser": "",
+   "category": "Waging am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T08:10:44+00:00"
+  },
+  "1033661": {
+   "sid": 1033661,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-gemeinsam-statt-alleine-35-menschen-feierten-zusammen-den-heiligen-abend-_arid,1033661.html",
+   "title": "Gemeinsam statt alleine: 35 Menschen feierten zusammen den Heiligen Abend",
+   "teaser": "Traunstein – 35 Menschen folgten der Einladung der Stadtkirche Traunstein, den Heiligen Abend gemeinsam zu verbringen, statt alleine daheim zu sein.",
+   "category": "Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T08:10:44+00:00"
+  },
+  "1033660": {
+   "sid": 1033660,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-mannschaftssieg-und-viele-einzelerfolge-beim-gymfinity-invite-event-toller-erfolg-fuer-tusturnerinnen-_arid,1033660.html",
+   "title": "Mannschaftssieg und viele Einzelerfolge beim »Gymfinity Invite Event«: Toller Erfolg für TuS-Turnerinnen",
+   "teaser": "Großartiger Erfolg für die Turnerinnen des TuS Traunreut: Magdalena Bartlechner, Maureen Bruchhaus, Elena Magdic, Leonie Renzl und Lucia Schnappinger haben in Grünstadt beim »Gymfinity ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-28T08:10:44+00:00"
+  },
+  "1033659": {
+   "sid": 1033659,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-starke-antwort-auf-turbulente-wochen-dec-besiegt-berchtesgaden-im-derby-mit-131-_arid,1033659.html",
+   "title": "Starke Antwort auf turbulente Wochen: DEC besiegt Berchtesgaden im Derby mit 13:1",
+   "teaser": "Der DEC Inzell hat in der Eishockey-Bezirksliga Gruppe B im Derby den EV Berchtesgaden mit 13:1 deutlich besiegt. Die zuletzt arg gebeutelte Truppe von Trainer Pino Dufter zeigt vor ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-28T08:10:44+00:00"
+  },
+  "1033658": {
+   "sid": 1033658,
+   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-viele-plaene-geschmiedet-fussballkreisklassist-tus-traunreut-geht-mit-neuem-trainerteam-ins-jahr-2027-_arid,1033658.html",
+   "title": "»Viele Pläne geschmiedet«: Fußball-Kreisklassist TuS Traunreut geht mit neuem Trainerteam ins Jahr 2027",
+   "teaser": "Jetzt steht endlich das neue Trainerteam des Fußball-Kreisklassisten TuS Traunreut, der in der Staffel 3 auf Tabellenposition 6 überwintert: Michael Müller, der schon zuletzt mit Andi ...",
+   "category": "Regionalsport TS",
+   "plus": false,
+   "topic": "Sport/Sport aus der Region",
+   "first_seen": "2026-12-28T08:10:44+00:00"
+  },
+  "1033657": {
+   "sid": 1033657,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-langjaehrige-beschaeftigte-der-chiemgaulebenshilfewerkstaetten-geehrt-_arid,1033657.html",
+   "title": "Langjährige Beschäftigte der Chiemgau-Lebenshilfe-Werkstätten geehrt",
+   "teaser": "Traunreut – Gemeinsam feiern, lachen und das Jahr ausklingen lassen: So lautete das Motto für eine Feier der Nordwerkstatt in Traunreut der Chiemgau-Lebenshilfe-Werkstätten.",
+   "category": "Traunreut",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-28T08:10:44+00:00"
+  },
   "1033626": {
    "sid": 1033626,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-brennende-muelltonne-sorgt-fuer-feuerwehreinsatz-in-ufering-_arid,1033626.html",
@@ -44,8 +104,8 @@
    "sid": 1033467,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-streit-vor-traunsteiner-diskothek-eskaliert-28jaehriger-verletzt-_arid,1033467.html",
    "title": "Streit vor Traunsteiner Diskothek eskaliert – 28-Jähriger verletzt",
-   "teaser": "Traunstein – Bei einer Auseinandersetzung vor einer Diskothek an der Güterhallenstraße ist in der Nacht auf Freitag ein 28-Jähriger aus Surberg leicht verletzt worden. Die Polizei ...",
-   "category": "Traunstein",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-25T09:03:00+00:00"
@@ -224,7 +284,7 @@
    "sid": 1033155,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-zirkus-king-sorgt-noch-bis-januar-fuer-zauberhafte-momente-_arid,1033155.html",
    "title": "Zirkus King sorgt noch bis Januar für Zauberhafte Momente",
-   "teaser": "Traunreut – Staunende Augen und der Mund ist weit geöffnet: Die Kinder waren von der geheimnisvollen Atmosphäre des Zirkus' begeistert – und die Erwachsenen waren es auch. Der King ...",
+   "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
@@ -450,36 +510,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-22T07:04:46+00:00"
   },
-  "1032957": {
-   "sid": 1032957,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/taching-am-see_artikel,-ein-besonderes-gemaelde-ist-ueber-die-feiertage-in-der-kapelle-am-tachinger-pfarrhof-zu-sehen-_arid,1032957.html",
-   "title": "Ein besonderes Gemälde ist über die Feiertage in der Kapelle am Tachinger Pfarrhof zu sehen",
-   "teaser": "",
-   "category": "Taching am See",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
-  "1032954": {
-   "sid": 1032954,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-buergermeister-justus-pfeifer-blickte-im-gemeinderat-auf-2026-zurueck-kfall-begrenzt-finanzielle-belas-_arid,1032954.html",
-   "title": "Bürgermeister Justus Pfeifer blickte im Gemeinderat auf 2026 zurück: K-Fall begrenzt finanzielle Belastung",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
-  "1032953": {
-   "sid": 1032953,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/reit-im-winkl_artikel,-schuldenstand-sank-trotz-vieler-investitionen-gemeinderat-reit-im-winkl-stellte-jahresrechnung-2025-_arid,1032953.html",
-   "title": "Schuldenstand sank trotz vieler Investitionen – Gemeinderat Reit im Winkl stellte Jahresrechnung 2025 fest",
-   "teaser": "",
-   "category": "Reit im Winkl",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-22T15:01:20+00:00"
-  },
   "1032948": {
    "sid": 1032948,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-surberger-bjunioren-schaffen-den-einzug-in-die-endrunde-_arid,1032948.html",
@@ -533,9 +563,9 @@
   "1032794": {
    "sid": 1032794,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-musik-und-strahlende-gewinner-weihnachtslosaktion-beim-teisendorfer-winter-zamm-kema-_arid,1032794.html",
-   "title": "Musik und strahlende Gewinner: Weihnachtslos-Aktion beim Teisendorfer »Winter Zamm kema«",
-   "teaser": "Teisendorf – Vier Tage lang herrschte vorweihnachtliches Treiben beim »Winter Zamm kema« auf dem Teisendorfer Marktplatz. Höhepunkt war die Ziehung der Gewinner der ...",
-   "category": "Teisendorf",
+   "title": "Musik und strahlende Gewinner: Weihnachtslos-Aktion beim Teisendorfer »Winter Zamm kema«",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-21T17:56:21+00:00"
@@ -564,8 +594,8 @@
    "sid": 1032574,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-kampf-um-die-letzten-freien-plaetze-_arid,1032574.html",
    "title": "Kampf um die letzten freien Plätze",
-   "teaser": "Bevor die Wieninger-Libella-Hallenturniere für Nachwuchsfußballer bis Anfang Januar in die Pause gehen, werden am Wochenende noch die letzten freien Plätze in den End- und ...",
-   "category": "Regionalsport TS",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-19T05:16:33+00:00"
@@ -929,36 +959,6 @@
    "plus": false,
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-09T07:12:33+00:00"
-  },
-  "1030792": {
-   "sid": 1030792,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-aufholjagd-bleibt-ohne-lohn-handballer-des-sbc-traunstein-verlieren-gegen-raubling-mit-3132-_arid,1030792.html",
-   "title": "Aufholjagd bleibt ohne Lohn: Handballer des SBC Traunstein verlieren gegen Raubling mit 31:32",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-09T07:12:33+00:00"
-  },
-  "1030791": {
-   "sid": 1030791,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-wieningerlibellahallenturniere-bjunioren-des-tus-traunreut-erreichen-die-endrunde-_arid,1030791.html",
-   "title": "Wieninger-Libella-Hallenturniere: B-Junioren des TuS Traunreut erreichen die Endrunde",
-   "teaser": "Die Nachwuchsfußballer des SBC Traunstein haben ihren Heimvorteil genutzt: Bei den Wieninger-Libella-Hallenturnieren der E- und F-Junioren in der Landkreishalle haben sich die beiden ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-09T07:12:33+00:00"
-  },
-  "1030603": {
-   "sid": 1030603,
-   "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-fussballbayernligist-verpflichtet-jungen-stuermer-benedict-fink-verstaerkt-den-sv-kirchanschoering-_arid,1030603.html",
-   "title": "Fußball-Bayernligist verpflichtet jungen Stürmer: Benedict Fink verstärkt den SV Kirchanschöring",
-   "teaser": "Das Personalkarussell beim Fußball-Bayernligisten SV Kirchanschöring dreht sich weiter auf Hochtouren. Wie Sportchef Michael Kostner mitteilte, treiben die Gelb-Schwarzen den ...",
-   "category": "Regionalsport TS",
-   "plus": false,
-   "topic": "Sport/Sport aus der Region",
-   "first_seen": "2026-12-08T10:57:31+00:00"
   },
   "1030597": {
    "sid": 1030597,
