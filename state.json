@@ -1,5 +1,55 @@
 {
  "items": {
+  "1033978": {
+   "sid": 1033978,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-usbehoerde-weitet-untersuchung-von-teslas-tuerschloessern-aus-_arid,1033978.html",
+   "title": "US-Behörde weitet Untersuchung von Teslas Türschlössern aus",
+   "teaser": "Washington (dpa) - Tesla machte elektrische Türschlösser populär. Doch Kritiker sehen in ihnen ein Sicherheitsrisiko bei Unfällen. US-Aufseher bauen nun ihre Prüfung aus.",
+   "category": "Digitales",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-29T23:41:17+00:00"
+  },
+  "1033976": {
+   "sid": 1033976,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-lunarlink-musks-spacex-plant-satelliteninternet-fuer-mond-_arid,1033976.html",
+   "title": "Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
+   "teaser": "Starbase/Washington (dpa) - Mit Starlink baute SpaceX ein weltumspannendes Netz zur Internet-Versorgung aus dem All auf. Jetzt will die Firma von Tech-Milliardär Elon Musk auch den ...",
+   "category": "Digitales",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-29T23:41:17+00:00"
+  },
+  "1033974": {
+   "sid": 1033974,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-dartswm-cross-stoppt-greaves-van-gerwen-ausgeschieden-_arid,1033974.html",
+   "title": "Darts-WM: Cross stoppt Greaves - van Gerwen ausgeschieden",
+   "teaser": "London (dpa) - Beau Greaves schrieb bei der Darts-WM als erste Frau im Achtelfinale Geschichte. Dort ist aber Schluss. Luke Littler löst seine Aufgabe souverän, Michael van Gerwen ...",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-29T23:41:17+00:00"
+  },
+  "1033973": {
+   "sid": 1033973,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bericht-golden-state-warriors-holen-nbastar-anthony-davis-_arid,1033973.html",
+   "title": "Bericht: Golden State Warriors holen NBA-Star Anthony Davis",
+   "teaser": "Washington (dpa) - Spekulationen gibt es schon länger, nun scheint es klar: Anthony Davis verlässt die Washington Wizards. Der Deal ist für sein neues Team aber teuer.",
+   "category": "Sport",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-29T23:41:17+00:00"
+  },
+  "1033972": {
+   "sid": 1033972,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-google-hacker-erbeuten-softwarecode-von-zwei-kimodellen-_arid,1033972.html",
+   "title": "Google: Hacker erbeuten Softwarecode von zwei KI-Modellen",
+   "teaser": "Mountain View (dpa) - Angriff über Weihnachten: Unbekannte Hacker konnten Softwarecode von zwei KI-Modellen von Google kopieren. Es ist nicht der erste Versuch, Technologie hinter ...",
+   "category": "Digitales",
+   "plus": false,
+   "topic": "Nachrichten/Digital",
+   "first_seen": "2026-12-29T23:41:17+00:00"
+  },
   "1033971": {
    "sid": 1033971,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-listerien-in-heringsfilets-matjes-von-seko-zurueckgerufen-_arid,1033971.html",
@@ -67,7 +117,7 @@
    "teaser": "Düsseldorf (dpa) - Beim Schminken, beim Kinderwagenschieben oder beim Winken: Influencerin Sato hat plötzlich eine Vorliebe für ihre linke Hand. Den Grund verrät die Freundin von ...",
    "category": "1. Fußball Bundesliga",
    "plus": false,
-   "topic": "Sport/Fußball",
+   "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-29T18:04:10+00:00"
   },
   "1033950": {
@@ -77,7 +127,7 @@
    "teaser": "Nijmegen (dpa) - In Deutschland verpasste Christian Titz zuletzt mit Hannover 96 den Aufstieg in die Bundesliga. Nun betreut der Trainer einen Erstligisten in den Niederlanden.",
    "category": "Fußball",
    "plus": false,
-   "topic": "Sport/Fußball",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-29T18:04:10+00:00"
   },
   "1033938": {
@@ -245,9 +295,9 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-commerzbankaufsichtsrat-warnt-vor-unicredituebermacht-_arid,1033902.html",
    "title": "Commerzbank-Aufsichtsrat warnt vor Unicredit-Übermacht",
    "teaser": "",
-   "category": "Wirtschaft",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
+   "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-29T10:03:11+00:00"
   },
   "1033900": {
@@ -753,9 +803,9 @@
   "1033801": {
    "sid": 1033801,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-spenden-fuer-die-zukunft-des-kehlsteinhauses-zweckverband-bergerlebnis-setzt-auf-die-solidaritaet-der-_arid,1033801.html",
-   "title": "Spenden für die Zukunft des Kehlsteinhauses: Zweckverband Bergerlebnis setzt auf die Solidarität der Bürger",
-   "teaser": "",
-   "category": "",
+   "title": "Spenden für die Zukunft des Kehlsteinhauses: Zweckverband Bergerlebnis setzt auf die Solidarität der Bürger",
+   "teaser": "Berchtesgaden – Beim Wiederaufbau des Kehlsteinhauses setzt der Zweckverband Bergerlebnis Berchtesgaden auch auf die Solidarität der Bürgerinnen und Bürger. Ab sofort besteht die ...",
+   "category": "Berchtesgaden",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-29T10:03:11+00:00"
@@ -793,7 +843,7 @@
   "1033797": {
    "sid": 1033797,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-eine-bagatelle-entwickelte-sich-zum-monster-fahren-ohne-fahrerlaubnis-bringt-kroaten-sechs-monate-ge-_arid,1033797.html",
-   "title": "Eine Bagatelle entwickelte sich zum Monster: Fahren ohne Fahrerlaubnis bringt Kroaten sechs Monate Gefängnis ein",
+   "title": "Eine Bagatelle entwickelte sich zum Monster: Fahren ohne Fahrerlaubnis bringt Kroaten sechs Monate Gefängnis ein",
    "teaser": "",
    "category": "",
    "plus": true,
@@ -803,9 +853,9 @@
   "1033796": {
    "sid": 1033796,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-ausblick-auf-gruendungsjubilaeum-engedeyer-weihnachtsschuetzen-sprechen-sich-fuer-bewahrung-unverfaelscht-_arid,1033796.html",
-   "title": "Ausblick auf Gründungsjubiläum: Engedeyer Weihnachtsschützen sprechen sich für Bewahrung unverfälschter Tradition aus",
+   "title": "Ausblick auf Gründungsjubiläum: Engedeyer Weihnachtsschützen sprechen sich für Bewahrung unverfälschter Tradition aus",
    "teaser": "",
-   "category": "",
+   "category": "Bischofswiesen",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-28T19:05:12+00:00"
@@ -864,7 +914,7 @@
    "sid": 1033781,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kryptowerte-unter-druck-hackerangriff-auf-coinbase-_arid,1033781.html",
    "title": "Kryptowerte unter Druck - Hackerangriff auf Coinbase",
-   "teaser": "New York (dpa) - Ein Fehler machte es Hackern möglich, Geld von Coinbase zu stehlen. Die Kryptobörse spricht von einer »geringen Summe« – doch die Aktienkurse reagieren ...",
+   "teaser": "",
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
@@ -1004,8 +1054,8 @@
    "sid": 1033747,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-boeller-raketen-und-co-was-an-silvester-erlaubt-ist-_arid,1033747.html",
    "title": "Böller, Raketen und Co.: Was an Silvester erlaubt ist",
-   "teaser": "",
-   "category": "",
+   "teaser": "Raketen, Böller und Feuerwerksbatterien gehören für viele Menschen zu einem gelungenen Jahreswechsel. Ab Dienstag ist Silvesterfeuerwerk wieder im Handel erhältlich. Doch sowohl beim ...",
+   "category": "Regional",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-29T10:03:11+00:00"
@@ -1109,6 +1159,16 @@
    "plus": false,
    "topic": "Sport/Fußball",
    "first_seen": "2026-12-28T19:05:12+00:00"
+  },
+  "1033734": {
+   "sid": 1033734,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-mick-schumachers-ziele-indy500-und-den-titel-gewinnen-_arid,1033734.html",
+   "title": "Mick Schumachers Ziele: Indy500 und den Titel gewinnen",
+   "teaser": "Berlin (dpa) - Die Formel 1? Weit weg in Mick Schumachers neuer Rennsport-Welt. Er fühlt sich superwohl in der IndyCar-Serie, jede Beschreibung wird zum Plädoyer. Was ihn antreibt, hat ...",
+   "category": "Formel 1",
+   "plus": false,
+   "topic": "Sport",
+   "first_seen": "2026-12-29T23:41:17+00:00"
   },
   "1033733": {
    "sid": 1033733,
@@ -1493,9 +1553,9 @@
   "1033643": {
    "sid": 1033643,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-wichtiges-signal-fuer-die-zukunft-der-kreisklinik-landrat-koller-besucht-zentrale-notaufnahme-in-bad-_arid,1033643.html",
-   "title": "Wichtiges Signal für die Zukunft der Kreisklinik: Landrat Koller besucht Zentrale Notaufnahme in Bad Reichenhall",
-   "teaser": "",
-   "category": "",
+   "title": "Wichtiges Signal für die Zukunft der Kreisklinik: Landrat Koller besucht Zentrale Notaufnahme in Bad Reichenhall",
+   "teaser": "Bad Reichenhall – Landrat Michael Koller hat die Zentrale Notaufnahme (ZNA) der Kreisklinik Bad Reichenhall besucht. KSOB-Vorstand Philipp Hämmerle führte den Landrat gemeinsam mit ...",
+   "category": "Bad Reichenhall",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-28T19:05:12+00:00"
@@ -1535,7 +1595,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-berchtesgadener-feiern-das-christfest-traditionsreich-von-den-gerer-buttnmandln-ueber-das-rachen-bis-_arid,1033637.html",
    "title": "Berchtesgadener feiern das Christfest traditionsreich: Von den Gerer Buttnmandln über das »Rachen« bis zur Bumbermette",
    "teaser": "",
-   "category": "",
+   "category": "Berchtesgadener Land",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-28T08:10:44+00:00"
@@ -1990,36 +2050,6 @@
    "topic": "Nachrichten/Boulevard",
    "first_seen": "2026-12-25T21:38:36+00:00"
   },
-  "1033493": {
-   "sid": 1033493,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-siegemund-erwartet-nachwuchs-das-schoenste-geschenk-_arid,1033493.html",
-   "title": "Siegemund erwartet Nachwuchs: »Das schönste Geschenk«",
-   "teaser": "Berlin (dpa) - Nach dem Erstrunden-Aus in Wimbledon wollte Laura Siegemund offenlassen, wie es für sie sportlich weitergeht. Jetzt gibt es überraschende Neuigkeiten.",
-   "category": "Tennis",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-27T16:39:30+00:00"
-  },
-  "1033492": {
-   "sid": 1033492,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-suedafrikanischer-sprinter-stirbt-mit-28-an-heiligabend-_arid,1033492.html",
-   "title": "Südafrikanischer Sprinter stirbt mit 28 an Heiligabend",
-   "teaser": "Berlin (dpa) - Er war Afrikameister, stellte Rekorde auf und trat zuletzt bei den umstrittenen »Enhanced Games« an. Clarence Munyai starb mit 28 Jahren – die Todesursache ...",
-   "category": "Sport",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-25T16:37:18+00:00"
-  },
-  "1033486": {
-   "sid": 1033486,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sorgen-und-geld-zverev-beendet-tennisjahr-mit-showevent-_arid,1033486.html",
-   "title": "Sorgen und Geld: Zverev beendet Tennis-Jahr mit Showevent",
-   "teaser": "Riad (dpa) - Das erfolgreichste Jahr in der Karriere von Alexander Zverev endet mit einem großen Zahltag. Beim Six Kings Slam tritt er mit anderen Topstars an - doch wie sicher ist das ...",
-   "category": "Tennis",
-   "plus": false,
-   "topic": "Sport",
-   "first_seen": "2026-12-27T16:39:30+00:00"
-  },
   "1033483": {
    "sid": 1033483,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-draussen-dunkel-drinnen-muede-schlafen-wir-im-winter-laenger-_arid,1033483.html",
@@ -2314,7 +2344,7 @@
    "sid": 1033369,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-openaichef-will-usbehoerde-zur-kiregulierung-_arid,1033369.html",
    "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
-   "teaser": "San Francisco (dpa) - Aus der KI-Branche gibt es regelmäßig Warnungen, die Technologie könne außer Kontrolle geraten. Der Vorreiter OpenAI hätte gern eine Behörde, die den Entwicklern ...",
+   "teaser": "",
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
@@ -2614,7 +2644,7 @@
    "sid": 1033286,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-hackerangriff-bei-daenischem-mutterkonzern-von-netto-_arid,1033286.html",
    "title": "Hackerangriff bei dänischem Mutterkonzern von Netto",
-   "teaser": "Aarhus (dpa) - Beim dänischen Netto-Mutterkonzern Salling Group gelangten Unbefugte an persönliche Daten von Mitarbeitern. Auch Personen in Deutschland sind betroffen.",
+   "teaser": "",
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
@@ -2684,7 +2714,7 @@
    "sid": 1033265,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-robotaxis-in-deutschland-ruecken-naeher-_arid,1033265.html",
    "title": "Robotaxis in Deutschland rücken näher",
-   "teaser": "",
+   "teaser": "Berlin/Hamburg (dpa) - In den USA und China gehören Robotaxis in vielen Städten zum Alltag. In Deutschland passierte lange nicht viel - doch jetzt gibt es Bewegung.",
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
@@ -3134,7 +3164,7 @@
    "sid": 1032997,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-uskongress-erschwert-chiplieferungen-nach-china-_arid,1032997.html",
    "title": "US-Kongress billigt Beschränkungen für Chipzugang von China",
-   "teaser": "",
+   "teaser": "Washington (dpa) - Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch. Aus China und Europa ...",
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
@@ -3144,7 +3174,7 @@
    "sid": 1032989,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-uskongress-beschliesst-gesetze-zu-chiplieferungen-nach-china-_arid,1032989.html",
    "title": "US-Kongress beschließt Gesetze zu Chiplieferungen nach China",
-   "teaser": "",
+   "teaser": "Washington (dpa) - Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch.",
    "category": "Digitales",
    "plus": false,
    "topic": "Nachrichten/Digital",
@@ -3305,16 +3335,6 @@
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wie-die-afd-den-kulturbetrieb-veraendern-koennte-_arid,1032822.html",
    "title": "Wie die AfD den Kulturbetrieb verändern könnte",
    "teaser": "Magdeburg/Dessau-Roßlau (dpa) - Kulturförderung nur mit Patriotismus-Erklärung? In Sachsen-Anhalt wird sichtbar, welche Vorstellungen die AfD von Kunst und Kultur hat.",
-   "category": "Boulevard",
-   "plus": false,
-   "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-21T07:56:00+00:00"
-  },
-  "1032820": {
-   "sid": 1032820,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-thomas-anders-karopyjamas-und-currysuppe-an-weihnachten-_arid,1032820.html",
-   "title": "Thomas Anders: Karo-Pyjamas und Currysuppe an Weihnachten",
-   "teaser": "Koblenz (dpa) - Karo-Pyjamas, ein Frühstück bis in den Nachmittag und ein Gang in die Kapelle: Thomas Anders pflegt zu Weihnachten feste Rituale. Was darf bei seinem Festessen nicht ...",
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
@@ -3979,26 +3999,6 @@
    "plus": false,
    "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-24T01:57:21+00:00"
-  },
-  "1032194": {
-   "sid": 1032194,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-teslas-cybercabrobotaxi-verirrt-sich-in-fussgaengerpromenade-_arid,1032194.html",
-   "title": "Teslas Cybercab-Robotaxi verirrt sich in Fußgänger-Promenade",
-   "teaser": "Miami Beach (dpa) - Mit dem fahrerlosen Cybercab will Tesla-Chef Elon Musk den Robotaxi-Markt aufrollen. Kurz nach dem Debüt der Fahrzeuge in Miami gibt es einen Zwischenfall: Den ...",
-   "category": "Digitales",
-   "plus": false,
-   "topic": "Nachrichten/Digital",
-   "first_seen": "2026-12-17T08:29:15+00:00"
-  },
-  "1032193": {
-   "sid": 1032193,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-studie-frauen-und-maennerfussball-aehnlicher-als-gedacht-_arid,1032193.html",
-   "title": "Studie: Frauen- und Männerfußball ähnlicher als gedacht",
-   "teaser": "",
-   "category": "Wissenschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-17T08:29:15+00:00"
   }
  }
 }

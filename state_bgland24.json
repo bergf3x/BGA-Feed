@@ -1,5 +1,40 @@
 {
  "items": {
+  "35303830": {
+   "sid": 35303830,
+   "url": "https://www.bgland24.de/wintersport/skispringen/vierschanzentournee-2026-27-der-zwischenstand-der-gesamtwertung-zr-94656828.html",
+   "title": "Vierschanzentournee 2026/27: Der Zwischenstand in der Gesamtwertung der Damen und Herren",
+   "teaser": "",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-29T23:41:17+00:00"
+  },
+  "2833975500": {
+   "sid": 2833975500,
+   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/rosenheim-cyberangriff-auf-dienstleister-der-hochschule-94658531.html",
+   "title": "Cyberangriff auf Dienstleister: TH Rosenheim isoliert Teile der IT",
+   "teaser": "Ein Angriff auf einen externen IT-Dienstleister hat an der Technischen Hochschule Rosenheim Notfallprozesse ausgelöst. Die Hochschule band Polizei und Staatsanwaltschaft in die Aufklärung ein – möglicherweise wurden Daten eingesehen.",
+   "category": "",
+   "topic": "Bayern/Rosenheim",
+   "plus": false,
+   "date": "2026-12-29T18:59:12+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-29T18:59:12+00:00"
+  },
+  "623920763": {
+   "sid": 623920763,
+   "url": "https://www.bgland24.de/politik/merz-kanzlerschaft-fast-jeder-zweite-erwartet-aus-bis-ende-2027-zr-94658520.html",
+   "title": "Wackelt der Kanzler? 48 Prozent rechnen mit Merz-Aus – nur bei der Union glaubt eine Mehrheit an ihn",
+   "teaser": "Fast jeder Zweite glaubt, dass Merz Ende 2027 nicht mehr Kanzler ist. Nur Unions-Wähler halten mehrheitlich zu ihm – die CSU warnt vor Debatten.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2026-12-29T18:28:52+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-29T18:28:52+00:00"
+  },
   "230400587": {
    "sid": 230400587,
    "url": "https://www.bgland24.de/bgland/region-traunstein/traunstein-ort29586/fotos-unfall-auf-b304-bei-traunstein-am-dienstag-29-dezember-94658461.html",
@@ -14,7 +49,7 @@
   "3360766895": {
    "sid": 3360766895,
    "url": "https://www.bgland24.de/wintersport/skispringen/vierschanzentournee-deutsche-springer-schwach-norweger-gewinnt-zr-94657051.html",
-   "title": "Vierschanzentournee: DSV-Adler enttäuschen in Oberstdorf - Norweger mit deutlichem Sieg",
+   "title": "Vierschanzentournee: DSV-Adler chancenlos trotz Heimvorteil – Norweger fliegt davon",
    "teaser": "",
    "category": "",
    "topic": "Sport/Wintersport",
@@ -867,7 +902,7 @@
    "sid": 555157904,
    "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/weihnachtsmusik-warum-gemeinsames-musizieren-verbindet-94649649.html",
    "title": "Musizieren an Heiligabend: Wie die Volksmusikpflege in Oberbayern alte Lieder lebendig hält",
-   "teaser": "Ob Klassiker oder alte Weisen: Weihnachtslieder verbinden Generationen und schaffen Nähe. Warum das gemeinsame Musizieren unterm Baum so guttut und keineswegs perfekt klingen muss, weiß Volksmusikexpertin Stephanie Wagenstaller.",
+   "teaser": "",
    "category": "",
    "topic": "Bayern/Rosenheim",
    "plus": false,
@@ -3746,17 +3781,6 @@
    "date": "",
    "first_seen": "2026-12-23T15:49:07+00:00"
   },
-  "2814010826": {
-   "sid": 2814010826,
-   "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/fotos-feuerwehreinsatz-in-tiefgarage-in-wasserburg-am-23-dezember-94651986.html",
-   "title": "Feuerwehreinsatz in Tiefgarage in Wasserburg am 23. Dezember",
-   "teaser": "",
-   "category": "",
-   "topic": "Bayern/Rosenheim",
-   "plus": false,
-   "date": "",
-   "first_seen": "2026-12-23T15:49:07+00:00"
-  },
   "1774098151": {
    "sid": 1774098151,
    "url": "https://www.bgland24.de/leben/einfach-tasty/steak-aus-dem-airfryer-zart-und-saftig-mit-frischem-kraeuter-dressing-zr-94652449.html",
@@ -4654,30 +4678,6 @@
    "date": "2026-12-21T16:00:00+00:00",
    "sec": "/",
    "first_seen": "2026-12-21T16:00:00+00:00"
-  },
-  "565143306": {
-   "sid": 565143306,
-   "url": "https://www.bgland24.de/wirtschaft/vw-tarifstreit-ig-metall-macht-weg-fuer-warnstreiks-frei-zr-94649320.html",
-   "title": "VW-Tarifstreit: IG Metall macht Weg für Warnstreiks frei",
-   "teaser": "",
-   "category": "",
-   "topic": "Nachrichten/Wirtschaft",
-   "plus": false,
-   "date": "2026-12-21T14:15:22+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-21T14:15:22+00:00"
-  },
-  "3527059439": {
-   "sid": 3527059439,
-   "url": "https://www.bgland24.de/bgland/polizeimeldungen/freilassing-person-bei-frontalzusammenstoss-bei-freilassing-schwerst-verletzt-94649283.html",
-   "title": "Frontalzusammenstoß bei Saaldorf-Surheim: Eine Person schwerst verletzt",
-   "teaser": "Saaldorf-Surheim – Bei einem Frontalzusammenstoß zweier Autos auf der Staatsstraße 2104 bei Saaldorf-Surheim wurden zwei Personen schwer verletzt. Ein Rettungshubschrauber ist im Einsatz. Die Staatsstraße ist vollständig gesperrt.",
-   "category": "",
-   "topic": "Region/Polizeimeldungen",
-   "plus": false,
-   "date": "2026-12-21T13:57:22+00:00",
-   "sec": "/bgland/",
-   "first_seen": "2026-12-21T13:57:22+00:00"
   }
  }
 }
