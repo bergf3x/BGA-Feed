@@ -1,5 +1,39 @@
 {
  "items": {
+  "2765891623": {
+   "sid": 2765891623,
+   "url": "https://www.bgland24.de/bgland/region-traunstein/nussdorf-im-chiemgau-ort478541/fotos-feuerwehreinsatz-in-nussdorf-im-chiemgau-am-28-dezember-2026-94657085.html",
+   "title": "Feuerwehreinsatz in Nußdorf im Chiemgau am 28. Dezember 2026",
+   "teaser": "",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-29T02:26:01+00:00"
+  },
+  "1210256148": {
+   "sid": 1210256148,
+   "url": "https://www.bgland24.de/welt/wissen/us-arzneimittelbehoerde-genehmigt-ersten-bluttest-zur-frueherkennung-dutzender-krebsarten-zr-94657100.html",
+   "title": "US-Arzneimittelbehörde genehmigt ersten Bluttest zur Früherkennung Dutzender Krebsarten",
+   "teaser": "",
+   "category": "",
+   "topic": "Nachrichten/Welt",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-29T02:26:01+00:00"
+  },
+  "331654267": {
+   "sid": 331654267,
+   "url": "https://www.bgland24.de/bgland/region-traunstein/nussdorf-im-chiemgau-ort478541/funkenflug-an-trafostation-in-nussdorf-loest-feuerwehreinsatz-aus-94657087.html",
+   "title": "Funkenflug an Trafostation in Nußdorf löst Feuerwehreinsatz aus",
+   "teaser": "Nußdorf im Chiemgau – Funken aus einer Oberleitung haben am Montagabend (28. Dezember) einen Feuerwehreinsatz ausgelöst. Einige Anwohner waren vorübergehend ohne Strom.",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": false,
+   "date": "2026-12-28T19:49:25+00:00",
+   "sec": "/bgland/region-traunstein/",
+   "first_seen": "2026-12-28T19:49:25+00:00"
+  },
   "1341932474": {
    "sid": 1341932474,
    "url": "https://www.bgland24.de/sport/eishockey/starbulls-rosenheim/starbulls-rosenheim-der-del2-kader-der-saison-2026-2027-94493668.html",
@@ -425,8 +459,8 @@
   "2354750354": {
    "sid": 2354750354,
    "url": "https://www.bgland24.de/sport/eishockey/starbulls-rosenheim/ticker/del2-heute-im-liveticker-kassel-huskies-gegen-starbulls-rosenheim-94655848.html",
-   "title": "DEL2 jetzt im Liveticker: Starbulls kassieren frühen Doppelschlag – Kassel eiskalt",
-   "teaser": "In der DEL2 steht am Montag (28. Dezember) der 30. Spieltag an. Die Starbulls Rosenheim gastieren ab 19.30 Uhr bei den Kassel Huskies. Die Partie gibt es heute hier im Liveticker unserer Kollegen von hna.de.",
+   "title": "DEL2: Starbulls kassieren in Kassel die nächste Niederlage",
+   "teaser": "In der DEL2 stand am Montag (28. Dezember) der 30. Spieltag an. Die Starbulls Rosenheim mussten sich den Kassel Huskies geschlagen geben. Der Liveticker unserer Kollegen von hna.de zum Nachlesen:",
    "category": "",
    "topic": "Sport",
    "plus": false,
@@ -472,7 +506,7 @@
   "3908506486": {
    "sid": 3908506486,
    "url": "https://www.bgland24.de/politik/us-einsatz-gegen-kuba-trump-meldet-militaerschlag-zr-94655713.html",
-   "title": "US-Militärschlag gegen Kuba: Trump spricht von „vollem Erfolg – Demokrat fordert Impeachment-Verfahren",
+   "title": "US-Militärschlag gegen Kuba: Trump spricht von „vollem Erfolg“ – Moskau und Peking fordern UN-Sondersitzung",
    "teaser": "Trump meldet einen US-Militärschlag auf Kuba. Bei Gegenmaßnahmen droht er mit einem heftigeren Angriff. Die USA seien darauf vorbereitet.",
    "category": "",
    "topic": "Nachrichten/Politik",
@@ -508,8 +542,8 @@
   "3083491757": {
    "sid": 3083491757,
    "url": "https://www.bgland24.de/welt/news/leverkusen-haus-nach-explosionsgeraeuschen-eingestuerzt-zr-94655644.html",
-   "title": "Hauseinsturz in Leverkusen: Weitere Leiche geborgen – Polizei überwacht Verdächtigen",
-   "teaser": "In Leverkusen-Alkenrath ist in der Nacht ein vierstöckiges Mehrfamilienhaus eingestürzt. Zuvor waren Explosionsgeräusche gemeldet worden. Elf Menschen werden vermisst.",
+   "title": "Hauseinsturz in Leverkusen: Weitere Leiche geborgen – Polizei weist Bericht zu Verdächtigem zurück",
+   "teaser": "In Leverkusen-Alkenrath ist ein vierstöckiges Mehrfamilienhaus eingestürzt. Zuvor waren Explosionsgeräusche gemeldet worden. Es gibt Tote und Vermisste.",
    "category": "",
    "topic": "Nachrichten/Welt",
    "plus": false,
@@ -652,7 +686,7 @@
    "sid": 2074495361,
    "url": "https://www.bgland24.de/wintersport/ski-alpin-odermatt-gewinnt-abfahrt-in-bormio-jocher-stark-zr-94655521.html",
    "title": "Ski alpin: Odermatt triumphiert in Bormio – Jocher gelingt Achtungserfolg",
-   "teaser": "Der Weltcup 2026/27 im Ski alpin wurde am Montag fortgesetzt. In Bormio stand die Abfahrt der Herren auf dem Programm. Simon Jocher setzte ein Ausrufezeichen.",
+   "teaser": "",
    "category": "",
    "topic": "Sport/Wintersport",
    "plus": false,
@@ -2813,18 +2847,6 @@
    "sec": "/",
    "first_seen": "2026-12-24T06:22:00+00:00"
   },
-  "148133671": {
-   "sid": 148133671,
-   "url": "https://www.bgland24.de/welt/news/kreuzfahrt-ohne-kinder-carnival-baut-decks-nur-fuer-erwachsene-94653544.html",
-   "title": "Kreuzfahrt-Trend ohne Kinder: Reederei plant auf Megaliner vier Decks nur für Erwachsene",
-   "teaser": "Auf dem neuen Megaschiff Carnival Destiny plant die Reederei vier Decks nur für Erwachsene. Gleichzeitig wird das Angebot für Familien fast verdoppelt.",
-   "category": "",
-   "topic": "Nachrichten/Welt",
-   "plus": false,
-   "date": "2026-12-24T06:20:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-24T06:20:00+00:00"
-  },
   "243561768": {
    "sid": 243561768,
    "url": "https://www.bgland24.de/bayern/landkreis-rosenheim/feuer-rosenheim-oberwoehr-nachbarn-schildern-schreckensnacht-94653033.html",
@@ -4663,31 +4685,6 @@
    "date": "2026-12-20T11:39:00+00:00",
    "sec": "/",
    "first_seen": "2026-12-20T11:39:00+00:00"
-  },
-  "3559670215": {
-   "sid": 3559670215,
-   "url": "https://www.bgland24.de/bgland/region-berchtesgaden/bischofswiesen-ort28409/stanggass-schliessung-des-caritas-altenheims-st-felicitas-94643991.html",
-   "title": "Bitteres Heim-Aus in Bischofswiesen: 44 Pflegeplätze weg – Letzte Bewohnerin muss bald raus",
-   "teaser": "Fast alle Bewohner haben das Caritas-Altenheim St. Felicitas in der Bischofswieser Stanggaß bereits verlassen. Bis Jahresende soll auch die letzte Bewohnerin ausziehen – für Mitarbeiter und Familien im Talkessel endet damit eine lange Ära.",
-   "category": "",
-   "topic": "Region/Berchtesgaden",
-   "plus": true,
-   "date": "2026-12-20T11:38:00+00:00",
-   "sec": "/bgland/region-berchtesgaden/",
-   "pc": 2,
-   "first_seen": "2026-12-20T11:38:00+00:00"
-  },
-  "2467171923": {
-   "sid": 2467171923,
-   "url": "https://www.bgland24.de/tv-kino/weihnachtsklassiker-2026-im-tv-alle-sendetermine-im-ueberblick-94647121.html",
-   "title": "Weihnachtsklassiker 2026 im TV – Sendetermine für „Sissi“, „Der kleine Lord“ und mehr",
-   "teaser": "Der erste Schnee ist bereits gefallen und Weihnachten rückt immer näher. Passend dazu geben wir Euch eine Übersicht, wann welche Film-Klassiker im TV zu sehen sind.",
-   "category": "",
-   "topic": "TV & Kino",
-   "plus": false,
-   "date": "2026-12-20T11:34:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-20T11:34:00+00:00"
   }
  }
 }

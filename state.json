@@ -1,9 +1,49 @@
 {
  "items": {
+  "1033837": {
+   "sid": 1033837,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-chinas-chipriese-cxmt-erzielt-teilerfolg-in-den-usa-_arid,1033837.html",
+   "title": "Chinas Chipriese CXMT erzielt Teilerfolg in den USA",
+   "teaser": "Washington/Peking (dpa) - Washington will China den Zugang zu modernster Chiptechnik erschweren. Doch ausgerechnet einer der wichtigsten chinesischen Halbleiterhersteller kann nun ...",
+   "category": "Wirtschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wirtschaft",
+   "first_seen": "2026-12-29T02:26:01+00:00"
+  },
+  "1033836": {
+   "sid": 1033836,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-leverkusen-suche-nach-vermissten-und-einsturzursache-_arid,1033836.html",
+   "title": "Leverkusen: Suche nach Vermissten und Einsturzursache",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-29T02:26:01+00:00"
+  },
+  "1033835": {
+   "sid": 1033835,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-raketensystem-fuer-artemismission-zum-startplatz-gerollt-_arid,1033835.html",
+   "title": "Raketensystem für »Artemis«-Mission zum Startplatz gerollt",
+   "teaser": "Cape Canaveral (dpa) - Nach der erfolgreichen »Artemis 2«-Mission sollen im kommenden Jahr vier Astronauten mit der »Artemis 3«-Mission zu Tests in eine ...",
+   "category": "Wissenschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-29T02:26:01+00:00"
+  },
+  "1033834": {
+   "sid": 1033834,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-spdfraktionsmanager-will-geheime-kanzlerwahl-abschaffen-_arid,1033834.html",
+   "title": "SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2026-12-29T02:26:01+00:00"
+  },
   "1033829": {
    "sid": 1033829,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-leverkusener-hauseinsturz-noch-kein-hinweis-auf-ursache-_arid,1033829.html",
-   "title": "Leverkusener Hauseinsturz: Noch kein Hinweis auf Ursache",
+   "title": "Ermittlungen nach Hauseinsturz: Hinweise auf Bewohner",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -134,10 +174,10 @@
    "sid": 1033772,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-suche-in-truemmern-wir-geben-die-hoffnung-nicht-auf-_arid,1033772.html",
    "title": "Suche in Trümmern: »Wir geben die Hoffnung nicht auf«",
-   "teaser": "",
-   "category": "",
+   "teaser": "Leverkusen (dpa) - Mitten in der Nacht bricht ein Mehrfamilienhaus zusammen. Mehrere Menschen werden vermisst. Einsatzkräfte suchen fieberhaft nach Überlebenden. Die Ungewissheit zerrt ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-28T19:05:12+00:00"
   },
   "1033770": {
@@ -147,17 +187,17 @@
    "teaser": "",
    "category": "",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-28T19:05:12+00:00"
   },
   "1033769": {
    "sid": 1033769,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kosten-fuer-arbeitslosigkeit-2025-stark-gestiegen-_arid,1033769.html",
    "title": "Kosten für Arbeitslosigkeit 2025 stark gestiegen",
-   "teaser": "Nürnberg (dpa) - Seit Jahren ist die Arbeitslosigkeit in Deutschland infolge der schwachen Konjunktur erhöht. Das ist nicht nur schlimm für die Betroffenen. Es kostet die Allgemeinheit ...",
-   "category": "Wirtschaft",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wirtschaft",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-28T19:05:12+00:00"
   },
   "1033767": {
@@ -424,7 +464,7 @@
    "sid": 1033711,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-singapur-klagt-frueheren-nvidiakunden-megaspeed-an-_arid,1033711.html",
    "title": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
-   "teaser": "Singapur (dpa) - Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.",
+   "teaser": "",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -443,8 +483,8 @@
   "1033704": {
    "sid": 1033704,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kubas-aussenminister-kuba-ist-freund-des-usvolks-_arid,1033704.html",
-   "title": "Kubas Außenminister: Kuba ist Freund des US-Volks",
-   "teaser": "Havanna (dpa) - US-Präsident Trump warnt vor dem Raketen- und Drohnenarsenal Kubas. Der Außenminister des Inselstaats bestreitet die Vorwürfe - und weist auf fatale Folgen im Falle ...",
+   "title": "UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
+   "teaser": "New York (dpa) - Nach dem US-Militärschlag gegen Kuba beantragen China und Russland eine Sondersitzung des UN-Sicherheitsrates. Die ist nun auch terminiert.",
    "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
@@ -594,7 +634,7 @@
    "sid": 1033682,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bahn-schwoert-auf-harte-zeiten-ein-zwei-jahre-geduldsprobe-_arid,1033682.html",
    "title": "Bahn schwört auf harte Zeiten ein: Zwei Jahre Geduldsprobe",
-   "teaser": "",
+   "teaser": "Berlin (dpa) - Von den »Reparaturjahren des deutschen Schienennetzes« spricht Bahn-Manager Philipp Nagl. Denn die Bahn baut so viel wie nie. Das bedeutet 24 weitere Monate ...",
    "category": "Wirtschaft",
    "plus": false,
    "topic": "Nachrichten/Wirtschaft",
@@ -1220,32 +1260,12 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-27T02:36:03+00:00"
   },
-  "1033570": {
-   "sid": 1033570,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-ausschreitungen-bei-protesten-gegen-regierung-in-israel-_arid,1033570.html",
-   "title": "Ausschreitungen bei Protesten gegen Regierung in Israel",
-   "teaser": "Tel Aviv/Berlin (dpa) - Den dritten Samstag in Folge demonstrieren Regierungsgegner in Tel Aviv gegen die neue israelische Führung. Ein massives Polizeiaufgebot kann Ausschreitungen ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-27T02:36:03+00:00"
-  },
-  "1033569": {
-   "sid": 1033569,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-usluftwaffe-verlegt-tankflugzeuge-nach-florida-_arid,1033569.html",
-   "title": "Kuba schließt Kapitulation vor den USA aus",
-   "teaser": "Santa Clara (dpa) - Havanna spricht von der Gefahr eines US-Angriffs. Ein US-Kriegsschiff vor der Küste und Tankflugzeuge in Florida haben in den vergangenen Tagen die Spekulationen ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-27T02:36:03+00:00"
-  },
   "1033562": {
    "sid": 1033562,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bad-reichenhall_artikel,-brand-auf-dem-lacknerhof-grossaufgebot-der-feuerwehr-im-einsatz-_arid,1033562.html",
    "title": "Brand auf dem Lacknerhof – Schaden im sechsstelligen Bereich",
-   "teaser": "",
-   "category": "",
+   "teaser": "Bad Reichenhall – Mehr als 100 Feuerwehrkräfte waren am Stephanitag bei einem Brand auf dem Lacknerhof im Bad Reichenhaller Ortsteil Nonn im Einsatz. Der Dachstuhl des Stadels neben ...",
+   "category": "Bad Reichenhall",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-26T19:44:13+00:00"
@@ -1360,16 +1380,6 @@
    "topic": "Sport",
    "first_seen": "2026-12-26T08:41:23+00:00"
   },
-  "1033531": {
-   "sid": 1033531,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-215-tage-im-all-raumfahrer-stellt-chinesischen-rekord-auf-_arid,1033531.html",
-   "title": "215 Tage im All – Raumfahrer stellt chinesischen Rekord auf",
-   "teaser": "Peking (dpa) - Seit sieben Monaten ist Zhu Yangzhu im All - und hat noch rund fünf weitere vor sich. China will herausfinden, wie der menschliche Körper ein ganzes Jahr im Weltraum ...",
-   "category": "Wissenschaft",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-26T08:41:23+00:00"
-  },
   "1033527": {
    "sid": 1033527,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-rueckkehr-nach-la-lebron-james-gewinnt-gegen-sohn-bronny-_arid,1033527.html",
@@ -1379,6 +1389,16 @@
    "plus": false,
    "topic": "Sport",
    "first_seen": "2026-12-26T08:41:23+00:00"
+  },
+  "1033522": {
+   "sid": 1033522,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-wie-eine-naturkatastrophe-ungeborene-kinder-praegen-kann-_arid,1033522.html",
+   "title": "Wie eine Naturkatastrophe ungeborene Kinder prägen kann",
+   "teaser": "New York (dpa) - Kinder, deren Mütter während der Schwangerschaft den Wirbelsturm Sandy in New York erlebten, waren später häufiger ängstlich. Bei der Analyse von Stresshormonen wurde ...",
+   "category": "Wissenschaft",
+   "plus": false,
+   "topic": "Nachrichten/Wissenschaft",
+   "first_seen": "2026-12-29T02:26:01+00:00"
   },
   "1033521": {
    "sid": 1033521,
@@ -1504,7 +1524,7 @@
    "sid": 1033483,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-draussen-dunkel-drinnen-muede-schlafen-wir-im-winter-laenger-_arid,1033483.html",
    "title": "Draußen dunkel, drinnen müde: Schlafen wir im Winter länger?",
-   "teaser": "Landau (dpa) - Wer zurzeit morgens schwer aus dem Bett kommt, hat womöglich die Biologie auf seiner Seite. Schlafexperte Weeß erklärt den Einfluss des Lichts.",
+   "teaser": "",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -1704,7 +1724,7 @@
    "sid": 1033438,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-issastronauten-absolvieren-ausseneinsatz-an-weihnachten-_arid,1033438.html",
    "title": "ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
-   "teaser": "",
+   "teaser": "Washington (dpa) - 6 Stunden und 20 Minuten verbringen zwei ISS-Astronauten an Heiligabend bei einem Außeneinsatz. Die Probleme mit dem Kühlkreislauf konnten sie aber noch nicht ganz ...",
    "category": "Wissenschaft",
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
@@ -2073,9 +2093,9 @@
   "1033317": {
    "sid": 1033317,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-neuer-standort-am-franziskanerplatz-jonathan-soziale-arbeit-eroeffnet-buero-in-berchtesgaden-_arid,1033317.html",
-   "title": "Neuer Standort am Franziskanerplatz: Jonathan Soziale Arbeit eröffnet Büro in Berchtesgaden",
+   "title": "Neuer Standort am Franziskanerplatz: Jonathan Soziale Arbeit eröffnet Büro in Berchtesgaden",
    "teaser": "",
-   "category": "Berchtesgaden",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-27T16:39:30+00:00"
@@ -2857,7 +2877,7 @@
    "teaser": "",
    "category": "",
    "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2026-12-28T19:05:12+00:00"
   },
   "1033006": {
@@ -3979,26 +3999,6 @@
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-23T07:53:12+00:00"
-  },
-  "1032129": {
-   "sid": 1032129,
-   "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-lena-brandner-im-rathaus-thrillerautorin-ueberreicht-buergermeister-buecher-_arid,1032129.html",
-   "title": "Lena Brandner im Rathaus: Thriller-Autor überreicht Bürgermeister Bücher",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
-   "first_seen": "2026-12-17T15:24:15+00:00"
-  },
-  "1032116": {
-   "sid": 1032116,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-usbundesstaaten-klagen-gegen-grosse-kilabore-_arid,1032116.html",
-   "title": "US-Bundesstaaten klagen gegen große KI-Labore",
-   "teaser": "Providence (dpa) - Eigenständige Hacking-Attacken durch KI-Software sind ein Weckruf. Mehrere US-Bundesstaaten ergreifen jetzt die Initiative und klagen, um KI-Labore in die Schranken ...",
-   "category": "Digitales",
-   "plus": false,
-   "topic": "Nachrichten/Digital",
-   "first_seen": "2026-12-16T21:46:18+00:00"
   }
  }
 }
