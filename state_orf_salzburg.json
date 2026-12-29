@@ -1,10 +1,65 @@
 {
  "items": {
+  "715712514": {
+   "sid": 715712514,
+   "url": "https://salzburg.orf.at/stories/3385515/",
+   "title": "Grundwasser erholt sich regional wieder",
+   "teaser": "Die kräftigen Niederschläge über Weihnachten bringen Entlastung für die Wasserversorgung in Salzburg. In Schleedorf (Flachgau) etwa zeigt sich bei den Quellen erstmals wieder eine Erholung. Wie rasch der Regen unter der Erde ankommt, ist allerdings regional sehr unterschiedlich. Die Folgen der trock",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-29T17:00:00+00:00",
+   "first_seen": "2026-12-29T17:00:00+00:00"
+  },
+  "967338167": {
+   "sid": 967338167,
+   "url": "https://salzburg.orf.at/stories/3385459/",
+   "title": "Supermarkt nach Brand weiter geschlossen",
+   "teaser": "Nach dem Brand einer Müllinsel neben einem Einkaufszentrum in Seekirchen am Wallersee (Flachgau) bleibt der angrenzende Supermarkt vorerst geschlossen. Wegen der Verunreinigung durch den Rauch müssen die Lebensmittel entsorgt werden. Die Brandursache ist weiterhin unklar.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-29T15:30:00+00:00",
+   "first_seen": "2026-12-29T15:30:00+00:00"
+  },
+  "678152869": {
+   "sid": 678152869,
+   "url": "https://salzburg.orf.at/stories/3385488/",
+   "title": "Neues Stadtteilzentrum für die Elisabeth-Vorstadt",
+   "teaser": "Der Bewohnerservice in der Salzburger Elisabeth-Vorstadt bekommt einen neuen Standort. Bis Ende 2027 sollen die neuen Räume auf dem Gelände des Parkhotels Brunauer bezogen werden. Das Stadtteilzentrum wird laut Stadt fast doppelt so groß wie der bisherige Standort.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-29T13:30:00+00:00",
+   "first_seen": "2026-12-29T13:30:00+00:00"
+  },
+  "3190846584": {
+   "sid": 3190846584,
+   "url": "https://salzburg.orf.at/stories/3385456/",
+   "title": "Gehalt: Kommunisten spenden 170.000 Euro",
+   "teaser": "Die KPÖ in Stadt und Land Salzburg hat heuer insgesamt 170.000 Euro ihrer Politgehälter direkt an Salzburgerinnen und Salzburger in Not abgegeben. In persönlichen Gesprächen können armutsgefährdete Menschen direkt bei den Kommunisten um Unterstützung anfragen.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-29T11:17:16+00:00",
+   "first_seen": "2026-12-29T11:17:16+00:00"
+  },
+  "4038297736": {
+   "sid": 4038297736,
+   "url": "https://salzburg.orf.at/stories/3385441/",
+   "title": "Skibranche im Umbruch",
+   "teaser": "Der Klimawandel könnte künftig auch die heimische Skibranche nachhaltig verändern. Das erwartet zumindest der scheidende Atomic-Chef Wolfgang Mayrhofer. Der in den vergangenen Jahren anhaltende Tourenski-Boom könnte sich demnach einbremsen.",
+   "category": "Wirtschaft",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-29T10:02:42+00:00",
+   "first_seen": "2026-12-29T10:02:42+00:00"
+  },
   "3132950730": {
    "sid": 3132950730,
    "url": "https://salzburg.orf.at/stories/3385436/",
    "title": "Zeugen gesucht: Mann vor Polizei geflüchtet",
-   "teaser": "Ein Autofahrer mit Salzburger Kennzeichen ist vor einer Polizeikontrolle auf der A8 (Bayern) geflüchtet. Schlussendlich wurde nach ihm gefahndet. Der 29-Jährige soll auch andere Verkehrsteilnehmer in Gefahr gebracht haben, die Polizei sucht deshalb Zeugen.",
+   "teaser": "Ein Salzburger Autofahrer ist vor einer Polizeikontrolle auf der A8 (Bayern) geflüchtet. Schlussendlich wurde nach ihm gefahndet. Der 29-Jährige soll auch andere Verkehrsteilnehmer in Gefahr gebracht haben, die Polizei sucht deshalb Zeugen.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -26,7 +81,7 @@
    "sid": 3314303702,
    "url": "https://salzburg.orf.at/stories/3385403/",
    "title": "Müllinsel von Einkaufszentrum in Vollbrand",
-   "teaser": "Stundenlang sind in der Nacht Feuerwehrleute mit dem Brand einer Müllinsel eines Einkaufzentrums in Seekirchen am Wallersee (Flachgau) beschäftigt gewesen. Die Flammen beim Einkaufszentrum im Stadtkern von Seekirchen griffen auch auf die Fassade des Gebäudes über.",
+   "teaser": "Stundenlang sind in der Nacht Feuerwehrleute mit dem Brand einer Müllinsel eines Einkaufszentrums in Seekirchen am Wallersee (Flachgau) beschäftigt gewesen. Die Flammen beim Einkaufszentrum im Stadtkern von Seekirchen griffen auch auf die Fassade des Gebäudes über.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -37,7 +92,7 @@
    "sid": 1330846358,
    "url": "https://salzburg.orf.at/stories/3385382/",
    "title": "Regen lässt Flachgauer Seen über Ufer treten",
-   "teaser": "Erst monatelang zu wenig, jetzt stellenweise zu viel Wasser: Die kräftigen Regenfälle über Weihnachten haben die Pegel im Salzburger Seenland rasch steigen lassen. Wallersee, Mattsee und Obertrumer See traten über die Ufer. Zugleich glichen die Niederschläge das bisherige Jahresdefizit weitgehend au",
+   "teaser": "Erst monatelang zu wenig, jetzt stellenweise zu viel Wasser: Die kräftigen Regenfälle über Weihnachten haben die Pegel im Salzburger Seenland rasch steigen lassen. Wallersee, Mattsee und Obertrumer See traten über die Ufer. So sorgt das Regenwetter zum Jahresende zwar für eine Entlastung, die Trocke",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -58,7 +113,7 @@
   "1983463209": {
    "sid": 1983463209,
    "url": "https://salzburg.orf.at/stories/3385370/",
-   "title": "Crepaz bleibt kaufmännischer Direktor der Salzburger Festspiele",
+   "title": "Crepaz bleibt kaufmännischer Direktor der Festspiele",
    "teaser": "Lukas Crepaz soll die kaufmännische Direktion der Salzburger Festspiele bis März 2032 leiten. Die Eckpunkte für seine dritte Amtsperiode stehen fest, der Vertrag wird noch ausgearbeitet. Eine zentrale Aufgabe bleibt das Projekt „Festspielbezirk 2030“.",
    "category": "Kultur",
    "topic": "Region/Salzburg",
@@ -384,61 +439,6 @@
    "plus": false,
    "date": "2026-12-26T04:30:00+00:00",
    "first_seen": "2026-12-26T04:30:00+00:00"
-  },
-  "3218081412": {
-   "sid": 3218081412,
-   "url": "https://salzburg.orf.at/stories/3385099/",
-   "title": "Weihnachten füllt Kirchen vorübergehend",
-   "teaser": "Das Hochfest der Katholischen Kirche und die prächtige musikalische Messgestaltung zu Weihnachten bremsen den Schwund der Kirchgängerinnen zumindest vorübergehend. Generell ist die Zahl der regelmäßigen Messbesucher seit 2017 um 30 Prozent gesunken, meldet die Erzdiözese Salzburg.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-25T18:00:00+00:00",
-   "first_seen": "2026-12-25T18:00:00+00:00"
-  },
-  "4065506020": {
-   "sid": 4065506020,
-   "url": "https://salzburg.orf.at/stories/3385103/",
-   "title": "Neukirchen: Murenabgang verlegt Güterweg",
-   "teaser": "Am Nachmittag des Christtags ist die Feuerwehr Neukirchen (Pinzgau) zu einem Murenabgang beim Güterweg Schwabreit/Tratten gerufen worden. Die Erdmassen haben die Straße verlegt, aber niemanden verletzt. 27 Feuerwehrleute haben die Fahrbahn rasch geräumt, der Güterweg bleibt aus Sicherheitsgründen de",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-25T16:30:39+00:00",
-   "first_seen": "2026-12-25T16:30:39+00:00"
-  },
-  "559098634": {
-   "sid": 559098634,
-   "url": "https://salzburg.orf.at/stories/3385097/",
-   "title": "Lawinenabgänge betonen akute Gefahr",
-   "teaser": "Der andauernde Niederschlag hat am Freitag die Lawinensituation in Salzburgs Bergen deutlich verschärft. Verbreitet gilt nun Gefahrenstufe vier von fünf. Abseits gesicherter Pisten herrscht laut Experten Lebensgefahr. In Leogang (Pinzgau) und Obertauern (Pongau/Lungau) sind Lawinen jeweils in der Nä",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-25T15:45:17+00:00",
-   "first_seen": "2026-12-25T15:45:17+00:00"
-  },
-  "1993074363": {
-   "sid": 1993074363,
-   "url": "https://salzburg.orf.at/stories/3385081/",
-   "title": "Queere Weihnachten und Wertvorstellungen",
-   "teaser": "Etliche Salzburger feiern Weihnachten heuer erstmals mit offen queeren Menschen in der Familie. Wie dabei Zusammenleben gelingt, wenn jemand seine Identität nicht auf zwei Geschlechter oder Heterosexualität beschränkt, berichten vier Salzburgerinnen und Salzburger, die im Interview offen darüber spr",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-25T14:00:00+00:00",
-   "first_seen": "2026-12-25T14:00:00+00:00"
-  },
-  "675926638": {
-   "sid": 675926638,
-   "url": "https://salzburg.orf.at/stories/3385057/",
-   "title": "Bäcker tüfteln an Brotspezialitäten",
-   "teaser": "Wachsendes Kundeninteresse an aufwändiger Handwerksbäckerei statt industrieller Massenware beobachten derzeit Salzburger Bäcker und investieren viel Zeit und Herzblut in besondere Rezepte – wie etwa das eines Flachgauer Panettone – oder die Verfeinerung traditioneller Backverfahren, um künftig noch ",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-25T13:00:00+00:00",
-   "first_seen": "2026-12-25T13:00:00+00:00"
   }
  }
 }
