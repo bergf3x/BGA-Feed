@@ -1,5 +1,25 @@
 {
  "items": {
+  "1034103": {
+   "sid": 1034103,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-vorfahrt-missachtet-zusammenstoss-in-chieming-autofahrer-leicht-verletzt-_arid,1034103.html",
+   "title": "Vorfahrt missachtet: Zusammenstoß in Chieming – Autofahrer leicht verletzt",
+   "teaser": "Chieming – Bei einem Verkehrsunfall ist am Mittwochvormittag ein 28-jähriger Autofahrer leicht verletzt worden. Der entstandene Sachschaden beläuft sich auf rund 3 000 Euro.",
+   "category": "Chieming",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-30T18:43:38+00:00"
+  },
+  "1034056": {
+   "sid": 1034056,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-buerger-aus-zwei-gemeinden-helfen-gemeinsam-soziale-buergerhilfe-bergenvachendorf-freute-sich-ueber-vie-_arid,1034056.html",
+   "title": "Bürger aus zwei Gemeinden helfen gemeinsam: Soziale Bürgerhilfe Bergen-Vachendorf freute sich über viel Unterstützung bei Wunschbaumaktion",
+   "teaser": "Gemeinsam mit vielen verschiedenen Gruppen, Privatpersonen und engagierten Vereinen gelang es dem Verein Soziale Bürgerhilfe Bergen-Vachendorf, über 40 Geschenke für Kinder und fast 40 ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-30T18:43:38+00:00"
+  },
   "1034055": {
    "sid": 1034055,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-christoph-14-landet-voruebergehend-auf-parkdeck-ksob-schaffen-interimsloesung-fuer-die-zeit-der-sanieru-_arid,1034055.html",
@@ -49,6 +69,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-30T11:20:49+00:00"
+  },
+  "1033949": {
+   "sid": 1033949,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-636-kilogramm-kokain-in-lagerhalle-entdeckt-mutmasslicher-logistiker-einer-drogenbande-schweigt-vor-_arid,1033949.html",
+   "title": "636 Kilogramm Kokain in Lagerhalle entdeckt – Mutmaßlicher Logistiker einer Drogenbande schweigt vor dem Landgericht Traunstein",
+   "teaser": "Aufnahmen aus rund 14 Wochen Videoüberwachung könnten im Prozess gegen einen 50-Jährigen aus Wuppertal ein wichtiges Indiz sein. Die Staatsanwaltschaft wirft dem Angeklagten vor, als ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-30T18:43:38+00:00"
   },
   "1033948": {
    "sid": 1033948,
@@ -230,12 +260,22 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-28T19:05:12+00:00"
   },
+  "1033790": {
+   "sid": 1033790,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-vertrag-mit-dem-tierschutzverein-traunstein-angepasst-ein-euro-pro-einwohner-fuer-fundtiere-_arid,1033790.html",
+   "title": "Vertrag mit dem Tierschutzverein Traunstein angepasst: Ein Euro pro Einwohner für Fundtiere",
+   "teaser": "",
+   "category": "Waging am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-30T18:43:38+00:00"
+  },
   "1033753": {
    "sid": 1033753,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-19jaehriger-kommt-mit-auto-von-strasse-ab-und-beschaedigt-gartenzaun-_arid,1033753.html",
    "title": "19-Jähriger kommt mit Auto von Straße ab und beschädigt Gartenzaun",
    "teaser": "Traunreut – Ein 19-jähriger Autofahrer ist am Sonntagnachmittag auf der Staatsstraße 2104 bei Pierling von der Fahrbahn abgekommen und an einen Gartenzaun geprallt. Verletzt wurde bei ...",
-   "category": "Traunreut",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-28T19:05:12+00:00"
@@ -469,46 +509,6 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-26T19:44:13+00:00"
-  },
-  "1033341": {
-   "sid": 1033341,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-forschungen-ohne-kord-ernstson-professor-hat-den-chiemgauimpaktverein-verlassen-_arid,1033341.html",
-   "title": "Forschungen ohne Kord Ernstson: Professor hat den Chiemgau-Impakt-Verein verlassen",
-   "teaser": "",
-   "category": "Grabenstätt",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-27T09:28:34+00:00"
-  },
-  "1033338": {
-   "sid": 1033338,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-26jaehriger-wegen-gefaehrlicher-koerperverletzung-zu-drei-jahren-haft-verurteilt-cousin-muss-wegen-bel-_arid,1033338.html",
-   "title": "26-Jähriger wegen gefährlicher Körperverletzung zu drei Jahren Haft verurteilt – Cousin muss wegen Beleidigung Geldstrafe zahlen",
-   "teaser": "",
-   "category": "Landkreis Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-26T15:18:48+00:00"
-  },
-  "1033337": {
-   "sid": 1033337,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-150-christkindln-aus-siegsdorf-auf-herbergssuche-rosi-bauers-lebenswerk-bekommt-nun-eine-neue-heimat-_arid,1033337.html",
-   "title": "150 Christkindln aus Siegsdorf auf Herbergssuche: Rosi Bauers Lebenswerk bekommt nun eine neue Heimat",
-   "teaser": "",
-   "category": "Siegsdorf",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
-  "1033336": {
-   "sid": 1033336,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/siegsdorf_artikel,-saurier-spurensuche-durch-die-urzeit-sonderausstellung-im-siegsdorfer-mammutmuseum-oeffnet-am-sonnta-_arid,1033336.html",
-   "title": "»Saurier - Spurensuche durch die Urzeit«: Sonderausstellung im Siegsdorfer Mammut-Museum öffnet am Sonntag",
-   "teaser": "Siegsdorf – Im Rahmen einer offiziellen Eröffnungsfeier stellten die Verantwortlichen des Siegsdorfer Mammut-Museums den Gästen die neue Sonderausstellung »Saurier – Spurensuche durch ...",
-   "category": "Siegsdorf",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-25T21:38:36+00:00"
   },
   "1033335": {
    "sid": 1033335,

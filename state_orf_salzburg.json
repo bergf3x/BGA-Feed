@@ -1,5 +1,38 @@
 {
  "items": {
+  "1013113548": {
+   "sid": 1013113548,
+   "url": "https://salzburg.orf.at/stories/3385584/",
+   "title": "EU-Verordnung: Protokollpflicht für Holz und Co.",
+   "teaser": "Ab 30. Dezember gilt in der gesamten EU die neue Entwaldungsverordnung. Mit genauer Protokollierung beim Import von Produkten wie Holz, Kaffee und Schokolade soll die Abholzung von Regenwäldern verhindert werden. Die meisten Betroffenen in der Salzburger Wirtschaft sehen sich ab jetzt aber mit bürok",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-30T17:44:55+00:00",
+   "first_seen": "2026-12-30T17:44:55+00:00"
+  },
+  "1609913990": {
+   "sid": 1609913990,
+   "url": "https://salzburg.orf.at/stories/3385631/",
+   "title": "Zwei Männer bei Skiunfällen in Obertauern verletzt",
+   "teaser": "Die Bergrettung Obertauern (Pongau/Lungau) wurde am Mittwochvormittag innerhalb einer Stunde gleich zweimal zu Skiunfällen gerufen. Zwei Männer kamen zu Sturz und verletzten sich.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-30T15:38:33+00:00",
+   "first_seen": "2026-12-30T15:38:33+00:00"
+  },
+  "628741005": {
+   "sid": 628741005,
+   "url": "https://salzburg.orf.at/stories/3385585/",
+   "title": "Schießverbot: Gemeinden machen Ausnahmen",
+   "teaser": "Im Bundesland Salzburg ist das Schießen von privaten Raketen zum Jahreswechsel im Ortsgebiet grundsätzlich verboten. Einzelne Gemeinden lassen allerdings Ausnahmen zu. Sonderregelungen gibt es etwa in Tamsweg (Lungau), Rauris (Pinzgau) und Nußdorf (Flachgau). Dort sind gewisse Standorte vom Schießve",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-30T13:40:34+00:00",
+   "first_seen": "2026-12-30T13:40:34+00:00"
+  },
   "1506561535": {
    "sid": 1506561535,
    "url": "https://salzburg.orf.at/stories/3385590/",
@@ -26,7 +59,7 @@
    "sid": 1621518400,
    "url": "https://salzburg.orf.at/stories/3385562/",
    "title": "Tödlicher Snowboardunfall auf Steinplatte",
-   "teaser": "Zu einem tödlichen Unfall ist es am Dienstag im Tiroler Skigebiet Steinplatte-Waidring gekommen. Ein Teil des Gebietes liegt in Unken (Pinzgau). Ein 22-jähriger Snowboarder ist hier laut Polizei gegen einen Baum geprallt und erlitt dabei tödliche Verletzungen.",
+   "teaser": "Zu einem tödlichen Unfall ist es am Dienstag im Tiroler Skigebiet Steinplatte-Waidring gekommen. Ein Teil des Gebietes liegt in Unken (Pinzgau). Ein 22-jähriger Snowboarder prallte hier laut Polizei gegen einen Baum und erlitt dabei tödliche Verletzungen.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -47,8 +80,8 @@
   "2050592111": {
    "sid": 2050592111,
    "url": "https://salzburg.orf.at/stories/3385543/",
-   "title": "Nach Hangrutsch: B311 erneut nur einspurig befahrbar",
-   "teaser": "Die Pinzgauer Straße (B311) ist am Mittwoch bei Taxenbach (Pinzgau) wieder nur einspurig befahrbar. Ein letztes Mal wird an der Stelle nach dem Hangrutsch vom vergangenen Sonntag gearbeitet.",
+   "title": "Noch immer angespannte Murensituation Innergebirg",
+   "teaser": "Nach den starken Regenfällen ist die Murengefahr in den Gebirgsgauen weiterhin anhaltend hoch. Die Niederschläge haben im Bundesland zahlreiche Hänge destabilisiert. Mehrere Straßen müssen vor Erdrutschen geschützt werden – etwa bei Taxenbach (Pinzgau), Bischofshofen, Werfen und in St. Johann (alle ",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -406,39 +439,6 @@
    "plus": false,
    "date": "2026-12-27T11:20:00+00:00",
    "first_seen": "2026-12-27T11:20:00+00:00"
-  },
-  "2473681253": {
-   "sid": 2473681253,
-   "url": "https://salzburg.orf.at/stories/3385177/",
-   "title": "E-Scooter: Mehr Drogenfahrten aufgedeckt",
-   "teaser": "Die Salzburger Polizei erwischt immer mehr Menschen, die unter Drogeneinfluss E-Scooter lenken. Heuer wurden bereits mehr als 30 Fälle festgestellt – mehr als dreimal so viele wie im Vorjahr. Die Polizei setzt auf verstärkte Kontrollen und spezialisierte Einsatzkräfte.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T10:30:00+00:00",
-   "first_seen": "2026-12-27T10:30:00+00:00"
-  },
-  "2553095768": {
-   "sid": 2553095768,
-   "url": "https://salzburg.orf.at/stories/3385187/",
-   "title": "Wasserretter dichten undichte Güllegrube ab",
-   "teaser": "Ein ungewöhnlicher Einsatz hat die Wasserrettung in St. Johann im Pongau in eine Güllegrube geführt. Durch ein undichtes Rohr drang bei Starkregen Wasser ein. Ein Rückstau in den Stall drohte – die Wasserretter konnten die Öffnung abdichten.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T09:00:00+00:00",
-   "first_seen": "2026-12-27T09:00:00+00:00"
-  },
-  "2167805721": {
-   "sid": 2167805721,
-   "url": "https://salzburg.orf.at/stories/3385186/",
-   "title": "Verletzte Skifahrerin aus Tiefschnee gerettet",
-   "teaser": "Eine Skifahrerin ist am Samstag auf der Schmittenhöhe bei Zell am See (Pinzgau) abseits der präparierten Pisten im Tiefschnee stecken geblieben. Die am Bein verletzte Frau wurde von der Bergrettung gemeinsam mit Mitarbeitern der Schmittenhöhebahn geborgen und ins Tal gebracht.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T08:35:00+00:00",
-   "first_seen": "2026-12-27T08:35:00+00:00"
   }
  }
 }
