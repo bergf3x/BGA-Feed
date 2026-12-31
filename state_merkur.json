@@ -1,5 +1,49 @@
 {
  "items": {
+  "3942593900": {
+   "sid": 3942593900,
+   "url": "https://www.merkur.de/bayern/mischling-kalle-sucht-erfahrene-halter-selbststaendiger-ruede-braucht-intensives-training-94657475.html",
+   "title": "Mischling Kalle sucht erfahrene Halter – selbstständiger Rüde braucht intensives Training",
+   "teaser": "Mischlingsrüde Kalle wartet im Tierheim Berganza auf ein Zuhause und sucht erfahrene Halter. Bei ihm wurde Hüftdysplasie festgestellt.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-30T21:30:00+00:00",
+   "first_seen": "2026-12-30T21:30:00+00:00"
+  },
+  "2957278864": {
+   "sid": 2957278864,
+   "url": "https://www.merkur.de/lokales/muenchen/polizei-stoppt-mafia-kurier-auf-der-a3-millionen-euro-sichergestellt-94660091.html",
+   "title": "Polizei stoppt Mafia-Kurier auf der A3 – 1,6 Millionen Euro sichergestellt",
+   "teaser": "Ein Ungar transportierte das Geld in einem Hohlraum der Mittelkonsole seines Autos. Das Landgericht Passau verurteilte ihn wegen Geldwäsche zu vier Jahren Haft.",
+   "category": "",
+   "topic": "Bayern/München",
+   "plus": false,
+   "date": "2026-12-30T19:39:15+00:00",
+   "first_seen": "2026-12-30T19:39:15+00:00"
+  },
+  "1126531440": {
+   "sid": 1126531440,
+   "url": "https://www.merkur.de/bayern/boellerverbot-an-silvester-bayerns-aerzte-und-kliniken-fordern-aus-94660090.html",
+   "title": "Feuerwerk an Silvester: Bayerns Ärzte und Kliniken fordern weitreichendes Verbot",
+   "teaser": "Notaufnahmen geraten in der Silvesternacht regelmäßig an ihre Grenzen. Bayerns Krankenhausgesellschaft und die Landesärztekammer fordern ein privates Böllerverbot.",
+   "category": "",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-30T19:36:53+00:00",
+   "first_seen": "2026-12-30T19:36:53+00:00"
+  },
+  "1063639532": {
+   "sid": 1063639532,
+   "url": "https://www.merkur.de/lokales/region-holzkirchen/otterfing-ort29238/unfall-auf-a8-bei-otterfing-autos-krachen-ineinander-94660072.html",
+   "title": "Massenkarambolage auf A8 vor München: Acht Autos krachen bei Otterfing ineinander – langer Stau",
+   "teaser": "Auf der A8 bei Otterfing sind acht Autos ineinander gekracht. Ein Bremsmanöver löste eine Kettenreaktion aus. Rund acht Kilometer Stau waren die Folge.",
+   "category": "",
+   "topic": "Bayern/Oberbayern",
+   "plus": false,
+   "date": "2026-12-30T19:05:12+00:00",
+   "first_seen": "2026-12-30T19:05:12+00:00"
+  },
   "2315876851": {
    "sid": 2315876851,
    "url": "https://www.merkur.de/lokales/erding/erding-ort28651/30-autos-in-der-schlange-spritpreise-steigen-um-12-uhr-um-22-cent-94659762.html",
@@ -10,6 +54,17 @@
    "plus": false,
    "date": "2026-12-30T18:01:00+00:00",
    "first_seen": "2026-12-30T18:01:00+00:00"
+  },
+  "2942377779": {
+   "sid": 2942377779,
+   "url": "https://www.merkur.de/lokales/muenchen/muenchner-ob-krause-gesteht-fast-gar-nicht-gelaufen-im-ersten-amtsjahr-94660063.html",
+   "title": "Zwischen Olympia-Euphorie und Sparzwang: Münchens OB Krause über ein bewegtes Jahr und seine Pläne für 2027",
+   "teaser": "Olympia, Wohnungsbau und Sparzwang: Hinter Münchens Oberbürgermeister Dominik Krause liegen bewegte erste Monate im Amt. Im Interview spricht er über Erfolge, Rückschläge und die Herausforderungen des kommenden Jahres.",
+   "category": "",
+   "topic": "Bayern/München",
+   "plus": false,
+   "date": "2026-12-30T18:00:00+00:00",
+   "first_seen": "2026-12-30T18:00:00+00:00"
   },
   "1212897967": {
    "sid": 1212897967,
@@ -135,7 +190,7 @@
   "2046938260": {
    "sid": 2046938260,
    "url": "https://www.merkur.de/lokales/starnberg/starnberg-ort29487/stadt-kuendigt-kulturcafe-ganz-am-ufer-gastronomen-droht-schaden-von-205-000-euro-94658348.html",
-   "title": "Stadt kündigt Kulturcafé „Ganz am Ufer\" – Gastronomen droht Schaden von 205.000 Euro",
+   "title": "Stadt kündigt Kulturcafé „Ganz am Ufer“ – Gastronomen droht Schaden von 205.000 Euro",
    "teaser": "Starnberg hat den Pachtvertrag mit den Betreibern des Kulturcafés im Bucentaurpark fristlos gekündigt. Die Hahn-Brüder wollen trotzdem weitermachen – und haben bereits alle Genehmigungen beisammen.",
    "category": "",
    "topic": "Bayern/Oberbayern",
@@ -522,17 +577,6 @@
    "url": "https://www.merkur.de/lokales/erding/berglern-ort28369/millionen-bau-berglerns-feuerwehrhaus-wird-zum-konzert-und-trausaal-94658034.html",
    "title": "6,9-Millionen-Bau: Berglerns Feuerwehrhaus wird zum Konzert- und Trausaal",
    "teaser": "Das neue Feuerwehrhaus in Berglern geht mit einem multifunktionalen Gemeindesaal in die Schlussphase. Ein sechsstelliger Betrag aus EU-Fördermitteln fließt dafür in die Gemeinde.",
-   "category": "",
-   "topic": "Bayern/Oberbayern",
-   "plus": false,
-   "date": "2026-12-30T11:00:00+00:00",
-   "first_seen": "2026-12-30T11:00:00+00:00"
-  },
-  "1513446061": {
-   "sid": 1513446061,
-   "url": "https://www.merkur.de/lokales/weilheim/penzberg-ort29272/trauer-um-hund-und-katze-erhaelt-penzberger-friedhof-bereich-fuer-haustierbestattungen-94658261.html",
-   "title": "Trauer um Hund und Katze: Erhält Friedhof in Penzberg Bereich für Haustierbestattungen?",
-   "teaser": "Bei der Stadt Penzberg gibt es Überlegungen, am Friedhof einen kleinen Bereich für die Bestattung von Hunden und Katzen zu schaffen. Eine Entscheidung wurde aber vertagt.",
    "category": "",
    "topic": "Bayern/Oberbayern",
    "plus": false,
@@ -1012,17 +1056,6 @@
    "date": "2026-12-28T17:17:24+00:00",
    "first_seen": "2026-12-28T17:17:24+00:00"
   },
-  "1444717370": {
-   "sid": 1444717370,
-   "url": "https://www.merkur.de/bayern/schwaben/skifahrer-stuerzt-boeschung-hinab-rettungshubschrauber-im-einsatz-94656938.html",
-   "title": "Skifahrer muss ausweichen und stürzt Böschung meterweit hinab – Rettungshubschrauber im Einsatz",
-   "teaser": "Ein Skifahrer soll auf einer Piste in Oberjoch einem querenden Wintersportler ausgewichen und schwer gestürzt sein.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-28T16:39:10+00:00",
-   "first_seen": "2026-12-28T16:39:10+00:00"
-  },
   "3780842345": {
    "sid": 3780842345,
    "url": "https://www.merkur.de/lokales/muenchen/automatischer-notruf-aus-dem-fahrzeug-auto-kracht-in-muenchen-gegen-stromkasten-und-hauswand-94656877.html",
@@ -1033,17 +1066,6 @@
    "plus": false,
    "date": "2026-12-28T16:05:03+00:00",
    "first_seen": "2026-12-28T16:05:03+00:00"
-  },
-  "422166353": {
-   "sid": 422166353,
-   "url": "https://www.merkur.de/bayern/mutter-und-tochter-abgeschoben-syrien-gericht-rueckfuehrung-flughafen-muenchen-94656763.html",
-   "title": "Drama am Flughafen: Mutter und Tochter (4) nach Syrien abgeschoben – Gericht erklärt Entscheidung",
-   "teaser": "Eine syrische Mutter und ihre vierjährige Tochter wurden nach Damaskus zurückgebracht. Das Verwaltungsgericht München hält die Rückführung trotz UN-Appells für rechtmäßig.",
-   "category": "",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-28T15:24:53+00:00",
-   "first_seen": "2026-12-28T15:24:53+00:00"
   },
   "2697307339": {
    "sid": 2697307339,
@@ -1297,28 +1319,6 @@
    "plus": false,
    "date": "2026-12-24T07:41:14+00:00",
    "first_seen": "2026-12-24T07:41:14+00:00"
-  },
-  "1114170801": {
-   "sid": 1114170801,
-   "url": "https://www.merkur.de/lokales/muenchen/zwoelf-muenchner-wirtshaeuser-haben-an-allen-drei-weihnachtstagen-geoeffnet-94653419.html",
-   "title": "Für Kurzentschlossene: Zwölf Münchner Wirtshäuser haben an allen drei Weihnachtstagen geöffnet",
-   "teaser": "Das Hofbräuhaus am Platzl hält sogar täglich Plätze für Kurzentschlossene frei. Für manche Lokale sind am 25. Dezember noch Reservierungen möglich.",
-   "category": "",
-   "topic": "Bayern/München",
-   "plus": false,
-   "date": "2026-12-23T18:58:22+00:00",
-   "first_seen": "2026-12-23T18:58:22+00:00"
-  },
-  "185432491": {
-   "sid": 185432491,
-   "url": "https://www.merkur.de/lokales/muenchen/haar-demenzchor-schenkt-kraft-musik-kennt-kein-vergessen-zr-94652101.html",
-   "title": "„Uns gibt das Singen Kraft“: Demenzchor trifft sich in Klinikum",
-   "teaser": "Am kbo-Isar-Amper-Klinikum Haar trifft sich der integrative Chor seit 2018 einmal im Monat. Das Angebot für Betroffene und Angehörige ist kostenlos, eine Anmeldung braucht es nicht.",
-   "category": "",
-   "topic": "Bayern/München",
-   "plus": false,
-   "date": "2026-12-23T18:30:00+00:00",
-   "first_seen": "2026-12-23T18:30:00+00:00"
   }
  }
 }

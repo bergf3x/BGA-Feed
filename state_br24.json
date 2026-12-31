@@ -1,5 +1,38 @@
 {
  "items": {
+  "448638120": {
+   "sid": 448638120,
+   "url": "https://www.br.de/nachrichten/bayern/neujahrsansprache-soeders-aufruf-zur-verteidigung-der-demokratie,VfIudoZ",
+   "title": "Neujahrsansprache: Söders Aufruf zur Verteidigung der Demokratie",
+   "teaser": "Von stürmischen Zeiten spricht Bayerns Ministerpräsident Markus Söder in seiner Neujahrsansprache. Er empfiehlt, einen kühlen Kopf zu bewahren. Der Freistaat bleibe ein Anker der Stabilität und Sicherheit – auch, wenn noch nicht alles perfekt sei.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-30T23:19:29+00:00",
+   "first_seen": "2026-12-30T23:19:29+00:00"
+  },
+  "3277724523": {
+   "sid": 3277724523,
+   "url": "https://www.br.de/nachrichten/netzwelt/snapchat-vergleich-fuer-mehr-jugendschutz-und-millionenzahlungen,VfJXAgD",
+   "title": "Snapchat: Vergleich für mehr Jugendschutz und Millionenzahlungen",
+   "teaser": "Die Betreiber der Social-Media-Plattform Snapchat haben mit mehreren US-Bundesstaaten einen Vergleich geschlossen, um mehr Jugendschutz zu ermöglichen. Dazu gehören Geldzahlungen und zahlreiche Maßnahmen.",
+   "category": "Netzwelt",
+   "topic": "Nachrichten/Digital",
+   "plus": false,
+   "date": "2026-12-30T19:42:10+00:00",
+   "first_seen": "2026-12-30T19:42:10+00:00"
+  },
+  "2814946693": {
+   "sid": 2814946693,
+   "url": "https://www.br.de/nachrichten/bayern/bobingen-verdacht-auf-gefluegelpest-bestaetigt,VfJKlyb",
+   "title": "Bobingen: Verdacht auf Geflügelpest bestätigt",
+   "teaser": "Jetzt steht fest: Auf einem Geflügelbetrieb in Bobingen ist tatsächlich die Vogelgrippe ausgebrochen. 6.000 Tiere wurden bereits getötet und eine Schutz- und eine Überwachungszone wurden eingerichtet.",
+   "category": "Bayern",
+   "topic": "Bayern",
+   "plus": false,
+   "date": "2026-12-30T18:57:07+00:00",
+   "first_seen": "2026-12-30T18:57:07+00:00"
+  },
   "1127114136": {
    "sid": 1127114136,
    "url": "https://www.br.de/nachrichten/bayern/stadt-muenchen-verkauft-muenchen-ticket-an-cts-eventim,VfIwa0L",
@@ -795,8 +828,8 @@
   "1508431903": {
    "sid": 1508431903,
    "url": "https://www.br.de/nachrichten/deutschland-welt/usa-israel-iran-krieg-im-news-ticker-vom-28-dezember-bis-3-januar,Vf5sRxd",
-   "title": "Nahost-Ticker: Eisenkot setzt Arbeitsgruppe gegen Gewalt ein",
-   "teaser": "Israels Ministerpräsident Eisenkot hat die Einrichtung einer Kommission angeordnet, die sich mit der Gewalt bei Protesten gegen seine Regierung befassen soll. Unterdessen ruft sein Amtsvorgänger Netanjahu zu neuen Protesten auf. Alle News im Ticker.",
+   "title": "Nahost-Ticker: Israels Präsident verurteilt Gewalt gegen Araber",
+   "teaser": "Der israelische Präsident Isaac Herzog hat mit scharfen Worten die Angriffe auf Angehörige der arabischen Minderheit in seinem Land verurteilt. Solche \"abstoßenden\" Attacken dürften von den Behörden nicht geduldet werden. Alle News im Ticker.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -979,17 +1012,6 @@
    "date": "2026-12-28T11:15:07+00:00",
    "first_seen": "2026-12-28T11:15:07+00:00"
   },
-  "3911766580": {
-   "sid": 3911766580,
-   "url": "https://www.br.de/nachrichten/bayern/frau-in-aichach-getoetet-lebensgefaehrte-in-u-haft,Vf5jAqm",
-   "title": "Frau in Aichach getötet: Lebensgefährte in U-Haft",
-   "teaser": "Nach dem gewaltsamen Tod einer 61-Jährigen in Aichach sitzt ihr Lebensgefährte in Untersuchungshaft. Der 58-Jährige steht im Verdacht, die Frau an Heiligabend getötet zu haben. Die Hintergründe sind noch unklar.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-28T11:06:07+00:00",
-   "first_seen": "2026-12-28T11:06:07+00:00"
-  },
   "586466145": {
    "sid": 586466145,
    "url": "https://www.br.de/nachrichten/sport/skispringen-vierschanzentournee-raimund-und-paschke-gelassen-chef-in-keinster-weise-zufrieden,Vf1QMZi",
@@ -1000,17 +1022,6 @@
    "plus": false,
    "date": "2026-12-28T11:06:06+00:00",
    "first_seen": "2026-12-28T11:06:06+00:00"
-  },
-  "1067339694": {
-   "sid": 1067339694,
-   "url": "https://www.br.de/nachrichten/bayern/wo-bin-ich-hier-gelandet-verwirrung-um-doppeltes-landau,VecvKev",
-   "title": "\"Wo bin ich hier gelandet?\" – Verwirrung um doppeltes Landau",
-   "teaser": "Ein Name, zwei Städte, zwei Restaurants. Viele Reservierungen für das Restaurant \"La Familia\" liefen deshalb ins Leere. Die Verwechslung zwischen Landau in Niederbayern und in der Pfalz hat Tradition. Wie daraus eine Freundschaft entstanden ist.",
-   "category": "Bayern",
-   "topic": "Bayern",
-   "plus": false,
-   "date": "2026-12-28T11:02:50+00:00",
-   "first_seen": "2026-12-28T11:02:50+00:00"
   },
   "3820932558": {
    "sid": 3820932558,
@@ -1180,8 +1191,8 @@
   "2952785050": {
    "sid": 2952785050,
    "url": "https://www.br.de/nachrichten/sport/wintersport-ticker-alle-news-vom-27-12-2026-bis-03-01-2027,Vf0Qi5i",
-   "title": "Wintersport-Ticker: DSV-Stars verpassen Podest auf Schalke",
-   "teaser": "Die DSV-Biathleten verpassten im Massenstart beim Biathlon auf Schalke nur knapp das Podest. Alle News der Wintersport-Woche im Ticker.",
+   "title": "Wintersport-Ticker: Nawrath und Co. gehen auf Schalke leer aus",
+   "teaser": "Die DSV-Biathleten verpassten im Massenstart beim Biathlon auf Schalke nur knapp das Podest, in der anschließenden Verfolgung gingen sie ebenso leer aus. Alle News der Wintersport-Woche im Ticker.",
    "category": "Sport",
    "topic": "Sport",
    "plus": false,

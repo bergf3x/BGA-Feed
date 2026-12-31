@@ -50,6 +50,16 @@
    "topic": "Kultur",
    "first_seen": "2026-12-30T11:20:49+00:00"
   },
+  "1033956": {
+   "sid": 1033956,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-richtung-wassersensible-kommune-waginger-gemeinderat-will-umsetzung-des-ilekonzepts-pruefen-_arid,1033956.html",
+   "title": "Richtung wassersensible Kommune: Waginger Gemeinderat will Umsetzung des ILE-Konzepts prüfen",
+   "teaser": "",
+   "category": "Waging am See",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-31T00:08:19+00:00"
+  },
   "1033953": {
    "sid": 1033953,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-rueck-und-ausblick-von-buergermeister-verdienstmedaille-fuer-richard-huetter-und-sepp-rieder-kurbeitra-_arid,1033953.html",
@@ -214,8 +224,8 @@
    "sid": 1033810,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-90jaehriger-bei-unfall-am-maxplatz-leicht-verletzt-_arid,1033810.html",
    "title": "90-Jähriger bei Unfall am Maxplatz leicht verletzt",
-   "teaser": "Traunstein – Ein 90-Jähriger aus Grabenstätt ist am Montagvormittag bei einem Verkehrsunfall am Maxplatz in Traunstein leicht verletzt worden. Der Mann war aus ungeklärter Ursache ...",
-   "category": "Traunstein",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-28T19:05:12+00:00"
@@ -499,16 +509,6 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-23T21:21:22+00:00"
-  },
-  "1033342": {
-   "sid": 1033342,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/reit-im-winkl_artikel,-vorzeigeobjekt-fuer-berghuetten-waermepumpenanlage-als-teil-eines-forschungsprojekts-vorgestellt-_arid,1033342.html",
-   "title": "Vorzeigeobjekt für Berghütten: Wärmepumpenanlage als Teil eines Forschungsprojekts vorgestellt",
-   "teaser": "",
-   "category": "Reit im Winkl",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-26T19:44:13+00:00"
   },
   "1033335": {
    "sid": 1033335,

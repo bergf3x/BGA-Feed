@@ -1,5 +1,16 @@
 {
  "items": {
+  "2671513142": {
+   "sid": 2671513142,
+   "url": "https://www.bgland24.de/wintersport/biathlon/biathlon-dsv-teams-auf-schalke-chancenlos-norwegen-siegt-zr-94657996.html",
+   "title": "Biathlon: DSV-Teams auf Schalke chancenlos – Norwegen setzt sich in Krimi durch",
+   "teaser": "",
+   "category": "",
+   "topic": "Sport/Wintersport",
+   "plus": false,
+   "date": "",
+   "first_seen": "2026-12-31T00:08:19+00:00"
+  },
   "2188725076": {
    "sid": 2188725076,
    "url": "https://www.bgland24.de/bgland/berchtesgaden-ansturm-auf-feuerwerk-vor-silvester-94659198.html",
@@ -468,6 +479,18 @@
    "url": "https://www.bgland24.de/sport/eishockey/starbulls-rosenheim/del2-eishockey-heute-im-liveticker-starbulls-rosenheim-empfangen-ravensburg-towerstars-94657376.html",
    "title": "DEL2 jetzt im Liveticker: Finden Starbulls nach Feser-Schock zurück in die Erfolgsspur?",
    "teaser": "Rosenheim – In der DEL2 steht am Mittwoch (30. Dezember) der 31. Spieltag auf dem Programm. Die Starbulls Rosenheim treffen um 19.30 Uhr in der SPIE-Arena auf die Ravensburg Towerstars. Wir berichten vom Eishockey im Liveticker:",
+   "category": "",
+   "topic": "Sport",
+   "plus": false,
+   "date": "2026-12-30T09:00:00+00:00",
+   "sec": "/",
+   "first_seen": "2026-12-30T09:00:00+00:00"
+  },
+  "2865901267": {
+   "sid": 2865901267,
+   "url": "https://www.bgland24.de/sport/eishockey/starbulls-rosenheim/starbulls-unterliegen-ravensburg-towerstars-in-verlaengerung-dritte-pleite-in-serie-94657376.html",
+   "title": "DEL2 jetzt im Liveticker: Entscheidung fällt in der Overtime – dritte Starbulls-Pleite in Serie",
+   "teaser": "Rosenheim – In der DEL2 stand am Mittwoch (30. Dezember) der 31. Spieltag auf dem Programm. Die Starbulls Rosenheim unterlagen den Ravensburg Towerstars mit 3:4 nach Verlängerung. Der Liveticker von rosenheim24.de zum Nachlesen:",
    "category": "",
    "topic": "Sport",
    "plus": false,
@@ -1966,7 +1989,7 @@
   "3083491757": {
    "sid": 3083491757,
    "url": "https://www.bgland24.de/welt/news/leverkusen-haus-nach-explosionsgeraeuschen-eingestuerzt-zr-94655644.html",
-   "title": "Brisanter Fund im eingestürzten Haus: Spur an Tür schürt Verdacht – Kind unter den Toten",
+   "title": "Neue Details nach Hauseinsturz in Leverkusen – auch zum Verdächtigen",
    "teaser": "",
    "category": "",
    "topic": "Nachrichten/Welt",
@@ -4652,31 +4675,6 @@
    "date": "2026-12-22T12:34:55+00:00",
    "sec": "/",
    "first_seen": "2026-12-22T12:34:55+00:00"
-  },
-  "3174887510": {
-   "sid": 3174887510,
-   "url": "https://www.bgland24.de/sport/beinschuss/magazin/hallenfussball-kreismeisterschaft-2026-rimsting-fotos-94650830.html",
-   "title": "Hallenfußball-Kreismeisterschaft 2026: Spannung bis zum Schluss in Rimsting",
-   "teaser": "",
-   "category": "",
-   "topic": "Sport",
-   "plus": false,
-   "date": "2026-12-22T12:30:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-22T12:30:00+00:00"
-  },
-  "2492620203": {
-   "sid": 2492620203,
-   "url": "https://www.bgland24.de/bgland/region-berchtesgaden/berchtesgaden-ort28361/berchtesgaden-wiederaufbau-des-kehlsteinhauses-beschlossen-94650754.html",
-   "title": "Nach Feuer-Inferno am Kehlsteinhaus in Berchtesgaden: Kabinett stimmt Wiederaufbau zu",
-   "teaser": "Knapp zwei Monate nach dem Brand hat das Bayerische Kabinett dem Wiederaufbau des Kehlsteinhauses in Berchtesgaden zugestimmt. Der Zweckverband peilt den Baustart im Sommer 2027 an, muss zuvor aber wichtige Fragen zu Historie und Logistik klären.",
-   "category": "",
-   "topic": "Region/Berchtesgaden",
-   "plus": false,
-   "date": "2026-12-22T11:47:47+00:00",
-   "sec": "/bgland/region-berchtesgaden/",
-   "pc": 2,
-   "first_seen": "2026-12-22T11:47:47+00:00"
   }
  }
 }
