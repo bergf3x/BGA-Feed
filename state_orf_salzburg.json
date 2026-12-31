@@ -1,10 +1,65 @@
 {
  "items": {
+  "739536773": {
+   "sid": 739536773,
+   "url": "https://salzburg.orf.at/stories/3385719/",
+   "title": "Feuerwerkskörper im Wert von tausenden Euro gestohlen",
+   "teaser": "Unbekannte haben in Salzburg-Maxglan und Hallwang (Flachgau) Feuerwerkskörper aus Containern gestohlen. Entwendet wurden laut Polizei Raketen, Bodenfeuerwerk, Fontänen, Batterien, Böller und Knaller im Wert von mehreren Tausend Euro.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T13:41:46+00:00",
+   "first_seen": "2026-12-31T13:41:46+00:00"
+  },
+  "2158043273": {
+   "sid": 2158043273,
+   "url": "https://salzburg.orf.at/stories/3385715/",
+   "title": "Sportfischereiverein sucht Nachwuchs",
+   "teaser": "Salzburgs größter und ältester Angelverein bildet mit Start der Angelsaison im Frühjahr wieder Nachwuchs aus. Die Plätze der Ausbildungsoffensive sind begehrt.",
+   "category": "Sport",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T12:10:56+00:00",
+   "first_seen": "2026-12-31T12:10:56+00:00"
+  },
+  "2558032895": {
+   "sid": 2558032895,
+   "url": "https://salzburg.orf.at/stories/3385704/",
+   "title": "Nach Banküberfall: Verdächtiger Italiener wird ausgeliefert",
+   "teaser": "Ein 48-jähriger mutmaßlicher Bankräuber aus Italien wird nach Österreich ausgeliefert. Dem Mann wird vorgeworfen, vor zwölf Jahren an einem bewaffneten Überfall der Spängler-Bank in der Stadt Salzburg beteiligt gewesen zu sein. Erst vor zwei Monaten wurde der Verdächtige in Italien festgenommen.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T10:45:25+00:00",
+   "first_seen": "2026-12-31T10:45:25+00:00"
+  },
+  "2187461166": {
+   "sid": 2187461166,
+   "url": "https://salzburg.orf.at/stories/3385688/",
+   "title": "Jäger bei Treibjagd durch Schrotflinte verletzt",
+   "teaser": "Bei einer Treibjagd in Mattsee (Flachgau) ist ein Jäger von einem Schrotkorn im Gesicht getroffen worden. Der Vorfall hatte sich bereits Mitte Dezember ereignet.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T09:27:57+00:00",
+   "first_seen": "2026-12-31T09:27:57+00:00"
+  },
+  "608788520": {
+   "sid": 608788520,
+   "url": "https://salzburg.orf.at/stories/3385664/",
+   "title": "Gaisberg und Staatsbrücke zu Silvester gesperrt",
+   "teaser": "Die Gaisberg Landesstraße ist an Silvester ab 20 Uhr für den Individualverkehr gesperrt. Ab der Zistelalm dürfen Pkw nicht mehr weiter zur Gaisbergspitze fahren. Um 23 Uhr wird außerdem die Staatsbrücke in der Stadt Salzburg gesperrt.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T08:00:00+00:00",
+   "first_seen": "2026-12-31T08:00:00+00:00"
+  },
   "629869087": {
    "sid": 629869087,
    "url": "https://salzburg.orf.at/stories/3385674/",
-   "title": "Verkehrsaufkommen heuer vor allem auf A10 gestiegen",
-   "teaser": "Die Westautobahn bei Salzburg Mitte ist zwar der am stärksten befahrene Straßenabschnitt Salzburgs – binnen zehn Monaten dieses Jahres wurden dort rund 28 Millionen Fahrzeuge gezählt. Am stärksten gestiegen ist das Verkehrsaufkommen aber auf der A 10, der Tauernautobahn.",
+   "title": "Heuer mehr Fahrzeuge auf Tauernautobahn unterwegs",
+   "teaser": "Die Westautobahn (A1) bei Salzburg-Mitte ist zwar der am stärksten befahrene Straßenabschnitt Salzburgs – binnen zehn Monaten dieses Jahres wurden dort rund 28 Millionen Fahrzeuge gezählt. Am stärksten gestiegen ist das Verkehrsaufkommen aber auf der Tauernautobahn (A10).",
    "category": "Verkehr",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -14,8 +69,8 @@
   "1943121305": {
    "sid": 1943121305,
    "url": "https://salzburg.orf.at/stories/3385672/",
-   "title": "Tierarzt-Notdienste über Feiertage im Dauerstress",
-   "teaser": "Die Tierarzt-Notdienste sind über die Feiertage stark ausgelastet. Viele Praxen haben geschlossen, gleichzeitig fehlt es zunehmend an Personal für die Notversorgung. Für die wenigen, die im Einsatz sind, bedeutet das viel Arbeit – das zeigt sich etwa in den Tierkliniken in Anif und Seekirchen (beide",
+   "title": "Tierarzt-Nachtdienst im Flachgau vor dem Aus",
+   "teaser": "Die Tierarzt-Notdienste sind über die Feiertage stark ausgelastet. Viele Praxen haben geschlossen, gleichzeitig fehlt es zunehmend an Personal für die Notversorgung. Das Land Salzburg gab nun bekannt, dass die tierärztliche Notversorgung für Kleintiere im Salzburger Zentralraum zusätzlich eingeschrä",
    "category": "Chronik",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -384,61 +439,6 @@
    "plus": false,
    "date": "2026-12-28T05:00:00+00:00",
    "first_seen": "2026-12-28T05:00:00+00:00"
-  },
-  "2887933859": {
-   "sid": 2887933859,
-   "url": "https://salzburg.orf.at/stories/3385224/",
-   "title": "ME/CFS-Anlaufstelle: Zwei Monate Wartezeit auf Ersttermin",
-   "teaser": "Seit dem Start im April hat die erste ambulante ME/CFS-Anlaufstelle Österreichs im Tauernklinikum Zell am See (Pinzgau) mehr als 220 neue Patientinnen und Patienten aufgenommen. Der Andrang bleibt groß: Auf einen Ersttermin warten Betroffene im Schnitt zwei Monate.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-28T05:00:00+00:00",
-   "first_seen": "2026-12-28T05:00:00+00:00"
-  },
-  "3036349653": {
-   "sid": 3036349653,
-   "url": "https://salzburg.orf.at/stories/3385235/",
-   "title": "Dachstein West hofft auf Gästeplus durch Skiweltcup",
-   "teaser": "Rund 14.000 Skifans werden am Montag und Dienstag beim Damen-Skiweltcup in Gosau in Oberösterreich erwartet. Auch die Salzburger Orte der Skiregion Dachstein West hoffen auf Impulse: Mehr internationale Bekanntheit soll langfristig für eine bessere Auslastung der Gästebetten sorgen.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T16:30:00+00:00",
-   "first_seen": "2026-12-27T16:30:00+00:00"
-  },
-  "2265910368": {
-   "sid": 2265910368,
-   "url": "https://salzburg.orf.at/stories/3385227/",
-   "title": "Bus verlor rund 200 Liter Diesel in Wagrain",
-   "teaser": "Ein Bus hat am Samstagnachmittag am Kirchboden in Wagrain (Pongau) rund 200 Liter Diesel verloren. Die Fahrbahn wurde dadurch großflächig verunreinigt. Die Reinigungsarbeiten dauerten bis zum Abend.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T15:30:00+00:00",
-   "first_seen": "2026-12-27T15:30:00+00:00"
-  },
-  "3040440034": {
-   "sid": 3040440034,
-   "url": "https://salzburg.orf.at/stories/3385225/",
-   "title": "Ring saß fest: Feuerwehr sorgte für Trennung",
-   "teaser": "Ein Ring, den ein Patient nicht mehr selbst vom Finger entfernen konnte, hat am Samstag im Kardinal Schwarzenberg Klinikum in Schwarzach im Pongau einen Feuerwehreinsatz notwendig gemacht. Zwei Einsatzkräfte entfernten den Ring gemeinsam mit dem Ambulanzteam.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T14:50:00+00:00",
-   "first_seen": "2026-12-27T14:50:00+00:00"
-  },
-  "3360594599": {
-   "sid": 3360594599,
-   "url": "https://salzburg.orf.at/stories/3385220/",
-   "title": "Neues Flutlicht für Salzburgs Abendtraining",
-   "teaser": "Vereine und Sportgruppen bekommen im Sportzentrum Mitte in Salzburg-Nonntal bessere Lichtverhältnisse für Training und Spiele. Neue LED-Strahler in der SAK-Arena und am Kunstrasenplatz lassen sich je nach Nutzung einstellen – und sollen damit auch Strom sparen. Für die Modernisierung der Flutlichtan",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T13:55:00+00:00",
-   "first_seen": "2026-12-27T13:55:00+00:00"
   }
  }
 }

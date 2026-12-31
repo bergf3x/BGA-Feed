@@ -1,5 +1,25 @@
 {
  "items": {
+  "1034204": {
+   "sid": 1034204,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nachrichten-tacherting_artikel,-zimmerbrand-in-tacherting-feuerwehr-verhindert-ausbreitung-der-flammen-_arid,1034204.html",
+   "title": "Zimmerbrand in Tacherting: Feuerwehr verhindert Ausbreitung der Flammen",
+   "teaser": "Zu einem größeren Einsatz von Feuerwehr und Rettungsdienst ist es am Donnerstag am Donnerstagvormittag im Pirolweg in Tacherting gekommen. Gegen 9 Uhr war in einem Zimmer im ...",
+   "category": "Tacherting",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-31T14:55:39+00:00"
+  },
+  "1034203": {
+   "sid": 1034203,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/trostberg_artikel,-schwerer-frontalzusammenstoss-zwischen-trostberg-und-palling-zwei-fahrer-verletzt-_arid,1034203.html",
+   "title": "Schwerer Frontalzusammenstoß zwischen Trostberg und Palling – zwei Fahrer verletzt",
+   "teaser": "Trostberg – Zu einem schweren Verkehrsunfall ist es am Silvestertag auf der Kreisstraße TS 26 zwischen Trostberg und Palling gekommen. Gegen 11.15 Uhr stießen zwei Autos in einem ...",
+   "category": "Trostberg",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-31T14:55:39+00:00"
+  },
   "1034127": {
    "sid": 1034127,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-kaminkehrer-sammelten-bei-ihrer-neujahrsaktion-auf-dem-maxplatz-ueber-7500-euro-fuer-zwei-familien-mit-_arid,1034127.html",
@@ -19,6 +39,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-31T06:26:42+00:00"
+  },
+  "1034124": {
+   "sid": 1034124,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grassau_artikel,-ausfuehrlicher-rueckblick-von-grassaus-buergermeister-kattari-2027-stehen-wichtige-investitionen-an-_arid,1034124.html",
+   "title": "Ausführlicher Rückblick von Grassaus Bürgermeister Kattari: 2027 stehen wichtige Investitionen an",
+   "teaser": "",
+   "category": "Grassau",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-31T14:55:39+00:00"
   },
   "1034121": {
    "sid": 1034121,
@@ -59,6 +89,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-30T18:43:38+00:00"
+  },
+  "1034090": {
+   "sid": 1034090,
+   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-didi-ilse-und-die-tauben-von-traunstein-vergnuegliches-treffen-im-nuts-_arid,1034090.html",
+   "title": "Didi, Ilse und die Tauben von Traunstein – Vergnügliches Treffen im NUTS",
+   "teaser": "",
+   "category": "Kultur aus der Region",
+   "plus": true,
+   "topic": "Kultur",
+   "first_seen": "2026-12-31T14:55:39+00:00"
   },
   "1034056": {
    "sid": 1034056,
@@ -509,36 +549,6 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-24T08:53:55+00:00"
-  },
-  "1033349": {
-   "sid": 1033349,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-zeichen-fuer-voelkerverstaendigung-in-der-stadt-friedenslicht-in-traunstein-brennt-wieder-_arid,1033349.html",
-   "title": "Zeichen für Völkerverständigung in der Stadt: Friedenslicht in Traunstein brennt wieder",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-23T21:21:22+00:00"
-  },
-  "1033348": {
-   "sid": 1033348,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-sparzer-schule-spendet-15-700-euro-gleich-mehrere-vereine-und-organisationen-durften-sich-freuen-_arid,1033348.html",
-   "title": "Sparzer Schule spendet 15 700 Euro: Gleich mehrere Vereine und Organisationen durften sich freuen",
-   "teaser": "Traunstein – Am letzten Schultag vor den Weihnachtsferien wird traditionell der Reinerlös aus dem Adventsbasar der Mädchenrealschule Sparz an Hilfsorganisationen übergeben – heuer ...",
-   "category": "Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-24T08:53:55+00:00"
-  },
-  "1033346": {
-   "sid": 1033346,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/trostberg_artikel,-missachtete-vorfahrt-fuehrt-zu-verkehrsunfall-bei-trostberg-_arid,1033346.html",
-   "title": "Missachtete Vorfahrt führt zu Verkehrsunfall bei Trostberg",
-   "teaser": "Trostberg – Zu einem Unfall kam es am Mittwoch im Bereich der Sonnenleite auf der Bundesstraße B299. Dabei wurden zwei Personen leicht verletzt. Zudem kam es vorübergehend zu ...",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-23T21:21:22+00:00"
   },
   "1033335": {
    "sid": 1033335,
@@ -1414,16 +1424,6 @@
    "sid": 1025265,
    "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-fuenf-choere-und-16-neue-psalmvertonungen-_arid,1025265.html",
    "title": "Fünf Chöre und 16 neue Psalm-Vertonungen",
-   "teaser": "",
-   "category": "Kultur aus der Region",
-   "plus": true,
-   "topic": "Kultur",
-   "first_seen": "2026-11-21T17:12:25+00:00"
-  },
-  "1025119": {
-   "sid": 1025119,
-   "url": "https://www.traunsteiner-tagblatt.de/region/kultur_artikel,-zwischen-leidenschaft-macht-und-tod-puccinis-tosca-als-produktion-des-salzburger-landestheaters-_arid,1025119.html",
-   "title": "Zwischen Leidenschaft, Macht und Tod: Puccinis »Tosca« als Produktion des Salzburger Landestheaters",
    "teaser": "",
    "category": "Kultur aus der Region",
    "plus": true,
