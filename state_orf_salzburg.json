@@ -1,5 +1,27 @@
 {
  "items": {
+  "629869087": {
+   "sid": 629869087,
+   "url": "https://salzburg.orf.at/stories/3385674/",
+   "title": "Verkehrsaufkommen heuer vor allem auf A10 gestiegen",
+   "teaser": "Die Westautobahn bei Salzburg Mitte ist zwar der am stärksten befahrene Straßenabschnitt Salzburgs – binnen zehn Monaten dieses Jahres wurden dort rund 28 Millionen Fahrzeuge gezählt. Am stärksten gestiegen ist das Verkehrsaufkommen aber auf der A 10, der Tauernautobahn.",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T06:00:00+00:00",
+   "first_seen": "2026-12-31T06:00:00+00:00"
+  },
+  "1943121305": {
+   "sid": 1943121305,
+   "url": "https://salzburg.orf.at/stories/3385672/",
+   "title": "Tierarzt-Notdienste über Feiertage im Dauerstress",
+   "teaser": "Die Tierarzt-Notdienste sind über die Feiertage stark ausgelastet. Viele Praxen haben geschlossen, gleichzeitig fehlt es zunehmend an Personal für die Notversorgung. Für die wenigen, die im Einsatz sind, bedeutet das viel Arbeit – das zeigt sich etwa in den Tierkliniken in Anif und Seekirchen (beide",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T05:30:00+00:00",
+   "first_seen": "2026-12-31T05:30:00+00:00"
+  },
   "1013113548": {
    "sid": 1013113548,
    "url": "https://salzburg.orf.at/stories/3385584/",
@@ -417,28 +439,6 @@
    "plus": false,
    "date": "2026-12-27T13:55:00+00:00",
    "first_seen": "2026-12-27T13:55:00+00:00"
-  },
-  "3847934493": {
-   "sid": 3847934493,
-   "url": "https://salzburg.orf.at/stories/3385182/",
-   "title": "Feiertage verschieben Müllabfuhrtermine",
-   "teaser": "Rund um Weihnachten fällt besonders viel Müll an – von Geschenkpapier und Kartons bis zu Essensresten. Gleichzeitig ändern sich in der Stadt Salzburg wegen der Feiertage einige Abholtermine. Zu Neujahr wird die Müllabfuhr um einen Tag verschoben.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T12:45:00+00:00",
-   "first_seen": "2026-12-27T12:45:00+00:00"
-  },
-  "51627201": {
-   "sid": 51627201,
-   "url": "https://salzburg.orf.at/stories/3385208/",
-   "title": "B 311 wegen Erdrutsch gesperrt: Sperre bis Montag",
-   "teaser": "Die Pinzgauer Straße (B 311) ist seit 11.00 Uhr zwischen Taxenbach und der Abfahrt Eschenau für den gesamten Verkehr gesperrt. Rund 1.500 Kubikmeter Erdreich drohen auf die Fahrbahn abzurutschen. Die Sperre dauert voraussichtlich bis Montagabend.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-27T11:20:00+00:00",
-   "first_seen": "2026-12-27T11:20:00+00:00"
   }
  }
 }

@@ -5,7 +5,25 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:08:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:26:42 +0000</lastBuildDate>
+    <item>
+      <title>Verkehrsaufkommen heuer vor allem auf A10 gestiegen</title>
+      <link>https://salzburg.orf.at/stories/3385674/</link>
+      <guid isPermaLink="false">orf_salzburg-629869087</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+      <category>Verkehr</category>
+      <topic>Region/Salzburg</topic>
+      <description>Die Westautobahn bei Salzburg Mitte ist zwar der am stärksten befahrene Straßenabschnitt Salzburgs – binnen zehn Monaten dieses Jahres wurden dort rund 28 Millionen Fahrzeuge gezählt. Am stärksten gestiegen ist das Verkehrsaufkommen aber auf der A 10, der Tauernautobahn.</description>
+    </item>
+    <item>
+      <title>Tierarzt-Notdienste über Feiertage im Dauerstress</title>
+      <link>https://salzburg.orf.at/stories/3385672/</link>
+      <guid isPermaLink="false">orf_salzburg-1943121305</guid>
+      <pubDate>Thu, 31 Dec 2026 05:30:00 +0000</pubDate>
+      <category>Chronik</category>
+      <topic>Region/Salzburg</topic>
+      <description>Die Tierarzt-Notdienste sind über die Feiertage stark ausgelastet. Viele Praxen haben geschlossen, gleichzeitig fehlt es zunehmend an Personal für die Notversorgung. Für die wenigen, die im Einsatz sind, bedeutet das viel Arbeit – das zeigt sich etwa in den Tierkliniken in Anif und Seekirchen (beide</description>
+    </item>
     <item>
       <title>EU-Verordnung: Protokollpflicht für Holz und Co.</title>
       <link>https://salzburg.orf.at/stories/3385584/</link>
@@ -347,24 +365,6 @@
       <category>Wirtschaft</category>
       <topic>Region/Salzburg</topic>
       <description>Vereine und Sportgruppen bekommen im Sportzentrum Mitte in Salzburg-Nonntal bessere Lichtverhältnisse für Training und Spiele. Neue LED-Strahler in der SAK-Arena und am Kunstrasenplatz lassen sich je nach Nutzung einstellen – und sollen damit auch Strom sparen. Für die Modernisierung der Flutlichtan</description>
-    </item>
-    <item>
-      <title>Feiertage verschieben Müllabfuhrtermine</title>
-      <link>https://salzburg.orf.at/stories/3385182/</link>
-      <guid isPermaLink="false">orf_salzburg-3847934493</guid>
-      <pubDate>Sun, 27 Dec 2026 12:45:00 +0000</pubDate>
-      <category>Wirtschaft</category>
-      <topic>Region/Salzburg</topic>
-      <description>Rund um Weihnachten fällt besonders viel Müll an – von Geschenkpapier und Kartons bis zu Essensresten. Gleichzeitig ändern sich in der Stadt Salzburg wegen der Feiertage einige Abholtermine. Zu Neujahr wird die Müllabfuhr um einen Tag verschoben.</description>
-    </item>
-    <item>
-      <title>B 311 wegen Erdrutsch gesperrt: Sperre bis Montag</title>
-      <link>https://salzburg.orf.at/stories/3385208/</link>
-      <guid isPermaLink="false">orf_salzburg-51627201</guid>
-      <pubDate>Sun, 27 Dec 2026 11:20:00 +0000</pubDate>
-      <category>Chronik</category>
-      <topic>Region/Salzburg</topic>
-      <description>Die Pinzgauer Straße (B 311) ist seit 11.00 Uhr zwischen Taxenbach und der Abfahrt Eschenau für den gesamten Verkehr gesperrt. Rund 1.500 Kubikmeter Erdreich drohen auf die Fahrbahn abzurutschen. Die Sperre dauert voraussichtlich bis Montagabend.</description>
     </item>
   </channel>
 </rss>
