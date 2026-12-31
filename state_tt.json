@@ -50,6 +50,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-31T14:55:39+00:00"
   },
+  "1034123": {
+   "sid": 1034123,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/grabenstaett_artikel,-christoph-14-erhaelt-ausweichquartier-auf-flugplatz-_arid,1034123.html",
+   "title": "Christoph 14 erhält Ausweichquartier auf Flugplatz",
+   "teaser": "",
+   "category": "Grabenstätt",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-31T21:24:52+00:00"
+  },
   "1034121": {
    "sid": 1034121,
    "url": "https://www.traunsteiner-tagblatt.de/sport/fussball-mix_artikel,-hallencup-der-schiedsrichter-ist-in-fridolfing-_arid,1034121.html",
@@ -89,6 +99,16 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-30T18:43:38+00:00"
+  },
+  "1034099": {
+   "sid": 1034099,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-54-neue-atemschutzgeraetetraeger-im-landkreis-_arid,1034099.html",
+   "title": "54 neue Atemschutzgeräteträger im Landkreis",
+   "teaser": "",
+   "category": "Landkreis Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2026-12-31T21:24:52+00:00"
   },
   "1034090": {
    "sid": 1034090,
@@ -529,26 +549,6 @@
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-25T09:03:00+00:00"
-  },
-  "1033351": {
-   "sid": 1033351,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-wieder-sehr-viele-besucher-interesse-am-christkindlmarkt-lag-auch-heuer-wieder-auf-rekordniveau-_arid,1033351.html",
-   "title": "Wieder sehr viele Besucher: Interesse am Christkindlmarkt lag auch heuer wieder auf Rekordniveau",
-   "teaser": "",
-   "category": "Traunstein",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-25T09:03:00+00:00"
-  },
-  "1033350": {
-   "sid": 1033350,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-gegen-die-einsamkeit-am-heiligen-abend-stadtkirche-veranstaltet-auch-heuer-wieder-weihnachten-gemein-_arid,1033350.html",
-   "title": "Gegen die Einsamkeit am Heiligen Abend: Stadtkirche veranstaltet auch heuer wieder »Weihnachten gemeinsam feiern«",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-24T08:53:55+00:00"
   },
   "1033335": {
    "sid": 1033335,

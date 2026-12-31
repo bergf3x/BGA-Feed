@@ -1,9 +1,53 @@
 {
  "items": {
+  "2255151714": {
+   "sid": 2255151714,
+   "url": "https://salzburg.orf.at/stories/3385745/",
+   "title": "Mann nach Drohung mit Messer festgenommen",
+   "teaser": "Die Polizei hat einen 37-jährigen Mann aus Bulgarien festgenommen. Er hatte einen 61-jährigen Mann aus Sri Lanka mit einem Messer bedroht.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T16:47:02+00:00",
+   "first_seen": "2026-12-31T16:47:02+00:00"
+  },
+  "2196217552": {
+   "sid": 2196217552,
+   "url": "https://salzburg.orf.at/stories/3385725/",
+   "title": "Salzburger feiern heuer sparsamer ins neue Jahr",
+   "teaser": "Weniger Feuerwerk, mehr Alkoholfreies und insgesamt weniger Ausgaben: Die Salzburgerinnen und Salzburger feiern heuer sparsamer ins neue Jahr als noch im Vorjahr. Für den Jahreswechsel 2026/27 geben die Salzburgerinnen und Salzburger im Schnitt 112 Euro pro Kopf aus.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T16:27:43+00:00",
+   "first_seen": "2026-12-31T16:27:43+00:00"
+  },
+  "2878108490": {
+   "sid": 2878108490,
+   "url": "https://salzburg.orf.at/stories/3385716/",
+   "title": "Rufbusse: Neue Linien, Fahrgastzahlen verdoppelt",
+   "teaser": "Mehr als 130.000 Fahrgäste haben im vergangenen Jahr einen bedarfsorientierten Rufbus verwendet. Die Zahlen haben sich im Vergleich zum Vorjahr verdoppelt. Seit Mitte Dezember sind auch im Pinzgauer Saalachtal, im Lammertal (Tennengau) und zwischen Eben im Pongau und Filzmoos Shuttlebusse im Einsatz",
+   "category": "Verkehr",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T16:00:00+00:00",
+   "first_seen": "2026-12-31T16:00:00+00:00"
+  },
+  "915114666": {
+   "sid": 915114666,
+   "url": "https://salzburg.orf.at/stories/3385738/",
+   "title": "Polizei forschte 56-jährigen Reifenstecher aus",
+   "teaser": "Die Polizei hat einen 56-jährigen Ungarn ausgeforscht, der am vergangenen Sonntag in Bergheim (Flachgau) zwei abgestellte Autos beschädigt hat. Im April soll der Mann dieselben Autos schon einmal beschädigt haben.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2026-12-31T15:44:30+00:00",
+   "first_seen": "2026-12-31T15:44:30+00:00"
+  },
   "739536773": {
    "sid": 739536773,
    "url": "https://salzburg.orf.at/stories/3385719/",
-   "title": "Feuerwerkskörper im Wert von tausenden Euro gestohlen",
+   "title": "Pyrotechnik im Wert von tausenden Euro gestohlen",
    "teaser": "Unbekannte haben in Salzburg-Maxglan und Hallwang (Flachgau) Feuerwerkskörper aus Containern gestohlen. Entwendet wurden laut Polizei Raketen, Bodenfeuerwerk, Fontänen, Batterien, Böller und Knaller im Wert von mehreren Tausend Euro.",
    "category": "Chronik",
    "topic": "Region/Salzburg",
@@ -395,50 +439,6 @@
    "plus": false,
    "date": "2026-12-28T07:28:00+00:00",
    "first_seen": "2026-12-28T07:28:00+00:00"
-  },
-  "2842511654": {
-   "sid": 2842511654,
-   "url": "https://salzburg.orf.at/stories/3385254/",
-   "title": "Handel hofft auf starke Tage zwischen den Feiertagen",
-   "teaser": "Nach dem eher verhaltenen Weihnachtsgeschäft setzt der Salzburger Handel auf die Einkaufstage zwischen den Feiertagen. Im Outletcenter und im Europark ist der Andrang am Montag groß: Neben dem Umtausch von Geschenken stehen auch weitere Einkäufe und das Einlösen von Gutscheinen auf dem Programm.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-28T06:52:00+00:00",
-   "first_seen": "2026-12-28T06:52:00+00:00"
-  },
-  "2734177970": {
-   "sid": 2734177970,
-   "url": "https://salzburg.orf.at/stories/3381062/",
-   "title": "Auer- und Birkhähne: Streit über die Ausnahmejagd",
-   "teaser": "Laut jüngster Jagdstatistik entfielen 2025 fast jeder vierte Birkhahnabschuss und knapp jeder fünfte Auerhahnabschuss in Österreich auf Salzburg. Das Land und die Jägerschaft halten die Ausnahmejagd für nachhaltig. BirdLife und die Landesumweltanwaltschaft bezweifeln das.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-28T06:00:00+00:00",
-   "first_seen": "2026-12-28T06:00:00+00:00"
-  },
-  "2206363858": {
-   "sid": 2206363858,
-   "url": "https://salzburg.orf.at/stories/3385247/",
-   "title": "Balkon in Vollbrand",
-   "teaser": "Aufsehenerregend, aber mit gutem Ende, hat ein Balkonbrand in der Stadt Salzburg begonnen beziehungsweise geendet. Im Stadtteil Lehen stand am Sonntagabend ein Balkon eines Mehrparteienhauses in Vollbrand. Ein Hund war in der Wohnung eingesperrt.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-28T05:29:04+00:00",
-   "first_seen": "2026-12-28T05:29:04+00:00"
-  },
-  "4202231845": {
-   "sid": 4202231845,
-   "url": "https://salzburg.orf.at/stories/3385222/",
-   "title": "Rot-Kreuz-Parkplatz soll Anrainern vorbehalten werden",
-   "teaser": "Der umstrittene Rot-Kreuz-Parkplatz in der Stadt Salzburg soll künftig vor allem Anrainerinnen und Anrainern zur Verfügung stehen. Ein Konzept sieht 45 Stellplätze für Anwohner und eine neue Zufahrt vor. Offen ist noch, wie die Stadt ihre vertraglich verpflichtende Zahlung an das Rote Kreuz künftig ",
-   "category": "Verkehr",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-28T05:00:00+00:00",
-   "first_seen": "2026-12-28T05:00:00+00:00"
   }
  }
 }
