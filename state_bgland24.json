@@ -1,5 +1,28 @@
 {
  "items": {
+  "869336801": {
+   "sid": 869336801,
+   "url": "https://www.bgland24.de/bgland/polizeimeldungen/heckenbrand-nahe-wohnhaus-in-schoenram-am-januar-94661576.html",
+   "title": "Heckenbrand nahe Wohnhaus in Schönram am 1. Januar",
+   "teaser": "",
+   "category": "",
+   "topic": "Region/Polizeimeldungen",
+   "plus": false,
+   "date": "",
+   "first_seen": "2027-01-01T23:49:40+00:00"
+  },
+  "2379853431": {
+   "sid": 2379853431,
+   "url": "https://www.bgland24.de/politik/medien-trump-regierung-will-wohl-erneut-zu-iran-beraten-zr-94661573.html",
+   "title": "Medien: Trump-Regierung will wohl erneut zu Iran beraten",
+   "teaser": "Werden die USA bald erneut den Iran angreifen? Die Sorge vor einer Eskalation des Konflikts ist zuletzt wieder gestiegen – neue US-Medienberichte dürften sie weiter befeuern.",
+   "category": "",
+   "topic": "Nachrichten/Politik",
+   "plus": false,
+   "date": "2027-01-01T21:08:25+00:00",
+   "sec": "/",
+   "first_seen": "2027-01-01T21:08:25+00:00"
+  },
   "3747313068": {
    "sid": 3747313068,
    "url": "https://www.bgland24.de/wintersport/skispringen/vierschanzentournee-2026-27-alle-termine-und-ergebnisse-zr-94641535.html",
@@ -708,7 +731,7 @@
    "sid": 2348427181,
    "url": "https://www.bgland24.de/deutschland/diese-stars-und-prominenten-sind-2026-gestorben-jahresrueckblick-94660546.html",
    "title": "Chuck Norris, Janosch, Aiwanger und ein König: Von diesen Promis mussten wir 2026 Abschied nehmen",
-   "teaser": "München/Berlin – Ob Hollywood-Legende, Schlagerstar, Politiker oder beliebtes Fernsehgesicht: Auch 2026 mussten die Menschen wieder von zahlreichen prominenten Persönlichkeiten Abschied nehmen. Manche Todesfälle lösten weltweit Bestürzung aus.",
+   "teaser": "",
    "category": "",
    "topic": "Nachrichten/Deutschland",
    "plus": false,
@@ -4648,31 +4671,6 @@
    "date": "2026-12-24T15:07:00+00:00",
    "sec": "/",
    "first_seen": "2026-12-24T15:07:00+00:00"
-  },
-  "1744231531": {
-   "sid": 1744231531,
-   "url": "https://www.bgland24.de/bgland/region-berchtesgaden/berchtesgaden-ort28361/berchtesgaden-gerer-buttnmandl-am-heiligen-abend-94650160.html",
-   "title": "Zwölf Geister vor der Christmette: Warum die Buttnmandl in Maria Gern an Heiligabend losziehen",
-   "teaser": "In Maria Gern bei Berchtesgaden ziehen am Donnerstag (24. Dezember) bis zu zwölf Buttnmandl vor der Christmette von Hof zu Hof – als einzige Bass im Talkessel. Warum die zotteligen Geister ausgerechnet dann unterwegs sind und daran festhalten, erklärt Brauchtumskenner Willi Meilinger.",
-   "category": "",
-   "topic": "Region/Berchtesgaden",
-   "plus": true,
-   "date": "2026-12-24T15:01:00+00:00",
-   "sec": "/bgland/region-berchtesgaden/",
-   "pc": 2,
-   "first_seen": "2026-12-24T15:01:00+00:00"
-  },
-  "3222056992": {
-   "sid": 3222056992,
-   "url": "https://www.bgland24.de/podcasts/sbr-meistersaison-1984-85-podcast-hoerspiel-hart-gecheckt-zeitreise-94653824.html",
-   "title": "Ohne Niederlage zum Titel: Die Rosenheimer Meistersaison 1985 als Podcast-Hörspiel",
-   "teaser": "",
-   "category": "",
-   "topic": "Podcasts",
-   "plus": false,
-   "date": "2026-12-24T13:00:00+00:00",
-   "sec": "/",
-   "first_seen": "2026-12-24T13:00:00+00:00"
   }
  }
 }

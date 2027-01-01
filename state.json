@@ -1,5 +1,45 @@
 {
  "items": {
+  "1034359": {
+   "sid": 1034359,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-israel-und-usa-bestaetigen-angriffe-auf-ziele-im-iran-_arid,1034359.html",
+   "title": "Israel und USA bestätigen Angriffe auf Ziele im Iran",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2027-01-01T23:49:40+00:00"
+  },
+  "1034358": {
+   "sid": 1034358,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-medien-trumpregierung-will-wohl-erneut-zu-iran-beraten-_arid,1034358.html",
+   "title": "Medien: Trump-Regierung will wohl erneut zu Iran beraten",
+   "teaser": "",
+   "category": "",
+   "plus": false,
+   "topic": "Nachrichten/Boulevard",
+   "first_seen": "2027-01-01T23:49:40+00:00"
+  },
+  "1034357": {
+   "sid": 1034357,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nachwuchs-statt-routinier-paschke-muss-tournee-verlassen-_arid,1034357.html",
+   "title": "Nachwuchs statt Routinier: Paschke muss Tournee verlassen",
+   "teaser": "Garmisch-Partenkirchen/Innsbruck (dpa) - Lasse Deimel überzeugt bei seinem Auftritt in Garmisch-Partenkirchen mit Platz 13. In der Tournee geht es für ihn nun auf Kosten eines ...",
+   "category": "Ski nordisch",
+   "plus": false,
+   "topic": "Sport/Wintersport",
+   "first_seen": "2027-01-01T23:49:40+00:00"
+  },
+  "1034356": {
+   "sid": 1034356,
+   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-exherthaner-davie-selke-soll-unions-offensive-ankurbeln-_arid,1034356.html",
+   "title": "Ex-Herthaner Davie Selke soll Unions Offensive ankurbeln",
+   "teaser": "Berlin (dpa) - Union Berlin hat in 14 Ligaspielen erst zwölf Tore erzielt. Nun kommt Davie Selke aus der Türkei – kann der frühere Hertha-Stürmer den Köpenickern mehr Durchschlagskraft ...",
+   "category": "1. Fußball Bundesliga",
+   "plus": false,
+   "topic": "Sport/Fußball",
+   "first_seen": "2027-01-01T23:49:40+00:00"
+  },
   "1034354": {
    "sid": 1034354,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-nach-trainingsunfall-mit-kopfverletzung-fussballprofi-tot-_arid,1034354.html",
@@ -23,7 +63,7 @@
   "1034352": {
    "sid": 1034352,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-sturm-in-frankreich-400000-haushalte-ohne-strom-_arid,1034352.html",
-   "title": "Sturm in Frankreich: 400.000 Haushalte ohne Strom",
+   "title": "Sturm in Frankreich: 550.000 Haushalte ohne Strom",
    "teaser": "",
    "category": "",
    "plus": false,
@@ -33,8 +73,8 @@
   "1034348": {
    "sid": 1034348,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-schotte-anderson-raus-englaender-wird-dartsweltmeister-_arid,1034348.html",
-   "title": "Schotte Anderson raus: Engländer wird Darts-Weltmeister",
-   "teaser": "London (dpa) - Die Darts-WM geht in die entscheidende Phase. Schon vor den Halbfinals steht fest, dass ein Engländer den Titel gewinnt.",
+   "title": "Darts-Halbfinale der Lukes: Littler gegen Humphries",
+   "teaser": "London (dpa) - Luke Littler nimmt Kurs auf seinen dritten WM-Titel. Doch nun wartet der einzige Gegner, der ihn im Londoner Darts-Palast bislang besiegen konnte.",
    "category": "Sport",
    "plus": false,
    "topic": "Sport",
@@ -84,20 +124,20 @@
    "sid": 1034308,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-jahrestag-der-revolution-kubas-fuehrung-zeigt-zuversicht-_arid,1034308.html",
    "title": "Jahrestag der Revolution: Kubas Führung zeigt Zuversicht",
-   "teaser": "",
-   "category": "",
+   "teaser": "Havanna (dpa) - Nach dem US-Angriff beschwört Kubas kommunistische Staatsführung Einheit und Entschlossenheit. Derweil macht US-Präsident Trump deutlich, dass er auch den Einsatz von ...",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2027-01-01T18:15:00+00:00"
   },
   "1034307": {
    "sid": 1034307,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-gewerkschaft-grenzkontrollen-muessen-weitergehen-_arid,1034307.html",
    "title": "Gewerkschaft: Grenzkontrollen müssen weitergehen",
-   "teaser": "",
-   "category": "",
+   "teaser": "Berlin (dpa) - Seit über zwei Jahren gibt es Kontrollen an den deutschen Grenzen. Die Gewerkschaft DPolG sieht sie als Erfolg an, fordert aber weitere Schritte.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Boulevard",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2027-01-01T18:15:00+00:00"
   },
   "1034306": {
@@ -154,10 +194,10 @@
    "sid": 1034297,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-lawinenunglueck-in-kaschmir-suche-nach-vermissten-verstaerkt-_arid,1034297.html",
    "title": "Kaschmir - Lawinen reißen mindestens 60 Menschen in den Tod",
-   "teaser": "Neu-Delhi (dpa) - Eine Lawine trifft das abgelegene Dorf Gund Gul Sheikh – erst Tage später erfahren die Behörden von dem Unglück. Ein weiteres Dorf ist ebenfalls von einem tödlichen ...",
-   "category": "Brennpunkt",
+   "teaser": "",
+   "category": "",
    "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
+   "topic": "Nachrichten/Digital",
    "first_seen": "2027-01-01T09:49:05+00:00"
   },
   "1034293": {
@@ -203,8 +243,8 @@
   "1034278": {
    "sid": 1034278,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-selenskyj-ukraine-bekommt-im-februar-erste-gripenkampfjets-_arid,1034278.html",
-   "title": "Nur kurze Atempause für Ukraine durch Neujahrswaffenruhe",
-   "teaser": "Kiew/Moskau (dpa) - Strom, Heizung und Wasser fielen nach einem schweren russischen Raketenangriff aus – kurz vor der Neujahrsruhe. Was die Pause für die Menschen in der Ukraine ...",
+   "title": "Neujahrs-Waffenruhe in der Ukraine beendet",
+   "teaser": "Kiew/Moskau (dpa) - Nach Ablauf der Neujahrs-Waffenruhe zwischen der Ukraine und Russland wird Alarm vor möglichen russischen Angriffen mit Raketen und Kampfdrohnen ausgelöst. Der ...",
    "category": "Brennpunkt",
    "plus": false,
    "topic": "Nachrichten/Deutschland & Welt",
@@ -254,8 +294,8 @@
    "sid": 1034269,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/freilassing_artikel,-feuerwerksfontaenen-setzen-gartenhecke-in-freilassing-in-brand-_arid,1034269.html",
    "title": "Feuerwerksfontänen setzen Gartenhecke in Freilassing in Brand",
-   "teaser": "Ein unsachgemäßer Umgang mit Feuerwerkskörpern hat am Silvesterabend in Freilassing einen Heckenbrand ausgelöst. In der Haydnstraße geriet am 31. Dezember gegen 19 Uhr eine Gartenhecke ...",
-   "category": "Freilassing",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2027-01-01T09:49:05+00:00"
@@ -354,10 +394,10 @@
    "sid": 1034251,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-15jaehriger-steuert-auto-gegen-baum-totalschaden-_arid,1034251.html",
    "title": "15-Jähriger steuert Auto gegen Baum - Totalschaden",
-   "teaser": "",
-   "category": "",
+   "teaser": "Recklinghausen (dpa) - Bei einem schweren Autounfall werden in Recklinghausen drei Jugendliche verletzt. Am Steuer des Wagens sitzt ein 15-Jähriger.",
+   "category": "Brennpunkt",
    "plus": false,
-   "topic": "Nachrichten/Wissenschaft",
+   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2027-01-01T09:49:05+00:00"
   },
   "1034247": {
@@ -794,7 +834,7 @@
    "sid": 1034175,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-biathlet-horn-eroeffnet-hotel-fuer-weltcup-schon-ausgebucht-_arid,1034175.html",
    "title": "Biathlet Horn eröffnet Hotel – für Weltcup schon ausgebucht",
-   "teaser": "Oberhof (dpa) - Zwei Jahre Bauzeit, Bau- und Wasserschäden – jetzt hat Biathlet Philipp Horn sein Hotel in Oberhof eröffnet. Für ein großes Ereignis im neuen Jahr sind bereits jetzt ...",
+   "teaser": "",
    "category": "Biathlon-Weltcup",
    "plus": false,
    "topic": "Sport/Wintersport",
@@ -900,16 +940,6 @@
    "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-31T06:26:42+00:00"
   },
-  "1034154": {
-   "sid": 1034154,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-tanken-fliegen-fuehrerschein-das-ist-2027-neu-im-verkehr-_arid,1034154.html",
-   "title": "Tanken, Fliegen, Führerschein – das ist 2027 neu im Verkehr",
-   "teaser": "Berlin (dpa) - Höhere Bußgelder und eine bessere Verfolgung von Verkehrsverstößen über die EU-Grenzen – im neuen Jahr gibt es rund um Autos, Flugzeuge, die Bahn und auch E-Scooter ...",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
-   "first_seen": "2026-12-31T06:26:42+00:00"
-  },
   "1034152": {
    "sid": 1034152,
    "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-auch-2027-wird-auf-dem-arbeitsmarkt-ein-schwieriges-jahr-_arid,1034152.html",
@@ -938,16 +968,6 @@
    "category": "Sport",
    "plus": false,
    "topic": "Sport",
-   "first_seen": "2026-12-31T06:26:42+00:00"
-  },
-  "1034147": {
-   "sid": 1034147,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-muenzkuchen-und-maskentanz-so-feiert-die-welt-silvester-_arid,1034147.html",
-   "title": "Münzkuchen und Maskentanz: So feiert die Welt Silvester",
-   "teaser": "Kiritimati/Sydney (dpa) - Von Pfauenrädern in Hongkong über Glückstrauben in Spanien bis zu Maskentänzen in Afrika: So bunt und glitzernd feiert die Welt den Start ins Jahr 2027.",
-   "category": "Brennpunkt",
-   "plus": false,
-   "topic": "Nachrichten/Deutschland & Welt",
    "first_seen": "2026-12-31T06:26:42+00:00"
   },
   "1034145": {
@@ -1114,8 +1134,8 @@
    "sid": 1034111,
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-sagenhaftes-winterleuchten-im-zentrum-_arid,1034111.html",
    "title": "Sagenhaftes Winterleuchten im Zentrum",
-   "teaser": "Berchtesgaden – In ein stimmungsvolles Lichtermeer verwandelt sich das historische Zentrum Berchtesgadens am Freitag, 5. Februar. Beim Sagenhaften Winterleuchten erwartet die ...",
-   "category": "Berchtesgaden",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-31T14:55:39+00:00"
@@ -1135,7 +1155,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-eis-challenge-13-kommt-nach-bischofswiesen-_arid,1034109.html",
    "title": "Eis Challenge 13 kommt nach Bischofswiesen",
    "teaser": "",
-   "category": "Bischofswiesen",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2027-01-01T18:15:00+00:00"
@@ -2215,7 +2235,7 @@
    "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-schoenhaeuslversteigerung-vorerst-gestoppt-haus-ist-firmensitz-der-projektgesellschaft-des-gescheiter-_arid,1033800.html",
    "title": "Schönhäusl-Versteigerung vorerst gestoppt – Haus ist Firmensitz der Projektgesellschaft des gescheiterten Kurklinik-Hotels",
    "teaser": "",
-   "category": "Bischofswiesen",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-29T10:03:11+00:00"
@@ -2868,16 +2888,6 @@
    "category": "Boulevard",
    "plus": false,
    "topic": "Nachrichten/Boulevard",
-   "first_seen": "2026-12-26T15:18:48+00:00"
-  },
-  "1033549": {
-   "sid": 1033549,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-heidenheims-dkmsaktion-bringt-zwei-stammzellspender-hervor-_arid,1033549.html",
-   "title": "Heidenheims DKMS-Aktion bringt zwei Stammzellspender hervor",
-   "teaser": "Heidenheim (dpa) - Bei einer Aktion des 1. FC Heidenheim und der DKMS lassen sich Fans registrieren. Nun konnten zwei von ihnen Stammzellen spenden. Anlass ist die Erkrankung der ...",
-   "category": "2. Fußball Bundesliga",
-   "plus": false,
-   "topic": "Sport/Fußball",
    "first_seen": "2026-12-26T15:18:48+00:00"
   },
   "1033543": {
@@ -3989,16 +3999,6 @@
    "plus": false,
    "topic": "Nachrichten/Wissenschaft",
    "first_seen": "2026-12-21T07:56:00+00:00"
-  },
-  "1032536": {
-   "sid": 1032536,
-   "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kuenftige-fassade-wurde-nach-kritik-umgestaltet-neue-plaene-zur-gestaltung-des-fossilgebaeudes-wurden-i-_arid,1032536.html",
-   "title": "Künftige Fassade wurde nach Kritik umgestaltet: Neue Pläne zur Gestaltung des Fossil-Gebäudes wurden im Grabenstätter Gemeinderat vorgestellt",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Nachrichten/Digital",
-   "first_seen": "2026-12-19T10:52:41+00:00"
   }
  }
 }

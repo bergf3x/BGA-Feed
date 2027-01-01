@@ -1,5 +1,27 @@
 {
  "items": {
+  "302130743": {
+   "sid": 302130743,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/usa-und-israel-greifen-ziele-im-iran-an,VOLa81m",
+   "title": "USA und Israel greifen Ziele im Iran an",
+   "teaser": "US-Präsident Trump spricht von einer Attacke mit Raketen, Kampfflugzeugen und Drohnen. Israel hat sich eigenen Angaben zufolge dem Angriff angeschlossen. Teheran wiederum meldet Vergeltungsangriffe auf Israel.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2027-01-01T23:39:42+00:00",
+   "first_seen": "2027-01-01T23:39:42+00:00"
+  },
+  "4181688869": {
+   "sid": 4181688869,
+   "url": "https://www.br.de/nachrichten/deutschland-welt/sturm-in-frankreich-400-000-haushalte-ohne-strom,VfV1UmD",
+   "title": "Sturm in Frankreich: 550.000 Haushalte ohne Strom",
+   "teaser": "Sturm \"Eric\" trifft Frankreich mit heftigen Böen: Hunderttausende Haushalte sind ohne Strom, drei Menschen wurden verletzt. Im Laufe des Tages zog der Sturm nach Deutschland. Der Deutsche Wetterdienst warnt vor Unwetter – vor allem in Süddeutschland.",
+   "category": "Deutschland & Welt",
+   "topic": "Nachrichten/Deutschland & Welt",
+   "plus": false,
+   "date": "2027-01-01T21:50:50+00:00",
+   "first_seen": "2027-01-01T21:50:50+00:00"
+  },
   "928281569": {
    "sid": 928281569,
    "url": "https://www.br.de/nachrichten/sport/vierschanzentournee-stark-im-sturm-wellinger-ueberzeugt-beim-neujahrsspringen,VfTmIX6",
@@ -246,7 +268,7 @@
    "sid": 1812807259,
    "url": "https://www.br.de/nachrichten/bayern/mit-unwetterwarnung-ins-neue-jahr-orkanboeen-an-den-alpen,VfPfT28",
    "title": "Mit Unwetterwarnung ins neue Jahr: Orkanböen an den Alpen",
-   "teaser": "Umstürzende Bäume, Schäden an Gebäuden: Ab dem Mittag gilt am Neujahrstag eine Unwetterwarnung für höhere Lagen. Das betrifft in Bayern den Alpenrand in Schwaben und Oberbayern. Wovor der Deutsche Wetterdienst warnt - und wo.",
+   "teaser": "Umstürzende Bäume, Schäden an Gebäuden: Seit Mittag gilt am Neujahrstag eine Unwetterwarnung für höhere Lagen. Besonders betroffen sind laut Wetterdienst Oberbayern und Schwaben. In Oberfranken gibt es indessen eine Hochwasserwarnung.",
    "category": "Bayern",
    "topic": "Bayern",
    "plus": false,
@@ -1235,8 +1257,8 @@
   "1508431903": {
    "sid": 1508431903,
    "url": "https://www.br.de/nachrichten/deutschland-welt/usa-israel-iran-krieg-im-news-ticker-vom-28-dezember-bis-3-januar,Vf5sRxd",
-   "title": "Nahost-Ticker: Israel setzt Frist zur Entwaffnung der Hamas",
-   "teaser": "Der neue israelische Verteidigungsminister Avigdor Liberman hat dem \"Friedensrat\" von US-Präsident Donald Trump eine Frist bis Mitte April zur Entwaffnung der islamistischen Hamas im Gazastreifen gesetzt. Alle News im Ticker.",
+   "title": "Nahost-Ticker: Viele Tote bei Angriffen Israels in Gaza",
+   "teaser": "Nach dem Machtwechsel in Israel gehen die Angriffe im Gazastreifen trotz eigentlich geltender Waffenruhe weiter. Nach Angaben der Hamas-Behörden sind seit der Nacht mindestens 18 Menschen getötet worden. Alle News im Ticker.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -1257,8 +1279,8 @@
   "1753997644": {
    "sid": 1753997644,
    "url": "https://www.br.de/nachrichten/deutschland-welt/russland-ukraine-krieg-im-news-ticker-vom-28-12-bis-03-01,Vf62ahK",
-   "title": "Ukraine-Ticker: Waffenruhe zum Jahreswechsel brüchig",
-   "teaser": "In der Ukraine sind trotz einer befristeten Waffenruhe mit Russland sechs Zivilisten getötet worden. Auch Russland meldet Angriffe. In einer Neujahrsansprache spricht der ukrainische Präsident seinen Landsleuten Mut zu. Alle News im Ticker.",
+   "title": "Ukraine-Ticker: Brüchige Silvester-Waffenruhe beendet",
+   "teaser": "Die zweitägige Waffenruhe im Ukraine-Krieg rund um den Jahreswechsel ist beendet. Beide Seiten werfen sich tausende Verstöße gegen die Vereinbarung vor. In der Ukraine wurden sechs Zivilisten getötet. Alle News im Ticker.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -1507,17 +1529,6 @@
    "date": "2026-12-27T23:01:25+00:00",
    "first_seen": "2026-12-27T23:01:25+00:00"
   },
-  "1134832092": {
-   "sid": 1134832092,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/usa-israel-iran-krieg-im-news-ticker-vom-21-bis-27-dezember,VePqfp9",
-   "title": "Nahost-Ticker: Eisenkot setzt Arbeitsgruppe gegen Gewalt ein",
-   "teaser": "Der israelische Ministerpräsident Eisenkot hat die Einrichtung einer Kommission angeordnet, die sich mit den Ausschreitungen am Rande der Proteste gegen seine Regierung befassen soll. Alle News im Ticker.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-27T20:58:41+00:00",
-   "first_seen": "2026-12-27T20:58:41+00:00"
-  },
   "3669674579": {
    "sid": 3669674579,
    "url": "https://www.br.de/nachrichten/sport/eishockey-del-muenchen-gewinnt-derby-gegen-ingolstadt-mit-kuriosem-goalie-goal-hager-historisch,Vf1cR2c",
@@ -1532,8 +1543,8 @@
   "2952785050": {
    "sid": 2952785050,
    "url": "https://www.br.de/nachrichten/sport/wintersport-ticker-alle-news-vom-27-12-2026-bis-03-01-2027,Vf0Qi5i",
-   "title": "Wintersport-Ticker: Deschwanden gewinnt Neujahrsspringen",
-   "teaser": "Gregor Deschwanden gewinnt das Neujahrsspringen in Garmisch-Partenkirchen. Langläuferin Laura Gimmler verpasst zum Auftakt der Tour de Ski knapp das Podest. Alle News der Wintersport-Woche im Ticker",
+   "title": "Wintersport-Ticker: Paschke bei Vierschanzentournee aussortiert",
+   "teaser": "Der formschwache Routinier Pius Paschke muss für die beiden abschließenden Wettbewerbe der Vierschanzentournee seinen Platz räumen. Der Schweizer Gregor Deschwanden gewinnt das Neujahrsspringen in Garmisch. Alle News der Wintersport-Woche im Ticker",
    "category": "Sport",
    "topic": "Sport",
    "plus": false,
@@ -1561,17 +1572,6 @@
    "plus": false,
    "date": "2026-12-27T11:40:46+00:00",
    "first_seen": "2026-12-27T11:40:46+00:00"
-  },
-  "1271611958": {
-   "sid": 1271611958,
-   "url": "https://www.br.de/nachrichten/deutschland-welt/kritik-an-rueckfuehrung-von-mutter-und-kind-nach-syrien-nach-wochen-im-transit,VezkPw4",
-   "title": "Kritik an Rückführung von Mutter und Kind nach Wochen im Transit",
-   "teaser": "Flüchtlingshelfer haben auf die Rückführung einer Mutter und ihres kleinen Kindes nach Syrien, nach mehreren Wochen am Münchner Flughafen, entsetzt reagiert. Ein UN-Ausschuss hatte sich vergeblich eingesetzt. Pro Asyl sprach von Unmenschlichkeit.",
-   "category": "Deutschland & Welt",
-   "topic": "Nachrichten/Deutschland & Welt",
-   "plus": false,
-   "date": "2026-12-27T11:26:18+00:00",
-   "first_seen": "2026-12-27T11:26:18+00:00"
   },
   "3379327603": {
    "sid": 3379327603,
