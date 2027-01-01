@@ -1,5 +1,35 @@
 {
  "items": {
+  "1034268": {
+   "sid": 1034268,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-zwischen-feuerwerk-und-polizeieinsaetzen-die-silvesterbilanz-im-landkreis-_arid,1034268.html",
+   "title": "Zwischen Feuerwerk und Polizeieinsätzen: Die Silvesterbilanz im Landkreis",
+   "teaser": "Eine Reihe unterschiedlicher Einsätze hat die Polizeiinspektion Traunstein rund um den Jahreswechsel beschäftigt. Neben mehreren Vorfällen mit Feuerwerkskörpern mussten die Beamten ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-01T09:49:05+00:00"
+  },
+  "1034265": {
+   "sid": 1034265,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-polizei-muss-in-der-neujahrsnacht-mehrfach-im-championspark-einschreiten-drei-koerperverletzungsdeli-_arid,1034265.html",
+   "title": "Polizei muss in der Neujahrsnacht mehrfach im Championspark einschreiten – drei Körperverletzungsdelikte aufgenommen",
+   "teaser": "Ruhpolding – Mehrere Polizeieinsätze haben in der Neujahrsnacht die Silvesterfeier im Championspark in Ruhpolding begleitet. Wie die Polizeiinspektion Traunstein mitteilt, wurden ...",
+   "category": "Ruhpolding",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-01T09:49:05+00:00"
+  },
+  "1034264": {
+   "sid": 1034264,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-muellraum-in-traunreut-steht-am-neujahrsmorgen-in-vollbrand-polizei-gibt-update-_arid,1034264.html",
+   "title": "Müllraum in Traunreut steht am Neujahrsmorgen in Vollbrand – Polizei gibt Update",
+   "teaser": "Traunreut – Mit einem größeren Feuerwehreinsatz hat das neue Jahr für die Einsatzkräfte in Traunreut begonnen. Kurz nach dem Jahreswechsel, gegen 1.15 Uhr am Neujahrsmorgen, wurden die ...",
+   "category": "Traunreut",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-01T09:49:05+00:00"
+  },
   "1034204": {
    "sid": 1034204,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/nachrichten-tacherting_artikel,-zimmerbrand-in-tacherting-feuerwehr-verhindert-ausbreitung-der-flammen-_arid,1034204.html",
@@ -20,6 +50,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-31T14:55:39+00:00"
   },
+  "1034129": {
+   "sid": 1034129,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-schaeffler-der-kolpingfamilie-tanzen-seit-1953-auftritte-fuer-wohltaetige-zwecke-_arid,1034129.html",
+   "title": "Schäffler der Kolpingfamilie tanzen seit 1953 – Auftritte für wohltätige Zwecke",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-01T09:49:05+00:00"
+  },
   "1034127": {
    "sid": 1034127,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-kaminkehrer-sammelten-bei-ihrer-neujahrsaktion-auf-dem-maxplatz-ueber-7500-euro-fuer-zwei-familien-mit-_arid,1034127.html",
@@ -39,6 +79,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-31T06:26:42+00:00"
+  },
+  "1034125": {
+   "sid": 1034125,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-gebuehren-fuer-den-friedhof-erhoeht-_arid,1034125.html",
+   "title": "Gebühren für den Friedhof erhöht",
+   "teaser": "",
+   "category": "Ruhpolding",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-01T09:49:05+00:00"
   },
   "1034124": {
    "sid": 1034124,
@@ -144,8 +194,8 @@
    "sid": 1034046,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-boeller-vor-silvester-gezuendet-polizei-greift-in-traunstein-ein-_arid,1034046.html",
    "title": "Böller vor Silvester gezündet – Polizei greift in Traunstein ein",
-   "teaser": "Traunstein –  Eine Streife der Polizeiinspektion Traunstein hatte einen 21-jährigen Mann beim unerlaubten Abbrennen eines Böllers erwischt.",
-   "category": "Traunstein",
+   "teaser": "",
+   "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-30T11:20:49+00:00"
@@ -394,7 +444,7 @@
    "sid": 1033753,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-19jaehriger-kommt-mit-auto-von-strasse-ab-und-beschaedigt-gartenzaun-_arid,1033753.html",
    "title": "19-Jähriger kommt mit Auto von Straße ab und beschädigt Gartenzaun",
-   "teaser": "Traunreut – Ein 19-jähriger Autofahrer ist am Sonntagnachmittag auf der Staatsstraße 2104 bei Pierling von der Fahrbahn abgekommen und an einen Gartenzaun geprallt. Verletzt wurde bei ...",
+   "teaser": "",
    "category": "",
    "plus": false,
    "topic": "Region/Landkreis Traunstein",
@@ -444,8 +494,8 @@
    "sid": 1033662,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-naegel-mit-koepfen-machen-gemeinde-treibt-trinkwasserschutz-fuer-quelle-brand-voran-_arid,1033662.html",
    "title": "»Nägel mit Köpfen machen«: Gemeinde treibt Trinkwasserschutz für Quelle Brand voran",
-   "teaser": "Ruhpolding – Die Quelle Brand soll in das Trinkwasserschutzprogramm der Gemeinde Ruhpolding aufgenommen werden. »Wir kommen jetzt in die Phase, wo wir Nägel mit Köpfen machen wollen«, ...",
-   "category": "\"Sachstand zur Erschließung der Quelle Brand im Gemeinderat - Jahresrechnung 2025 beschlossen\"",
+   "teaser": "",
+   "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-28T19:05:12+00:00"
@@ -490,16 +540,6 @@
    "topic": "Sport/Sport aus der Region",
    "first_seen": "2026-12-28T08:10:44+00:00"
   },
-  "1033657": {
-   "sid": 1033657,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-langjaehrige-beschaeftigte-der-chiemgaulebenshilfewerkstaetten-geehrt-_arid,1033657.html",
-   "title": "Langjährige Beschäftigte der Chiemgau-Lebenshilfe-Werkstätten geehrt",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-28T08:10:44+00:00"
-  },
   "1033626": {
    "sid": 1033626,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-brennende-muelltonne-sorgt-fuer-feuerwehreinsatz-in-ufering-_arid,1033626.html",
@@ -509,46 +549,6 @@
    "plus": false,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-27T16:39:30+00:00"
-  },
-  "1033608": {
-   "sid": 1033608,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-ruhige-weihnachtstage-fuer-die-feuerwehren-im-landkreis-traunstein-_arid,1033608.html",
-   "title": "Ruhige Weihnachtstage für die Feuerwehren im Landkreis Traunstein",
-   "teaser": "Auf ruhige Weihnachtstage ohne besondere Vorkommnisse können die Feuerwehren im Landkreis Traunstein zurückblicken. Vom Vorabend des Heiligabends bis Sonntagmorgen wurden die ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-27T09:28:34+00:00"
-  },
-  "1033543": {
-   "sid": 1033543,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-christkindl-in-der-geburtshilfe-in-traunstein-_arid,1033543.html",
-   "title": "»Christkindl« in der Geburtshilfe in Traunstein",
-   "teaser": "Drei »Christkindl« erblickten am Heiligen Abend in der Geburtshilfe in Traunstein das Licht der Welt. Nur bei zwei Kindern waren die Eltern damit einverstanden, dass wir ein Foto ...",
-   "category": "Landkreis Traunstein",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-26T15:18:48+00:00"
-  },
-  "1033501": {
-   "sid": 1033501,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-vier-verletzte-und-50-000-euro-schaden-bei-unfall-bei-arlaching-_arid,1033501.html",
-   "title": "Vier Verletzte und 50 000 Euro Schaden bei Unfall bei Arlaching",
-   "teaser": "Chieming – Vier Menschen sind bei einem schweren Verkehrsunfall auf der Staatsstraße 2095 zwischen Chieming und Seebruck am Freitagabend leicht verletzt worden. Auf Höhe Arlaching ...",
-   "category": "Chieming",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-25T21:38:36+00:00"
-  },
-  "1033467": {
-   "sid": 1033467,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-streit-vor-traunsteiner-diskothek-eskaliert-28jaehriger-verletzt-_arid,1033467.html",
-   "title": "Streit vor Traunsteiner Diskothek eskaliert – 28-Jähriger verletzt",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-25T09:03:00+00:00"
   },
   "1033335": {
    "sid": 1033335,
