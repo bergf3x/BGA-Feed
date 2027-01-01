@@ -1,5 +1,82 @@
 {
  "items": {
+  "4089808244": {
+   "sid": 4089808244,
+   "url": "https://salzburg.orf.at/stories/3385790/",
+   "title": "Mehr als 5.000 Einsätze für Flugrettung",
+   "teaser": "Die Flugrettung des Roten Kreuzes Salzburg rückte im vergangenen Jahr insgesamt 5.077 aus. Das Einsatzaufkommen blieb gegenüber dem Vorjahr auf konstant hohem Niveau und verzeichnete einen leichten Anstieg. Sport- und Freizeitunfälle stellten auch 2026 den häufigsten Alarmierungsgrund dar.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2027-01-01T16:13:56+00:00",
+   "first_seen": "2027-01-01T16:13:56+00:00"
+  },
+  "3253987318": {
+   "sid": 3253987318,
+   "url": "https://salzburg.orf.at/stories/3385792/",
+   "title": "Zu-Schnell-Fahren wird deutlich teurer",
+   "teaser": "Wer in Salzburg künftig zu schnell fährt oder falsch parkt, muss tiefer in die Tasche greifen. Mit Jahresbeginn werden die Verkehrsstrafen in ganz Österreich vereinheitlicht. Vor allem bei Anonymverfügungen steigen die Beträge teilweise deutlich. Die Regierung verspricht sich davon mehr Sicherheit a",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2027-01-01T16:12:56+00:00",
+   "first_seen": "2027-01-01T16:12:56+00:00"
+  },
+  "3940463669": {
+   "sid": 3940463669,
+   "url": "https://salzburg.orf.at/stories/3385791/",
+   "title": "Zwei Millionen Gäste bei Salzburger Christkindlmarkt",
+   "teaser": "Der Christkindlmarkt in der Salzburger Altstadt verzeichnete heuer rund zwei Millionen Eintritte. Trotz des regenreichen Dezembers ziehen der Verein Salzburger Christkindlmarkt und die Standlerinnen und Standler positive Bilanz.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2027-01-01T14:38:01+00:00",
+   "first_seen": "2027-01-01T14:38:01+00:00"
+  },
+  "3946199146": {
+   "sid": 3946199146,
+   "url": "https://salzburg.orf.at/stories/3385807/",
+   "title": "175 km/h bei Tempo 100: Raserauto beschlagnahmt",
+   "teaser": "Eine Zivilstreife der Salzburger Polizei zog am 31. Dezember einen Raser aus dem Verkehr. Der Mann war auf der Tauernautobahn um 75 km/h schneller gefahren als erlaubt.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2027-01-01T14:22:44+00:00",
+   "first_seen": "2027-01-01T14:22:44+00:00"
+  },
+  "2544451696": {
+   "sid": 2544451696,
+   "url": "https://salzburg.orf.at/stories/3385794/",
+   "title": "Land Salzburg unter neuer Telefonnummer erreichbar",
+   "teaser": "Ab 1. Jänner hat das Land Salzburg eine neue Telefonnummer: Die Dienststellen sind künftig unter 05/7599 und der jeweiligen Durchwahl verfügbar. Für die alte 8042-Nummer gibt es eine Übergangsfrist von einem Jahr bis Ende 2027.",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2027-01-01T11:40:03+00:00",
+   "first_seen": "2027-01-01T11:40:03+00:00"
+  },
+  "3175512452": {
+   "sid": 3175512452,
+   "url": "https://salzburg.orf.at/stories/3385787/",
+   "title": "Auto abgestürzt: Lenker über Schiebedach befreit",
+   "teaser": "In Weißpriach (Lungau) ist in der Silvesternacht ein Fahrzeug von der Straße abgekommen und in den angrenzenden Wald gestürzt. Der Fahrer konnte sich über das Schiebedach des Autos befreien.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2027-01-01T11:33:22+00:00",
+   "first_seen": "2027-01-01T11:33:22+00:00"
+  },
+  "3531013053": {
+   "sid": 3531013053,
+   "url": "https://salzburg.orf.at/stories/3385773/",
+   "title": "Kleine Melissa ist Österreichs Neujahrsbaby",
+   "teaser": "Das österreichische Neujahrsbaby 2027 heißt Melissa und ist am Neujahrstag um sechs Minuten nach Mitternacht in Salzburg auf die Welt gekommen. Das kleine Mädchen und die Mutter sind gesund, heißt es aus den Salzburger Landeskliniken.",
+   "category": "Chronik",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2027-01-01T09:57:23+00:00",
+   "first_seen": "2027-01-01T09:57:23+00:00"
+  },
   "3412970236": {
    "sid": 3412970236,
    "url": "https://salzburg.orf.at/stories/3385772/",
@@ -26,7 +103,7 @@
    "sid": 798014443,
    "url": "https://salzburg.orf.at/stories/3385739/",
    "title": "Harsche Kritik nach Aus für Tierarzt-Nachtdienst",
-   "teaser": "Die Salzburger Tierrettung fordert eine Aufrechterhaltung des tierärztlichen Nachtdienstes im Salzburger Zentralraum. Am Donnerstag hatte das Land angekündigt, dass die Nachtdienste unter der Woche nicht mehr angeboten werden können.",
+   "teaser": "Die Österreichische Tierrettung fordert eine Aufrechterhaltung des tierärztlichen Nachtdienstes im Salzburger Zentralraum. Am Donnerstag hatte das Land angekündigt, dass die Nachtdienste unter der Woche nicht mehr angeboten werden können.",
    "category": "Politik Inland",
    "topic": "Region/Salzburg",
    "plus": false,
@@ -362,83 +439,6 @@
    "plus": false,
    "date": "2026-12-29T10:02:42+00:00",
    "first_seen": "2026-12-29T10:02:42+00:00"
-  },
-  "3132950730": {
-   "sid": 3132950730,
-   "url": "https://salzburg.orf.at/stories/3385436/",
-   "title": "Zeugen gesucht: Mann vor Polizei geflüchtet",
-   "teaser": "Ein Salzburger Autofahrer ist vor einer Polizeikontrolle auf der A8 (Bayern) geflüchtet. Schlussendlich wurde nach ihm gefahndet. Der 29-Jährige soll auch andere Verkehrsteilnehmer in Gefahr gebracht haben, die Polizei sucht deshalb Zeugen.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-29T09:43:32+00:00",
-   "first_seen": "2026-12-29T09:43:32+00:00"
-  },
-  "1063496284": {
-   "sid": 1063496284,
-   "url": "https://salzburg.orf.at/stories/3385409/",
-   "title": "Sauna in Abtenau in Flammen",
-   "teaser": "Am Montagnachmittag ist bei einem Ferienhaus in Abtenau (Tennengau) im Ortsteil Hallseiten eine Sauna in Brand geraten. Die Feuerwehr konnte ein Ausbreiten der Flammen auf das Haus verhindern.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-29T06:53:04+00:00",
-   "first_seen": "2026-12-29T06:53:04+00:00"
-  },
-  "3314303702": {
-   "sid": 3314303702,
-   "url": "https://salzburg.orf.at/stories/3385403/",
-   "title": "Müllinsel von Einkaufszentrum in Vollbrand",
-   "teaser": "Stundenlang sind in der Nacht Feuerwehrleute mit dem Brand einer Müllinsel eines Einkaufszentrums in Seekirchen am Wallersee (Flachgau) beschäftigt gewesen. Die Flammen beim Einkaufszentrum im Stadtkern von Seekirchen griffen auch auf die Fassade des Gebäudes über.",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-29T05:33:08+00:00",
-   "first_seen": "2026-12-29T05:33:08+00:00"
-  },
-  "1330846358": {
-   "sid": 1330846358,
-   "url": "https://salzburg.orf.at/stories/3385382/",
-   "title": "Regen lässt Flachgauer Seen über Ufer treten",
-   "teaser": "Erst monatelang zu wenig, jetzt stellenweise zu viel Wasser: Die kräftigen Regenfälle über Weihnachten haben die Pegel im Salzburger Seenland rasch steigen lassen. Wallersee, Mattsee und Obertrumer See traten über die Ufer. So sorgt das Regenwetter zum Jahresende zwar für eine Entlastung, die Trocke",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-29T05:00:00+00:00",
-   "first_seen": "2026-12-29T05:00:00+00:00"
-  },
-  "841281235": {
-   "sid": 841281235,
-   "url": "https://salzburg.orf.at/stories/3385387/",
-   "title": "Silvester: Wo Feuerwerke erlaubt sind",
-   "teaser": "Die Vorbereitungen für die Silvesternacht laufen. Private Raketen und Böller sind im Ortsgebiet grundsätzlich verboten, einzelne Gemeinden lassen Ausnahmen zu. In der Stadt Salzburg gilt das Verbot. Dort beginnt um Mitternacht das große Feuerwerk über der Festung. Ein Unfallchirurg warnt vor schwere",
-   "category": "Chronik",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-29T04:30:00+00:00",
-   "first_seen": "2026-12-29T04:30:00+00:00"
-  },
-  "1983463209": {
-   "sid": 1983463209,
-   "url": "https://salzburg.orf.at/stories/3385370/",
-   "title": "Crepaz bleibt kaufmännischer Direktor der Festspiele",
-   "teaser": "Lukas Crepaz soll die kaufmännische Direktion der Salzburger Festspiele bis März 2032 leiten. Die Eckpunkte für seine dritte Amtsperiode stehen fest, der Vertrag wird noch ausgearbeitet. Eine zentrale Aufgabe bleibt das Projekt „Festspielbezirk 2030“.",
-   "category": "Kultur",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-28T15:50:00+00:00",
-   "first_seen": "2026-12-28T15:50:00+00:00"
-  },
-  "4130150340": {
-   "sid": 4130150340,
-   "url": "https://salzburg.orf.at/stories/3385292/",
-   "title": "Wirtschaftskammer kritisiert Paketsteuer",
-   "teaser": "Die Salzburger Wirtschaftskammer fordert eine Abänderung der Paketabgabe. Diese soll ja seit 1. Oktober 2026 den stationären Handel stärken, indem Versandhäuser pro Paket 2,40 Euro zahlen müssen.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-28T15:00:00+00:00",
-   "first_seen": "2026-12-28T15:00:00+00:00"
   }
  }
 }

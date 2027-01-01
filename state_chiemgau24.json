@@ -1,5 +1,70 @@
 {
  "items": {
+  "3602230810": {
+   "sid": 3602230810,
+   "url": "https://www.chiemgau24.de/chiemgau/traunstein/traunreut-ort47574/traunreut-polizei-und-feuerwehr-zu-brand-eines-gebaeudes-an-neujahr-94661029.html",
+   "title": "Gebäude steht zum Jahreswechsel in Flammen: Haben Silvesterböller den Brand ausgelöst?",
+   "teaser": "Rund 50 Einsatzkräfte zweier Feuerwehren mussten in der Nacht auf Neujahr (1. Januar) den Brand eines Nebengebäudes in Traunreut löschen. Was die Polizei zur Brandursache sagt – und wieso die Feuerwehr zunächst mit zwei Bränden gerechnet hatte.",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": true,
+   "date": "2027-01-01T16:14:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2027-01-01T16:14:00+00:00"
+  },
+  "3855744183": {
+   "sid": 3855744183,
+   "url": "https://www.chiemgau24.de/chiemgau/chiemsee/seeon-seebruck-ort76452/csu-klausur-seeon-polizei-einsatz-vorbereitung-94657597.html",
+   "title": "Drohnen über dem Seeoner See? So bereitet sich die Polizei auf die CSU-Klausur vor",
+   "teaser": "100 Polizisten im Einsatz, monatelange Vorbereitung und eventuell sogar Drohnen: Die Klausur der CSU-Landesgruppe im Kloster Seeon ist ein riesiger Aufwand für die Polizei. Wie sich die Polizei darauf einstellt und was es mit „Pitgonen“ auf sich hat.",
+   "category": "",
+   "topic": "Region/Chiemsee",
+   "plus": true,
+   "date": "2027-01-01T16:10:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2027-01-01T16:10:00+00:00"
+  },
+  "1715438483": {
+   "sid": 1715438483,
+   "url": "https://www.chiemgau24.de/chiemgau/chiemsee/aschau-im-chiemgau-ort79357/schwerbehinderte-kinder-in-aschau-was-zwei-familien-leisten-94651491.html",
+   "title": "Stille Helden: Was zwei Familien schwerbehinderter Kinder in Aschau leisten",
+   "teaser": "Vor neun Jahren traf das OVB die Familien von Lena (22) und Lukas (20) in Aschau. Aus den Förderschulkindern sind junge Erwachsene geworden – doch ihre Eltern sind nie „aus dem Gröbsten raus“. Ein Besuch über Dauerpflege, beruflichen Verzicht und den Wunsch nach einem guten Platz im Leben.",
+   "category": "",
+   "topic": "Region/Chiemsee",
+   "plus": true,
+   "date": "2027-01-01T11:40:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2027-01-01T11:40:00+00:00"
+  },
+  "645074008": {
+   "sid": 645074008,
+   "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/ruhpolding-polizeieinsatz-auf-silvesterparty-in-almstadl-verletzte-und-boellerwurf-94660895.html",
+   "title": "Silvesterparty in Ruhpolding eskaliert völlig: Verletzte, Böllerwurf und Polizeieinsatz",
+   "teaser": "Mehrere Einsätze im Zusammenhang mit einer Silvesterparty im Championspark in Ruhpolding (Landkreis Traunstein) forderten die Polizeiinspektion Traunstein in der Neujahrsnacht. Dort hatte es mehrmals mächtig Ärger gegeben.",
+   "category": "",
+   "topic": "Region/Polizeimeldungen",
+   "plus": false,
+   "date": "2027-01-01T11:38:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2027-01-01T11:38:00+00:00"
+  },
+  "1546208385": {
+   "sid": 1546208385,
+   "url": "https://www.chiemgau24.de/chiemgau/traunstein/inzell-ort28849/inzell-gemeinderat-beschliesst-kindergartenzuschuss-94640665.html",
+   "title": "Reform der Kindergartengebühren: Müssen Inzeller Eltern künftig mehr zahlen?",
+   "teaser": "Weil der Freistaat seine Förderung umstellt, drohen Familien in Inzell ab Januar höhere Kindergartengebühren. Der Gemeinderat hat deshalb eine Übergangslösung beschlossen und zudem über Ferienbetreuung sowie zwei Bauanträge entschieden.",
+   "category": "",
+   "topic": "Region/Traunstein",
+   "plus": true,
+   "date": "2027-01-01T11:36:00+00:00",
+   "sec": "/chiemgau/",
+   "pc": 2,
+   "first_seen": "2027-01-01T11:36:00+00:00"
+  },
   "934072434": {
    "sid": 934072434,
    "url": "https://www.chiemgau24.de/chiemgau/traunstein/traunreut-ort47574/traunreut-brand-von-muellhaus-in-nettunoallee-feuerwehr-im-einsatz-94660773.html",
@@ -2002,32 +2067,6 @@
    "pc": 2,
    "first_seen": "2026-12-13T13:30:00+00:00"
   },
-  "1793966142": {
-   "sid": 1793966142,
-   "url": "https://www.chiemgau24.de/chiemgau/chiemsee/uebersee-ort481558/uebersee-baustellenbesuch-beim-groessten-solarpark-im-kreis-94636299.html",
-   "title": "Nach viel Gegenwind bald viel Strom: Baustellenbesuch beim größten Solarpark im Landkreis Traunstein",
-   "teaser": "Nach einem hitzigen Bürgerentscheid und juristischen Störfeuern nimmt die größte Solaranlage des Landkreises Traunstein direkt an den Überseer Bahngleisen Gestalt an. Ein Besuch auf der Baustelle zeigt, welche technischen Raffinessen die Stromerzeugung im Achental revolutionieren können.",
-   "category": "",
-   "topic": "Region/Chiemsee",
-   "plus": true,
-   "date": "2026-12-13T11:36:08+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-13T11:36:08+00:00"
-  },
-  "1236318290": {
-   "sid": 1236318290,
-   "url": "https://www.chiemgau24.de/chiemgau/chiemsee/halfing-ort60523/halfing-loesung-fuer-vereine-unterm-rathausdach-gefunden-94635318.html",
-   "title": "Ein Licht am Ende des Rettungswegs: Können Halfinger Vereine bald zurück unters Rathausdach?",
-   "teaser": "„Endlich bewegt sich etwas.“ Mit diesem guten Gefühl verließen Vereinsvertreter am Donnerstag (10. Dezember) die Gemeinderatssitzung in Halfing. Es ging um den zweiten Rettungsweg für das Rathaus – und dabei vor allem um die künftige Nutzung des Speichers. Eine Lösung scheint gefunden.",
-   "category": "",
-   "topic": "Region/Chiemsee",
-   "plus": true,
-   "date": "2026-12-13T11:35:07+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-13T11:35:07+00:00"
-  },
   "3049749088": {
    "sid": 3049749088,
    "url": "https://www.chiemgau24.de/chiemgau/trostberg/obing-ort72859/apre-ski-party-in-obing-beste-stimmung-in-der-laube-94636035.html",
@@ -2093,19 +2132,6 @@
    "pc": 2,
    "first_seen": "2026-12-13T06:30:00+00:00"
   },
-  "828844421": {
-   "sid": 828844421,
-   "url": "https://www.chiemgau24.de/chiemgau/traunstein/siegsdorf-ort45020/siegsdorf-unfall-auf-b306-am-samstagabend-12-dezember-94635922.html",
-   "title": "Volvo fliegt auf B306 bei Siegsdorf aus Kreisverkehr und prallt gegen Baum",
-   "teaser": "Ein Volvo prallte am Samstag (12. Dezember) an der B306 bei Siegsdorf gegen einen Baum. Die Fahrerin des Wagens verlor im Kreisverkehr offenbar die Kontrolle über das Auto.",
-   "category": "",
-   "topic": "Region/Traunstein",
-   "plus": false,
-   "date": "2026-12-12T20:04:50+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-12T20:04:50+00:00"
-  },
   "3100381874": {
    "sid": 3100381874,
    "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/schlangenlinien-in-traunstein-polizei-stoppt-25-jaehrigen-94635537.html",
@@ -2118,19 +2144,6 @@
    "sec": "/chiemgau/",
    "pc": 2,
    "first_seen": "2026-12-12T09:30:00+00:00"
-  },
-  "54769373": {
-   "sid": 54769373,
-   "url": "https://www.chiemgau24.de/chiemgau/traunstein/inzell-ort28849/unfall-auf-b306-bei-inzell-audi-prallt-gegen-esche-94635516.html",
-   "title": "Baum stürzt bei Sturm auf B306: Audi prallt bei Inzell gegen Esche – 80.000 Euro Schaden",
-   "teaser": "Auf der Bundesstraße 306 bei Inzell ist ein Ehepaar aus München mit seinem Audi frontal gegen eine umgestürzte Esche geprallt. Während der Fahrer unverletzt blieb, musste seine Frau in ein Klinikum gebracht werden – am Wagen entstand enormer Sachschaden.",
-   "category": "",
-   "topic": "Region/Traunstein",
-   "plus": false,
-   "date": "2026-12-12T06:37:33+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-12T06:37:33+00:00"
   },
   "2309414296": {
    "sid": 2309414296,
@@ -2560,19 +2573,6 @@
    "sec": "/chiemgau/",
    "pc": 2,
    "first_seen": "2026-12-06T06:18:00+00:00"
-  },
-  "4055672226": {
-   "sid": 4055672226,
-   "url": "https://www.chiemgau24.de/chiemgau/polizeimeldungen/nussdorf-senior-missachtet-vorfahrt-autofahrerin-21-wird-bei-verkehrsunfall-in-nussdorf-leicht-verletzt-94624574.html",
-   "title": "Senior missachtet Vorfahrt: Autofahrerin (21) bei Verkehrsunfall in Nußdorf im Chiemgau verletzt",
-   "teaser": "Am Freitag (4. Dezember), gegen 12.20 Uhr, ereignete sich auf der Staatsstraße 2096 in Nußdorf ein Verkehrsunfall, bei dem eine 21-jährige Frau aus Chieming leicht verletzt wurde.",
-   "category": "",
-   "topic": "Region/Polizeimeldungen",
-   "plus": false,
-   "date": "2026-12-05T17:02:37+00:00",
-   "sec": "/chiemgau/",
-   "pc": 2,
-   "first_seen": "2026-12-05T17:02:37+00:00"
   },
   "3013414185": {
    "sid": 3013414185,

@@ -1,5 +1,15 @@
 {
  "items": {
+  "1034300": {
+   "sid": 1034300,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-sofia-ist-das-erste-baby-im-neuen-jahr-_arid,1034300.html",
+   "title": "Sofia ist das erste Baby im neuen Jahr",
+   "teaser": "Mit mehr Glück und Freude kann man nicht ins neue Jahr starten als Regina und Florian Obergröbner aus Trostberg.",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-01T18:15:00+00:00"
+  },
   "1034268": {
    "sid": 1034268,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-zwischen-feuerwerk-und-polizeieinsaetzen-die-silvesterbilanz-im-landkreis-_arid,1034268.html",
@@ -60,6 +70,16 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2027-01-01T09:49:05+00:00"
   },
+  "1034128": {
+   "sid": 1034128,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-stefan-eisenreich-erzaehlt-im-interview-von-den-vorbereitungen-erster-auftritt-am-samstag-auf-dem-ma-_arid,1034128.html",
+   "title": "Stefan Eisenreich erzählt im Interview von den Vorbereitungen – Erster Auftritt am Samstag auf dem Maxplatz",
+   "teaser": "",
+   "category": "Traunstein",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-01T18:15:00+00:00"
+  },
   "1034127": {
    "sid": 1034127,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-kaminkehrer-sammelten-bei-ihrer-neujahrsaktion-auf-dem-maxplatz-ueber-7500-euro-fuer-zwei-familien-mit-_arid,1034127.html",
@@ -109,6 +129,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-31T21:24:52+00:00"
+  },
+  "1034122": {
+   "sid": 1034122,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/kirchanschoering_artikel,-blaskapelle-und-jungmusi-kirchanschoering-begeistern-mit-konzertanten-werken-maerschen-und-filmmelodie-_arid,1034122.html",
+   "title": "Blaskapelle und Jung-Musi Kirchanschöring begeistern mit konzertanten Werken, Märschen und Filmmelodien",
+   "teaser": "",
+   "category": "Kirchanschöring",
+   "plus": true,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-01T18:15:00+00:00"
   },
   "1034121": {
    "sid": 1034121,
@@ -477,36 +507,6 @@
    "teaser": "",
    "category": "Waging am See",
    "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-28T08:10:44+00:00"
-  },
-  "1033663": {
-   "sid": 1033663,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/chieming_artikel,-tournee-abendsegen-konzert-mit-harfe-und-horn-in-der-chieminger-pfarrkirche-_arid,1033663.html",
-   "title": "Tournee »Abendsegen«: Konzert mit Harfe und Horn in der Chieminger Pfarrkirche",
-   "teaser": "",
-   "category": "Chieming",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-28T19:05:12+00:00"
-  },
-  "1033662": {
-   "sid": 1033662,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/ruhpolding_artikel,-naegel-mit-koepfen-machen-gemeinde-treibt-trinkwasserschutz-fuer-quelle-brand-voran-_arid,1033662.html",
-   "title": "»Nägel mit Köpfen machen«: Gemeinde treibt Trinkwasserschutz für Quelle Brand voran",
-   "teaser": "",
-   "category": "",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-28T19:05:12+00:00"
-  },
-  "1033661": {
-   "sid": 1033661,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-gemeinsam-statt-alleine-35-menschen-feierten-zusammen-den-heiligen-abend-_arid,1033661.html",
-   "title": "Gemeinsam statt alleine: 35 Menschen feierten zusammen den Heiligen Abend",
-   "teaser": "Traunstein – 35 Menschen folgten der Einladung der Stadtkirche Traunstein, den Heiligen Abend gemeinsam zu verbringen, statt alleine daheim zu sein.",
-   "category": "Traunstein",
-   "plus": false,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-28T08:10:44+00:00"
   },
