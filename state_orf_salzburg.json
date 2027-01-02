@@ -1,5 +1,16 @@
 {
  "items": {
+  "3178012652": {
+   "sid": 3178012652,
+   "url": "https://salzburg.orf.at/stories/3385801/",
+   "title": "Stadt untersucht Hitzeinseln aus der Luft",
+   "teaser": "Nach dem Hitzesommer des vergangenen Jahres sucht die Salzburger Stadtplanung nach Verbesserungen. Spezielle Flüge haben nun erstmals umfassende Daten zu Hitzeinseln, versiegelten Flächen und dem Zustand der Bäume geliefert. Die Auswertung zeigt, wo besonders hohe Temperaturen auftreten und wie gesu",
+   "category": "Politik Inland",
+   "topic": "Region/Salzburg",
+   "plus": false,
+   "date": "2027-01-02T05:00:00+00:00",
+   "first_seen": "2027-01-02T05:00:00+00:00"
+  },
   "4089808244": {
    "sid": 4089808244,
    "url": "https://salzburg.orf.at/stories/3385790/",
@@ -428,17 +439,6 @@
    "plus": false,
    "date": "2026-12-29T11:17:16+00:00",
    "first_seen": "2026-12-29T11:17:16+00:00"
-  },
-  "4038297736": {
-   "sid": 4038297736,
-   "url": "https://salzburg.orf.at/stories/3385441/",
-   "title": "Skibranche im Umbruch",
-   "teaser": "Der Klimawandel könnte künftig auch die heimische Skibranche nachhaltig verändern. Das erwartet zumindest der scheidende Atomic-Chef Wolfgang Mayrhofer. Der in den vergangenen Jahren anhaltende Tourenski-Boom könnte sich demnach einbremsen.",
-   "category": "Wirtschaft",
-   "topic": "Region/Salzburg",
-   "plus": false,
-   "date": "2026-12-29T10:02:42+00:00",
-   "first_seen": "2026-12-29T10:02:42+00:00"
   }
  }
 }

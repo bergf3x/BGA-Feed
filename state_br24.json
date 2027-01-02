@@ -1,10 +1,43 @@
 {
  "items": {
+  "959302358": {
+   "sid": 959302358,
+   "url": "https://www.br.de/nachrichten/netzwelt/digitale-brieftasche-was-kann-die-neue-ausweis-app-d-you,VfGkEoY",
+   "title": "Digitale Brieftasche: Was kann die neue Ausweis-App d-you?",
+   "teaser": "Personalausweis und Führerschein auf dem Smartphone: Heute startet die staatliche App d-you. Sie soll Behördengänge und Geschäfte im Internet erleichtern. Doch nicht alle Funktionen stehen von Anfang an zur Verfügung.",
+   "category": "Netzwelt",
+   "topic": "Nachrichten/Digital",
+   "plus": false,
+   "date": "2027-01-02T05:38:18+00:00",
+   "first_seen": "2027-01-02T05:38:18+00:00"
+  },
+  "68959948": {
+   "sid": 68959948,
+   "url": "https://www.br.de/nachrichten/kultur/warum-im-kino-immer-oefter-alte-filme-gezeigt-werden,VfNEija",
+   "title": "Warum im Kino immer öfter alte Filme gezeigt werden",
+   "teaser": "Alte Filme, neu im Kino – dieses Phänomen lässt sich in jüngster Zeit immer häufiger beobachten. Gleich ob es um einen Fassbinder-Streifen geht oder den Horrorklassiker \"Carrie\" von Brian de Palma. Wie kommt's?",
+   "category": "Kultur",
+   "topic": "Kultur",
+   "plus": false,
+   "date": "2027-01-02T05:37:00+00:00",
+   "first_seen": "2027-01-02T05:37:00+00:00"
+  },
+  "460784148": {
+   "sid": 460784148,
+   "url": "https://www.br.de/nachrichten/wirtschaft/altersvorsorgedepot-startet-ruhig-bleiben-und-angebote-checken,Ved8jCk",
+   "title": "Altersvorsorgedepot startet: Ruhig bleiben und Angebote checken",
+   "teaser": "Ab 2027 startet das staatlich geförderte Altersvorsorgedepot. Der Wettkampf um mögliche Kunden ist zwischen Banken und Neobrokern voll im Gang. Experten aber raten zu Ruhe. Bevor man sich für ein Angebot entscheidet, sollte man diese Tipps beachten.",
+   "category": "Wirtschaft",
+   "topic": "Nachrichten/Wirtschaft",
+   "plus": false,
+   "date": "2027-01-02T05:36:30+00:00",
+   "first_seen": "2027-01-02T05:36:30+00:00"
+  },
   "302130743": {
    "sid": 302130743,
    "url": "https://www.br.de/nachrichten/deutschland-welt/usa-und-israel-greifen-ziele-im-iran-an,VOLa81m",
    "title": "USA und Israel greifen Ziele im Iran an",
-   "teaser": "US-Präsident Trump spricht von einer Attacke mit Raketen, Kampfflugzeugen und Drohnen. Israel hat sich eigenen Angaben zufolge dem Angriff angeschlossen. Teheran wiederum meldet Vergeltungsangriffe auf Israel.",
+   "teaser": "Die USA und Israel haben erstmals nach Monaten wieder gemeinsam massiv Ziele im Iran angegriffen. US-Medien zufolge versuchte Israel dabei, Irans obersten Führer Modschtaba Chamenei in der Stadt Maschhad zu töten.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -1257,8 +1290,8 @@
   "1508431903": {
    "sid": 1508431903,
    "url": "https://www.br.de/nachrichten/deutschland-welt/usa-israel-iran-krieg-im-news-ticker-vom-28-dezember-bis-3-januar,Vf5sRxd",
-   "title": "Nahost-Ticker: Viele Tote bei Angriffen Israels in Gaza",
-   "teaser": "Nach dem Machtwechsel in Israel gehen die Angriffe im Gazastreifen trotz eigentlich geltender Waffenruhe weiter. Nach Angaben der Hamas-Behörden sind seit der Nacht mindestens 18 Menschen getötet worden. Alle News im Ticker.",
+   "title": "Nahost-Ticker: Iran wendet sich an UN-Sicherheitsrat",
+   "teaser": "Die USA und Israel haben erneut den Iran angegriffen. Als Grund nannten Präsident Trump und Ministerpräsident Eisenkot die atomare Bedrohung durch Teheran. Der Iran fordert eine Dringlichkeitssitzung des UN-Sicherheitsrats. Alle News im Ticker.",
    "category": "Deutschland & Welt",
    "topic": "Nachrichten/Deutschland & Welt",
    "plus": false,
@@ -2684,17 +2717,6 @@
    "date": "2026-12-17T13:55:50+00:00",
    "first_seen": "2026-12-17T13:55:50+00:00"
   },
-  "597832230": {
-   "sid": 597832230,
-   "url": "https://www.br.de/nachrichten/kultur/avengers-doomsday-oder-besser-dummsday,Ve3DPY9",
-   "title": "\"Avengers: Doomsday\" - oder besser Dummsday?",
-   "teaser": "400 Millionen Dollar hat Disney für \"Avengers: Doomsday\" gezahlt. Viel Geld für einen Film, der in weiten Teilen KI-generiert wirkt, für eigentlich hochkarätige Schauspieler – und für ein Drehbuch, das sich eher nach Dummsday anfühlt.",
-   "category": "Kultur",
-   "topic": "Kultur",
-   "plus": false,
-   "date": "2026-12-17T13:32:09+00:00",
-   "first_seen": "2026-12-17T13:32:09+00:00"
-  },
   "327940005": {
    "sid": 327940005,
    "url": "https://www.br.de/nachrichten/netzwelt/metas-ki-assistent-muse-wie-man-ihn-entfernt-und-wieder-los-wird,Ve38xpp",
@@ -2771,17 +2793,6 @@
    "plus": false,
    "date": "2026-12-16T12:51:44+00:00",
    "first_seen": "2026-12-16T12:51:44+00:00"
-  },
-  "2445758252": {
-   "sid": 2445758252,
-   "url": "https://www.br.de/nachrichten/wirtschaft/patriot-produktion-in-schrobenhausen-nimmt-fahrt-auf,Vdx6k0a",
-   "title": "Patriot-Produktion in Schrobenhausen nimmt Fahrt auf",
-   "teaser": "Die Beschaffungsagentur der Nato hat bei MBDA Deutschland in Schrobenhausen Patriot-Flugabwehrraketen im Wert von mehr als zwei Milliarden Euro bestellt. Derzeit wird der oberbayerische Standort nach mehreren Großaufträgen ausgebaut.",
-   "category": "Wirtschaft",
-   "topic": "Nachrichten/Wirtschaft",
-   "plus": false,
-   "date": "2026-12-16T10:47:55+00:00",
-   "first_seen": "2026-12-16T10:47:55+00:00"
   },
   "4138086293": {
    "sid": 4138086293,

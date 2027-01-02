@@ -5,7 +5,16 @@
     <link>https://salzburg.orf.at/</link>
     <description>Neueste Meldungen, automatisch erzeugt. Nur Titel und Anrisstext.</description>
     <language>de-de</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:49:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:24:43 +0000</lastBuildDate>
+    <item>
+      <title>Stadt untersucht Hitzeinseln aus der Luft</title>
+      <link>https://salzburg.orf.at/stories/3385801/</link>
+      <guid isPermaLink="false">orf_salzburg-3178012652</guid>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <category>Politik Inland</category>
+      <topic>Region/Salzburg</topic>
+      <description>Nach dem Hitzesommer des vergangenen Jahres sucht die Salzburger Stadtplanung nach Verbesserungen. Spezielle Flüge haben nun erstmals umfassende Daten zu Hitzeinseln, versiegelten Flächen und dem Zustand der Bäume geliefert. Die Auswertung zeigt, wo besonders hohe Temperaturen auftreten und wie gesu</description>
+    </item>
     <item>
       <title>Mehr als 5.000 Einsätze für Flugrettung</title>
       <link>https://salzburg.orf.at/stories/3385790/</link>
@@ -356,15 +365,6 @@
       <category>Politik Inland</category>
       <topic>Region/Salzburg</topic>
       <description>Die KPÖ in Stadt und Land Salzburg hat heuer insgesamt 170.000 Euro ihrer Politgehälter direkt an Salzburgerinnen und Salzburger in Not abgegeben. In persönlichen Gesprächen können armutsgefährdete Menschen direkt bei den Kommunisten um Unterstützung anfragen.</description>
-    </item>
-    <item>
-      <title>Skibranche im Umbruch</title>
-      <link>https://salzburg.orf.at/stories/3385441/</link>
-      <guid isPermaLink="false">orf_salzburg-4038297736</guid>
-      <pubDate>Tue, 29 Dec 2026 10:02:42 +0000</pubDate>
-      <category>Wirtschaft</category>
-      <topic>Region/Salzburg</topic>
-      <description>Der Klimawandel könnte künftig auch die heimische Skibranche nachhaltig verändern. Das erwartet zumindest der scheidende Atomic-Chef Wolfgang Mayrhofer. Der in den vergangenen Jahren anhaltende Tourenski-Boom könnte sich demnach einbremsen.</description>
     </item>
   </channel>
 </rss>
