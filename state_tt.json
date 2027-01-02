@@ -1,5 +1,15 @@
 {
  "items": {
+  "1034390": {
+   "sid": 1034390,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein_artikel,-von-kleinbraenden-bis-zur-tierrettung-weitere-einsaetze-zum-jahreswechsel-_arid,1034390.html",
+   "title": "Von Kleinbränden bis zur Tierrettung: Weitere Einsätze zum Jahreswechsel",
+   "teaser": "Neben den größeren Einsatzlagen blieb es für die Feuerwehren im Landkreis Traunstein auch in den übrigen Gemeinden nicht ganz ruhig. Mehrere kleinere Brände, ein ausgelöster ...",
+   "category": "Landkreis Traunstein",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-02T14:05:29+00:00"
+  },
   "1034355": {
    "sid": 1034355,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/petting_artikel,-thujenhecke-in-schoenram-in-vollbrand-feuerwehr-verhindert-uebergreifen-auf-wohnhaus-_arid,1034355.html",
@@ -49,6 +59,16 @@
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2027-01-02T06:24:43+00:00"
+  },
+  "1034328": {
+   "sid": 1034328,
+   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-inzeller-bauernbuehne-praesentiert-flug-lenze-im-festsaal-komoedie-begeistert-mit-ihren-lustigen-figur-_arid,1034328.html",
+   "title": "Inzeller Bauernbühne präsentiert »Flug Lenze« im Festsaal - Komödie begeistert mit ihren lustigen Figuren",
+   "teaser": "Inzell – Die Inzeller Bauernbühne feierte mit der Komödie »Flug Lenze« Premiere. Regisseur Edi Holzner hat mit diesem Stück in drei Akten von Marinus Schmid ein etwas anderes ...",
+   "category": "Inzell",
+   "plus": false,
+   "topic": "Region/Landkreis Traunstein",
+   "first_seen": "2027-01-02T14:05:29+00:00"
   },
   "1034300": {
    "sid": 1034300,
@@ -304,7 +324,7 @@
    "sid": 1033953,
    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/inzell_artikel,-rueck-und-ausblick-von-buergermeister-verdienstmedaille-fuer-richard-huetter-und-sepp-rieder-kurbeitra-_arid,1033953.html",
    "title": "Rück- und Ausblick von Bürgermeister - Verdienstmedaille für Richard Hütter und Sepp Rieder – Kurbeitrag wird erhöht",
-   "teaser": "Inzell – Für die Neugestaltung der Ortsmitte und die Sanierung des Festsaals hat der Inzeller Gemeinderat einen Förderantrag auf den Weg gebracht. Insgesamt stehen vier Maßnahmen mit ...",
+   "teaser": "",
    "category": "",
    "plus": true,
    "topic": "Region/Landkreis Traunstein",
@@ -510,26 +530,6 @@
    "topic": "Region/Landkreis Traunstein",
    "first_seen": "2026-12-28T19:05:12+00:00"
   },
-  "1033790": {
-   "sid": 1033790,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/waging-am-see_artikel,-vertrag-mit-dem-tierschutzverein-traunstein-angepasst-ein-euro-pro-einwohner-fuer-fundtiere-_arid,1033790.html",
-   "title": "Vertrag mit dem Tierschutzverein Traunstein angepasst: Ein Euro pro Einwohner für Fundtiere",
-   "teaser": "",
-   "category": "Waging am See",
-   "plus": true,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-30T18:43:38+00:00"
-  },
-  "1033753": {
-   "sid": 1033753,
-   "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunreut_artikel,-19jaehriger-kommt-mit-auto-von-strasse-ab-und-beschaedigt-gartenzaun-_arid,1033753.html",
-   "title": "19-Jähriger kommt mit Auto von Straße ab und beschädigt Gartenzaun",
-   "teaser": "",
-   "category": "",
-   "plus": false,
-   "topic": "Region/Landkreis Traunstein",
-   "first_seen": "2026-12-28T19:05:12+00:00"
-  },
   "1033660": {
    "sid": 1033660,
    "url": "https://www.traunsteiner-tagblatt.de/sport/sport-aus-der-region_artikel,-mannschaftssieg-und-viele-einzelerfolge-beim-gymfinity-invite-event-toller-erfolg-fuer-tusturnerinnen-_arid,1033660.html",
@@ -603,9 +603,9 @@
   "1033331": {
    "sid": 1033331,
    "url": "https://www.traunsteiner-tagblatt.de/region/berchtesgadener-land/teisendorf_artikel,-ehrlich-in-kontroverser-diskussion-buergermeister-thomas-gasser-wirbt-fuer-respektvolles-miteinander-_arid,1033331.html",
-   "title": "Ehrlich in kontroverser Diskussion: Bürgermeister Thomas Gasser wirbt für respektvolles Miteinander",
+   "title": "Ehrlich in kontroverser Diskussion: Bürgermeister Thomas Gasser wirbt für respektvolles Miteinander",
    "teaser": "",
-   "category": "Teisendorf",
+   "category": "",
    "plus": true,
    "topic": "Region/Berchtesgadener Land",
    "first_seen": "2026-12-27T16:39:30+00:00"
